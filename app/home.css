@@ -535,3 +535,6 @@
 .rh-bk-fail p{margin:0;font-size:18px}
 .rh-bk-alt{background:none;border:0;border-bottom:1px solid var(--wire);color:var(--chalk);font-size:15px;padding:8px 0;cursor:pointer}
 @media(max-width:700px){.rh-book-frame.rh-bk{margin:0;padding:14px;min-height:400px}.rh-bk-times{grid-template-columns:repeat(3,1fr);gap:8px}.rh-bk-sel{font-size:20px}}
+.rh-book-grid{grid-template-columns:minmax(0,1fr)}
+.rh-book-grid>*,.rh-bk-in{min-width:0}
+@media(min-width:900px){.rh-book-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
