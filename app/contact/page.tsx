@@ -52,8 +52,9 @@ export default function ContactPage() {
       </nav>
 
       {/* Page H1 */}
-      <div className="mx-auto max-w-content px-6 lg:px-8 pt-8 pb-4">
+      <section aria-labelledby="contact-h1" className="mx-auto max-w-content px-6 lg:px-8 pt-8 pb-4">
         <h1
+          id="contact-h1"
           className="font-serif font-bold text-balance"
           style={{ fontFamily: "var(--font-fraunces)", fontSize: "clamp(2rem, 4vw, 3rem)", color: "var(--color-text)" }}
         >
@@ -65,7 +66,7 @@ export default function ContactPage() {
             (561) 291-2681
           </a>
         </p>
-      </div>
+      </section>
 
       <BookingFunnelInfo />
 

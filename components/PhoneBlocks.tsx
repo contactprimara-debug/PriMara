@@ -119,22 +119,23 @@ export default function PhoneBlocks() {
       sections.forEach((sec, si) => {
         const hero = !!sec.querySelector('h1');
         track(sec, 'pb-sec');
+        if (hero) track(sec, 'pb-hero');
         sec.style.setProperty('--pbs', String(si));
 
         /* 1. stat callouts: sibling blocks that each open with a short number */
         /* 2. swipe cards: 3-9 same-tag siblings, each a heading + text */
-        if (!hero || sec.querySelectorAll('h2').length >= 2) {
+        {
           const cands = Array.from(sec.querySelectorAll<HTMLElement>('div,ul,ol')).filter((c) => !c.closest(SKIP) || c.classList.contains('ph-swipe'));
           const used = new Set<Element>();
           cands.forEach((c) => {
             if (used.has(c) || Array.from(used).some((u) => u.contains(c))) return;
             const kids = Array.from(c.children).filter((k) => !k.hasAttribute('data-pb') && k.tagName !== 'SCRIPT') as HTMLElement[];
-            if (kids.length < 2 || kids.length > 9) return;
+            if (kids.length < (hero ? 3 : 2) || kids.length > 9) return;
             if (!kids.every((k) => k.tagName === kids[0].tagName)) return;
-            if (kids.some((k) => k.querySelector('form,input,details,h2,table'))) return;
+            if (kids.some((k) => k.querySelector('form,input,details,table') || k.querySelectorAll('h2').length > 1)) return;
             const lens = kids.map((k) => txt(k).length);
             const stat = kids.every((k, i) => /^[\d$~<>]/.test(txt(k)) && /^[\d$~<>][\d.,\s–\-+%x$kKmM/]{0,9}(?=[A-Za-z]|$)/.test(txt(k).slice(0, 14)) && lens[i] < 260);
-            const cardy = lens.every((n) => n >= 55 && n <= 900) && kids.every((k) => k.querySelector('h3,h4,strong,b,p,a') !== null);
+            const cardy = lens.every((n) => n >= 55 && n <= 900) && kids.every((k) => k.querySelector('h2,h3,h4,strong,b,p,a') !== null);
             if (!stat && !cardy) return;
             if (stat && kids.length < 3) return;
             used.add(c);
@@ -145,7 +146,7 @@ export default function PhoneBlocks() {
               k.querySelectorAll('.sm-pre').forEach((x) => x.classList.remove('sm-pre', 'sm-in'));
               if (!stat) {
                 if (/^\d{1,2}(?!\d)/.test(txt(k)) || /^(step|package)\s*\d/i.test(txt(k))) k.classList.add('pb-hasnum');
-                const head = k.querySelector('h3,h4,strong,b,p,a');
+                const head = k.querySelector('h2,h3,h4,strong,b,p,a');
                 const ic = mk('span', 'pb-ic', icon(txt(head || k).slice(0, 80), i));
                 const n = mk('span', 'pb-n', String(i + 1).padStart(2, '0'));
                 k.insertBefore(n, k.firstChild); k.insertBefore(ic, k.firstChild);
@@ -171,9 +172,10 @@ export default function PhoneBlocks() {
         /* long bullet lists: first 3 items, the rest behind a toggle */
         Array.from(sec.querySelectorAll<HTMLElement>('ul,ol')).forEach((ul) => {
           if (ul.closest(SKIP) && !ul.closest('.pb-sec')) return;
-          if (ul.closest('nav,footer,form,.pb-swipe,.pb-faq,.pb-card,[data-pb]')) return;
+          if (ul.closest('nav,footer,form,.pb-faq,[data-pb],.pb-stats')) return;
+          const inCard = !!ul.closest('.pb-card');
           const lis = Array.from(ul.children).filter((c) => c.tagName === 'LI') as HTMLElement[];
-          if (lis.length < 5 || txt(ul).length < 420) return;
+          if (inCard ? (lis.length < 4 || txt(ul).length < 200) : (lis.length < 5 || txt(ul).length < 420)) return;
           const rest = lis.slice(3);
           rest.forEach((li) => track(li, 'pb-hide'));
           const b = mk('button', 'pb-more', `Show ${rest.length} more <span aria-hidden="true">+</span>`) as HTMLButtonElement;
