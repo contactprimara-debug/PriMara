@@ -1279,3 +1279,17 @@ html.reveal-all .sw { opacity: 1 !important; transform: none !important; transla
 
 /* CLS guard: on phones, content after the h1 block is unpainted until PhoneBlocks has rebuilt it (removed by PhoneBlocks, or after 3.5 s). */
 html.pb-pre main > :has(h1) ~ * { visibility: hidden; }
+
+/* CLS fix (card #968 d): the hero/section phone geometry is applied by CSS on first paint (html.pbm set by the inline script in layout.tsx),
+   so PhoneBlocks no longer changes the size of anything above the fold after hydration. Same values as the .pb-on rules above. */
+@media (max-width: 700px) {
+  html.pbm main a[style*="height"], html.pbm main button[style*="height"] { height: auto !important; min-height: 48px; padding-top: 10px !important; padding-bottom: 10px !important; }
+  html.pbm main > section:has(h1) { position: relative; background-image: radial-gradient(120% 70% at 12% 0%, rgba(197,165,114,.20), transparent 62%), radial-gradient(90% 60% at 100% 30%, rgba(27,154,154,.14), transparent 65%) !important; border-bottom: 1px solid rgba(197,165,114,.25); }
+  html.pbm main > section:has(h1) h1 { font-size: clamp(40px, 12.4vw, 54px) !important; line-height: 1.02 !important; letter-spacing: -.025em !important; background: linear-gradient(180deg, #F4EAD0 0%, #E8E4DC 60%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  html.pbm main > section:has(h1) h1 em { -webkit-text-fill-color: var(--gold-hi); }
+  html.pbm main > section:has(h1) a[href^="tel:"], html.pbm main > section:has(h1) a[href^="/the-audit"], html.pbm main > section:has(h1) a[href^="/contact"], html.pbm main > section:has(h1) a[href^="/#book"], html.pbm main > section:has(h1) a[href^="#"] { white-space: normal !important; }
+  html.pbm main a[style*="nowrap"] { white-space: normal !important; }
+  html.pbm main > section:has(h1) > div > div[style*="flex"] > a, html.pbm main > section:has(h1) .mt-10 > a { width: 100%; justify-content: center; text-align: center; min-height: 56px; font-size: 17px !important; }
+  html.pbm main > section:nth-of-type(even) { background-image: linear-gradient(180deg, rgba(197,165,114,.045), transparent 60%); }
+  html.pbm main > section { padding-top: clamp(40px, 11vw, 56px) !important; padding-bottom: clamp(36px, 10vw, 52px) !important; }
+}
