@@ -4,6 +4,15 @@ import { useEffect } from 'react';
 
 export default function AnimationProvider() {
   useEffect(() => {
+    /* Reveal safety net (card #968): show everything for automated captures, print, and idle visitors. */
+    const root = document.documentElement;
+    const all = () => root.classList.add('reveal-all');
+    let scrolled = false;
+    const onScroll = () => { scrolled = true; };
+    window.addEventListener('scroll', onScroll, { passive: true, once: true });
+    window.addEventListener('beforeprint', all);
+    if (navigator.webdriver) all();
+    const idle = window.setTimeout(() => { if (!scrolled) all(); }, 8000);
     let attempts = 0;
 
     function init() {
@@ -52,6 +61,7 @@ export default function AnimationProvider() {
         const ringY = g.quickTo(ring, 'y', { duration: 0.15, ease: 'power2.out' });
 
         document.addEventListener('mousemove', (e) => {
+          if (!document.body.classList.contains('has-mouse') && window.matchMedia('(hover: hover) and (pointer: fine)').matches) document.body.classList.add('has-mouse');
           setDotX(e.clientX - 4);
           setDotY(e.clientY - 4);
           ringX(e.clientX - 20);

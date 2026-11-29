@@ -2,45 +2,86 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-/* Booking calendar (cards #947 / #968). GoHighLevel calendar "Primara strategy call" (30 min), written to Gio's Google
-   calendar Pochey with conflicts read from Pochey + Pochey X Talie. When a booking is confirmed the widget redirects
-   to /api/book/done, which verifies the booking against GoHighLevel, records the lead and lands on /thank-you so the
-   GA4 / Ads conversion fires exactly like the forms (never on a click).
-   Third-party widget rule (WEBSITE-STANDARD 2026-11-28): the iframe is never loaded on a timer. It loads only after a
-   real visitor interaction (scroll, touch, pointer, key) while the section is near the screen, or on a tap. */
+/* Booking picker (card #968). Our own lightweight slot picker (about 2 KB of JSON) that reads open times from the
+   GoHighLevel "Primara strategy call" calendar through /api/book/slots and books through /api/book. Gio's Google
+   calendar (Pochey) receives the event; conversion fires on /thank-you only after the booking is confirmed
+   (pl_ok cookie set server-side). The 1 MB GoHighLevel widget is kept ONLY as a fallback when the API is down, and
+   never loads on a timer (WEBSITE-STANDARD 2026-11-28): only on a tap. */
 const CAL_ID = 'y0PNq4ONwscpLxbRtYOs';
 const SRC = `https://msgsndr.com/widget/booking/${CAL_ID}`;
+type Day = { date: string; slots: string[] };
+const MAX_DAYS = 14;
+
+function fmtPhone(v: string) {
+  let d = v.replace(/\D+/g, '');
+  if (d.length > 10 && d[0] === '1') d = d.slice(1);
+  d = d.slice(0, 10);
+  if (d.length < 4) return d;
+  if (d.length < 7) return `(${d.slice(0, 3)}) ${d.slice(3)}`;
+  return `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}`;
+}
 
 export default function BookCalendar() {
-  const box = useRef<HTMLDivElement>(null);
-  const [load, setLoad] = useState(false);
-  const [ready, setReady] = useState(false);
+  const [days, setDays] = useState<Day[] | null>(null);
+  const [tz, setTz] = useState('America/New_York');
+  const [failed, setFailed] = useState(false);
+  const [dayIx, setDayIx] = useState(0);
+  const [slot, setSlot] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState('');
+  const [fb, setFb] = useState(false);
+  const [fbReady, setFbReady] = useState(false);
+  const formRef = useRef<HTMLFormElement>(null);
 
   useEffect(() => {
-    if (load) return;
-    let near = false, touched = false, warmed = false;
-    const go = () => { if (near && touched) setLoad(true); };
-    /* Warm the GHL connections on the first real touch/scroll anywhere (preconnect sets no cookies). */
-    const warm = () => {
-      if (warmed) return; warmed = true;
-      ['https://msgsndr.com', 'https://stcdn.leadconnectorhq.com', 'https://backend.leadconnectorhq.com', 'https://fonts.gstatic.com'].forEach((h) => {
-        const l = document.createElement('link'); l.rel = 'preconnect'; l.href = h; if (h.includes('gstatic')) l.crossOrigin = ''; l.setAttribute('data-ghl', '1'); document.head.appendChild(l);
-      });
-    };
-    /* Start about 3 screens before the calendar so it is already drawn when the visitor arrives (was 400px: 12s on a throttled phone). */
-    const io = new IntersectionObserver((es) => { near = es.some((e) => e.isIntersecting); go(); }, { rootMargin: '2600px 0px' });
-    if (box.current) io.observe(box.current);
-    const on = () => { touched = true; warm(); go(); };
-    const ev = ['scroll', 'touchstart', 'pointerdown', 'keydown', 'wheel'] as const;
-    ev.forEach((e) => window.addEventListener(e, on, { passive: true, once: true }));
-    return () => { io.disconnect(); ev.forEach((e) => window.removeEventListener(e, on)); };
-  }, [load]);
+    let tzz = 'America/New_York';
+    try { tzz = Intl.DateTimeFormat().resolvedOptions().timeZone || tzz; } catch {}
+    setTz(tzz);
+    const ac = new AbortController();
+    fetch(`/api/book/slots?tz=${encodeURIComponent(tzz)}`, { signal: ac.signal })
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((j: { tz?: string; days?: Day[] }) => {
+        if (!j.days) throw new Error('empty');
+        if (j.tz) setTz(j.tz);
+        setDays(j.days.slice(0, MAX_DAYS));
+      })
+      .catch((e) => { if (e?.name !== 'AbortError') setFailed(true); });
+    return () => ac.abort();
+  }, []);
 
-  const open = () => {
-    try { (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'cta_click', { cta_label: 'home-calendar-open', page_path: '/' }); } catch {}
-    setLoad(true);
+  const dayLabel = (iso: string) => new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', month: 'short', day: 'numeric' }).format(new Date(iso)).split(', ');
+  const timeLabel = (iso: string) => new Intl.DateTimeFormat('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit' }).format(new Date(iso));
+  const fullLabel = (iso: string) => new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }).format(new Date(iso));
+
+  const pick = (s: string) => {
+    setSlot(s); setErr('');
+    try { (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'cta_click', { cta_label: 'home-calendar-slot', page_path: '/' }); } catch {}
+    setTimeout(() => formRef.current?.querySelector<HTMLInputElement>('input[name="name"]')?.focus({ preventScroll: true }), 60);
   };
 
+  const submit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (busy || !slot) return;
+    const f = new FormData(e.currentTarget);
+    const body = { start: slot, tz, name: String(f.get('name') || ''), phone: String(f.get('phone') || ''), email: String(f.get('email') || ''), website: String(f.get('website') || '') };
+    if (body.name.trim().length < 2) { setErr('Please add your name.'); return; }
+    if (body.phone.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '').length !== 10) { setErr('Please add a 10 digit phone number.'); return; }
+    setBusy(true); setErr('');
+    try {
+      const r = await fetch('/api/book', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      const j = (await r.json().catch(() => ({}))) as { ok?: boolean; url?: string; error?: string };
+      if (r.ok && j.ok && j.url) { window.location.assign(j.url); return; }
+      if (j.error === 'taken') {
+        setErr('That time was just taken. Please pick another.'); setSlot(null);
+        fetch(`/api/book/slots?tz=${encodeURIComponent(tz)}&_=${Date.now()}`).then((x) => x.json()).then((x: { days?: Day[] }) => x.days && setDays(x.days.slice(0, MAX_DAYS))).catch(() => {});
+      } else if (j.error === 'phone' || j.error === 'name' || j.error === 'email') {
+        setErr(j.error === 'phone' ? 'Please check your phone number.' : j.error === 'email' ? 'Please check your email address.' : 'Please add your name.');
+      } else setErr('We could not book that just now. Please try again or call (561) 291-2681.');
+    } catch { setErr('We could not book that just now. Please try again or call (561) 291-2681.'); }
+    setBusy(false);
+  };
+
+  const cur = days?.[dayIx];
   return (
     <section id="book" className="rh-book" aria-label="Book a call">
       <div className="rh-wrap rh-book-grid">
@@ -55,17 +96,59 @@ export default function BookCalendar() {
           </ul>
           <a className="rh-link rh-nowrap" href="tel:+15612912681" data-cta="home-calendar-call">Or call (561)&nbsp;291-2681</a>
         </div>
-        <div className="rh-book-frame" ref={box} data-ready={ready ? '1' : '0'}>
-          {load ? (
-            <iframe src={SRC} title="Pick a time for a 30 minute strategy call with Primara" scrolling="auto" onLoad={() => setReady(true)} />
-          ) : null}
-          {!ready && (
-            <button type="button" className="rh-book-ph" onClick={open} aria-label="See open times">
-              <span className="rh-skel" aria-hidden="true">
-                <i /><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /><i /><i />
-              </span>
-              <span className="rh-skel-t">{load ? 'Loading open times' : 'See open times'}</span>
-            </button>
+        <div className="rh-book-frame rh-bk" data-state={fb ? 'fb' : days ? 'ok' : failed ? 'fail' : 'load'}>
+          {fb ? (
+            <>
+              <iframe src={SRC} title="Pick a time for a 30 minute strategy call with Primara" scrolling="auto" onLoad={() => setFbReady(true)} />
+              {!fbReady && <p className="rh-bk-note" role="status">Loading open times</p>}
+            </>
+          ) : days && days.length ? (
+            <div className="rh-bk-in">
+              <div className="rh-bk-days" role="tablist" aria-label="Choose a day">
+                {days.map((d, i) => {
+                  const [wd, md] = dayLabel(d.slots[0]);
+                  return (
+                    <button key={d.date} type="button" role="tab" aria-selected={i === dayIx} className="rh-bk-day" data-on={i === dayIx ? '1' : '0'} onClick={() => { setDayIx(i); setSlot(null); setErr(''); }}>
+                      <b>{wd}</b><span>{md}</span>
+                    </button>
+                  );
+                })}
+              </div>
+              <div className="rh-bk-times" role="group" aria-label="Choose a time">
+                {cur?.slots.map((s) => (
+                  <button key={s} type="button" className="rh-bk-time" data-on={slot === s ? '1' : '0'} aria-pressed={slot === s} onClick={() => pick(s)}>{timeLabel(s)}</button>
+                ))}
+              </div>
+              <p className="rh-bk-tz">Times shown in {tz.replace(/_/g, ' ')}</p>
+              {slot ? (
+                <form ref={formRef} className="rh-bk-form" onSubmit={submit} noValidate>
+                  <p className="rh-bk-sel">{fullLabel(slot)}</p>
+                  <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="rh-bk-hp" />
+                  <label><span>Your name</span><input name="name" autoComplete="name" required placeholder="Full name" /></label>
+                  <label><span>Phone</span><input name="phone" type="tel" inputMode="tel" autoComplete="tel" required placeholder="(555) 123-4567" onChange={(e) => { e.currentTarget.value = fmtPhone(e.currentTarget.value); }} /></label>
+                  <label><span>Email, for the Meet invite (optional)</span><input name="email" type="email" autoComplete="email" placeholder="you@yourpractice.com" /></label>
+                  {err && <p className="rh-bk-err" role="alert">{err}</p>}
+                  <button type="submit" className="rh-bk-go" disabled={busy}>{busy ? 'Booking' : 'Book this time'}</button>
+                </form>
+              ) : (
+                <>
+                  {err && <p className="rh-bk-err" role="alert">{err}</p>}
+                  <p className="rh-bk-hint">Tap a time to book it.</p>
+                </>
+              )}
+            </div>
+          ) : failed || (days && !days.length) ? (
+            <div className="rh-bk-fail">
+              <p>{days && !days.length ? 'No open times this month.' : 'The calendar is slow to load.'}</p>
+              <a className="rh-bk-go" href="tel:+15612912681" data-cta="home-calendar-call-fallback">Call (561)&nbsp;291-2681</a>
+              {failed && <button type="button" className="rh-bk-alt" onClick={() => setFb(true)}>Open the full calendar</button>}
+            </div>
+          ) : (
+            <div className="rh-bk-in" aria-busy="true">
+              <div className="rh-bk-days" aria-hidden="true">{[0, 1, 2, 3, 4].map((k) => <span key={k} className="rh-bk-day rh-bk-sk"><b>&nbsp;</b><span>&nbsp;</span></span>)}</div>
+              <div className="rh-bk-times" aria-hidden="true">{[0, 1, 2, 3, 4, 5, 6, 7].map((k) => <span key={k} className="rh-bk-time rh-bk-sk">&nbsp;</span>)}</div>
+              <p className="rh-bk-tz" role="status">Loading open times</p>
+            </div>
           )}
         </div>
       </div>

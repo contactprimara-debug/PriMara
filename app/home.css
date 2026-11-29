@@ -500,3 +500,38 @@
 }
 @keyframes rhPulse{0%{box-shadow:inset 0 1px 0 rgba(255,244,214,.6),0 0 0 0 rgba(197,165,114,.55)}70%,100%{box-shadow:inset 0 1px 0 rgba(255,244,214,.6),0 0 0 16px rgba(197,165,114,0)}}
 @media(prefers-reduced-motion:reduce){.rh-hero .rh-cta-row .rh-btn{animation:none}}
+
+/* ── Booking picker (card #968): our own slot picker, replaces the 1 MB widget ── */
+.rh-book-frame.rh-bk{height:auto;min-height:430px;overflow:visible;margin:0;padding:18px;background:#0d0d0d;border-color:rgba(197,165,114,.35)}
+.rh-book-frame.rh-bk[data-state="fb"]{height:600px;padding:0;overflow:hidden}
+.rh-bk-in{display:flex;flex-direction:column;gap:16px}
+.rh-bk-days{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.rh-bk-day{flex:0 0 auto;scroll-snap-align:start;min-width:72px;min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:transparent;border:1px solid rgba(197,165,114,.35);border-radius:4px;color:var(--chalk);font-family:var(--font-ui),system-ui,sans-serif;cursor:pointer}
+.rh-bk-day b{font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.rh-bk-day span{font-size:14px;color:#cfc8ba}
+.rh-bk-day[data-on="1"]{background:var(--gold);background-image:var(--gold-grad);border-color:transparent;color:#0b0b0b}
+.rh-bk-day[data-on="1"] span{color:#2a2418}
+.rh-bk-times{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+.rh-bk-time{min-height:48px;background:transparent;border:1px solid rgba(197,165,114,.45);border-radius:4px;color:var(--chalk);font-family:var(--font-ui),system-ui,sans-serif;font-size:16px;font-weight:500;cursor:pointer;transition:background .2s,border-color .2s}
+.rh-bk-time:hover{background:rgba(197,165,114,.14);border-color:#E6D2A6}
+.rh-bk-time[data-on="1"]{background:var(--gold);background-image:var(--gold-grad);color:#0b0b0b;border-color:transparent}
+.rh-bk-day:focus-visible,.rh-bk-time:focus-visible,.rh-bk-go:focus-visible,.rh-bk-alt:focus-visible,.rh-bk-form input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.rh-bk-tz,.rh-bk-hint,.rh-bk-note{margin:0;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:#bdb6a8}
+.rh-bk-sk{border-color:rgba(197,165,114,.2);animation:rhBk 1.4s ease-in-out infinite}
+.rh-bk-sk *{color:transparent}
+@keyframes rhBk{50%{background:rgba(197,165,114,.14)}}
+@media(prefers-reduced-motion:reduce){.rh-bk-sk{animation:none}}
+.rh-bk-form{display:flex;flex-direction:column;gap:12px;border-top:1px solid rgba(197,165,114,.25);padding-top:16px}
+.rh-bk-sel{margin:0;font-family:var(--font-display),Georgia,serif;font-size:22px;line-height:1.25;color:var(--chalk)}
+.rh-bk-form label{display:flex;flex-direction:column;gap:6px}
+.rh-bk-form label span{font-family:var(--font-ui),system-ui,sans-serif;font-size:14px;color:#d8d2c6}
+.rh-bk-form input{min-height:50px;padding:0 14px;background:#161616;border:1px solid rgba(197,165,114,.4);border-radius:3px;color:var(--chalk);font-family:var(--font-ui),system-ui,sans-serif;font-size:16px}
+.rh-bk-form input::placeholder{color:#9a9486}
+.rh-bk-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.rh-bk-err{margin:0;color:#ffb4a0;font-family:var(--font-ui),system-ui,sans-serif;font-size:15px}
+.rh-bk-go{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:0;border-radius:2px;background:var(--gold);background-image:var(--gold-grad);color:#0b0b0b;font-family:var(--font-ui),system-ui,sans-serif;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer}
+.rh-bk-go:disabled{opacity:.6;cursor:wait}
+.rh-bk-fail{display:flex;flex-direction:column;align-items:flex-start;gap:14px;color:var(--chalk);font-family:var(--font-ui),system-ui,sans-serif}
+.rh-bk-fail p{margin:0;font-size:18px}
+.rh-bk-alt{background:none;border:0;border-bottom:1px solid var(--wire);color:var(--chalk);font-size:15px;padding:8px 0;cursor:pointer}
+@media(max-width:700px){.rh-book-frame.rh-bk{margin:0;padding:14px;min-height:400px}.rh-bk-times{grid-template-columns:repeat(3,1fr);gap:8px}.rh-bk-sel{font-size:20px}}
