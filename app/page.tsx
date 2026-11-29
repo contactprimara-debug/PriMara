@@ -113,8 +113,8 @@ export default function HomePage() {
             </p>
             <div className="rh-proof rh-up" style={{ animationDelay: "0.08s" }}>
               <span className="rh-faces" aria-hidden="true">
-                <img src="/founders/liam-480.webp" alt="" width={44} height={44} decoding="async" />
-                <img src="/founders/gio-480.webp" alt="" width={44} height={44} decoding="async" />
+                <img src="/founders/liam-face-96.webp?v=2" alt="" width={44} height={44} decoding="async" />
+                <img src="/founders/gio-face-96.webp?v=2" alt="" width={44} height={44} decoding="async" />
               </span>
               <span className="rh-proof-t"><b>Liam and Gio</b> answer every call.<br />Healthcare practices only.</span>
             </div>
