@@ -1276,3 +1276,6 @@ html:not(.amb) :is(.rh-glow-a,.rh-glow-b,.rh-glow-c,.rh-mesh .m1,.rh-mesh .m2,.r
 html.reveal-all .sm-pre,
 html.reveal-all .pb-rv,
 html.reveal-all .sw { opacity: 1 !important; transform: none !important; translate: none !important; transition: none !important; }
+
+/* CLS guard: on phones, content after the h1 block is unpainted until PhoneBlocks has rebuilt it (removed by PhoneBlocks, or after 3.5 s). */
+html.pb-pre main > :has(h1) ~ * { visibility: hidden; }

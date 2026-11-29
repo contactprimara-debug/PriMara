@@ -62,8 +62,10 @@ export default function PhoneBlocks() {
   const skip = path === '/' || path.startsWith('/command-center') || path.startsWith('/thank-you') || STANDALONE_ROUTES.includes(path);
 
   useEffect(() => {
-    if (skip) return;
-    if (!window.matchMedia('(max-width: 700px)').matches) return;
+    /* CLS guard (card #968): layout.tsx marks <html class="pb-pre"> on phones so everything after the h1 block stays unpainted
+       until the blocks below are rebuilt; otherwise the rebuild shifts painted content (CLS 0.35 on /contact). */
+    const ready = () => document.documentElement.classList.remove('pb-pre');
+    if (skip || !window.matchMedia('(max-width: 700px)').matches) { ready(); return; }
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const html = document.documentElement;
     const undo: Array<() => void> = [];
@@ -230,7 +232,7 @@ export default function PhoneBlocks() {
     };
 
     /* after hydration and after SiteMotion has marked its own targets */
-    timer = setTimeout(run, 120);
+    timer = setTimeout(() => { try { run(); } finally { requestAnimationFrame(() => requestAnimationFrame(ready)); } }, 120);
     return () => { clearTimeout(timer); undo.reverse().forEach((f) => { try { f(); } catch {} }); document.querySelectorAll('[data-pb]').forEach((e) => e.remove()); };
   }, [path, skip]);
 

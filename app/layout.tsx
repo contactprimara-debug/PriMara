@@ -139,6 +139,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <script dangerouslySetInnerHTML={{ __html: "try{var d=document.documentElement,p=location.pathname;if(innerWidth<=700&&p!=='/'&&p.indexOf('/thank-you')!==0&&p.indexOf('/command-center')!==0){d.classList.add('pb-pre');setTimeout(function(){d.classList.remove('pb-pre')},3500)}}catch(e){}" }} />
         <style dangerouslySetInnerHTML={{ __html: 'html{background:#050505}' }} />
         {/* ── Google Tag Manager (GTM-TFSRXGS6) ───────────────────────────
               Added 2026-09-30. Additive only — runs alongside the existing
