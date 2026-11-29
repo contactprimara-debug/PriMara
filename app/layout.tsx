@@ -139,6 +139,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <style dangerouslySetInnerHTML={{ __html: 'html{background:#050505}' }} />
         {/* ── Google Tag Manager (GTM-TFSRXGS6) ───────────────────────────
               Added 2026-09-30. Additive only — runs alongside the existing
               gtag.js container below (GT-PB6FNVRG) and the Ads/GA4 config it
