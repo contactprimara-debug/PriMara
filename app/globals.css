@@ -1273,6 +1273,6 @@ html:not(.amb) :is(.rh-glow-a,.rh-glow-b,.rh-glow-c,.rh-mesh .m1,.rh-mesh .m2,.r
 
 /* Reveal safety net (card #968): content never depends on a scroll reveal for a static capture. html.reveal-all is set for
    automated renderers (navigator.webdriver), print, and visitors who have not scrolled 8 s after load. */
-html.reveal-all .sm-on .sm-pre,
-html.reveal-all .pb-on .pb-rv,
-html.reveal-all .sw-pre .sw { opacity: 1 !important; transform: none !important; translate: none !important; transition: none !important; }
+html.reveal-all .sm-pre,
+html.reveal-all .pb-rv,
+html.reveal-all .sw { opacity: 1 !important; transform: none !important; translate: none !important; transition: none !important; }
