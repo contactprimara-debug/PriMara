@@ -31,11 +31,11 @@ export async function GET(req: NextRequest) {
   const to = (p: string) => NextResponse.redirect(new URL(p, "https://primara365.com"), 303);
   try {
     let ev: Ev | null = null;
-    for (let i = 0; i < 3 && !ev; i++) {
-      if (i) await new Promise((r) => setTimeout(r, 1500));
+    for (let i = 0; i < 4 && !ev; i++) {
+      if (i) await new Promise((r) => setTimeout(r, 2000));
       ev = await newestBooking().catch(() => null);
     }
-    if (!ev || !ev.contactId) return to("/thank-you?booked=1");
+    if (!ev || !ev.contactId) return to("/thank-you"); // could not verify a booking: never claim "You are booked"
     if (cookies().get("pl_bk")?.value === ev.id) return to(`/thank-you?booked=1&t=${encodeURIComponent(ev.startTime ?? "")}`);
     const cr = await fetch(`${API}/contacts/${ev.contactId}`, { headers: hdr(), cache: "no-store", signal: AbortSignal.timeout(8000) });
     const c = ((await cr.json().catch(() => ({}))) as { contact?: Record<string, string> }).contact ?? {};
@@ -53,6 +53,6 @@ export async function GET(req: NextRequest) {
     return res;
   } catch (e) {
     console.error("[book/done]", e);
-    return to("/thank-you?booked=1");
+    return to("/thank-you");
   }
 }
