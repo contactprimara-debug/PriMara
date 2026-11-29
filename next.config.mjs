@@ -18,8 +18,6 @@ const nicheRedirects = JSON.parse(
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Card #968: inline critical CSS, load the rest async (removes the ~450 ms render-blocking CSS on mobile).
-  experimental: { optimizeCss: true },
 
   async redirects() {
     return [
