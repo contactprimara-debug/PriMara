@@ -1293,3 +1293,9 @@ html.pb-pre main > :has(h1) ~ * { visibility: hidden; }
   html.pbm main > section:nth-of-type(even) { background-image: linear-gradient(180deg, rgba(197,165,114,.045), transparent 60%); }
   html.pbm main > section { padding-top: clamp(40px, 11vw, 56px) !important; padding-bottom: clamp(36px, 10vw, 52px) !important; }
 }
+
+/* LCP: the contact lead paragraph is painted on first paint with its final phone styling (same values as .pb-lead), not held back by the CLS guard. */
+@media (max-width: 700px) {
+  html.pbm .pb-lead-pre { font-family: var(--font-display), Georgia, serif !important; font-size: clamp(22px, 6.4vw, 27px) !important; line-height: 1.28 !important; color: var(--chalk) !important; letter-spacing: -0.01em; border-left: 3px solid var(--gold); padding: 2px 0 2px 16px; margin: 0 0 18px !important; max-width: none !important; }
+  html.pb-pre.pbm main > :has(h1) ~ * .pb-lead-pre { visibility: visible; }
+}

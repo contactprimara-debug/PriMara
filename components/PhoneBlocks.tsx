@@ -79,7 +79,7 @@ export default function PhoneBlocks() {
       const track = (el: Element, ...cls: string[]) => { el.classList.add(...cls); undo.push(() => el.classList.remove(...cls)); };
       const reveal: HTMLElement[] = [];
       const addRv = (el: HTMLElement, i = 0) => {
-        if (reduce) return;
+        if (reduce || el.classList.contains('pb-lead-pre')) return; /* pre-styled + visible on first paint (LCP), must not fade */
         el.style.setProperty('--pbd', `${(i % 4) * 80}ms`);
         el.classList.remove('sm-pre', 'sm-in');
         reveal.push(el);

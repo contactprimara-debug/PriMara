@@ -20,7 +20,7 @@ export default function BookingFunnelInfo() {
       <h2 id="funnel-heading" className="font-serif font-bold text-balance" style={{ fontFamily: "var(--font-fraunces)", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", color: "var(--color-text)" }}>
         Why we exist
       </h2>
-      <p className="mt-3 text-base max-w-3xl" style={{ color: "var(--color-text-muted)" }}>
+      <p className="mt-3 text-base max-w-3xl pb-lead-pre" style={{ color: "var(--color-text-muted)" }}>
         We help independent medical practices get more patients by optimizing their digital presence and running their ads.
         We built Primara because independent practices should not need a big marketing budget or a big agency to be found by the patients near them.
       </p>
