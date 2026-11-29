@@ -117,10 +117,22 @@ export default function ResultsPage() {
         </div>
       </section>
 
+      {/* Phone timeline strip: giant day counts that jump to each milestone */}
+      <nav className="rs-strip" aria-label="Milestones at a glance">
+        {milestones.map((m) => (
+          <a key={m.period} href={`#ms-${parseInt(m.period, 10)}`} data-cta="results-milestone">
+            <b>{parseInt(m.period, 10)}</b>
+            <span>days</span>
+            <em>{m.heading}</em>
+          </a>
+        ))}
+      </nav>
+
       {/* Milestone Sections */}
       {milestones.map((milestone, idx) => (
         <section
           key={milestone.period}
+          id={`ms-${parseInt(milestone.period, 10)}`}
           style={{
             backgroundColor: idx % 2 === 0 ? "var(--surface)" : "var(--void)",
             borderTop: "1px solid var(--wire)",

@@ -18,11 +18,19 @@ export default function BookCalendar() {
 
   useEffect(() => {
     if (load) return;
-    let near = false, touched = false;
+    let near = false, touched = false, warmed = false;
     const go = () => { if (near && touched) setLoad(true); };
-    const io = new IntersectionObserver((es) => { near = es.some((e) => e.isIntersecting); go(); }, { rootMargin: '400px 0px' });
+    /* Warm the GHL connections on the first real touch/scroll anywhere (preconnect sets no cookies). */
+    const warm = () => {
+      if (warmed) return; warmed = true;
+      ['https://msgsndr.com', 'https://stcdn.leadconnectorhq.com', 'https://backend.leadconnectorhq.com', 'https://fonts.gstatic.com'].forEach((h) => {
+        const l = document.createElement('link'); l.rel = 'preconnect'; l.href = h; if (h.includes('gstatic')) l.crossOrigin = ''; l.setAttribute('data-ghl', '1'); document.head.appendChild(l);
+      });
+    };
+    /* Start about 3 screens before the calendar so it is already drawn when the visitor arrives (was 400px: 12s on a throttled phone). */
+    const io = new IntersectionObserver((es) => { near = es.some((e) => e.isIntersecting); go(); }, { rootMargin: '2600px 0px' });
     if (box.current) io.observe(box.current);
-    const on = () => { touched = true; go(); };
+    const on = () => { touched = true; warm(); go(); };
     const ev = ['scroll', 'touchstart', 'pointerdown', 'keydown', 'wheel'] as const;
     ev.forEach((e) => window.addEventListener(e, on, { passive: true, once: true }));
     return () => { io.disconnect(); ev.forEach((e) => window.removeEventListener(e, on)); };
@@ -49,7 +57,7 @@ export default function BookCalendar() {
         </div>
         <div className="rh-book-frame" ref={box} data-ready={ready ? '1' : '0'}>
           {load ? (
-            <iframe src={SRC} title="Pick a time for a 30 minute strategy call with Primara" loading="lazy" scrolling="auto" onLoad={() => setReady(true)} />
+            <iframe src={SRC} title="Pick a time for a 30 minute strategy call with Primara" scrolling="auto" onLoad={() => setReady(true)} />
           ) : null}
           {!ready && (
             <button type="button" className="rh-book-ph" onClick={open} aria-label="See open times">

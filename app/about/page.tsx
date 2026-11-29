@@ -36,7 +36,7 @@ export default function AboutPage() {
         </ol>
       </nav>
 
-      <section className="mx-auto max-w-content px-6 lg:px-8 py-16" aria-labelledby="about-h1">
+      <section className="mx-auto max-w-content px-6 lg:px-8 pt-10 pb-8" aria-labelledby="about-h1">
         <h1
           id="about-h1"
           className="font-serif font-bold text-balance"
@@ -50,9 +50,27 @@ export default function AboutPage() {
         <p className="mt-2 text-base max-w-2xl" style={{ color: "var(--color-text-muted)" }}>
           Founder-led, nationwide.
         </p>
+        <ul className="ab-founders" aria-label="The founders">
+          {[
+            { n: "Liam Costello", f: "liam" },
+            { n: "Gio LaRoche", f: "gio" },
+          ].map((x) => (
+            <li key={x.f}>
+              <picture>
+                <source srcSet={`/founders/${x.f}-480.webp 1x, /founders/${x.f}-800.webp 2x`} type="image/webp" />
+                <img src={`/founders/${x.f}-480.jpg`} alt={`${x.n}, co-founder of Primara`} width={240} height={240} loading="eager" decoding="async" />
+              </picture>
+              <span>{x.n}</span>
+              <em>Co-founder</em>
+            </li>
+          ))}
+        </ul>
+      </section>
 
-        <div className="mt-12 max-w-2xl">
-          <h2 className="font-serif font-bold mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>
+      <section className="mx-auto max-w-content px-6 lg:px-8 py-10 ab-sec" aria-labelledby="ab-why">
+        <div className="max-w-2xl">
+          <p className="ab-eye">01 / Why</p>
+          <h2 id="ab-why" className="font-serif font-bold mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>
             Why We Do This
           </h2>
           <p className="leading-relaxed mb-4 text-lg" style={{ color: "var(--color-text)" }}>
@@ -61,7 +79,13 @@ export default function AboutPage() {
           <p className="mb-4 italic" style={{ color: "var(--color-text-muted)" }}>
             {siteConfig.tagline}
           </p>
-          <h2 className="font-serif font-bold mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-content px-6 lg:px-8 py-10 ab-sec" aria-labelledby="ab-start">
+        <div className="max-w-2xl">
+          <p className="ab-eye">02 / Why we started</p>
+          <h2 id="ab-start" className="font-serif font-bold mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>
             Why We Started Primara
           </h2>
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
@@ -81,7 +105,13 @@ export default function AboutPage() {
             compete on their local search results page. We do it with the same attention to HIPAA compliance,
             patient privacy, and ethical marketing that your practice operates under every day.
           </p>
-          <h2 className="font-serif font-bold mt-10 mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-content px-6 lg:px-8 py-10 ab-sec" aria-labelledby="ab-exp">
+        <div className="max-w-2xl">
+          <p className="ab-eye">03 / Where we expanded</p>
+          <h2 id="ab-exp" className="font-serif font-bold mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>
             Where We Expanded
           </h2>
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
@@ -91,7 +121,13 @@ export default function AboutPage() {
             independent practitioners directly. We build the local presence that makes those directories
             optional.
           </p>
-          <h2 className="font-serif font-bold mt-10 mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-content px-6 lg:px-8 py-10 ab-sec" aria-labelledby="ab-work">
+        <div className="max-w-2xl">
+          <p className="ab-eye">04 / How we work</p>
+          <h2 id="ab-work" className="font-serif font-bold mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>
             How We Work
           </h2>
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
@@ -99,7 +135,13 @@ export default function AboutPage() {
             teams. No handoffs. When you have a question about your ranking or your report, you speak with the
             person who built the strategy and wrote the content &mdash; because that&rsquo;s us.
           </p>
-          <h2 className="font-serif font-bold mt-10 mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-content px-6 lg:px-8 py-10 ab-sec" aria-labelledby="ab-serve">
+        <div className="max-w-2xl">
+          <p className="ab-eye">05 / Who we serve</p>
+          <h2 id="ab-serve" className="font-serif font-bold mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>
             Who We Serve
           </h2>
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
@@ -107,6 +149,10 @@ export default function AboutPage() {
             and mental health &mdash; representing more than 100 physicians and clinicians
             across 20+ patient locations.
           </p>
+          <ul className="ab-stats" aria-label="Practices we serve, in numbers">
+            <li><b>100+</b><span>physicians and clinicians</span></li>
+            <li><b>20+</b><span>patient locations</span></li>
+          </ul>
           <p className="leading-relaxed" style={{ color: "var(--color-text-muted)" }}>
             We work exclusively with independent, physician-owned practices &mdash; primary care and mental health.
             Not dental chains. Not urgent care franchises. Not hospital systems.
@@ -118,8 +164,10 @@ export default function AboutPage() {
             </Link>
           </p>
         </div>
+      </section>
 
-        <div className="mt-10 flex gap-4 flex-wrap">
+      <section className="mx-auto max-w-content px-6 lg:px-8 pb-16" aria-label="Next step">
+        <div className="mt-4 flex gap-4 flex-wrap">
           <a
             href="tel:+15612912681"
             className="inline-flex items-center gap-2 rounded-lg px-6 font-bold text-white"

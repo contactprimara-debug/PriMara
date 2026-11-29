@@ -13,6 +13,7 @@ import AttributionCapture from "@/components/AttributionCapture";
 import ContactChecks from "@/components/ContactChecks";
 import ConsentBanner from "@/components/ConsentBanner";
 import SiteMotion from "@/components/SiteMotion";
+import PhoneBlocks from "@/components/PhoneBlocks";
 import TemplateScroll from "@/components/TemplateScroll";
 import Preloader from "@/components/Preloader";
 import RouteFade from "@/components/RouteFade";
@@ -236,6 +237,7 @@ export default function RootLayout({
         <ContactChecks />
         <ConsentBanner />
         <SiteMotion />
+        <PhoneBlocks />
         <TemplateScroll />
 
         {/* ── Animation infrastructure ──────────────────────────────────── */}
