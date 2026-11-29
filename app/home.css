@@ -419,26 +419,67 @@
  .rh-hs-view{margin-top:12px}
 }
 
-/* booking calendar, right under the hero */
-.rh-book{padding:clamp(48px,6vw,88px) 0}
-.rh-book-grid{display:grid;gap:28px;align-items:center}
-.rh-book-frame{min-height:360px;border:1px solid rgba(197,165,114,.3);border-radius:8px;overflow:hidden;background:rgba(13,13,13,.8)}
-.rh-bk{padding:20px;position:relative}
-.rh-bk-tz,.rh-bk-fine{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--smoke);margin:0 0 14px}
-.rh-bk-fine{margin:12px 0 0;text-transform:none;letter-spacing:.02em}
-.rh-bk-msg{color:var(--ash);margin:0}.rh-bk-msg a,.rh-bk-pick button{color:var(--gold)}
-.rh-bk-days{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;scrollbar-width:thin}
-.rh-bk-days button,.rh-bk-times button{background:transparent;border:1px solid var(--wire);color:var(--chalk);font-family:var(--font-ui),system-ui,sans-serif;font-size:15px;padding:12px 16px;min-height:48px;border-radius:2px;cursor:pointer;white-space:nowrap;transition:border-color .2s,color .2s}
-.rh-bk-days button.on{border-color:var(--gold);color:var(--gold)}
-.rh-bk-times{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin-top:6px;max-height:340px;overflow-y:auto}
-.rh-bk-days button:hover,.rh-bk-times button:hover{border-color:var(--gold);color:var(--gold)}
-.rh-bk-pick{font-family:var(--font-display),Georgia,serif;font-size:24px;color:var(--chalk);margin:0 0 14px}
-.rh-bk-pick button{background:none;border:0;font-family:var(--font-ui),system-ui,sans-serif;font-size:13px;margin-left:10px;cursor:pointer;text-decoration:underline}
-.rh-bk label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--smoke);margin-bottom:12px}
-.rh-bk input:not([aria-hidden]){display:block;width:100%;margin-top:6px;background:#0d0d0d;border:1px solid var(--wire);color:var(--chalk);font-size:16px;padding:13px 14px;min-height:48px;border-radius:2px;font-family:var(--font-ui),system-ui,sans-serif}
-.rh-bk input:focus{outline:2px solid var(--gold);outline-offset:1px}
-.rh-bk-err{color:#e8947a;font-size:14px;margin:0 0 10px}
-.rh-bk .rh-btn[disabled]{opacity:.6}
-.rh-book-ph{display:flex;align-items:center;justify-content:center;width:100%;min-height:360px;background:none;border:0;cursor:pointer;color:#a39e93;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
-.rh-book button.rh-btn{border:0;cursor:pointer}
-@media(min-width:900px){.rh-book-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}}
+/* booking calendar, right under the hero (GoHighLevel embed, loads on interaction) */
+.rh-book{padding:clamp(40px,5vw,80px) 0}
+.rh-book-grid{display:grid;gap:22px;align-items:center}
+.rh-book-pts{list-style:none;margin:18px 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--font-ui),system-ui,sans-serif;font-size:16px;color:var(--chalk)}
+.rh-book-pts li::before{content:"";display:inline-block;width:7px;height:7px;margin-right:9px;border-radius:50%;background:var(--gold);vertical-align:middle}
+.rh-book-frame{position:relative;height:640px;border:1px solid rgba(197,165,114,.35);border-radius:10px;overflow:hidden;background:#0d0d0d}
+.rh-book-frame iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;background:#fff}
+.rh-book-frame[data-ready="1"] .rh-book-ph{display:none}
+.rh-book-ph{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;width:100%;background:#0d0d0d;border:0;cursor:pointer;color:var(--chalk)}
+.rh-skel{display:grid;grid-template-columns:repeat(7,34px);gap:10px}
+.rh-skel i{aspect-ratio:1;border-radius:50%;background:rgba(197,165,114,.16);animation:rhSk 1.8s ease-in-out infinite}
+.rh-skel i:nth-child(3n){animation-delay:.3s}.rh-skel i:nth-child(3n+1){animation-delay:.6s}
+@keyframes rhSk{50%{background:rgba(197,165,114,.55);scale:1.08}}
+.rh-skel-t{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold);padding:14px 22px;border-radius:2px}
+@media(min-width:900px){.rh-book-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}.rh-book-frame{height:600px}}
+@media(max-width:700px){.rh-book{padding:36px 0 44px}.rh-book-frame{height:600px;margin:0 -8px}.rh-book-copy .rh-body,.rh-book-pts{display:none}.rh-book-copy .rh-h2{font-size:clamp(34px,10.4vw,46px)}.rh-book-copy .rh-eyebrow{margin-bottom:10px}.rh-book-copy .rh-link{margin-top:4px;min-height:40px}.rh-skel{grid-template-columns:repeat(7,30px)}}
+
+/* ── PHONE PASS (Gio 2026-11-29, card #968): same richness as desktop at 390 wide ── */
+@media(max-width:700px){
+ /* hero: big type, one primary action, the live feed card right under it */
+ .rh-hero{padding:74px 0 0;min-height:0}
+ .rh-hero-grid{min-height:0;gap:0}
+ .rh-h1{font-size:clamp(50px,15.4vw,66px);letter-spacing:-.035em}
+ .rh-lead{font-size:17px;margin-top:14px}
+ .rh-hero .rh-cta-row{flex-direction:row;flex-wrap:wrap;gap:10px;margin-top:20px}
+ .rh-hero .rh-cta-row .rh-btn{flex:1 1 100%;min-height:58px}
+ .rh-hero .rh-cta-row .rh-link:nth-child(2){display:none}
+ .rh-hero .rh-cta-row .rh-link{flex:1 1 100%;min-height:50px}
+ .rh-visual{height:300px;margin:6px -22px 0}
+ .rh-card{top:2%}
+ .rh-marq{padding:10px 0}
+ /* services: native swipe with peek, snap, dots feel from the next card showing */
+ .rh-ch{width:80vw}
+ .rh-hs-view{scroll-padding-left:22px;scroll-snap-type:x mandatory;gap:0}
+ .rh-hs-track{gap:12px}
+ .rh-ch{scroll-snap-align:start}
+ /* who we serve + cases: swipe rows instead of long stacks */
+ .rh-two,.rh-cases{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;margin:26px -22px 0;padding:0 22px 14px;scroll-padding-left:22px;scrollbar-width:none}
+ .rh-two::-webkit-scrollbar,.rh-cases::-webkit-scrollbar{display:none}
+ .rh-two>.rh-big,.rh-cases>.rh-case{flex:0 0 82%;scroll-snap-align:start;margin:0;min-height:260px}
+ .rh-cases>.rh-case{min-height:200px}
+ .rh-big{padding:24px 20px}.rh-big strong{font-size:36px}
+ .rh-sec{padding:44px 0}
+ .rh-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+ .rh-stats b{font-size:64px}.rh-stats span{font-size:15px}.rh-stats small{grid-column:1/-1}
+ .rh-list li{padding:14px 0}
+ .rh-close{padding:52px 0 84px}
+}
+@media(max-width:700px){.rh-hero .rh-cta-row .rh-link{border:1px solid var(--wire)}}
+
+/* phone hero visual: a flat, readable "live feed" card (the tilted 3D stack is unreadable at 390) */
+@media(max-width:700px){
+ .rh-visual{height:auto;margin:22px 0 4px;perspective:none;overflow:visible}
+ .rh-tilt{position:relative;transform:none!important}
+ .rh-ribbons,.rh-wires,.rh-card-2,.rh-card-3,.rh-chip-b{display:none}
+ .rh-card-1{position:relative;left:auto;top:auto;width:100%;aspect-ratio:auto;transform:none;animation:rhFloatFlat 6s ease-in-out infinite;padding:16px;gap:12px;box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 0 1px rgba(197,165,114,.12)}
+ .rh-feed{min-height:132px;flex:none;height:132px}
+ .rh-ev{height:38px;font-size:14px}.rh-ev-k{font-size:11px}
+ .rh-ev[data-s="1"]{transform:translate3d(0,46px,0)}.rh-ev[data-s="2"]{transform:translate3d(0,92px,0)}
+ .rh-card-top{font-size:20px}
+ .rh-card-btns b{font-size:11px;padding:10px 2px}
+ .rh-chip-a{right:10px;top:-16px;font-size:13px}
+}
+@keyframes rhFloatFlat{50%{transform:translateY(-6px)}}
