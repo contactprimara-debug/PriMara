@@ -4,13 +4,13 @@ import { toJsonLd } from "@/lib/schema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "SEO for Medical Practices — Get Found on Google | Primara",
+  title: "SEO for Medical Practices in Florida | Primara",
   description:
-    "Primara provides end-to-end SEO for independent primary care and mental health practices. Local SEO, on-page optimization, technical audits, and content strategy — no long-term contracts.",
+    "SEO for independent primary care and mental health practices in Florida and nationwide: local SEO, on-page, technical and content. No long-term contracts.",
   alternates: { canonical: "https://primara365.com/services/seo" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "SEO for Medical Practices — Get Found on Google | Primara",
+    title: "SEO for Medical Practices in Florida | Primara",
     description:
       "Primara provides end-to-end SEO for independent primary care and mental health practices. Local SEO, on-page optimization, and content strategy.",
     type: "website",
@@ -109,6 +109,7 @@ const faqs = [
   },
   { q: "Do I need a new website to start SEO?", a: "No. We can optimize your existing website. That said, if your current site has serious technical issues (slow load, not mobile-responsive, no HTTPS), we'll flag them and recommend a rebuild through our Website service." },
   { q: "Does SEO replace Google Ads?", a: "They serve different timelines. SEO builds organic visibility over months; Google Ads delivers immediate placement while SEO matures. For new practices or those adding a provider, running both simultaneously is often the most efficient path to a full schedule." },
+  { q: "Do you provide SEO for medical practices outside Florida?", a: "Yes. We serve independent primary care and mental health practices anywhere in the United States. Florida is our home market and has its own pages, but the process is the same nationwide: a baseline first, then the Google Business Profile and site foundations, then content for the searches patients make." },
   { q: "Is there a long-term contract?", a: "No long-term contracts. Month-to-month after the initial 30-day setup period. If the work isn't delivering, you should be free to leave." },
 ];
 
@@ -185,7 +186,7 @@ export default function SEOServicePage() {
               marginBottom: "24px",
             }}
           >
-            SEO for Independent Medical Practices
+            SEO for Independent Medical Practices in Florida
           </h1>
 
           <p
@@ -200,7 +201,8 @@ export default function SEOServicePage() {
             Most independent practices are invisible on Google — not because they don&rsquo;t
             deserve patients, but because nobody has ever done the work. Primara handles the
             full SEO stack: Google Business Profile, local rankings, on-page optimization,
-            technical health, and content strategy.
+            technical health, and content strategy. Our home market is Florida, and the
+            page on <Link prefetch={false} href="/locations/medical-seo-florida" style={{ color: "var(--gold)" }}>medical SEO in Florida</Link> shows how the same work is set up market by market.
           </p>
 
           <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
