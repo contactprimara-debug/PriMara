@@ -5,13 +5,13 @@ import { toJsonLd } from "@/lib/schema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Local SEO for Medical Practices | Primara",
+  title: "Local SEO for Medical Practices: Florida & Beyond | Primara",
   description:
-    "Primara provides local SEO for independent medical practices. Liam Costello & Gio LaRoche accept new clients. Call (561) 291-2681.",
+    "Local SEO for independent medical practices: Google Maps ranking, Business Profile, citations and reviews across Florida. Free audit. (561) 291-2681.",
   alternates: { canonical: "https://primara365.com/services/local-seo-for-medical-practices" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Local SEO for Medical Practices | Primara",
+    title: "Local SEO for Medical Practices: Florida & Beyond | Primara",
     description:
       "Primara provides local SEO for independent medical practices. Call (561) 291-2681.",
     type: "website",
@@ -71,6 +71,8 @@ const faqs = [
   { q: "Do citations (NAP consistency) still matter for local ranking?", a: "Yes. Inconsistent name, address, or phone number across directories like Healthgrades, Yelp, and insurance databases confuses Google’s confidence in your business data and can suppress ranking. We audit and correct citations as a standard part of local SEO setup, fixing every mismatch we find rather than only the handful most agencies bother to check." },
   { q: "How many locations can you optimize local SEO for?", a: "As many as your practice has — each location gets its own Google Business Profile, its own local landing page, and its own review generation flow, since Google ranks each location independently based on its own proximity, completeness, and activity, not a shared brand-level score." },
   { q: "Will local SEO work if we’re in a competitive market with big hospital systems?", a: "Yes, though it takes more consistent execution. Hospital systems often under-invest in Google Business Profile detail relative to their ad spend, which is exactly where an independent practice can out-rank a much bigger competitor with focused, ongoing local SEO work." },
+  { q: "Do you do local SEO for practices in St. Petersburg and Tampa Bay?", a: "Yes. We work with independent practices statewide in Florida, including St. Petersburg, Tampa and the rest of Tampa Bay, and with practices outside the state. Each location gets its own Google Business Profile work and its own local landing page. Our Florida medical SEO page covers how the statewide approach is set up market by market.", link: { href: "/locations/medical-seo-florida", label: "Medical SEO in Florida" } },
+  { q: "What is the local pack for a medical practice?", a: "The local pack is the short list of three businesses with a map that Google shows above the regular results for searches with local intent, such as a doctor or therapist near me. For a medical practice, appearing there depends mostly on the Google Business Profile, the match between the profile and the website, consistent name, address and phone details across directories, and reviews." },
 ];
 
 
@@ -107,7 +109,7 @@ export default function LocalSEOPage() {
           className="font-serif font-bold text-balance"
           style={{ fontFamily: "var(--font-fraunces)", fontSize: "clamp(2rem, 5vw, 3.5rem)", color: "var(--color-text)" }}
         >
-          Local SEO for Medical Practices — Primara
+          Local SEO for Medical Practices
         </h1>
         <p
           className="mt-4"

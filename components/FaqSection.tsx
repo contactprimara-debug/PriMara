@@ -1,6 +1,7 @@
+import Link from "next/link";
 import { toJsonLd } from "@/lib/schema";
 
-export type Faq = { q: string; a: string };
+export type Faq = { q: string; a: string; link?: { href: string; label: string } };
 
 /**
  * Shared FAQ section: renders the visible Q&A block AND the FAQPage JSON-LD
@@ -61,6 +62,11 @@ export default function FaqSection({
               <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9375rem", color: "var(--ash)", lineHeight: 1.75, margin: 0 }}>
                 {faq.a}
               </p>
+              {faq.link ? (
+                <p style={{ margin: "12px 0 0" }}>
+                  <Link prefetch={false} href={faq.link.href} style={{ color: "var(--gold)" }}>{faq.link.label}</Link>
+                </p>
+              ) : null}
             </div>
           ))}
           <div style={{ borderTop: "1px solid var(--wire)" }} />
