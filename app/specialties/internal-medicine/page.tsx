@@ -4,7 +4,7 @@ import FaqSection from "@/components/FaqSection";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing for Internal Medicine Practices | Primara",
+  title: "Internal Medicine Marketing: Get More Patients | Primara",
   description:
     "Primara helps independent internists rank higher for adult primary care searches, build patient reviews, and compete with hospital-affiliated practices. Free audit. Call (561) 291-2681.",
   alternates: { canonical: "https://primara365.com/specialties/internal-medicine" },
@@ -48,6 +48,7 @@ const faqs = [
   { q: "How do we compete with hospital-affiliated internal medicine groups?", a: "Hospital systems win on ad spend, not on Google Business Profile completeness or review volume — both of which an independent practice can match or beat with focused work. We prioritize GBP optimization and review generation first because that’s where independent internists close the visibility gap fastest." },
   { q: "Can you build pages for specific chronic conditions we manage?", a: "Yes. Patients managing diabetes, hypertension, or thyroid conditions frequently search by condition rather than specialty name. We build dedicated pages for the conditions your practice actively manages, which both rank better and set correct expectations before a patient calls, since a page written specifically about diabetes management reads as more relevant to a diabetic patient than a general internal medicine page ever could." },
   { q: "We see a lot of retirees relocating to Florida — does that change the strategy?", a: "It does. Florida’s steady retiree in-migration means a large share of your next patients are searching from outside the state before they move, often months ahead. We target ‘internal medicine doctor accepting new patients [city]’ and similar phrases that surface for people planning a move, not just current residents." },
+  { q: "What does internal medicine marketing include?", a: "For an independent internal medicine practice it covers the Google Business Profile, a website that says primary care doctor and adult doctor in the words patients actually search, pages for the chronic conditions you manage, review requests, and monthly reporting of calls and form requests. We write only facts your front desk confirms and make no clinical claims." },
   { q: "How is this different from what you’d do for a family medicine practice?", a: "Internal medicine skews toward adult chronic-disease management and long-term relationships, so the keyword strategy leans on condition and age-specific terms rather than the broad household-care language a family practice needs. The GBP and review-generation mechanics are the same; the content targeting is built specifically around your adult patient base." },
 ];
 
@@ -71,7 +72,7 @@ export default function InternalMedicinePage() {
           Internal Medicine · Florida
         </div>
         <h1 style={{ fontFamily: "var(--font-display), Georgia, serif", fontStyle: "italic", fontSize: "clamp(2rem, 5vw, 3.5rem)", color: "var(--chalk)", fontWeight: 400, lineHeight: 1.05, letterSpacing: "-0.02em", marginBottom: "24px", maxWidth: "820px" }}>
-          Digital Marketing for Internal Medicine Practices
+          Internal Medicine Marketing for Independent Practices
         </h1>
         <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.8, maxWidth: "660px", marginBottom: "32px" }}>
           Internists are the backbone of adult primary care — managing complex chronic conditions with a depth
