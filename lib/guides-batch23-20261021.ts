@@ -1584,7 +1584,7 @@ export const guidesPartTwentySix: Guide[] = [
         "Ask a physician at the practice to review the page for accuracy, and put the review date on it only if someone really did the review. Revisit it when the clinician roster changes."
       ),
       p(
-        "If a patient's situation is unusual, such as a teen close to 18 or an older adult with several conditions, tell them to call and talk it through. The front desk can then explain who is taking new patients."
+        "If a patient's situation is unusual, such as a teen close to 18 or an older adult with several conditions, tell them to call and talk it through. The front desk can then explain who is taking new patients. An internist's practice that wants its adult-care page to be found can see how we approach it in our overview of [internal medicine marketing](/specialties/internal-medicine)."
       ),
     ],
     faqs: [

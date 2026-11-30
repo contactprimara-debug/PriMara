@@ -1260,7 +1260,7 @@ export const guidesPartThirtyThree: Guide[] = [
         "Link the page from the Medicare visit pages and from the page on follow-up care. Our guides on the [welcome to Medicare visit](/guides/welcome-to-medicare-visit-page-for-a-primary-care-practice-without-clinical-claims) and on [chronic condition follow-up visits](/guides/chronic-condition-follow-up-visits-page-for-a-primary-care-practice-without-clinical-claims) cover the pages patients are likely to read first. A [care coordinator and patient navigator page](/guides/care-coordinator-and-patient-navigator-page-for-a-primary-care-practice) can introduce the people behind the program."
       ),
       p(
-        "Make sure the number on the page rings a person who knows the program. A patient who calls with a question about a charge should reach someone able to explain it, because a confusing answer at that moment is what turns a useful service into a complaint."
+        "Make sure the number on the page rings a person who knows the program. A patient who calls with a question about a charge should reach someone able to explain it, because a confusing answer at that moment is what turns a useful service into a complaint. For an internal medicine practice that wants adult patients with ongoing conditions to find these pages, our overview of [internal medicine marketing](/specialties/internal-medicine) explains how we plan the content."
       ),
     ],
     faqs: [

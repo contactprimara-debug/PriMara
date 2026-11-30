@@ -1336,7 +1336,7 @@ export const guidesPartEleven: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Track calls, form submissions, direction requests, and booked appointments by source, not clicks alone. If the pack and organic channels bring in patients at a lower cost, shift ad spend toward the services where they are weakest. If ads are the only thing producing leads, the foundation needs work before you scale spending."
+        "text": "Track calls, form submissions, direction requests, and booked appointments by source, not clicks alone. If the pack and organic channels bring in patients at a lower cost, shift ad spend toward the services where they are weakest. If ads are the only thing producing leads, the foundation needs work before you scale spending. Practices in the state can see how the same steps are planned market by market on our page about [medical SEO in Florida](/locations/medical-seo-florida)."
       }
     ],
     faqs: [

@@ -420,7 +420,7 @@ export const guidesPartEight: Guide[] = [
       },
       {
         type: "callout",
-        text: "A services list is not a place to list aspirational offerings the practice plans to add later. Every listed service should be something a patient could call today and actually book — a mismatch discovered on the phone is a worse first impression than not listing the service at all. For a primary care example of choosing what to list, see [Google Business Profile categories for primary care doctors](/blog/gbp-categories-for-primary-care-doctors).",
+        text: "A services list is not a place to list aspirational offerings the practice plans to add later. Every listed service should be something a patient could call today and actually book — a mismatch discovered on the phone is a worse first impression than not listing the service at all. For a primary care example of choosing what to list, see [Google Business Profile categories for primary care doctors](/blog/gbp-categories-for-primary-care-doctors). Services and categories are the profile half of our [local SEO for medical practices](/services/local-seo-for-medical-practices) work, alongside citations and reviews.",
       },
       { type: "h2", text: "Who should actually do this work, and how long it takes" },
       {

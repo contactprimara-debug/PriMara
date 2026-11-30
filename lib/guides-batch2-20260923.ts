@@ -168,7 +168,7 @@ export const guidesPartFive: Guide[] = [
       },
       {
         type: "callout",
-        text: "A common, fixable pattern: strong Google Business Profile ranking, weak conversion. If your map pack position is good but calls aren't matching it, the website is usually the leak, not the profile.",
+        text: "A common, fixable pattern: strong Google Business Profile ranking, weak conversion. If your map pack position is good but calls aren't matching it, the website is usually the leak, not the profile.  A Florida practice can see how the same steps are planned market by market on our page about [medical SEO in Florida](/locations/medical-seo-florida).",
       },
     ],
     faqs: [
@@ -331,7 +331,7 @@ export const guidesPartFive: Guide[] = [
       },
       {
         type: "callout",
-        text: "Review your categories any time you add, drop, or meaningfully change a service line — not just at initial setup. A category list frozen from when the profile was created is one of the most common, easiest-to-fix GBP gaps we find in an audit. For a worked example, see [which Google Business Profile categories primary care doctors should use](/blog/gbp-categories-for-primary-care-doctors).",
+        text: "Review your categories any time you add, drop, or meaningfully change a service line — not just at initial setup. A category list frozen from when the profile was created is one of the most common, easiest-to-fix GBP gaps we find in an audit. For a worked example, see [which Google Business Profile categories primary care doctors should use](/blog/gbp-categories-for-primary-care-doctors). Florida practices can read how category and profile work is planned across the state in our page on [Florida medical practice SEO](/locations/medical-seo-florida).",
       },      { type: "h2", text: "A yearly category check" },
       {
         type: "p",
