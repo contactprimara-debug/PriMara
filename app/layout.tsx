@@ -71,6 +71,7 @@ const instrumentSerif = Instrument_Serif({
   subsets: ["latin"],
   variable: "--font-display",
   display: "swap",
+  preload: false, /* #968 r3: 3 preloaded fonts (66 KB) competed with CSS on the critical path; metric-matched fallback paints first */
 });
 
 const syne = Syne({
@@ -78,6 +79,7 @@ const syne = Syne({
   subsets: ["latin"],
   variable: "--font-ui",
   display: "swap",
+  preload: false,
 });
 
 export const viewport: Viewport = {
