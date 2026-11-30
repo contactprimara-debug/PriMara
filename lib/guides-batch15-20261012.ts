@@ -282,7 +282,7 @@ export const guidesPartEighteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Say plainly which kinds of visits you take from referring offices. For example, you might accept follow-up visits after a hospital stay, new patients sent by a specialist, or patients who need an ongoing primary care home. If you do not accept certain insurance plans or are not taking new patients, say that too. Referring offices also ask how long approval takes when a plan requires it, and our guide to [prior authorization and referral timelines](/guides/prior-authorization-and-referral-timelines-explained-on-a-primary-care-practice-website) shows how to answer without promising dates."
+        "text": "Say plainly which kinds of visits you take from referring offices. For example, you might accept follow-up visits after a hospital stay, new patients sent by a specialist, or patients who need an ongoing primary care home. If you do not accept certain insurance plans or are not taking new patients, say that too. Referring offices also ask how long approval takes when a plan requires it, and our guide to [prior authorization and referral timelines](/guides/prior-authorization-and-referral-timelines-explained-on-a-primary-care-practice-website) shows how to answer without promising dates. Hospitals and health systems keep provider directories of their own, and our guide to [getting listed in a hospital or health system provider directory](/guides/getting-listed-in-a-hospital-or-health-system-provider-directory) shows how to ask for a correct entry."
       },
       {
         "type": "p",
@@ -1427,7 +1427,7 @@ export const guidesPartEighteen: Guide[] = [
     "answer": "Hospital and health system directories list clinicians who hold privileges, belong to a network or accept referrals. Ask the system's credentialing or provider relations office how listings are added, send exact details that match your profile, and check the listing every quarter, because these directories are rarely updated on their own.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-12T09:00:00Z",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-11-30",
     "readMinutes": 7,
     "sections": [
       {
@@ -1571,7 +1571,16 @@ export const guidesPartEighteen: Guide[] = [
       {
         "q": "How often should I check the listing?",
         "a": "Every quarter, and whenever a clinician joins, leaves, moves or changes phone numbers. Keep a short log of what you checked and who you contacted, so the next check starts from a record."
+      },
+      {
+        "q": "Should we keep a record after a listing is corrected?",
+        "a": "Yes. Save a dated screenshot and the name of the person who confirmed the change, so the next quarterly check starts from what was agreed instead of from memory."
+      },
+      {
+        "q": "Which details do directories usually check first?",
+        "a": "The practice name, address, phone number and the clinician names and specialties. Match them exactly to the version on your website and your Google profile, as covered in our guide on directory data accuracy."
       }
+    
     ],
     "citations": [
       {

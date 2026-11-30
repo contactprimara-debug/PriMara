@@ -1221,7 +1221,7 @@ export const guidesPartTwentyNine: Guide[] = [
       "A prior authorization page tells patients that some tests, medicines and specialist visits need approval from their insurer before they happen, that the practice sends the request, that the plan decides and that timing varies. It explains who to call and what to expect, and it never promises approval or a date.",
     author: "Gio LaRoche",
     publishDate: "2026-10-26T17:00:00Z",
-    dateModified: "2026-10-26",
+    dateModified: "2026-11-30",
     readMinutes: 6,
     sections: [
       h2("The question behind many phone calls"),
@@ -1290,6 +1290,14 @@ export const guidesPartTwentyNine: Guide[] = [
       {
         q: "Does a referral always need prior authorization?",
         a: "No. Some plans require a referral, some require approval and some require neither. Say that rules depend on the plan, and let staff check. This avoids giving patients wrong expectations. If you are unsure of a plan's rule, say so and let staff check with the plan before the patient leaves.",
+      },
+      {
+        q: "What should a patient have ready when calling for an update?",
+        a: "Their full name, date of birth, the name of the service or specialist, and the date the request was made. A short list on the page saves the front desk from asking the same four questions each time.",
+      },
+      {
+        q: "Who tells the patient the outcome?",
+        a: "Say which person or channel reports the outcome, such as the referral coordinator by phone or a portal message. Patients should not have to guess whether silence means approved or still waiting.",
       },
     ],
     citations: [AMA_PRIOR_AUTH, MEDICARE_WELCOME, HHS_PRIVACY],

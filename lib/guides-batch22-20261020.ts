@@ -602,7 +602,7 @@ export const guidesPartTwentyFive: Guide[] = [
       ),
       h2("Same-day openings, published carefully"),
       p(
-        "Some practices post same-day availability on the site or the Google Business Profile. That can win patients who would otherwise go to an urgent care center, but only when it is accurate. A note that says same-day visits are often available is fine if it is true most days; a banner that says appointments open today is not fine if the schedule is full by nine."
+        "Some practices post same-day availability on the site or the Google Business Profile. That can win patients who would otherwise go to an urgent care center, but only when it is accurate. A note that says same-day visits are often available is fine if it is true most days; a banner that says appointments open today is not fine if the schedule is full by nine. Patients who join the list should also know how the office treats a visit they cannot keep, which a [late-arrival and missed-appointment policy page](/guides/late-arrival-and-missed-appointment-policy-page-for-a-primary-care-practice) explains in plain steps."
       ),
       p(
         "Our guide to [getting found for same-day and walk-in visits](/guides/getting-found-for-same-day-and-walk-in-visits-as-a-primary-care-practice) explains how to word the profile. If you use an online scheduler, set it to hide slots that cannot be booked rather than leaving fake gaps."

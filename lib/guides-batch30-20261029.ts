@@ -918,7 +918,7 @@ export const guidesPartThirtyThree: Guide[] = [
         "Record who is responsible for each record so an update is never nobody's job."
       ),
       p(
-        "Finally, compare the results with what a patient sees. Search the practice name and address on a phone and check that the Google profile, website and the top directories agree. The pattern behind most mismatches is covered in our guide to [NAP consistency](/guides/nap-consistency-what-breaks-it-and-how-to-fix-it). Outdated directory data is often what a patient is quoting when they ask [why the website and Google list different providers](/guides/answering-a-patient-who-asks-why-the-website-lists-a-different-provider-than-the-google-profile-at-a-primary-care-practice)."
+        "Finally, compare the results with what a patient sees. Search the practice name and address on a phone and check that the Google profile, website and the top directories agree. The pattern behind most mismatches is covered in our guide to [NAP consistency](/guides/nap-consistency-what-breaks-it-and-how-to-fix-it). Outdated directory data is often what a patient is quoting when they ask [why the website and Google list different providers](/guides/answering-a-patient-who-asks-why-the-website-lists-a-different-provider-than-the-google-profile-at-a-primary-care-practice). Hospital and health system directories hold the same details, so work through [getting listed in a hospital or health system provider directory](/guides/getting-listed-in-a-hospital-or-health-system-provider-directory) with the same practice name, address and phone number."
       ),
     ],
     faqs: [

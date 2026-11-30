@@ -270,7 +270,7 @@ export const guidesPartThirtyTwo: Guide[] = [
       "An after visit summary explained page tells patients what the summary is, where it appears in the portal or on paper, what sections it usually contains and who to call if something is unclear. It explains the document and its location and gives no advice about any patient's health.",
     author: "Gio LaRoche",
     publishDate: "2026-10-28T15:00:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2026-11-30",
     readMinutes: 5,
     sections: [
       h2("A document most patients receive and few understand"),
@@ -338,6 +338,14 @@ export const guidesPartThirtyTwo: Guide[] = [
       {
         q: "How does this page help the practice?",
         a: "It cuts repeat calls, answers a question patients type into search and gives answer tools a clear description of the document. It also gives the follow-up email a page to link to.",
+      },
+      {
+        q: "What should a patient do if the summary seems to differ from what the clinician said?",
+        a: "Ask the office before acting on it. A portal message or a call to the front desk reaches the care team, and the page should name which one is faster. The page itself should never tell patients how to interpret an instruction.",
+      },
+      {
+        q: "Can a family member see the after visit summary?",
+        a: "Only if the patient has given permission in the way your practice requires. Say so on the page and link to your caregiver communication policy instead of explaining exceptions.",
       },
     ],
     citations: [HHS_INDIVIDUALS, HHS_PRIVACY, PLAIN_LANGUAGE, GOOGLE_HELPFUL],

@@ -243,7 +243,7 @@ export const guidesPartTwentyOne: Guide[] = [
       "A late-arrival and missed-appointment page should state how many minutes late a patient can arrive, what happens after that, how to reschedule, and whether any fee applies. Publish only rules the office actually follows, write them in plain words, and keep the same wording on the website and in the Google profile.",
     author: "Liam Costello",
     publishDate: "2026-10-14T09:40:00Z",
-    dateModified: "2026-11-06",
+    dateModified: "2026-11-30",
     readMinutes: 6,
     sections: [
       h2("Why primary care needs its own version of this page"),
@@ -314,6 +314,14 @@ export const guidesPartTwentyOne: Guide[] = [
       {
         q: "Where else should the policy appear?",
         a: "In booking confirmations, appointment reminders and your Google profile's appointment link, using the same words everywhere.",
+      },
+      {
+        q: "What should a patient do the moment they know they will be late?",
+        a: "Call the office right away, because staff can often say whether the visit can still go ahead or should be moved. Put the phone number and the hours at the top of the policy page as a tappable link.",
+      },
+      {
+        q: "Should the late-arrival rule differ for video visits?",
+        a: "If your rule is different, say so in its own short paragraph and link to your telehealth instructions. Patients are confused when one policy page silently covers two kinds of visit.",
       },
     ],
     citations: [HHS_PRIVACY, PLAIN, GOOGLE_HELPFUL],

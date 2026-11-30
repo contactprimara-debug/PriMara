@@ -60,7 +60,7 @@ export const guidesPartTwenty: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Link to the portal with a normal link and open it in the same tab so the back button works. If your portal has a separate mobile app, add the two app store links beneath the main button and say which version of the app your portal uses. Patients also sign in more easily when the portal allows pasting and password managers, and our guide to [portal sign-in that allows a password manager and paste](/guides/patient-portal-sign-in-that-allows-a-password-manager-and-paste-on-a-medical-practice-website) shows how to test that without a real account."
+        "text": "Link to the portal with a normal link and open it in the same tab so the back button works. If your portal has a separate mobile app, add the two app store links beneath the main button and say which version of the app your portal uses. Patients also sign in more easily when the portal allows pasting and password managers, and our guide to [portal sign-in that allows a password manager and paste](/guides/patient-portal-sign-in-that-allows-a-password-manager-and-paste-on-a-medical-practice-website) shows how to test that without a real account. Once a patient signs in, the first thing many look for is the visit summary, so explain where it lives on an [after visit summary explainer page](/guides/after-visit-summary-explained-page-for-a-primary-care-practice-without-clinical-advice) that links back here."
       },
       {
         "type": "h3",
@@ -2070,7 +2070,7 @@ export const guidesPartTwenty: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Say clearly that the amount a patient owes depends on the plan and on the date the insurer processed the claim. Never say insurance will pay. A good billing page explains the sequence: the office sends the claim, the plan responds, and the patient receives a statement for the balance. Patients who have no insurance, or who choose not to use it, have a right under the No Surprises Act to ask for a good faith estimate, which your page can mention with a link to the federal overview. When a statement goes unpaid, the reminder should stay calm and private, and our guide to [balance due and statement reminder wording for a counseling practice](/guides/balance-due-and-statement-reminder-wording-for-a-counseling-practice-without-legal-advice) offers a structure that adapts well to a medical office. Questions about paying with a health savings or flexible spending card come up in billing calls too, and a [page on HSA and FSA card payments for a counseling practice](/guides/hsa-and-fsa-card-payments-page-for-a-counseling-practice) answers them before anyone dials."
+        "text": "Say clearly that the amount a patient owes depends on the plan and on the date the insurer processed the claim. Never say insurance will pay. A good billing page explains the sequence: the office sends the claim, the plan responds, and the patient receives a statement for the balance. Patients who have no insurance, or who choose not to use it, have a right under the No Surprises Act to ask for a good faith estimate, which your page can mention with a link to the federal overview. When a statement goes unpaid, the reminder should stay calm and private, and our guide to [balance due and statement reminder wording for a counseling practice](/guides/balance-due-and-statement-reminder-wording-for-a-counseling-practice-without-legal-advice) offers a structure that adapts well to a medical office. Questions about paying with a health savings or flexible spending card come up in billing calls too, and a [page on HSA and FSA card payments for a counseling practice](/guides/hsa-and-fsa-card-payments-page-for-a-counseling-practice) answers them before anyone dials. Patients who ask why a referral is taking time are often waiting on their plan, which a page [explaining prior authorization and referral timelines](/guides/prior-authorization-and-referral-timelines-explained-on-a-primary-care-practice-website) can describe honestly."
       },
       {
         "type": "h3",
@@ -2419,7 +2419,7 @@ export const guidesPartTwenty: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Some patients will worry about a result that arrives at a bad moment. The page can acknowledge it: if a result is upsetting, you can call us and we will help you reach the right person. Give the phone number high on the page and the hours when someone is there."
+        "text": "Some patients will worry about a result that arrives at a bad moment. The page can acknowledge it: if a result is upsetting, you can call us and we will help you reach the right person. Give the phone number high on the page and the hours when someone is there. Patients also ask what the summary they receive at the end of a visit actually is, which an [after visit summary explainer page](/guides/after-visit-summary-explained-page-for-a-primary-care-practice-without-clinical-advice) can answer without clinical advice."
       },
       {
         "type": "h2",
