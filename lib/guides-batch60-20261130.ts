@@ -259,7 +259,7 @@ export const guidesPartForty23: Guide[] = [
     title: "Compare Search Results Before and After a Page Title Change",
     metaTitle: "Compare Search Console Results After a Page Title Change",
     metaDescription:
-      "How a medical practice reads Search Console clicks, impressions and position before and after a page title change, and what a fair comparison needs. (561) 291-2681.",
+      "How a medical practice compares Search Console clicks, CTR and position before and after a page title change, in plain steps. (561) 291-2681.",
     answer:
       "Write down the change date, then in the Search Console Performance report filter to that one page and compare equal date ranges before and after, using clicks, impressions, click-through rate and average position. Wait for Google to recrawl the page first. Google says that can take a few days to a few weeks.",
     author: "Gio LaRoche",
