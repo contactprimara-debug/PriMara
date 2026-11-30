@@ -121,13 +121,6 @@ export default function HomePage() {
                 <figcaption><b>Gio</b><span>Builds your system</span></figcaption>
               </figure>
             </div>
-            <div className="rh-proof rh-up" style={{ animationDelay: "0.08s" }}>
-              <span className="rh-faces" aria-hidden="true">
-                <img src="/founders/liam-face-96.webp?v=2" alt="" width={44} height={44} decoding="async" />
-                <img src="/founders/gio-face-96.webp?v=2" alt="" width={44} height={44} decoding="async" />
-              </span>
-              <span className="rh-proof-t"><b>Liam and Gio</b> answer every call.<br />Healthcare practices only.</span>
-            </div>
             <div className="rh-cta-row rh-up" style={{ animationDelay: "0.1s" }}>
               <a href="#book" className="rh-btn" data-cta="home-hero-book">
                 Book a call <span aria-hidden="true">↗</span>
