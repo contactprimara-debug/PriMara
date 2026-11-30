@@ -27,10 +27,7 @@ const organizationSchema = {
   ],
 };
 
-import HomeMotion from "@/components/home/HomeMotion";
-import HomeMotionPlus from "@/components/home/HomeMotionPlus";
-import HomeScrollScenes from "@/components/home/HomeScrollScenes";
-import HomeScene3D from "@/components/home/HomeScene3D";
+import HomeLazy from "@/components/home/HomeLazy";
 import BookCalendar from "@/components/home/BookCalendar";
 import ChannelArt from "@/components/home/ChannelArt";
 import ContactFinal from "@/components/ContactFinal";
@@ -353,10 +350,7 @@ export default function HomePage() {
       {/* Existing lead form kept on home so form -> /thank-you conversion path is unchanged */}
       <ContactFinal />
       <TypeAnimations />
-      <HomeMotion />
-      <HomeMotionPlus />
-      <HomeScrollScenes />
-      <HomeScene3D />
+      <HomeLazy />
     </main>
   );
 }
