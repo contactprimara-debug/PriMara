@@ -7,13 +7,13 @@ import LocationDepth from "@/components/LocationDepth";
 const PAGE_URL = `${SITE_URL}/locations/google-ads-management-west-palm-beach`;
 
 export const metadata: Metadata = {
-  title: "Google Ads Management in West Palm Beach, FL | Primara",
+  title: "Google Ads (AdWords) Management in West Palm Beach | Primara",
   description:
-    "Google Ads management for West Palm Beach medical practices: search campaigns, Local Service Ads, and HIPAA-conscious tracking. Call (561) 291-2681.",
+    "Google Ads (AdWords) management for West Palm Beach medical practices: search campaigns, Local Service Ads, HIPAA-conscious tracking. (561) 291-2681.",
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Google Ads Management in West Palm Beach, FL | Primara",
+    title: "Google Ads (AdWords) Management in West Palm Beach | Primara",
     description:
       "Google Ads management for independent medical practices in West Palm Beach — search campaigns, Local Service Ads, and HIPAA-conscious tracking from a West Palm Beach agency.",
     type: "website",
@@ -62,12 +62,16 @@ const serviceSchema = {
 
 const faqs = [
   {
+    q: "Is Google AdWords the same as Google Ads?",
+    a: "Yes. Google Ads is the current name for the advertising platform Google used to call AdWords. A search for AdWords management leads to the same service, the same campaign types and the same account.",
+  },
+  {
     q: "Do you manage Google Ads for practices in West Palm Beach?",
     a: "Yes — Primara is based in West Palm Beach. We manage Google Ads for independent practices nationwide, but this is our home market: we know which searches local patients make, how far they'll travel, and what the local cost-per-click landscape looks like.",
   },
   {
-    q: "How much does Google Ads cost for a West Palm Beach practice?",
-    a: "In most primary care markets, expect a minimum effective budget of $800–$1,500 a month in ad spend plus Primara's management fee. In West Palm Beach the winter months can justify a larger monthly budget than the summer, so we usually plan the year in two parts and review the split after the first quarter. We provide a market analysis before recommending a figure.",
+    q: "What ad budget should a West Palm Beach practice plan for?",
+    a: "The right budget depends on your specialty, your competition in West Palm Beach and how many patients you want to add. We build the figure from a market analysis before recommending one, and in the winter months a larger budget can be justified than in summer, so we usually plan the year in two parts and review the split after the first quarter.",
   },
   {
     q: "Should my practice run Search Ads or Local Service Ads?",
@@ -155,7 +159,7 @@ export default function GoogleAdsManagementWestPalmBeachPage() {
           </h1>
           <p style={{ fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "640px", marginBottom: "40px" }}>
             Primara is a West Palm Beach medical marketing agency built for independent
-            practices. We plan, build, and manage Google Ads campaigns — search ads,
+            practices. We plan, build, and manage Google Ads (formerly called Google AdWords) campaigns — search ads,
             Local Service Ads, and HIPAA-conscious conversion tracking — so your ad
             budget turns into booked patients instead of wasted clicks.
           </p>
