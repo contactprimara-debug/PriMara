@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     q: "How much does Google Ads cost for a Lakeland practice?",
-    a: "In most primary care markets, expect a minimum effective budget of $800–$1,500 a month in ad spend plus Primara's management fee. Lakeland is a mid-sized market, so before recommending a number we check the real monthly search volume for your specialty, and we will tell you if a smaller budget is enough or if paid search should wait until the Business Profile is stronger.",
+    a: "The right budget depends on your specialty, your competition and how many new patients you want, and it is ad spend paid to Google plus Primara's management fee. Lakeland is a mid-sized market, so before recommending a number we check the real monthly search volume for your specialty, and we will tell you if a smaller budget is enough or if paid search should wait until the Business Profile is stronger.",
   },
   {
     q: "Should my practice run Search Ads or Local Service Ads?",

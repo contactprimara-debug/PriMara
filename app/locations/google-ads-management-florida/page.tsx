@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "How much does Google Ads cost for a Florida practice?",
-    a: "Ad spend varies by market, specialty, and competition. In most primary care markets, expect a minimum effective budget of $800–$1,500/month in ad spend plus Primara's management fee. Mental health markets are often less competitive. We provide a market analysis before recommending a budget.",
+    a: "Ad spend varies by market, specialty, and competition. Your budget is ad spend paid to Google plus Primara's management fee, and we size the spend from your market rather than a fixed figure. Mental health markets are often less competitive. We provide a market analysis before recommending a budget.",
   },
   {
     q: "What's the difference between Google Ads and Local Service Ads?",
