@@ -83,6 +83,7 @@ import { guidesPartForty19 } from "@/lib/guides-batch56-20261125";
 import { guidesPartForty20 } from "@/lib/guides-batch57-20261126";
 import { guidesPartForty21 } from "@/lib/guides-batch58-20261127";
 import { guidesPartForty22 } from "@/lib/guides-batch59-20261130";
+import { guidesPartForty23 } from "@/lib/guides-batch60-20261130";
 
 export type GuideSectionType = "h2" | "h3" | "p" | "ul" | "ol" | "table" | "callout";
 
@@ -206,6 +207,7 @@ export const guides: Guide[] = [
   ...guidesPartForty20,
   ...guidesPartForty21,
   ...guidesPartForty22,
+  ...guidesPartForty23,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

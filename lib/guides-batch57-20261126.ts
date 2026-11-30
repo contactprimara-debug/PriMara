@@ -86,7 +86,7 @@ export const guidesPartForty20: Guide[] = [
       ),
       h3("Point to the lab, not around it"),
       p(
-        "Most practices send blood work to a lab partner whose instruction sheets are written for each test. Link to that sheet, or tell patients the order slip carries it. A practice that rewrites the lab's rules on its own page owns every update, and when the lab changes a form the practice page is wrong without anyone noticing."
+        "Most practices send blood work to a lab partner whose instruction sheets are written for each test. Link to that sheet, or tell patients the order slip carries it. A practice that rewrites the lab's rules on its own page owns every update, and when the lab changes a form the practice page is wrong without anyone noticing. A wider [lab or imaging order explainer page](/guides/lab-or-imaging-order-explainer-page-for-a-primary-care-practice-about-where-to-go-and-what-to-bring) can cover where to go and what to bring, while leaving preparation rules to the written instructions."
       ),
       h2("A simple page layout"),
       ol(

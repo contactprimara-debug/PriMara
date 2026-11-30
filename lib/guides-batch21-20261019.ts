@@ -651,7 +651,7 @@ export const guidesPartTwentyFour: Guide[] = [
         ["Getting results", "Where results appear, such as the portal, and how long the office usually takes to respond."]
       ),
       p(
-        "Link to each partner's own website rather than copying their details beyond the basics, so that hours and addresses are always current. Check each link every quarter. Patients sent there for blood work often ask whether they should eat first, so link to your [fasting blood test instructions page](/guides/fasting-blood-test-appointment-instructions-page-for-a-primary-care-practice-that-points-to-the-lab-written-instructions) and let the lab's own sheet carry the exact rules."
+        "Link to each partner's own website rather than copying their details beyond the basics, so that hours and addresses are always current. Check each link every quarter. Patients sent there for blood work often ask whether they should eat first, so link to your [fasting blood test instructions page](/guides/fasting-blood-test-appointment-instructions-page-for-a-primary-care-practice-that-points-to-the-lab-written-instructions) and let the lab's own sheet carry the exact rules. For patients holding an order, a [lab or imaging order explainer page for a primary care practice](/guides/lab-or-imaging-order-explainer-page-for-a-primary-care-practice-about-where-to-go-and-what-to-bring) can say where the order goes, where to go and what to bring."
       ),
       h2("Keep it honest and neutral"),
       p(

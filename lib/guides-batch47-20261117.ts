@@ -212,7 +212,7 @@ export const guidesPartForty10: Guide[] = [
       ),
       h2("Choosing the words"),
       p(
-        "Write the title and description for the person receiving the text, not for a search results page. A mother receiving a link from a friend needs to know in one glance whose practice it is and what the page offers. Our guide to [meta descriptions that get clicks](/guides/meta-descriptions-that-get-clicks-for-a-medical-practice) covers the same plain style."
+        "Write the title and description for the person receiving the text, not for a search results page. A mother receiving a link from a friend needs to know in one glance whose practice it is and what the page offers. Our guide to [meta descriptions that get clicks](/guides/meta-descriptions-that-get-clicks-for-a-medical-practice) covers the same plain style. Once a title is rewritten, [comparing Search Console results before and after a page title change](/guides/comparing-search-console-performance-before-and-after-a-page-title-change-at-a-medical-practice-website) shows whether more people now click."
       ),
       ul(
         "Name the practice and the page's purpose, such as Becoming a New Patient or Counseling for Teens and Parents.",
