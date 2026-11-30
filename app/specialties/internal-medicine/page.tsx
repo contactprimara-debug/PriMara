@@ -6,7 +6,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Internal Medicine Marketing: Get More Patients | Primara",
   description:
-    "Primara helps independent internists rank higher for adult primary care searches, build patient reviews, and compete with hospital-affiliated practices. Free audit. Call (561) 291-2681.",
+    "Internal medicine marketing for independent internists: rank for adult primary care searches, build reviews, and compete locally. Free audit. (561) 291-2681.",
   alternates: { canonical: "https://primara365.com/specialties/internal-medicine" },
   robots: { index: true, follow: true },
   openGraph: {
