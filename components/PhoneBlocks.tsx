@@ -232,7 +232,7 @@ export default function PhoneBlocks() {
     };
 
     /* after hydration and after SiteMotion has marked its own targets */
-    timer = setTimeout(() => { try { run(); } finally { requestAnimationFrame(() => requestAnimationFrame(ready)); } }, 120);
+    timer = setTimeout(() => { try { run(); } finally { requestAnimationFrame(ready); } }, 0);
     return () => { clearTimeout(timer); undo.reverse().forEach((f) => { try { f(); } catch {} }); document.querySelectorAll('[data-pb]').forEach((e) => e.remove()); };
   }, [path, skip]);
 

@@ -538,3 +538,7 @@
 .rh-book-grid{grid-template-columns:minmax(0,1fr)}
 .rh-book-grid>*,.rh-bk-in{min-width:0}
 @media(min-width:900px){.rh-book-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+
+/* Speed Index (card #968e): on phones the hero is painted in its final state on first paint (no word/line entrance fade);
+   the end state is identical, desktop keeps the entrance. */
+@media (max-width:700px){.rh-w,.rh-up{opacity:1;transform:none;animation:none}}
