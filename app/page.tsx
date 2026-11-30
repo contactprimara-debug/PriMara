@@ -111,6 +111,16 @@ export default function HomePage() {
             <p className="rh-lead rh-up" style={{ animationDelay: "0.06s" }}>
               More patient calls and forms from Google search, AI answers and your Google Business Profile. Healthcare practices only.
             </p>
+            <div className="rh-founders rh-up" style={{ animationDelay: "0.08s" }}>
+              <figure>
+                <img src="/founders/liam-480.webp" alt="Liam of Primara365" width={320} height={480} decoding="async" fetchPriority="low" />
+                <figcaption><b>Liam</b><span>Answers your call</span></figcaption>
+              </figure>
+              <figure>
+                <img src="/founders/gio-480.webp" alt="Gio of Primara365" width={320} height={480} decoding="async" fetchPriority="low" />
+                <figcaption><b>Gio</b><span>Builds your system</span></figcaption>
+              </figure>
+            </div>
             <div className="rh-proof rh-up" style={{ animationDelay: "0.08s" }}>
               <span className="rh-faces" aria-hidden="true">
                 <img src="/founders/liam-face-96.webp?v=2" alt="" width={44} height={44} decoding="async" />

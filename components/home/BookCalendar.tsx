@@ -32,20 +32,34 @@ export default function BookCalendar() {
   const [fb, setFb] = useState(false);
   const [fbReady, setFbReady] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
+  const retryRef = useRef<() => void>(() => {});
 
   useEffect(() => {
     let tzz = 'America/New_York';
     try { tzz = Intl.DateTimeFormat().resolvedOptions().timeZone || tzz; } catch {}
     setTz(tzz);
     const ac = new AbortController();
-    fetch(`/api/book/slots?tz=${encodeURIComponent(tzz)}`, { signal: ac.signal })
-      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-      .then((j: { tz?: string; days?: Day[] }) => {
-        if (!j.days) throw new Error('empty');
-        if (j.tz) setTz(j.tz);
-        setDays(j.days.slice(0, MAX_DAYS));
-      })
-      .catch((e) => { if (e?.name !== 'AbortError') setFailed(true); });
+    /* Retry with backoff (card #968 r3): 3 attempts (0 s, 0.8 s, 2 s); only then show the call/form fallback. */
+    const load = async () => {
+      setFailed(false);
+      for (let i = 0; i < 3; i++) {
+        try {
+          const r = await fetch(`/api/book/slots?tz=${encodeURIComponent(tzz)}`, { signal: ac.signal });
+          if (!r.ok) throw new Error(String(r.status));
+          const j = (await r.json()) as { tz?: string; days?: Day[] };
+          if (!j.days) throw new Error('empty');
+          if (j.tz) setTz(j.tz);
+          setDays(j.days.slice(0, MAX_DAYS));
+          return;
+        } catch (e) {
+          if ((e as { name?: string })?.name === 'AbortError') return;
+          if (i < 2) await new Promise((res) => setTimeout(res, i === 0 ? 800 : 1200));
+        }
+      }
+      setFailed(true);
+    };
+    retryRef.current = load;
+    load();
     return () => ac.abort();
   }, []);
 
@@ -139,9 +153,10 @@ export default function BookCalendar() {
             </div>
           ) : failed || (days && !days.length) ? (
             <div className="rh-bk-fail">
-              <p>{days && !days.length ? 'No open times this month.' : 'The calendar is slow to load.'}</p>
+              <p>{days && !days.length ? 'No open times this month.' : 'The calendar is busy right now. Call us and we will book you in.'}</p>
               <a className="rh-bk-go" href="tel:+15612912681" data-cta="home-calendar-call-fallback">Call (561)&nbsp;291-2681</a>
-              {failed && <button type="button" className="rh-bk-alt" onClick={() => setFb(true)}>Open the full calendar</button>}
+              {failed && <button type="button" className="rh-bk-alt" onClick={() => retryRef.current()}>Try again</button>}
+              {failed && <button type="button" className="rh-bk-alt" onClick={() => setFb(true)}>Open the booking form</button>}
             </div>
           ) : (
             <div className="rh-bk-in" aria-busy="true">

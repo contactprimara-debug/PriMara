@@ -1182,8 +1182,9 @@ html:not(.amb) :is(.rh-glow-a,.rh-glow-b,.rh-glow-c,.rh-mesh .m1,.rh-mesh .m2,.r
   /* lead = pull quote */
   .pb-on .pb-lead { font-family: var(--font-display), Georgia, serif !important; font-size: clamp(22px, 6.4vw, 27px) !important; line-height: 1.28 !important; color: var(--chalk) !important; letter-spacing: -0.01em; border-left: 3px solid var(--gold); padding: 2px 0 2px 16px; margin: 0 0 18px !important; max-width: none !important; }
   /* clamped paragraph accordion */
-  .pb-on .pb-clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--pbl, 4); line-clamp: var(--pbl, 4); overflow: hidden; margin-bottom: 6px !important; }
-  .pb-on .pb-clamp.pb-open { display: block; -webkit-line-clamp: unset; overflow: visible; }
+  .pb-on .pb-clamp { display: block; max-height: calc(var(--pbl, 4) * var(--pblh, 1.65em)); overflow: hidden; margin-bottom: 6px !important; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 1.9em), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 1.9em), transparent); }
+  /* r3 (#968): fade instead of line-clamp, so a clipped quote never ends in a stray ellipsis dot run ("....") */
+  .pb-on .pb-clamp.pb-open { max-height: none; overflow: visible; -webkit-mask-image: none; mask-image: none; }
   .pb-on blockquote p.pb-lead { border: 0; padding: 0; }
   .pb-on main a[style*="height"], .pb-on main button[style*="height"] { height: auto !important; min-height: 48px; padding-top: 10px !important; padding-bottom: 10px !important; }
   .pb-on .pb-tablewrap { overflow-x: auto; margin: 0 -24px; padding: 0 24px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
@@ -1210,11 +1211,12 @@ html:not(.amb) :is(.rh-glow-a,.rh-glow-b,.rh-glow-c,.rh-mesh .m1,.rh-mesh .m2,.r
   .pb-on .pb-swipe { display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; gap: 12px !important; margin: 18px -24px 0 -24px !important; padding: 4px 24px 6px !important; scroll-padding-left: 24px; scrollbar-width: none; max-width: none !important; list-style: none; }
   .pb-on .pb-swipe::-webkit-scrollbar { display: none; }
   .pb-on .pb-swipe > .pb-card { flex: 0 0 80% !important; width: 80%; scroll-snap-align: start; position: relative; background: linear-gradient(165deg, #171717, #0e0e0e) !important; border: 1px solid rgba(197,165,114,.28) !important; border-radius: 14px !important; padding: 22px 20px 22px !important; margin: 0 !important; box-shadow: 0 14px 30px rgba(0,0,0,.4); display: block !important; min-width: 0; grid-template-columns: none !important; }
+  .pb-on .pb-swipe.pb-ragged { align-items: flex-start !important; }
   .pb-on .pb-swipe > .pb-card > * { max-width: none; }
   .pb-on .pb-card.pb-hasnum > .pb-n { display: none; }
   .pb-on .pb-card.pb-hasnum > .pb-ic { margin-bottom: 8px; }
   .pb-on .pb-swipe > .pb-card::before { content: ""; position: absolute; left: 20px; top: 0; width: 44px; height: 3px; background: var(--gold-grad); border-radius: 0 0 3px 3px; }
-  .pb-ic { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 12px; color: var(--gold-hi); background: rgba(197,165,114,.12); border: 1px solid rgba(197,165,114,.35); margin-bottom: 14px; }
+  .pb-ic { display: flex; align-self: flex-start; flex: none; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 12px; color: var(--gold-hi); background: rgba(197,165,114,.12); border: 1px solid rgba(197,165,114,.35); margin-bottom: 14px; }
   .pb-n { position: absolute; right: 18px; top: 18px; font: 600 13px/1 ui-monospace, Menlo, monospace; letter-spacing: .12em; color: var(--smoke); }
   .pb-on .pb-card h2, .pb-on .pb-card h3, .pb-on .pb-card h4, .pb-on .pb-card strong { font-size: 20px !important; line-height: 1.22 !important; color: var(--chalk); }
   .pb-on .pb-card p { font-size: 15.5px !important; line-height: 1.55 !important; }

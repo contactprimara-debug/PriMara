@@ -87,6 +87,7 @@ export default function PhoneBlocks() {
 
       const clampP = (p: HTMLElement, lines: number, i: number) => {
         p.style.setProperty('--pbl', String(lines));
+        { const lh = parseFloat(getComputedStyle(p).lineHeight); if (lh > 0) p.style.setProperty('--pblh', lh + 'px'); }
         track(p, 'pb-clamp');
         if (!(p.scrollHeight > p.clientHeight + 4)) { p.classList.remove('pb-clamp'); return; }
         const b = mk('button', 'pb-more', 'Read more <span aria-hidden="true">+</span>') as HTMLButtonElement;
@@ -123,6 +124,7 @@ export default function PhoneBlocks() {
         track(sec, 'pb-sec');
         if (hero) track(sec, 'pb-hero');
         sec.style.setProperty('--pbs', String(si));
+        let nSw = 0; /* r3: only the first swipe row in a section shows 01..n, so two rows never both read "01" */
 
         /* 1. stat callouts: sibling blocks that each open with a short number */
         /* 2. swipe cards: 3-9 same-tag siblings, each a heading + text */
@@ -142,12 +144,13 @@ export default function PhoneBlocks() {
             if (stat && kids.length < 3) return;
             used.add(c);
             track(c, 'pb-swipe');
+            const swIx = nSw++;
             if (stat) track(c, 'pb-stats');
             kids.forEach((k, i) => {
               track(k, 'pb-card');
               k.querySelectorAll('.sm-pre').forEach((x) => x.classList.remove('sm-pre', 'sm-in'));
               if (!stat) {
-                if (/^\d{1,2}(?!\d)/.test(txt(k)) || /^(step|package)\s*\d/i.test(txt(k))) k.classList.add('pb-hasnum');
+                if (swIx > 0 || /^\d{1,2}(?!\d)/.test(txt(k)) || /^(step|package)\s*\d/i.test(txt(k))) k.classList.add('pb-hasnum');
                 const head = k.querySelector('h2,h3,h4,strong,b,p,a');
                 const ic = mk('span', 'pb-ic', icon(txt(head || k).slice(0, 80), i));
                 const n = mk('span', 'pb-n', String(i + 1).padStart(2, '0'));
@@ -156,6 +159,12 @@ export default function PhoneBlocks() {
               if (!stat) k.querySelectorAll<HTMLElement>('p').forEach((cp) => { if (txt(cp).length > 230) clampP(cp, 6, 0); });
               addRv(k, i);
             });
+            /* r3 (#968): equal-height cards leave a big empty lower half when one card is much shorter; then let heights follow content */
+            if (!stat) {
+              c.classList.add('pb-ragged');
+              const hs = kids.map((k) => k.offsetHeight);
+              if (Math.max(...hs) - Math.min(...hs) <= 56) c.classList.remove('pb-ragged');
+            }
             const dots = mk('div', 'pb-dots');
             dots.setAttribute('aria-hidden', 'true');
             kids.forEach((_, i) => dots.appendChild(mk('i', i === 0 ? 'on' : '')));

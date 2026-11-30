@@ -542,3 +542,19 @@
 /* Speed Index (card #968e): on phones the hero is painted in its final state on first paint (no word/line entrance fade);
    the end state is identical, desktop keeps the entrance. */
 @media (max-width:700px){.rh-w,.rh-up{opacity:1;transform:none;animation:none}}
+
+/* Phone hero visual (card #968 r3): real founders photos above the fold, 2 small webp (about 14 KB), fixed aspect so nothing shifts. Desktop keeps its own visual. */
+.rh-founders{display:none}
+@media(max-width:700px){
+ .rh-founders{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+ .rh-founders figure{position:relative;margin:0;aspect-ratio:4/3.3;border-radius:18px;overflow:hidden;border:1px solid rgba(197,165,114,.5);background:#111;box-shadow:0 14px 36px -16px rgba(197,165,114,.45)}
+ .rh-founders img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+ .rh-founders figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(8,8,8,.92));pointer-events:none}
+ .rh-founders figure::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(110deg,transparent 35%,rgba(232,200,140,.28) 50%,transparent 65%);transform:translateX(-120%);animation:rhSheen 5s 1.2s ease-in-out infinite}
+ .rh-founders figcaption{position:absolute;left:12px;right:12px;bottom:10px;z-index:3;display:flex;flex-direction:column;gap:2px}
+ .rh-founders figcaption b{font-family:var(--font-display),Georgia,serif;font-weight:400;font-size:22px;color:var(--chalk);line-height:1}
+ .rh-founders figcaption span{font-family:var(--font-ui),system-ui,sans-serif;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+ .rh-proof{display:none}
+}
+@keyframes rhSheen{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@media(prefers-reduced-motion:reduce){.rh-founders figure::before{animation:none}}
