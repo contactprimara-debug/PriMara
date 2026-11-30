@@ -1787,7 +1787,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Hreflang tags tell Google which page is the Spanish version of which English page. Every English page lists its Spanish twin, every Spanish page lists its English twin, and each also lists itself. The links must point both ways, or Google may ignore them. Add a visible language switcher too, and avoid redirecting visitors automatically by browser language, because it can trap people and hide a version from crawlers. Our [schema guide](/guides/schema-markup-for-a-medical-practice-website-explained) shows how structured data should match each language version."
+        "text": "Hreflang tags tell Google which page is the Spanish version of which English page. Every English page lists its Spanish twin, every Spanish page lists its English twin, and each also lists itself. The links must point both ways, or Google may ignore them. Add a visible language switcher too, and avoid redirecting visitors automatically by browser language, because it can trap people and hide a version from crawlers. Our [schema guide](/guides/schema-markup-for-a-medical-practice-website-explained) shows how structured data should match each language version. The pattern also fits other Florida languages, as a [Haitian Creole contact and interpreter information page](/guides/haitian-creole-contact-and-interpreter-information-page-for-a-florida-primary-care-practice) shows with its own address and language tag."
       },
       {
         "type": "h2",

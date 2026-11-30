@@ -2357,7 +2357,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "If you have never set it up, do it before anything else on this list. It is the closest thing to a direct line from Google, and our guide on [reading Search Console](/guides/how-to-read-google-search-console-for-a-medical-practice-website) explains what to do with the reports once the data arrives."
+      "text": "If you have never set it up, do it before anything else on this list. It is the closest thing to a direct line from Google, and our guide on [reading Search Console](/guides/how-to-read-google-search-console-for-a-medical-practice-website) explains what to do with the reports once the data arrives. After the property is verified, you can paste any new address into the [URL Inspection tool to check a newly published page](/guides/checking-a-newly-published-page-with-the-search-console-url-inspection-tool-at-a-medical-practice) and see what Google currently knows about it."
     },
     {
       "type": "h2",

@@ -277,7 +277,7 @@ export const guidesPartTwentyEight: Guide[] = [
       ),
       h2("Keep each page to one job"),
       p(
-        "A page that explains visits, insurance, the portal and parking all at once overwhelms anyone. Give each of those its own page and link between them with plain sentences. Put the answer to the page question in the first few lines, then the details below. Our guide to [navigation menus and footers](/guides/navigation-menu-and-footer-for-a-medical-practice-website) shows how to keep the top menu short. Printed handouts need the same care as the screen, and a [large-print and plain-language handout request page for a primary care practice](/guides/large-print-and-plain-language-handout-request-page-for-a-primary-care-practice) shows how to offer them in larger type on request."
+        "A page that explains visits, insurance, the portal and parking all at once overwhelms anyone. Give each of those its own page and link between them with plain sentences. Put the answer to the page question in the first few lines, then the details below. Our guide to [navigation menus and footers](/guides/navigation-menu-and-footer-for-a-medical-practice-website) shows how to keep the top menu short. Printed handouts need the same care as the screen, and a [large-print and plain-language handout request page for a primary care practice](/guides/large-print-and-plain-language-handout-request-page-for-a-primary-care-practice) shows how to offer them in larger type on request. Caregivers in another state also need a [page that explains how to help coordinate a parent's primary care visits](/guides/long-distance-family-caregiver-page-for-a-primary-care-practice-coordinating-a-parents-visits) with permission, by phone or by video."
       ),
       h3("Say what happens next"),
       p(
@@ -560,7 +560,7 @@ export const guidesPartTwentyEight: Guide[] = [
       ),
       h2("What to say about limits"),
       p(
-        "Be honest about what a video visit cannot do. Some concerns need an exam, a test or a procedure in person, and the provider will decide that during the visit. Say that the provider may ask the patient to come in, and do not promise any specific result from a video appointment."
+        "Be honest about what a video visit cannot do. Some concerns need an exam, a test or a procedure in person, and the provider will decide that during the visit. Say that the provider may ask the patient to come in, and do not promise any specific result from a video appointment. A family member who lives far away may want to join the call, which a [long-distance caregiver page for a primary care practice](/guides/long-distance-family-caregiver-page-for-a-primary-care-practice-coordinating-a-parents-visits) can explain step by step."
       ),
       p(
         "Include a short safety line near the top of the page: if it is an emergency, hang up and call 911, and do not wait for a video visit. Link to your page on [when to call the office versus 911 or urgent care](/guides/when-to-call-the-office-versus-911-or-urgent-care-page-for-a-primary-care-practice) for the longer version."
@@ -1024,7 +1024,7 @@ export const guidesPartTwentyEight: Guide[] = [
         "Permission: anything the client has agreed to in writing, such as speaking with a physician."
       ),
       p(
-        "Do not give examples that read like instructions for avoiding a report, and do not predict what a clinician would do in a particular situation. Say that the clinician will talk through the limits with every client at the start."
+        "Do not give examples that read like instructions for avoiding a report, and do not predict what a clinician would do in a particular situation. Say that the clinician will talk through the limits with every client at the start. Once the exceptions are named, a short [plain-language summary of the informed consent form](/guides/informed-consent-summary-page-in-plain-language-for-a-counseling-practice-without-legal-advice) can point clients to this page so they read the limits before the first session."
       ),
       h2("Say how privacy works in the real world"),
       p(

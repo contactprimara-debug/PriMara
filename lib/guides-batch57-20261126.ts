@@ -437,7 +437,7 @@ export const guidesPartForty20: Guide[] = [
       ),
       h2("Wording, not prices"),
       p(
-        "Our rule is that prices stay off the website, and a payment plan page does not need them. What it needs is process: whether plans exist, who to ask, and what happens next. Amounts, due dates and fees belong in a written agreement the client reads and signs with the practice, not on a public page that goes stale."
+        "Our rule is that prices stay off the website, and a payment plan page does not need them. What it needs is process: whether plans exist, who to ask, and what happens next. Amounts, due dates and fees belong in a written agreement the client reads and signs with the practice, not on a public page that goes stale. Pair this wording with an [end-of-session page that lists the rebooking and payment steps](/guides/end-of-session-rebooking-and-payment-steps-page-for-a-counseling-practice-without-amounts) so clients know what to expect at the desk before they arrive."
       ),
       h2("What a federal source says about estimates"),
       p(

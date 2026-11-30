@@ -232,7 +232,7 @@ export const guidesPartNineteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "A dedicated page also helps the front end of your site. People searching for therapy often compare practices on small details, including how rigid or flexible the scheduling rules seem. A calm, specific policy reads as organized and fair."
+        "text": "A dedicated page also helps the front end of your site. People searching for therapy often compare practices on small details, including how rigid or flexible the scheduling rules seem. A calm, specific policy reads as organized and fair. Clients who understand the [end-of-session steps for rebooking and payment](/guides/end-of-session-rebooking-and-payment-steps-page-for-a-counseling-practice-without-amounts) are less likely to be surprised by the policy when they need to change a visit."
       },
       {
         "type": "h2",

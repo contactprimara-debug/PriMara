@@ -230,7 +230,7 @@ export const guidesPartThirtySeven: Guide[] = [
         "A woman searching for a primary care office that handles her annual visit is usually asking a practical question. Can I get this done with the provider who already knows me, or do I need a separate office? She may also be looking for a female clinician, an evening slot, or a place that will not make the visit feel awkward."
       ),
       p(
-        "A page that answers those questions calmly turns a search into a phone call. A page that is silent, or that lists services the office does not really perform, sends her to a competitor or, worse, to a visit that ends in a referral she did not expect. Visit pages for other patient needs, such as a [quit-tobacco support visit that points to the free state quitline](/guides/tobacco-quitting-support-visit-page-for-a-primary-care-practice-that-points-to-the-free-state-quitline-without-clinical-claims), can follow the same plain structure."
+        "A page that answers those questions calmly turns a search into a phone call. A page that is silent, or that lists services the office does not really perform, sends her to a competitor or, worse, to a visit that ends in a referral she did not expect. Visit pages for other patient needs, such as a [quit-tobacco support visit that points to the free state quitline](/guides/tobacco-quitting-support-visit-page-for-a-primary-care-practice-that-points-to-the-free-state-quitline-without-clinical-claims), can follow the same plain structure. Patients who think they are pregnant often start with your office, so add a [prenatal care referral page that points them to their own obstetric clinician](/guides/prenatal-care-referral-wording-page-for-a-family-medicine-practice-without-clinical-claims)."
       ),
       h2("Start with what the office actually does"),
       p(
@@ -337,7 +337,7 @@ export const guidesPartThirtySeven: Guide[] = [
       ),
       h3("Say how siblings and parents fit in"),
       p(
-        "Many families want one place for the baby and the rest of the household. If the office can schedule back-to-back visits, say so and link to your page on [booking several family members in one visit](/guides/booking-several-family-members-in-one-visit-page-for-a-primary-care-practice). A parent who knows the whole family can be seen in one trip is more likely to choose your office."
+        "Many families want one place for the baby and the rest of the household. If the office can schedule back-to-back visits, say so and link to your page on [booking several family members in one visit](/guides/booking-several-family-members-in-one-visit-page-for-a-primary-care-practice). A parent who knows the whole family can be seen in one trip is more likely to choose your office. Parents who are still expecting may arrive on this page first, so link them to the [prenatal care referral wording page](/guides/prenatal-care-referral-wording-page-for-a-family-medicine-practice-without-clinical-claims) that explains who handles pregnancy care."
       ),
       h2("Keep the page current and findable"),
       p(

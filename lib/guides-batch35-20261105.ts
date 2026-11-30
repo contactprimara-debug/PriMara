@@ -477,7 +477,7 @@ export const guidesPartThirtyEight: Guide[] = [
       ),
       h3("Do not act on the email alone"),
       p(
-        "Open the property and look at the page named in the email before changing anything. The coverage report can show a large number for a harmless reason, such as old redirected URLs. Our explanation of the [page indexing report in Search Console](/guides/page-indexing-report-in-google-search-console-explained-for-a-medical-practice-website) shows how to tell the difference between a real problem and normal housekeeping."
+        "Open the property and look at the page named in the email before changing anything. The coverage report can show a large number for a harmless reason, such as old redirected URLs. Our explanation of the [page indexing report in Search Console](/guides/page-indexing-report-in-google-search-console-explained-for-a-medical-practice-website) shows how to tell the difference between a real problem and normal housekeeping. When an alert names a single address, the person who receives it can open the [URL Inspection tool to check that page](/guides/checking-a-newly-published-page-with-the-search-console-url-inspection-tool-at-a-medical-practice) before deciding whether anything needs fixing."
       ),
       h2("Setting it up"),
       p(

@@ -531,7 +531,7 @@ export const guidesPartForty2: Guide[] = [
       ),
       h3("Merging without losing visitors"),
       p(
-        "When you merge, do the work in this order. Copy anything worth keeping into the stronger post. Check the stronger post still reads clearly. Then set up a permanent redirect from the weaker address to the stronger one. Google explains that a permanent redirect tells search engines the new address is the one to show, and that you should use it when removing a duplicate for good."
+        "When you merge, do the work in this order. Copy anything worth keeping into the stronger post. Check the stronger post still reads clearly. Then set up a permanent redirect from the weaker address to the stronger one. Google explains that a permanent redirect tells search engines the new address is the one to show, and that you should use it when removing a duplicate for good. When the answer is remove, read how the [Search Console Removals tool differs from a permanent fix](/guides/search-console-removals-tool-for-an-outdated-page-on-a-medical-practice-website) so the old post does not come back after six months."
       ),
       h3("Removing a post cleanly"),
       p(

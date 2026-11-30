@@ -1371,7 +1371,7 @@ export const guidesPartTwentyFive: Guide[] = [
       ),
       h2("Do not ask for health details"),
       p(
-        "The most important rule on the page is the one about what not to ask. A request form should ask for a name, a phone number, the date of the appointment and the kind of help wanted. It should not ask for a diagnosis, and staff should not ask visitors to explain a disability. State that on the page."
+        "The most important rule on the page is the one about what not to ask. A request form should ask for a name, a phone number, the date of the appointment and the kind of help wanted. It should not ask for a diagnosis, and staff should not ask visitors to explain a disability. State that on the page. Patients who find noise and bright light hard to bear may also want a [sensory-friendly or quiet visit request page](/guides/sensory-friendly-or-quiet-visit-request-page-for-a-primary-care-practice) that lists what the office can adjust."
       ),
       p(
         "Because the form could be read as revealing a disability, keep it off third-party tools that collect data you do not control, and do not run advertising pixels on the page. Our guide on [HIPAA-safe tracking](/guides/hipaa-safe-tracking-for-a-medical-website) explains how to keep sensitive pages clean."

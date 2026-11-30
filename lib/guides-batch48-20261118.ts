@@ -767,7 +767,7 @@ export const guidesPartForty11: Guide[] = [
         "A screen reader needs to know which language it is speaking. If a page does not say, the reader may use the wrong voice, and an English sentence comes out mangled. The same thing happens in reverse when a Spanish phrase on an English page is read with English pronunciation, so a welcoming line becomes unintelligible to the person it was written for."
       ),
       p(
-        "The W3C has two criteria for this, and we read both before writing. Language of Page says the default human language of each page can be determined by software. Language of Parts says the language of each passage or phrase can be determined too, except for proper names, technical terms, words of indeterminate language and words that have become part of the surrounding language."
+        "The W3C has two criteria for this, and we read both before writing. Language of Page says the default human language of each page can be determined by software. Language of Parts says the language of each passage or phrase can be determined too, except for proper names, technical terms, words of indeterminate language and words that have become part of the surrounding language. The same language tag rules apply to a whole page in another language, such as a [Haitian Creole contact and interpreter page for a primary care practice](/guides/haitian-creole-contact-and-interpreter-information-page-for-a-florida-primary-care-practice)."
       ),
       h2("Step one: the page language"),
       p(

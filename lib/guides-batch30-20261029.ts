@@ -392,7 +392,7 @@ export const guidesPartThirtyThree: Guide[] = [
       ),
       h3("Therapy animals and service animals are not the same"),
       p(
-        "Under the Americans with Disabilities Act, a service animal is a dog trained to do specific work or tasks for a person with a disability, and the rules for service animals do not automatically cover therapy animals. If a client arrives with a service dog, the practice's policy for office animals does not change how it welcomes them. Our page on [service animal and accessibility accommodation requests](/guides/service-animal-and-accessibility-accommodation-request-page-for-a-medical-practice) covers that side of the question."
+        "Under the Americans with Disabilities Act, a service animal is a dog trained to do specific work or tasks for a person with a disability, and the rules for service animals do not automatically cover therapy animals. If a client arrives with a service dog, the practice's policy for office animals does not change how it welcomes them. Our page on [service animal and accessibility accommodation requests](/guides/service-animal-and-accessibility-accommodation-request-page-for-a-medical-practice) covers that side of the question. Clients who ask about the animal may also be sensitive to noise and smells, which a [sensory-friendly visit request page for primary care](/guides/sensory-friendly-or-quiet-visit-request-page-for-a-primary-care-practice) shows how to word without labels."
       ),
       h2("Consent and the first-session routine"),
       p(
