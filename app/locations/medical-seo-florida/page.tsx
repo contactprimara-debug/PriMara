@@ -7,13 +7,13 @@ import LocationDepth from "@/components/LocationDepth";
 const PAGE_URL = `${SITE_URL}/locations/medical-seo-florida`;
 
 export const metadata: Metadata = {
-  title: "Medical SEO for Florida Practices | Primara",
+  title: "Florida Medical SEO Services for Practices | Primara",
   description:
-    "Medical SEO for independent Florida practices: Google Business Profile, local rankings and content, from Miami to Jacksonville. Call (561) 291-2681.",
+    "Florida medical SEO for independent primary care and mental health practices: Google Business Profile, local rankings, content. Free audit. (561) 291-2681.",
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Medical SEO for Florida Practices | Primara",
+    title: "Florida Medical SEO Services for Practices | Primara",
     description:
       "Florida medical SEO from a Florida-based agency — local SEO, GBP, and content strategy for independent practices statewide.",
     type: "website",
@@ -68,6 +68,19 @@ const faqs = [
   {
     q: "What does Florida medical SEO cost?",
     a: "It depends on scope — market competitiveness, number of locations, and the state of your current website. Every engagement starts with a free audit of your existing Google presence, and everything is month-to-month after the initial setup period. No long-term contracts.",
+  },
+  {
+    q: "What is included in medical SEO services in Florida?",
+    a: "The full SEO stack: Google Business Profile, local rankings, on-page optimization, technical health and content strategy, built market by market. The work starts with a baseline of your profile, your site and your rankings, then fixes the foundations, then builds pages for the searches patients actually make. Each month you receive a report of what changed.",
+  },
+  {
+    q: "How is medical practice SEO different for a Florida practice?",
+    a: "The mechanics are the same as elsewhere, but Florida is one of the most competitive healthcare markets in the country, with large hospital systems, heavy urgent-care density and seasonal population swings that shift search volume. We plan around that competition and those seasons for each market.",
+  },
+  {
+    q: "Do you do SEO for Florida therapists and counseling practices?",
+    a: "Yes. We work with mental health therapists and group practices as well as primary care. Therapy clients tend to search by approach, availability and whether video visits are offered, and we build pages around those questions without clinical claims. Our page on SEO for therapists has the details.",
+    link: { href: "/therapist-seo", label: "SEO for therapists" },
   },
   { q: "How soon does work start after we sign?", a: "The audit and baseline come first, usually within the first couple of weeks. Changes to the Business Profile and the site follow in the order described above, and you can see each change in the monthly report." },
   { q: "Do you replace our website or work with what we have?", a: "We work with what you have wherever it is sound. If the site's structure is the problem, we say so in the audit and give you the choice, rather than rebuilding it by default." },
@@ -148,11 +161,12 @@ export default function MedicalSeoFloridaPage() {
               maxWidth: "800px", marginBottom: "24px",
             }}
           >
-            Medical SEO for Florida Practices
+            Florida Medical SEO Services for Independent Practices
           </h1>
           <p style={{ fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "640px", marginBottom: "40px" }}>
-            Primara is a Florida-based medical marketing agency serving independent practices
-            across the state — from Miami to Jacksonville. We run the full SEO stack: Google
+            Primara provides medical SEO in Florida for independent primary care and mental
+            health practices, from Miami to Jacksonville. We are a Florida-based medical marketing
+            agency, and we run the full SEO stack: Google
             Business Profile, local rankings, on-page optimization, technical health, and
             content strategy, market by market.
           </p>
@@ -237,6 +251,7 @@ export default function MedicalSeoFloridaPage() {
               <div key={idx} style={{ borderTop: "1px solid var(--wire)", padding: "24px 0" }}>
                 <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.0625rem", fontWeight: 400, color: "var(--chalk)", marginBottom: "12px", lineHeight: 1.3 }}>{faq.q}</h3>
                 <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9375rem", color: "var(--ash)", lineHeight: 1.75, margin: 0 }}>{faq.a}</p>
+                {"link" in faq && faq.link ? (<p style={{ margin: "12px 0 0" }}><Link prefetch={false} href={faq.link.href} style={{ color: "var(--gold)" }}>{faq.link.label}</Link></p>) : null}
               </div>
             ))}
             <div style={{ borderTop: "1px solid var(--wire)" }} />
