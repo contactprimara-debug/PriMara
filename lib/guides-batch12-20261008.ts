@@ -2416,7 +2416,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Search Console distinguishes verified owners from delegated users, with different permissions. Add at least two people at the practice as owners, so access survives staff changes, and give vendors only what they need. Google's help page on managing owners, users and permissions explains the roles, and our guide on [who should own the practice's accounts](/guides/who-should-own-a-medical-practices-google-accounts-and-domain) covers the larger picture. After verification, confirm who receives the warning emails, as explained in [Search Console email alerts and who should receive them](/guides/search-console-email-alerts-and-who-should-receive-them-at-a-medical-practice), so nothing important goes unread. After verification, give a vendor the right level using the [access level guide for Google tools](/guides/which-access-level-to-give-a-vendor-or-staff-member-on-google-business-profile-search-console-and-google-analytics)."
+      "text": "Search Console distinguishes verified owners from delegated users, with different permissions. Add at least two people at the practice as owners, so access survives staff changes, and give vendors only what they need. Google's help page on managing owners, users and permissions explains the roles, and our guide on [who should own the practice's accounts](/guides/who-should-own-a-medical-practices-google-accounts-and-domain) covers the larger picture. After verification, confirm who receives the warning emails, as explained in [Search Console email alerts and who should receive them](/guides/search-console-email-alerts-and-who-should-receive-them-at-a-medical-practice), so nothing important goes unread. After verification, give a vendor the right level using the [access level guide for Google tools](/guides/which-access-level-to-give-a-vendor-or-staff-member-on-google-business-profile-search-console-and-google-analytics). Once verified, open the Security issues and Manual actions reports at least once a quarter, following the steps in our [guide to reading both reports and what to do if one lists a problem](/guides/reading-the-search-console-security-issues-and-manual-actions-reports-and-what-a-medical-practice-owner-does-if-one-lists-a-problem)."
     },
     {
       "type": "h2",
@@ -2434,7 +2434,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "callout",
-      "text": "Search Console data starts when you verify. It does not backfill history, so set it up now even if the site is new. Do not use it to request indexing for hundreds of pages; the tool has limits, and a good sitemap and internal links do most of the work. Once verified, open the Security issues and Manual actions reports at least once a quarter, following the steps in our [guide to reading both reports and what to do if one lists a problem](/guides/reading-the-search-console-security-issues-and-manual-actions-reports-and-what-a-medical-practice-owner-does-if-one-lists-a-problem)."
+      "text": "Search Console data starts when you verify. It does not backfill history, so set it up now even if the site is new. Do not use it to request indexing for hundreds of pages; the tool has limits, and a good sitemap and internal links do most of the work."
     }
   ],
   "faqs": [
