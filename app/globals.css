@@ -1159,10 +1159,10 @@ html:not(.amb) :is(.rh-glow-a,.rh-glow-b,.rh-glow-c,.rh-mesh .m1,.rh-mesh .m2,.r
 
 /* PHONE PASS 2026-11-29 (card #968): slim consent banner, 2-col footer, swipe city chips */
 @media (max-width: 480px) {
-  .cb { padding: 8px 10px; gap: 6px; flex-wrap: nowrap; align-items: center; }
-  .cb-t { font-size: 13.5px; line-height: 1.3; flex: 1 1 auto; }
-  .cb-b { flex: 0 0 auto; flex-direction: row; gap: 6px; }
-  .cb-yes, .cb-no { flex: 0 0 auto; font-size: 14px; padding: 0 12px; min-height: 44px; }
+  .cb { padding: 8px 10px; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .cb-t { font-size: 16px; line-height: 1.3; flex: 1 1 100%; }
+  .cb-b { flex: 1 1 100%; flex-direction: row; gap: 6px; }
+  .cb-yes, .cb-no { flex: 1 1 0; font-size: 16px; padding: 0 12px; min-height: 44px; }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 26px 16px; }
   .footer-grid > :first-child { grid-column: 1 / -1; }
   .ft-cities { flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; margin-right: -16px; padding-right: 16px; }
@@ -1191,7 +1191,7 @@ html:not(.amb) :is(.rh-glow-a,.rh-glow-b,.rh-glow-c,.rh-mesh .m1,.rh-mesh .m2,.r
   .pb-on .pb-table, .pb-on .pb-table tbody { display: block; width: 100% !important; }
   .pb-on .pb-table thead { display: none; }
   .pb-on .pb-table tr { display: block; margin: 0 0 12px; border: 1px solid rgba(197,165,114,.25); border-radius: 12px; background: #101010; overflow: hidden; }
-  .pb-on .pb-table td { display: flex !important; justify-content: space-between; gap: 14px; padding: 11px 16px !important; border: 0 !important; border-top: 1px solid rgba(232,228,220,.08) !important; font-size: 15px !important; text-align: right; }
+  .pb-on .pb-table td { display: flex !important; justify-content: space-between; gap: 14px; padding: 11px 16px !important; border: 0 !important; border-top: 1px solid rgba(232,228,220,.08) !important; font-size: 16px !important; text-align: right; }
   .pb-on .pb-table td:first-child { display: block !important; text-align: left; border-top: 0 !important; background: rgba(197,165,114,.12); color: var(--chalk) !important; font: 600 16px/1.3 var(--font-ui), system-ui, sans-serif !important; }
   .pb-on .pb-table td[data-l]::before { content: attr(data-l); flex: none; max-width: 44%; text-align: left; color: var(--smoke); font-size: 13px; letter-spacing: .04em; }
   .pb-on .pb-table td.pb-us { color: var(--gold-hi) !important; background: rgba(197,165,114,.06); }
@@ -1205,7 +1205,7 @@ html:not(.amb) :is(.rh-glow-a,.rh-glow-b,.rh-glow-c,.rh-mesh .m1,.rh-mesh .m2,.r
   .pb-on .pb-hero a[href^="tel:"], .pb-on .pb-hero a[href^="/the-audit"], .pb-on .pb-hero a[href^="/contact"], .pb-on .pb-hero a[href^="/#book"], .pb-on .pb-hero a[href^="#"] { white-space: normal !important; }
   .pb-on main a[style*="nowrap"] { white-space: normal !important; }
   .pb-on .pb-hero > div > div[style*="flex"] > a, .pb-on .pb-hero .mt-10 > a { width: 100%; justify-content: center; text-align: center; min-height: 56px; font-size: 17px !important; }
-  .pb-more { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; margin: 4px 0 14px; background: transparent; color: var(--gold-hi); border: 1px solid rgba(197,165,114,.45); border-radius: 999px; font: 600 14px/1 var(--font-ui), system-ui, sans-serif; letter-spacing: .04em; cursor: pointer; }
+  .pb-more { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; margin: 4px 0 14px; background: transparent; color: var(--gold-hi); border: 1px solid rgba(197,165,114,.45); border-radius: 999px; font: 600 16px/1 var(--font-ui), system-ui, sans-serif; letter-spacing: .02em; cursor: pointer; }
   .pb-more span { font-size: 18px; line-height: 1; }
   /* swipe cards */
   .pb-on .pb-swipe { display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; gap: 12px !important; margin: 18px -24px 0 -24px !important; padding: 4px 24px 6px !important; scroll-padding-left: 24px; scrollbar-width: none; max-width: none !important; list-style: none; }
@@ -1217,9 +1217,9 @@ html:not(.amb) :is(.rh-glow-a,.rh-glow-b,.rh-glow-c,.rh-mesh .m1,.rh-mesh .m2,.r
   .pb-on .pb-card.pb-hasnum > .pb-ic { margin-bottom: 8px; }
   .pb-on .pb-swipe > .pb-card::before { content: ""; position: absolute; left: 20px; top: 0; width: 44px; height: 3px; background: var(--gold-grad); border-radius: 0 0 3px 3px; }
   .pb-ic { display: flex; align-self: flex-start; flex: none; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 12px; color: var(--gold-hi); background: rgba(197,165,114,.12); border: 1px solid rgba(197,165,114,.35); margin-bottom: 14px; }
-  .pb-n { position: absolute; right: 18px; top: 18px; font: 600 13px/1 ui-monospace, Menlo, monospace; letter-spacing: .12em; color: var(--smoke); }
+  .pb-n { position: absolute; right: 18px; top: 18px; font: 600 16px/1 ui-monospace, Menlo, monospace; letter-spacing: .12em; color: var(--smoke); }
   .pb-on .pb-card h2, .pb-on .pb-card h3, .pb-on .pb-card h4, .pb-on .pb-card strong { font-size: 20px !important; line-height: 1.22 !important; color: var(--chalk); }
-  .pb-on .pb-card p { font-size: 15.5px !important; line-height: 1.55 !important; }
+  .pb-on .pb-card p { font-size: 16px !important; line-height: 1.55 !important; }
   .pb-dots { display: flex; justify-content: center; gap: 7px; margin: 6px 0 20px; }
   .pb-dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(232,228,220,.22); transition: width .3s, background .3s; }
   .pb-dots i.on { width: 22px; border-radius: 4px; background: var(--gold); }
@@ -1301,3 +1301,6 @@ html.pb-pre main > :has(h1) ~ * { visibility: hidden; }
   html.pbm .pb-lead-pre { font-family: var(--font-display), Georgia, serif !important; font-size: clamp(22px, 6.4vw, 27px) !important; line-height: 1.28 !important; color: var(--chalk) !important; letter-spacing: -0.01em; border-left: 3px solid var(--gold); padding: 2px 0 2px 16px; margin: 0 0 18px !important; max-width: none !important; }
   html.pb-pre.pbm main > :has(h1) ~ * .pb-lead-pre { visibility: visible; }
 }
+
+/* #968: the full-screen feTurbulence grain (4% opacity, invisible on a phone) forces a large raster on first paint; desktop keeps it */
+@media (max-width: 700px) { body::after { display: none; } }

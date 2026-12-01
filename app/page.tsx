@@ -349,6 +349,7 @@ export default function HomePage() {
 
       {/* Existing lead form kept on home so form -> /thank-you conversion path is unchanged */}
       <ContactFinal />
+      <script dangerouslySetInnerHTML={{ __html: "(function(){try{var r=document.querySelector('.rh');if(!r||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var e=r.querySelectorAll('[data-rv]'),h=innerHeight,i,b;r.classList.add('rvj');var io=new IntersectionObserver(function(l){for(var k=0;k<l.length;k++){if(l[k].isIntersecting){l[k].target.classList.add('rv-in');io.unobserve(l[k].target)}}},{rootMargin:'0px 0px 30% 0px',threshold:0});for(i=0;i<e.length;i++){b=e[i].getBoundingClientRect();if(b.top<h*1.1){e[i].classList.add('rv-in','rv-now')}else{io.observe(e[i])}}}catch(x){}})();" }} />
       <TypeAnimations />
       <HomeLazy />
     </main>
