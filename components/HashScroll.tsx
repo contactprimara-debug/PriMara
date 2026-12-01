@@ -84,23 +84,26 @@ export default function HashScroll() {
         if (attempts++ < 40) setTimeout(run, 50); // setTimeout, not rAF: rAF never fires in unfocused/background tabs
         return;
       }
-      // Neutralize whatever instant jump the browser/router already did so
-      // every hash landing plays as one deliberate glide, not a snap-then-ease.
-      // Goes through Lenis (when present) instead of the raw scrollTo API —
-      // jumping the native scroll position behind Lenis's back leaves its
-      // internal position tracking stale, which fed straight into the same
-      // broken offset lookup scrollToHash() below now avoids.
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      const lenis = (window as any).lenis;
-      if (lenis) {
-        lenis.scrollTo(0, { immediate: true });
-      } else {
-        window.scrollTo(0, 0);
-      }
-      setTimeout(() => scrollToHash(id), 30);
+      // Card #872: do NOT reset to 0 and glide (that left the visitor at scrollY 0
+      // for ~1.2-1.5s, and any stalled glide stranded them there). Arriving with a
+      // hash is a lead path: jump straight to the form, then re-assert twice in
+      // case late layout shifts (fonts, images, hydration) moved it.
+      const jump = () => {
+        const el = document.getElementById(id);
+        if (!el || cancelled) return;
+        const y = Math.max(0, el.getBoundingClientRect().top + window.scrollY - 80);
+        if (Math.abs(window.scrollY - y) < 8) return;
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        const lz = (window as any).lenis;
+        if (lz) lz.scrollTo(y, { immediate: true, force: true });
+        window.scrollTo({ top: y, behavior: 'instant' as ScrollBehavior });
+      };
+      jump();
+      setTimeout(jump, 400);
+      setTimeout(jump, 1200);
     }
 
-    const t = setTimeout(run, 120);
+    const t = setTimeout(run, 0);
     return () => { cancelled = true; clearTimeout(t); };
   }, [pathname]);
 
