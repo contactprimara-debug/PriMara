@@ -57,7 +57,7 @@ export const guidesPartForty25: Guide[] = [
     title: "No-Show Follow-Up Message for a Counseling Practice",
     metaTitle: "No-Show Follow-Up Message, Counseling Practice",
     metaDescription:
-      "Wording for a kind follow-up after a missed counseling session: no health details, an easy way to rebook, and a private contact choice. Call (561) 291-2681.",
+      "Wording for a kind follow-up after a missed counseling session: no health details, an easy way to rebook, a private contact choice. Call (561) 291-2681.",
     answer:
       "A no-show follow-up message tells the client the session time was missed, says the office hopes they are well, and gives one easy way to rebook. It names no health reason, no diagnosis and no amount owed in the message itself, and it is sent only to the contact choice the client picked.",
     author: "Gio LaRoche",
@@ -98,7 +98,7 @@ export const guidesPartForty25: Guide[] = [
       ),
       h2("When to send it and how many times"),
       p(
-        "Decide the schedule once, write it down, and apply it to every client the same way. A common plan is one message the same day and one more a few days later. After that the practice stops reaching out unless the client has agreed to a different plan in advance. Keeping the schedule fixed protects the office from sending something that feels like pressure to one client and nothing to another."
+        "Decide the schedule once, write it down, and apply it to every client the same way. A common plan is one message the same day and one more a few days later. After that the practice stops reaching out unless the client has agreed to a different plan in advance."
       ),
       p(
         "A psychotherapy ethics article from the Society for the Advancement of Psychotherapy says that when a client drops out of treatment, a clinician should make a reasonable good-faith effort to contact the client. The same article suggests discussing contact and interruption procedures during informed consent, which is the right moment to ask how the client wants to be reached. What counts as reasonable effort is a clinical and ethics decision for the clinician and the practice's own advisers, not for the web page."
@@ -116,7 +116,7 @@ export const guidesPartForty25: Guide[] = [
       ),
       h3("Check the message before it goes live"),
       p(
-        "Ask two staff members to read the text on their own phones, with the screen locked and the preview showing. If the preview reveals the type of practice or the reason for care, shorten the first line until it does not. The office should also confirm that the number the message comes from can receive a reply, since a no-reply sender makes rebooking harder."
+        "Ask two staff members to read the text on their own phones, with the screen locked and the preview showing. If the preview reveals the type of practice or the reason for care, shorten the first line until it does not."
       ),
     ],
     faqs: [
@@ -158,7 +158,7 @@ export const guidesPartForty25: Guide[] = [
     title: "Insurance Card Update Page for a Primary Care Practice",
     metaTitle: "Insurance Card Update Page, Primary Care Practice",
     metaDescription:
-      "How a primary care practice can ask current patients to send new insurance details safely: what to request, what to leave out, and where to send it. Call (561) 291-2681.",
+      "How a primary care practice asks current patients for new insurance details: what to request, what to leave out, where to send it. Call (561) 291-2681.",
     answer:
       "An insurance card update page tells an existing patient how to send new plan details before the next visit. It asks for the patient's name, birth date and a photo or typed copy of the card, uses a secure channel, and never asks about the reason for a visit or any health detail.",
     author: "Gio LaRoche",
@@ -258,7 +258,7 @@ export const guidesPartForty25: Guide[] = [
     title: "Search Console Clicks by Device for a Medical Practice",
     metaTitle: "Search Console Clicks by Device, Medical Practice",
     metaDescription:
-      "How to open the Performance report by device and compare phone and desktop clicks, impressions and position for a medical practice site. Call (561) 291-2681.",
+      "How to open the Performance report by device and compare phone and desktop clicks, impressions and position for a practice site. Call (561) 291-2681.",
     answer:
       "In the Search Console Performance report, open the Devices tab to see clicks, impressions, click-through rate and average position split by phone, desktop and tablet. Compare the same date range for each device. A gap shows where to look next, but it does not say why.",
     author: "Gio LaRoche",
