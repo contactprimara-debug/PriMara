@@ -113,7 +113,7 @@ export const guidesPartForty10: Guide[] = [
       ),
       h2("Wording and structure that work for a practice"),
       p(
-        "Keep the labels identical to the labels in your menu. If the menu says Our Services, the trail should not say Treatments. Our guide to the [navigation menu and footer for a medical practice website](/guides/navigation-menu-and-footer-for-a-medical-practice-website) covers choosing those labels once."
+        "Keep the labels identical to the labels in your menu. If the menu says Our Services, the trail should not say Treatments. Our guide to the [navigation menu and footer for a medical practice website](/guides/navigation-menu-and-footer-for-a-medical-practice-website) covers choosing those labels once. The same discipline applies to page titles, and our guide to [finding pages with a missing or duplicate title](/guides/finding-pages-with-a-missing-or-duplicate-page-title-using-search-console-and-a-free-crawl-at-a-medical-practice-website) shows how to list them in an hour."
       ),
       table(
         ["Trail step", "What to write"],

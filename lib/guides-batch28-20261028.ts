@@ -148,7 +148,7 @@ export const guidesPartThirtyOne: Guide[] = [
       ),
       h2("Leave out the reason"),
       p(
-        "The reason for a leave belongs to the clinician. It may be medical, family, training or something private, and a public page has no business guessing. Write that the provider is away and stop there. Never describe a health condition, a procedure or a family situation, and ask the clinician to read the final wording before it goes live."
+        "The reason for a leave belongs to the clinician. It may be medical, family, training or something private, and a public page has no business guessing. Write that the provider is away and stop there. Never describe a health condition, a procedure or a family situation, and ask the clinician to read the final wording before it goes live. A counseling office has an added need to say that no colleague sees a client's record without consent, which our [clinician-on-leave coverage notice for a counseling practice](/guides/clinician-on-leave-coverage-notice-page-for-a-counseling-practice-with-return-date-and-consent-based-coverage) words step by step."
       ),
       p(
         "The same restraint applies to patient details. A notice that says certain patients will be called about a condition would reveal protected information. Keep it general, and let clinical conversations happen privately, as covered by the [HIPAA Privacy Rule](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html)."
@@ -423,7 +423,7 @@ export const guidesPartThirtyOne: Guide[] = [
       ),
       h2("Keep the page to logistics"),
       p(
-        "The page lists what to bring. It does not tell anyone what to take, what to change or what a symptom means. Add one sentence that says the clinician will review the medication list during the visit and that nobody should change a prescription because of a web page. If a patient has a health emergency, the page should say to call 911, not to join the video visit."
+        "The page lists what to bring. It does not tell anyone what to take, what to change or what a symptom means. Add one sentence that says the clinician will review the medication list during the visit and that nobody should change a prescription because of a web page. If a patient has a health emergency, the page should say to call 911, not to join the video visit. A patient who joins by phone needs the same list within reach, which is why an [audio-only phone visit page for a primary care practice](/guides/audio-only-phone-visit-explainer-page-for-a-primary-care-practice-without-coverage-promises) repeats the short version."
       ),
       p(
         "Link to the [telehealth visit instructions](/guides/telehealth-visit-instructions-page-for-a-primary-care-practice) for technical steps, and to the [first appointment checklist](/guides/what-to-bring-to-a-first-appointment-page-for-new-primary-care-patients) for in-person visits so patients see one coherent set of instructions."
@@ -612,7 +612,7 @@ export const guidesPartThirtyOne: Guide[] = [
       ),
       h2("Be clear about what has changed"),
       p(
-        "A practice changes over time. Hours, fees, locations, the telehealth platform and the people on the team may be different, and a client who last visited two years ago should learn that from the page and not from the first appointment. Add a line that says when the page was last reviewed and link the places that change most often."
+        "A practice changes over time. Hours, fees, locations, the telehealth platform and the people on the team may be different, and a client who last visited two years ago should learn that from the page and not from the first appointment. Add a line that says when the page was last reviewed and link the places that change most often. A client who is already in regular care needs something shorter, such as a [returning-client scheduling page that explains how to book a follow-up session](/guides/returning-client-scheduling-page-for-a-counseling-practice-that-explains-how-to-book-a-follow-up-session-without-sharing-details) without sharing details."
       ),
       p(
         "If the client was formally discharged, point to your [discharge and termination policy](/guides/client-discharge-and-termination-policy-page-for-a-counseling-practice-without-clinical-claims) so they know whether a new intake is required. If the clinician has left the practice, link the [client transfer notice](/guides/client-transfer-notice-when-a-therapist-leaves-a-counseling-practice) and offer a warm handoff to someone else."

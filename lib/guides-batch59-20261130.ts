@@ -480,7 +480,7 @@ export const guidesPartForty22: Guide[] = [
       ),
       h3("Say which steps are optional"),
       p(
-        "Some practices book the next session at the end of each visit. Others let clients choose later. Whichever you do, say it plainly so a client who wants time to check a calendar does not feel pushed. A line such as you may also book later from the portal removes the pressure."
+        "Some practices book the next session at the end of each visit. Others let clients choose later. Whichever you do, say it plainly so a client who wants time to check a calendar does not feel pushed. A line such as you may also book later from the portal removes the pressure. When a client books later from home instead, send them to a [returning-client scheduling page for a counseling practice](/guides/returning-client-scheduling-page-for-a-counseling-practice-that-explains-how-to-book-a-follow-up-session-without-sharing-details) that asks for a name and a time and nothing more."
       ),
       h2("What a federal source says about cost information"),
       p(
@@ -673,7 +673,7 @@ export const guidesPartForty22: Guide[] = [
       ),
       h2("Where the numbers show up"),
       p(
-        "Google says reports such as Landing pages and User acquisition include a Key events column, and the Advertising section shows how credit spreads across touchpoints. If you run Google Ads, a key event can also become a Google Ads conversion. Review the counts monthly with the [GA4 monthly reports guide](/guides/how-to-read-google-analytics-4-reports-each-month-for-a-medical-practice) and compare them with the real number of calls and requests the office logged."
+        "Google says reports such as Landing pages and User acquisition include a Key events column, and the Advertising section shows how credit spreads across touchpoints. If you run Google Ads, a key event can also become a Google Ads conversion. Review the counts monthly with the [GA4 monthly reports guide](/guides/how-to-read-google-analytics-4-reports-each-month-for-a-medical-practice) and compare them with the real number of calls and requests the office logged. To judge whether a quiet page still produced contact, read its engagement time and scroll event beside the key events, as shown in [reading engagement time and scrolling on a service page](/guides/reading-engagement-time-and-scrolling-on-a-service-page-in-google-analytics-to-see-whether-visitors-read-it-at-a-counseling-practice)."
       ),
     ],
     faqs: [

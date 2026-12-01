@@ -617,7 +617,7 @@ export const guidesPartForty3: Guide[] = [
         "Does the page tell a visitor what happens next: how fast you reply, whether you accept insurance, and where you are?"
       ),
       p(
-        "Check each page on a phone, because that is where most first visits happen. Our guide on [what a new patient sees on a phone in the first five seconds](/guides/what-a-new-patient-sees-on-a-phone-in-the-first-five-seconds-of-a-primary-care-practice-home-page) lists what to look for."
+        "Check each page on a phone, because that is where most first visits happen. Our guide on [what a new patient sees on a phone in the first five seconds](/guides/what-a-new-patient-sees-on-a-phone-in-the-first-five-seconds-of-a-primary-care-practice-home-page) lists what to look for. A page whose title is vague or repeated on other pages can earn fewer clicks from search, so list your titles first with the steps in [finding pages with a missing or duplicate page title](/guides/finding-pages-with-a-missing-or-duplicate-page-title-using-search-console-and-a-free-crawl-at-a-medical-practice-website)."
       ),
       h2("Turn it into one fix per month"),
       p(

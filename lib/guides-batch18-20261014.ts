@@ -482,7 +482,7 @@ export const guidesPartTwentyOne: Guide[] = [
         "Give a range for how long the office needs to process the request, and be clear that the specialist's schedule and the insurer's review are outside your control. A line such as we send the request within a set number of business days, and the insurer or specialist's office may take longer is honest and rarely disappoints. When the plan also needs to approve the visit, explain that step too, as our guide to [prior authorization and referral timelines](/guides/prior-authorization-and-referral-timelines-explained-on-a-primary-care-practice-website) describes."
       ),
       p(
-        "Tell patients how to check status. If your portal shows referral progress, say so. If it does not, give the phone number and the hours when someone can look up the request. Patients forgive delay far more readily than silence. Patients waiting on a specialist often ask whether someone in the practice can review the specialist's records with them, and a [second-opinion and outside-records visit page](/guides/second-opinion-and-outside-records-review-visit-page-for-a-primary-care-practice-without-clinical-claims) gives the front desk a clear answer to give."
+        "Tell patients how to check status. If your portal shows referral progress, say so. If it does not, give the phone number and the hours when someone can look up the request. Patients forgive delay far more readily than silence. Patients waiting on a specialist often ask whether someone in the practice can review the specialist's records with them, and a [second-opinion and outside-records visit page](/guides/second-opinion-and-outside-records-review-visit-page-for-a-primary-care-practice-without-clinical-claims) gives the front desk a clear answer to give. The same plain question, who arranges it, comes up for care at home, and a [home health referral wording page for a primary care practice](/guides/home-health-referral-wording-page-for-a-primary-care-practice-that-explains-who-arranges-the-agency) answers it using Medicare's own terms."
       ),
       h2("How the page helps your search presence"),
       p(
@@ -1190,7 +1190,7 @@ export const guidesPartTwentyOne: Guide[] = [
       ),
       h2("Privacy, in plain words"),
       p(
-        "Tell clients what the practice does to protect a session and what they can do on their side. They can use a private room, avoid public Wi-Fi and keep the device updated. Avoid promises of perfect security, since no vendor can truthfully give one."
+        "Tell clients what the practice does to protect a session and what they can do on their side. They can use a private room, avoid public Wi-Fi and keep the device updated. Avoid promises of perfect security, since no vendor can truthfully give one. A short [private-space checklist for a client joining by video from home or work](/guides/private-space-checklist-page-for-a-client-joining-counseling-by-video-from-home-or-work-without-clinical-claims) turns that advice into steps a client can tick off before the session."
       ),
       p(
         "Finish with the crisis information: call 911 in an emergency, and call or text 988 for someone in distress. Because a telehealth client may be far from the office, ask them to share their location at the start of every session, as the clinician will explain."

@@ -553,7 +553,7 @@ export const guidesPartForty5C: Guide[] = [
         "Check that the practice holds the top role in each tool."
       ),
       p(
-        "When someone leaves, follow [removing a former employee's access](/guides/removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice), and keep the list next to your [vendor contact sheet](/guides/one-page-vendor-contact-sheet-for-a-medical-practice-website-host-domain-phone-carrier-and-google-profile). If a vendor asks for owner rights, our guide on [who should own the practice's Google accounts](/guides/who-should-own-a-medical-practices-google-accounts-and-domain) explains why the answer should be no."
+        "When someone leaves, follow [removing a former employee's access](/guides/removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice), and keep the list next to your [vendor contact sheet](/guides/one-page-vendor-contact-sheet-for-a-medical-practice-website-host-domain-phone-carrier-and-google-profile). If a vendor asks for owner rights, our guide on [who should own the practice's Google accounts](/guides/who-should-own-a-medical-practices-google-accounts-and-domain) explains why the answer should be no. Search Console ownership also depends on a verification token that can vanish with the person who placed it, so read [which verification method keeps Search Console access working when a developer leaves](/guides/which-search-console-verification-method-keeps-access-working-when-a-web-developer-or-staff-member-leaves-a-medical-practice) the same week."
       ),
       h2("When a vendor asks for more access"),
       p(

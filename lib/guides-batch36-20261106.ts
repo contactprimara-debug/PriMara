@@ -121,7 +121,7 @@ export const guidesPartThirtyNine: Guide[] = [
       ),
       h2("After the removal"),
       p(
-        "Two weeks later, check the Google profile's user list, the website's user list and the form notification address again. Look for a login that quietly came back through a password reset, and for any form that still goes to the old address. A test message from the contact form should arrive in the shared mailbox and nowhere else. The same list works when an outside company leaves, and the [account handover checklist for ending a marketing vendor relationship](/guides/handing-over-website-google-and-ads-accounts-when-a-marketing-vendor-relationship-ends) adds the exports and ownership checks that matter then. A [one-page vendor contact sheet](/guides/one-page-vendor-contact-sheet-for-a-medical-practice-website-host-domain-phone-carrier-and-google-profile) shows at a glance which accounts a departing employee could have touched."
+        "Two weeks later, check the Google profile's user list, the website's user list and the form notification address again. Look for a login that quietly came back through a password reset, and for any form that still goes to the old address. A test message from the contact form should arrive in the shared mailbox and nowhere else. The same list works when an outside company leaves, and the [account handover checklist for ending a marketing vendor relationship](/guides/handing-over-website-google-and-ads-accounts-when-a-marketing-vendor-relationship-ends) adds the exports and ownership checks that matter then. A [one-page vendor contact sheet](/guides/one-page-vendor-contact-sheet-for-a-medical-practice-website-host-domain-phone-carrier-and-google-profile) shows at a glance which accounts a departing employee could have touched. Add Search Console to that check by opening Ownership verification and following [which verification method survives a departing developer](/guides/which-search-console-verification-method-keeps-access-working-when-a-web-developer-or-staff-member-leaves-a-medical-practice)."
       ),
     ],
     faqs: [
@@ -602,7 +602,7 @@ export const guidesPartThirtyNine: Guide[] = [
       ),
       h2("Let the patient choose the new office"),
       p(
-        "Avoid wording that steers a departing patient toward a particular practice unless that is a documented partnership. Say the practice can send records to any office the patient names, and suggest asking the new insurance plan for in-network offices. Federal rules give individuals a right to access their health information and to direct a copy to a person they designate, which is why the request should be simple to make."
+        "Avoid wording that steers a departing patient toward a particular practice unless that is a documented partnership. Say the practice can send records to any office the patient names, and suggest asking the new insurance plan for in-network offices. Federal rules give individuals a right to access their health information and to direct a copy to a person they designate, which is why the request should be simple to make. A patient who needs home health after a move faces the same question about who arranges the agency, which our [home health referral wording page](/guides/home-health-referral-wording-page-for-a-primary-care-practice-that-explains-who-arranges-the-agency) answers in plain steps."
       ),
       h3("Phrases to use"),
       ul(

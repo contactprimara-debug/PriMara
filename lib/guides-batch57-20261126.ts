@@ -282,7 +282,7 @@ export const guidesPartForty20: Guide[] = [
         "Would I want to be able to switch between the two?"
       ),
       p(
-        "Put these as questions, not advice. The clinician can help the client think them through at the first contact, and that offer belongs on the page."
+        "Put these as questions, not advice. The clinician can help the client think them through at the first contact, and that offer belongs on the page. A client who chooses video can then be pointed to a [private-space checklist for video sessions](/guides/private-space-checklist-page-for-a-client-joining-counseling-by-video-from-home-or-work-without-clinical-claims) so they know what to arrange before the first session."
       ),
       h2("What to leave off"),
       p(

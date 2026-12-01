@@ -262,7 +262,7 @@ export const guidesPartTwentyFour: Guide[] = [
         ["Urgent or emergency symptoms", "Not a video visit. Call 911 or go to the nearest emergency room."]
       ),
       p(
-        "Do not tell patients which symptoms can be handled by video. That is a clinical judgment made one patient at a time. Let the clinician or scheduler decide, and say so on the page."
+        "Do not tell patients which symptoms can be handled by video. That is a clinical judgment made one patient at a time. Let the clinician or scheduler decide, and say so on the page. Patients with an older phone or a weak connection may not be able to use video at all, and they need a separate page that explains the phone-only option, such as our guide to an [audio-only phone visit explainer page for a primary care practice](/guides/audio-only-phone-visit-explainer-page-for-a-primary-care-practice-without-coverage-promises)."
       ),
       h2("Technology, privacy and location"),
       ul(
@@ -376,7 +376,7 @@ export const guidesPartTwentyFour: Guide[] = [
       ),
       h2("Reduce the number of calls you receive"),
       p(
-        "A notice posted two weeks ahead lets clients move appointments early and leaves the office with fewer missed sessions. Mention the absence at the last session before it, in person or in the reminder text, and keep the message short and free of health detail. Our wording guide for [appointment reminders without health details](/guides/appointment-reminder-text-and-email-wording-for-a-primary-care-practice-without-health-details) shows the principle, and it applies equally to therapy offices."
+        "A notice posted two weeks ahead lets clients move appointments early and leaves the office with fewer missed sessions. Mention the absence at the last session before it, in person or in the reminder text, and keep the message short and free of health detail. Our wording guide for [appointment reminders without health details](/guides/appointment-reminder-text-and-email-wording-for-a-primary-care-practice-without-health-details) shows the principle, and it applies equally to therapy offices. For an extended leave, where the return date and consent to any covering clinician need more room, see our [clinician-on-leave coverage notice page for a counseling practice](/guides/clinician-on-leave-coverage-notice-page-for-a-counseling-practice-with-return-date-and-consent-based-coverage)."
       ),
       p(
         "When the clinician returns, remove the banner, reset the voicemail and clear the special hours. An out-of-date notice that still says closed is as damaging as no notice at all. The same planning applies to an office wide break, and our guide to a [holiday season scheduling announcement for a counseling practice](/guides/holiday-season-scheduling-and-availability-announcement-for-a-counseling-practice) explains how to word closed days and crisis resources for clients."

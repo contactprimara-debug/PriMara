@@ -108,7 +108,7 @@ export const guidesPartThirtyTwo: Guide[] = [
       ),
       h2("Wording that stays calm and non-clinical"),
       p(
-        "Write the page as a description of how sessions begin, in the plain voice of a front desk. Avoid language that hints at risk, diagnosis or emergencies in connection with any one person. The same sentences should read naturally to someone booking a first session and to a long-time client who has simply never read the policy."
+        "Write the page as a description of how sessions begin, in the plain voice of a front desk. Avoid language that hints at risk, diagnosis or emergencies in connection with any one person. The same sentences should read naturally to someone booking a first session and to a long-time client who has simply never read the policy. Clients also need to know how to choose a room where they will not be overheard, which a [private-space checklist for video counseling sessions](/guides/private-space-checklist-page-for-a-client-joining-counseling-by-video-from-home-or-work-without-clinical-claims) lays out in a few short items."
       ),
       ul(
         "Name the routine: at the start of each video session your counselor will ask where you are located.",

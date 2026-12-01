@@ -308,7 +308,7 @@ export const guidesPartForty5A: Guide[] = [
       ),
       h3("Who at the practice may call"),
       p(
-        "Name the people allowed to call each vendor. Support teams often refuse requests from anyone not listed on the account, and it is better to know that before the emergency."
+        "Name the people allowed to call each vendor. Support teams often refuse requests from anyone not listed on the account, and it is better to know that before the emergency. Record on the same sheet who the verified Search Console owners are and which verification method each one used, as explained in [keeping Search Console access when a web developer leaves](/guides/which-search-console-verification-method-keeps-access-working-when-a-web-developer-or-staff-member-leaves-a-medical-practice)."
       ),
       h2("Do not put passwords on the sheet"),
       p(

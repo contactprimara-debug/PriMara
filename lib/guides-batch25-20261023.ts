@@ -560,7 +560,7 @@ export const guidesPartTwentyEight: Guide[] = [
       ),
       h2("What to say about limits"),
       p(
-        "Be honest about what a video visit cannot do. Some concerns need an exam, a test or a procedure in person, and the provider will decide that during the visit. Say that the provider may ask the patient to come in, and do not promise any specific result from a video appointment. A family member who lives far away may want to join the call, which a [long-distance caregiver page for a primary care practice](/guides/long-distance-family-caregiver-page-for-a-primary-care-practice-coordinating-a-parents-visits) can explain step by step."
+        "Be honest about what a video visit cannot do. Some concerns need an exam, a test or a procedure in person, and the provider will decide that during the visit. Say that the provider may ask the patient to come in, and do not promise any specific result from a video appointment. A family member who lives far away may want to join the call, which a [long-distance caregiver page for a primary care practice](/guides/long-distance-family-caregiver-page-for-a-primary-care-practice-coordinating-a-parents-visits) can explain step by step. Add a sentence that a phone-only visit may be offered to patients who cannot join by video, and explain how it works on its own [audio-only phone visit page](/guides/audio-only-phone-visit-explainer-page-for-a-primary-care-practice-without-coverage-promises)."
       ),
       p(
         "Include a short safety line near the top of the page: if it is an emergency, hang up and call 911, and do not wait for a video visit. Link to your page on [when to call the office versus 911 or urgent care](/guides/when-to-call-the-office-versus-911-or-urgent-care-page-for-a-primary-care-practice) for the longer version."
@@ -742,7 +742,7 @@ export const guidesPartTwentyEight: Guide[] = [
       ),
       h2("Set a response promise you can keep"),
       p(
-        "Choose a window that your clinicians can meet on their busiest week. One business day is realistic for many practices, and some choose two. A promise you cannot keep teaches clients to stop trusting the page. If response time differs by clinician, say whether you answer messages for them or they answer their own."
+        "Choose a window that your clinicians can meet on their busiest week. One business day is realistic for many practices, and some choose two. A promise you cannot keep teaches clients to stop trusting the page. If response time differs by clinician, say whether you answer messages for them or they answer their own. A primary care office can state its window the same way, as our guide to a [message return window page for a primary care practice](/guides/message-return-window-page-for-a-primary-care-practice-that-says-when-the-office-returns-calls-and-portal-messages) shows."
       ),
       ul(
         "State your office hours and the days messages are checked.",
@@ -1296,7 +1296,7 @@ export const guidesPartTwentyEight: Guide[] = [
         "A hospital discharge is a stressful time. A patient or relative is often holding a stack of papers, a list of new instructions and a general message to follow up with the primary care doctor. They search for the practice's website that evening and want to know one thing: how do I book that visit, and how soon can it happen."
       ),
       p(
-        "A short page answers the logistics. It does not explain medical care, and it should not suggest what the visit will accomplish. Its job is to remove obstacles to getting an appointment quickly, which is a service the practice can describe honestly."
+        "A short page answers the logistics. It does not explain medical care, and it should not suggest what the visit will accomplish. Its job is to remove obstacles to getting an appointment quickly, which is a service the practice can describe honestly. When the clinician later orders nursing care at home, a separate [home health referral wording page for a primary care practice](/guides/home-health-referral-wording-page-for-a-primary-care-practice-that-explains-who-arranges-the-agency) explains who orders it and who arranges the agency."
       ),
       h2("What the page should cover"),
       table(

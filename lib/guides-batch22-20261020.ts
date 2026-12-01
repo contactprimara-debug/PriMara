@@ -905,7 +905,7 @@ export const guidesPartTwentyFive: Guide[] = [
       ),
       h3("Give clients a person, not a form"),
       p(
-        "Name one staff member who will answer calls about the transition, and give that person a script. Ten calm phone conversations are worth more than a polished letter."
+        "Name one staff member who will answer calls about the transition, and give that person a script. Ten calm phone conversations are worth more than a polished letter. If the clinician is only away and expected back, use a [leave notice with a return date and consent-based coverage](/guides/clinician-on-leave-coverage-notice-page-for-a-counseling-practice-with-return-date-and-consent-based-coverage) instead of a transfer notice."
       ),
 
       { type: "h3", text: "Keep a dated record of each step" },
