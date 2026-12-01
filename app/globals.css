@@ -102,10 +102,10 @@ body.has-mouse #cursor-dot,
 body.has-mouse #cursor-ring { opacity: 1; }
 
 /* Restore cursor on touch devices */
-@media (hover: none) {
-  body { cursor: auto; }
+@media (hover: none), (max-width: 900px) {
+  body, body.has-mouse { cursor: auto; }
   #cursor-dot,
-  #cursor-ring { display: none; }
+  #cursor-ring { display: none !important; }
 }
 
 /* ── Hide nav + footer on standalone funnel pages ───────────────────────── */

@@ -61,7 +61,7 @@ export default function AnimationProvider() {
         const ringY = g.quickTo(ring, 'y', { duration: 0.15, ease: 'power2.out' });
 
         document.addEventListener('mousemove', (e) => {
-          if (!document.body.classList.contains('has-mouse') && window.matchMedia('(hover: hover) and (pointer: fine)').matches) document.body.classList.add('has-mouse');
+          if (!document.body.classList.contains('has-mouse') && window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 901px)').matches) document.body.classList.add('has-mouse');
           setDotX(e.clientX - 4);
           setDotY(e.clientY - 4);
           ringX(e.clientX - 20);
