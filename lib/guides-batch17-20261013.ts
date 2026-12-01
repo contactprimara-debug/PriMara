@@ -192,7 +192,7 @@ export const guidesPartTwenty: Guide[] = [
     "answer": "List the languages your clinicians and staff actually speak at the visit, say how interpreter help is arranged for others, and keep the wording identical on your website, Google Business Profile and directories. Never list a language that no one on site can use, and never charge patients for interpreter help.",
     "author": "Liam Costello",
     "publishDate": "2026-10-13T09:20:00Z",
-    "dateModified": "2026-10-21",
+    "dateModified": "2026-12-01",
     "readMinutes": 6,
     "sections": [
       {
@@ -302,9 +302,29 @@ export const guidesPartTwenty: Guide[] = [
       {
         "type": "p",
         "text": "Staff change. When a bilingual team member leaves, update the page and the profile that week, not at the next redesign. Add the languages line to your regular review checklist, the same one you use for hours and for accepting new patients. A page that promises a language no one speaks costs more goodwill than a page that said nothing."
+      },
+      {
+        "type": "h2",
+        "text": "If a language access partner supplies the interpreter"
+      },
+      {
+        "type": "p",
+        "text": "Many practices cover languages they do not speak through a language access partner, usually a phone or video interpreting service. The page should describe the service the patient will see, not the company behind it. Say that an interpreter joins by phone or video, that it is arranged by the office, and that the patient only needs to name their language when booking."
+      },
+      {
+        "type": "p",
+        "text": "Before publishing the line, ask the partner which languages it covers, at what hours and how a patient reaches the interpreter on a video visit. Then place a test call from the office phone and time how long the interpreter takes to join. Write the page from what you measured, and avoid words such as certified or instant unless the partner states them in writing."
+      },
+      {
+        "type": "p",
+        "text": "Name the partner internally on the vendor sheet with a contact person and a renewal date, so a lapsed contract does not leave the page promising help the office can no longer give."
       }
     ],
     "faqs": [
+      {
+        "q": "How should a practice describe a language access partner on its website?",
+        "a": "Describe the service patients will use, such as an interpreter by phone or video arranged by the office, and ask patients to name their language when booking. Confirm languages and hours with the partner before publishing."
+      },
       {
         "q": "Which languages should a medical practice list?",
         "a": "Only those a clinician or staff member can really use in a visit during normal hours. Name the language, who speaks it and when. If help is by interpreter, say that instead."
@@ -925,7 +945,7 @@ export const guidesPartTwenty: Guide[] = [
     "answer": "A visit types page lists each kind of appointment your practice books, such as new patient, follow-up, sick visit and annual wellness, with a plain one-line purpose and a typical length. Say lengths are scheduling blocks, not promises, and tell patients which type to ask for when they call.",
     "author": "Liam Costello",
     "publishDate": "2026-10-13T11:00:00Z",
-    "dateModified": "2026-11-23",
+    "dateModified": "2026-12-01",
     "readMinutes": 6,
     "sections": [
       {
@@ -1051,9 +1071,29 @@ export const guidesPartTwenty: Guide[] = [
           "No sentence offers advice about which symptoms need which visit.",
           "The booking page and phone script use the same names."
         ]
+      },
+      {
+        "type": "h2",
+        "text": "When a patient asks how many visits they will need"
+      },
+      {
+        "type": "p",
+        "text": "Patients often search for how many visits they will need, and a visit-types page is where that question lands. The page cannot answer it. How many visits a person needs is decided by the clinician with the patient, so a number on a public page would be a guess that reads like a promise."
+      },
+      {
+        "type": "p",
+        "text": "What the page can do is explain how scheduling works. Say that each appointment is booked one visit at a time, that the clinician will tell the patient at the end of a visit whether a follow-up is suggested and when, and that the front desk can book it before the patient leaves or by phone later. That answers the practical worry without any clinical claim."
+      },
+      {
+        "type": "p",
+        "text": "Keep the same sentence on the booking page and in the phone script so a patient hears one answer. If the practice has a follow-up visit page, link to it from this sentence so the patient can see what a follow-up involves."
       }
     ],
     "faqs": [
+      {
+        "q": "Should a visit types page say how many visits a patient will need?",
+        "a": "No. The clinician decides that with the patient. The page can explain that visits are booked one at a time and that the clinician will say at the end of a visit whether a follow-up is suggested."
+      },
       {
         "q": "What visit types should a primary care website list?",
         "a": "Whichever your office schedules, commonly new patient, follow-up, sick, annual wellness and telehealth visits. Use the same names as your scheduling system so the phone and web match."

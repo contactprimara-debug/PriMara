@@ -92,6 +92,7 @@ export const guidesPartForty24: Guide[] = [
       p(
         "Medicare's telehealth page describes telehealth as services you get from a provider in another location using audio and video communication, or audio-only communication in some cases, through a phone or a computer. The words in some cases matter for your wording. They are the reason a practice should explain the format and leave the coverage decision to the plan."
       ),
+      h3("Link it to the video page"),
       p(
         "If your practice already has a page for video, link the two pages to each other. Our guide to a [virtual visits page that says what can and cannot be done by video](/guides/virtual-visits-page-for-a-primary-care-practice-what-can-and-cannot-be-done-by-video) covers that side, and the phone page then answers the question a patient asks next: what if I cannot do video."
       ),
@@ -295,7 +296,7 @@ export const guidesPartForty24: Guide[] = [
     title: "Home Health Referral Wording Page for Primary Care",
     metaTitle: "Home Health Referral Wording, Primary Care Practice",
     metaDescription:
-      "How a primary care practice can explain on its website who orders home health and who arranges the agency, using Medicare's own terms. Call (561) 291-2681.",
+      "How a primary care practice explains who orders home health and who arranges the agency, in Medicare's own terms. Call (561) 291-2681.",
     answer:
       "A home health referral page explains that the clinician decides whether to order home health, that a Medicare-certified agency provides it, and that the office and the agency each handle their own steps. The page states the process in order and leaves eligibility to Medicare's published rules.",
     author: "Gio LaRoche",
@@ -406,7 +407,7 @@ export const guidesPartForty24: Guide[] = [
     title: "Clinician-On-Leave Coverage Notice for a Counseling Practice",
     metaTitle: "Clinician-On-Leave Coverage Notice, Counseling Practice",
     metaDescription:
-      "How a counseling practice words a notice that a clinician is on leave: return date, who may cover, and consent first, with no clinical claims. Call (561) 291-2681.",
+      "How a counseling practice words a clinician-on-leave notice: return date, who covers and consent first, no clinical claims. Call (561) 291-2681.",
     answer:
       "A clinician-on-leave notice states the clinician's return date if it is known, names who answers calls and schedules in the meantime, and says that no colleague sees a client's record or contacts the client without the client's consent. It gives crisis numbers and makes no promise about care.",
     author: "Gio LaRoche",
@@ -421,6 +422,7 @@ export const guidesPartForty24: Guide[] = [
       p(
         "Professional guidance supports planning ahead. The Society for the Advancement of Psychotherapy describes the therapist's duty to anticipate events that could limit their ability to work, such as illness or leave, and to arrange coverage in advance and tell clients about those arrangements beforehand. It also says informed consent should cover expected and unexpected leaves from the start."
       ),
+      h3("What the page is and is not"),
       p(
         "That is guidance about how a clinician plans. This page is the website side of that plan, and the clinician or the practice's legal adviser should approve the final wording. The page only reports what the clinician has already arranged."
       ),
