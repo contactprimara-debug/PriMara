@@ -385,7 +385,7 @@ export const guidesPartForty21: Guide[] = [
       ),
       h2("Wording that does not alarm"),
       p(
-        "Keep the tone routine. Something like: we ask every new patient to bring a photo ID and the current insurance card, so we can match the visit to the right record and the right plan. Avoid fraud language on the request itself. Save the warning for the line about messages the practice will never send."
+        "Keep the tone routine. Something like: we ask every new patient to bring a photo ID and the current insurance card, so we can match the visit to the right record and the right plan. Avoid fraud language on the request itself. Save the warning for the line about messages the practice will never send. Patients the office already knows need a different page when their plan changes, so link this one to an [insurance card update request page for existing patients](/guides/insurance-card-update-request-page-for-existing-patients-of-a-primary-care-practice-without-sharing-health-details) that asks only for the new plan details."
       ),
       ul(
         "Do not make claims about how your system prevents identity theft.",

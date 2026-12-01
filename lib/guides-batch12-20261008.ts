@@ -1127,7 +1127,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Google's help page on performance explains the available metrics and notes that they reflect interactions on Search and Maps. Those definitions can change, so read the current help page before comparing months across a long period."
+      "text": "Google's help page on performance explains the available metrics and notes that they reflect interactions on Search and Maps. Those definitions can change, so read the current help page before comparing months across a long period. For visitors who reach the website from Google Search rather than the profile, the [Search Console device report guide](/guides/reading-the-search-console-performance-report-by-device-to-compare-phone-and-desktop-clicks-for-a-medical-practice-website) shows how to compare phone and desktop clicks for the practice website."
     },
     {
       "type": "h2",
@@ -1812,7 +1812,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "For a medical practice, the contact form, the appointment request and the phone number a patient types all deserve that protection. Browsers also show a Not secure warning on pages without it, and an anxious patient may leave rather than risk it. Google has also said HTTPS is a lightweight ranking signal, so it is a baseline, not an advantage."
+      "text": "For a medical practice, the contact form, the appointment request and the phone number a patient types all deserve that protection. Browsers also show a Not secure warning on pages without it, and an anxious patient may leave rather than risk it. Google has also said HTTPS is a lightweight ranking signal, so it is a baseline, not an advantage. A valid certificate does not prove the site is free of hacked content, so also open the Search Console Security issues report, as explained in our guide to [reading the Security issues and Manual actions reports](/guides/reading-the-search-console-security-issues-and-manual-actions-reports-and-what-a-medical-practice-owner-does-if-one-lists-a-problem)."
     },
     {
       "type": "h2",
@@ -2434,7 +2434,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "callout",
-      "text": "Search Console data starts when you verify. It does not backfill history, so set it up now even if the site is new. Do not use it to request indexing for hundreds of pages; the tool has limits, and a good sitemap and internal links do most of the work."
+      "text": "Search Console data starts when you verify. It does not backfill history, so set it up now even if the site is new. Do not use it to request indexing for hundreds of pages; the tool has limits, and a good sitemap and internal links do most of the work. Once verified, open the Security issues and Manual actions reports at least once a quarter, following the steps in our [guide to reading both reports and what to do if one lists a problem](/guides/reading-the-search-console-security-issues-and-manual-actions-reports-and-what-a-medical-practice-owner-does-if-one-lists-a-problem)."
     }
   ],
   "faqs": [

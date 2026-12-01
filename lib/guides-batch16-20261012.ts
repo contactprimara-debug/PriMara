@@ -316,7 +316,7 @@ export const guidesPartNineteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "If you send reminders by text, follow the consent and privacy rules in our guide on [text message marketing compliance](/guides/text-message-marketing-compliance-for-a-medical-practice), and keep reminders to the time and date. Do not describe the service in the message."
+        "text": "If you send reminders by text, follow the consent and privacy rules in our guide on [text message marketing compliance](/guides/text-message-marketing-compliance-for-a-medical-practice), and keep reminders to the time and date. Do not describe the service in the message. When a client misses a session despite the policy, send the warm, detail-free note described in our guide to a [no-show follow-up message for a counseling practice](/guides/no-show-follow-up-message-for-a-counseling-practice-that-is-kind-and-mentions-no-health-details) instead of a fee notice, and keep the fee wording on this page."
       },
       {
         "type": "h2",

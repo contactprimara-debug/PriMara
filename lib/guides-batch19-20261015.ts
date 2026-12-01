@@ -115,7 +115,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       ),
       h2("The patient message for this season"),
       p(
-        "A short note to existing patients, sent by email or posted on the website and the Google profile, is enough. Say that plans often change in the fall, that the accepted-insurance page was updated on a stated date, and that patients should confirm network status with their insurer before booking. Do not mention anyone's coverage, diagnosis or visit history, and send the same message to everyone."
+        "A short note to existing patients, sent by email or posted on the website and the Google profile, is enough. Say that plans often change in the fall, that the accepted-insurance page was updated on a stated date, and that patients should confirm network status with their insurer before booking. Do not mention anyone's coverage, diagnosis or visit history, and send the same message to everyone. The same message can link to an [insurance card update request page for existing patients](/guides/insurance-card-update-request-page-for-existing-patients-of-a-primary-care-practice-without-sharing-health-details) so people who changed plans for the new year know exactly how to tell the office before their next visit."
       ),
       ul(
         "A one-line banner on the insurance page that links to the full list.",

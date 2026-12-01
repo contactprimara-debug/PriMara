@@ -1447,7 +1447,7 @@ export const guidesPartTwentyNine: Guide[] = [
       ),
       h2("Test the message before it goes out"),
       p(
-        "Send a reminder to your own phone with the screen locked and see what appears. If you would not want a stranger at the next table to read it, change it. Review the wording each time the vendor or the template changes."
+        "Send a reminder to your own phone with the screen locked and see what appears. If you would not want a stranger at the next table to read it, change it. Review the wording each time the vendor or the template changes. The message that follows a missed session needs the same lock-screen test, and our guide to a [kind no-show follow-up message for a counseling practice](/guides/no-show-follow-up-message-for-a-counseling-practice-that-is-kind-and-mentions-no-health-details) gives three short versions that reveal nothing about the visit."
       ),
       h3("Write down what never goes in a message"),
       p(
