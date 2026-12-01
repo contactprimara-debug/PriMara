@@ -8,7 +8,7 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 const htmlPath = ".next/server/app/index.html";
 if (!existsSync(htmlPath)) { console.log("inline-home-css: no index.html, skipped"); process.exit(0); }
 let html = readFileSync(htmlPath, "utf8");
-const re = /<link rel="stylesheet" href="(\/_next\/static\/css\/[A-Za-z0-9]+\.css)(?:\?[^"]*)?" data-precedence="next"\/>/g;
+const re = /<link rel="stylesheet" href="(\/_next\/static\/css\/[A-Za-z0-9]+\.css)" data-precedence="next"\/>/g;
 let n = 0, bytes = 0;
 const out = html.replace(re, (m, href) => {
   const p = ".next" + href.slice("/_next".length);
