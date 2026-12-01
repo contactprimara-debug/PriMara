@@ -16,11 +16,7 @@ const out = html.replace(re, (m, href) => {
   const css = readFileSync(p, "utf8");
   if (css.includes("</style")) return m;
   n++; bytes += css.length;
-  // Vercel adds ?dpl=<deployment id> to asset URLs at the edge; React on the client compares data-href to that
-  // full URL, so a bare href makes it re-fetch the stylesheet after hydration.
-  const dpl = process.env.VERCEL_DEPLOYMENT_ID || process.env.NEXT_DEPLOYMENT_ID;
-  const full = href.includes("?") || !dpl ? href : `${href}?dpl=${dpl}`;
-  return `<style data-href="${full}" data-precedence="next">${css}</style>`;
+  return `<style data-href="${href}" data-precedence="next">${css}</style>`;
 });
 if (n === 0) { console.log("inline-home-css: nothing to inline"); process.exit(0); }
 writeFileSync(htmlPath, out);
