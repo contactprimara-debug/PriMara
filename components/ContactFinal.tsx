@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useRef } from 'react';
+import SafeEmail from "@/components/SafeEmail";
 import SmsConsentLine from "@/components/SmsConsentLine";
 import { useRouter } from 'next/navigation';
 import HoneypotField from '@/components/HoneypotField';
@@ -448,20 +449,10 @@ export default function ContactFinal() {
               >
                 Email
               </div>
-              <a
-                href="mailto:liam.costello@primara365.com"
-                style={{
-                  fontFamily: "var(--font-display), Georgia, 'Times New Roman', serif",
-                  fontSize: 'clamp(14px, 1.5vw, 18px)',
-                  color: 'var(--chalk)',
-                  textDecoration: 'none',
-                  letterSpacing: '-0.01em',
-                  display: 'inline-block',
-                  transition: 'color 0.2s',
-                }}
-              >
-                liam.costello@primara365.com
-              </a>
+              <SafeEmail
+                address="liam.costello@primara365.com"
+                style="font-family:var(--font-display),Georgia,'Times New Roman',serif;font-size:clamp(14px,1.5vw,18px);color:var(--chalk);text-decoration:none;letter-spacing:-0.01em;display:inline-block;transition:color 0.2s"
+              />
             </div>
 
           </div>

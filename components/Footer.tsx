@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import SafeEmail from "@/components/SafeEmail";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { siteConfig, STANDALONE_ROUTES } from "@/lib/siteConfig";
@@ -184,21 +185,10 @@ export default function Footer({
               >
                 +1 (561) 291-2681
               </a>
-              <a
-                href="mailto:liam.costello@primara365.com"
-                style={{
-                  fontFamily: "system-ui, sans-serif",
-                  fontSize: "12px",
-                  color: "var(--gold)",
-                  textDecoration: "none",
-                  letterSpacing: "0.04em",
-                  transition: "opacity 0.2s",
-                  display: "inline-block",
-                  width: "fit-content",
-                }}
-              >
-                liam.costello@primara365.com
-              </a>
+              <SafeEmail
+                address="liam.costello@primara365.com"
+                style="font-family:system-ui,sans-serif;font-size:12px;color:var(--gold);text-decoration:none;letter-spacing:0.04em;transition:opacity 0.2s;display:inline-block;width:fit-content"
+              />
             </address>
           </div>
 
