@@ -66,3 +66,9 @@
   /* inline-styled buttons that were fixed 40px tall: let long labels wrap instead of clipping */
   main a[style*="height: 40px"], main a[style*="height:40px"] { height: auto !important; min-height: 48px; padding-top: 10px !important; padding-bottom: 10px !important; text-align: center; line-height: 1.3; }
 }
+
+@media (max-width: 767px) {
+  /* footer: one column of sections, each link list in two columns (no empty half-columns) */
+  .footer-grid { grid-template-columns: 1fr; gap: 26px; }
+  .footer-grid nav ul { display: grid !important; grid-template-columns: 1fr 1fr; gap: 4px 16px !important; }
+}
