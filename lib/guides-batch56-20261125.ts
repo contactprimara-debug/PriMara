@@ -317,7 +317,7 @@ export const guidesPartForty19: Guide[] = [
         "Recheck after the portal vendor changes the sign-in address."
       ),
       p(
-        "Last, give the card a plain heading such as Put the patient portal on your phone, link to it from the portal help page, and add the office number as a tappable link for anyone who gets stuck."
+        "Last, give the card a plain heading such as Put the patient portal on your phone, link to it from the portal help page, and add the office number as a tappable link for anyone who gets stuck. The instruction card can also name [a locked-out portal help page that tells a patient what to try and which office number to call](/guides/locked-out-patient-portal-help-page-for-a-primary-care-practice-that-asks-for-no-health-details) for anyone whose account has locked."
       ),
     ],
     faqs: [

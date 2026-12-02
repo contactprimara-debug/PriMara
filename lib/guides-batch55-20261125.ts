@@ -232,7 +232,7 @@ export const guidesPartForty18: Guide[] = [
         "Tap the button with your thumb while holding the phone in one hand. If you miss it, it is too small, so see the [tap target guide](/guides/tap-target-size-and-spacing-for-call-and-book-buttons-on-a-primary-care-practice-phone-page)."
       ),
       p(
-        "If the portal belongs to a vendor, send them the table above and ask for the name and state to be fixed. Most vendors can change a label faster than a layout. This is a practical check, not legal advice, and no password or patient detail should ever be shared while testing."
+        "If the portal belongs to a vendor, send them the table above and ask for the name and state to be fixed. Most vendors can change a label faster than a layout. This is a practical check, not legal advice, and no password or patient detail should ever be shared while testing. When a patient still cannot get in after the password is visible, send them to [a locked-out portal help page for a primary care practice that asks for no health details](/guides/locked-out-patient-portal-help-page-for-a-primary-care-practice-that-asks-for-no-health-details) that explains the lock and the reset steps."
       ),
     ],
     faqs: [

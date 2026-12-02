@@ -35,6 +35,11 @@ const GA_REDACT = {
   label: "[GA4] Data redaction",
   href: "https://support.google.com/analytics/answer/13544947",
 };
+const NIST_RATE = {
+  publisher: "NIST",
+  label: "SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management, section 3.2.2 Rate Limiting",
+  href: "https://pages.nist.gov/800-63-4/sp800-63b.html",
+};
 const CFR_164_522 = {
   publisher: "Cornell Legal Information Institute",
   label: "45 CFR 164.522 - Rights to request privacy protection for protected health information",
@@ -564,6 +569,107 @@ export const guidesPartForty28: Guide[] = [
       { href: "/guides/comparing-search-console-performance-before-and-after-a-page-title-change-at-a-medical-practice-website", label: "Comparing Performance Before And After A Title Change", description: "Check whether an edit helped." },
       { href: "/guides/reading-the-search-console-performance-report-by-device-to-compare-phone-and-desktop-clicks-for-a-medical-practice-website", label: "Reading The Performance Report By Device", description: "Phone versus desktop." },
       { href: "/guides/how-to-read-google-search-console-for-a-medical-practice-website", label: "How To Read Google Search Console", description: "The basics, in plain words." },
+      LOC,
+    ],
+  },
+
+  // ---------------------------------------------------------------- 2316
+  {
+    slug: "locked-out-patient-portal-help-page-for-a-primary-care-practice-that-asks-for-no-health-details",
+    keyword: "a locked-out patient portal help page for a primary care practice that asks for no health details",
+    category: "How-to",
+    title: "Locked-Out Portal Help Page for a Primary Care Practice",
+    metaTitle: "Locked-Out Portal Help Page, Primary Care",
+    metaDescription:
+      "What a help page for patients locked out of the portal should say: why accounts lock, the reset steps and who to call, with no health details. Call (561) 291-2681.",
+    answer:
+      "A locked-out portal help page tells a patient why the account locked, how to use the portal's own reset link or wait out the lock, and which office number to call if that fails. It asks for no health details, no password and no full birth date, and it never promises the office can unlock the account.",
+    author: "Gio LaRoche",
+    publishDate: "2026-12-02T21:25:00Z",
+    dateModified: "2026-12-02",
+    readMinutes: 6,
+    sections: [
+      h2("Why a patient gets locked out in the first place"),
+      p(
+        "Portal software locks an account after too many wrong passwords on purpose. Federal digital identity guidance expects the sign-in system to put controls in place against online guessing, and it sets an upper limit of 100 consecutive failed attempts on one account, which a system may set lower. Many vendors choose a much lower number, so a patient who mistypes a few times can be stopped quickly."
+      ),
+      p(
+        "The same guidance describes optional measures a system may use, such as a wait after each failed attempt that grows as the account nears its limit. In plain words, the lock is a safety feature, and the help page should say so before it says anything else."
+      ),
+      h2("What the help page says, in order"),
+      ol(
+        "A one-line reason: the account locks after several wrong tries to protect the patient.",
+        "What to try first: wait a short while if the portal shows a timer, then use the Forgot password link on the sign-in page.",
+        "What the reset email is, and to check the spam folder if it does not arrive.",
+        "The office phone number for anyone who cannot finish the reset, with the hours the phone is answered.",
+        "A reminder that staff will never ask for a password."
+      ),
+      p(
+        "Do not invent a lock duration. Each vendor sets its own, and some use a growing wait instead of a fixed time. Say that the portal tells the patient how long to wait, or leave the number out."
+      ),
+      h2("What the page must not ask for"),
+      ul(
+        "A password, in any form, by phone, text or the page itself.",
+        "A full date of birth or a Social Security number in an open form.",
+        "A reason for the visit or any health detail.",
+        "A photo of an identity card sent through a plain form."
+      ),
+      p(
+        "Identity checks happen on the phone, using the office's usual verification steps, and not on the help page."
+      ),
+      h2("A short front desk script"),
+      p(
+        "Hello, this is the practice. I understand you are locked out of the portal. I cannot see or reset your password, but I can tell you the steps. Please use the Forgot password link on the sign-in page, and check your spam folder for the email. If it still does not work, I will note your call and our portal contact will follow up."
+      ),
+      p(
+        "Keep the script on one card by the phone so every staff member says the same thing. It must never include reading anything about the patient's care aloud."
+      ),
+      h3("When the reset does not work"),
+      p(
+        "Some resets fail because the email on the account is old. If the portal vendor allows the office to update it, staff verify identity by phone first. If the vendor does not, the practice should say so plainly and point the patient to the vendor's support link. A page that admits the limit is more useful than one that implies the front desk can fix everything."
+      ),
+      h2("Where the page lives"),
+      ul(
+        "A link beside the sign-in button on the portal page, worded as Locked out? Get help.",
+        "A tap-to-call link above the first screen of the page.",
+        "A link in the footer of the website for anyone who arrives from search.",
+        "No redirect that sends patients to a login page they cannot use."
+      ),
+      h2("A monthly check"),
+      p(
+        "Once a month, a staff member should click the reset link from the help page on a phone, time how long the email takes with a test account, and confirm the link still works. Portal vendors update their software, and an update can quietly break a reset flow. Our guide to checking links after a portal update covers the routine."
+      ),
+      p(
+        "Count form requests and phone taps from this page as separate events so the practice can see whether patients use it, and keep any test account details off shared screens."
+      ),
+    ],
+    faqs: [
+      {
+        q: "How long does a portal lock last?",
+        a: "It depends on the vendor. Some use a fixed time and others a wait that grows with each failed attempt. The page should say the portal shows the wait.",
+      },
+      {
+        q: "Can the office reset a patient's password by phone?",
+        a: "Usually the patient resets it through the portal's own link. Staff should never ask for or accept a password.",
+      },
+      {
+        q: "Should the page ask for a birth date?",
+        a: "No. Identity checks belong on the phone using the office's normal process, not on an open page.",
+      },
+      {
+        q: "Does this apply to a counseling practice portal?",
+        a: "Yes. The same plain page works, with the counseling practice phone number and hours.",
+      },
+      {
+        q: "Who should test the page?",
+        a: "One named staff member, once a month, using a test account and a phone.",
+      },
+    ],
+    citations: [NIST_RATE],
+    links: [
+      { href: "/guides/patient-portal-sign-in-that-allows-a-password-manager-and-paste-on-a-medical-practice-website", label: "Portal Sign-In That Allows A Password Manager", description: "Make sign-in easier." },
+      { href: "/guides/checking-that-links-to-the-patient-portal-and-online-forms-still-work-after-the-portal-vendor-updates-its-software", label: "Checking Portal Links After A Vendor Update", description: "A monthly check." },
+      { href: "/guides/message-return-window-page-for-a-primary-care-practice-that-says-when-the-office-returns-calls-and-portal-messages", label: "Message Return Window Page", description: "Set reply expectations." },
       LOC,
     ],
   },
