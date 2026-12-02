@@ -39,7 +39,7 @@ export const guidesPartForty27: Guide[] = [
     keyword: "reading the Google Analytics Tech details report to see which phones and browsers visitors use on a counseling practice website",
     category: "How-to",
     title: "Reading the Tech Details Report for a Counseling Practice Site",
-    metaTitle: "Google Analytics Tech Details Report, Counseling Site",
+    metaTitle: "GA4 Tech Details Report for a Counseling Site",
     metaDescription:
       "Open the Google Analytics Tech details report to see device category, browser and screen size for a counseling practice website. Call (561) 291-2681.",
     answer:
