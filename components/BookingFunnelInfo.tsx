@@ -20,7 +20,7 @@ export default function BookingFunnelInfo() {
       <h2 id="funnel-heading" className="font-serif font-bold text-balance" style={{ fontFamily: "var(--font-fraunces)", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", color: "var(--color-text)" }}>
         Why we exist
       </h2>
-      <p className="mt-3 text-base max-w-3xl pb-lead-pre" style={{ color: "var(--color-text-muted)" }}>
+      <p className="mt-3 text-base max-w-3xl" style={{ color: "var(--color-text-muted)" }}>
         We help independent medical practices get more patients by optimizing their digital presence and running their ads.
         We built Primara because independent practices should not need a big marketing budget or a big agency to be found by the patients near them.
       </p>
@@ -28,7 +28,7 @@ export default function BookingFunnelInfo() {
       <h3 className="mt-10 font-serif font-bold" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.35rem", color: "var(--color-text)" }}>
         What happens on the call
       </h3>
-      <ol className="ph-swipe mt-4 grid gap-4 md:grid-cols-3" style={{ listStyle: "none", padding: 0 }}>
+      <ol className="mt-4 grid gap-4 md:grid-cols-3" style={{ listStyle: "none", padding: 0 }}>
         {steps.map((s) => (
           <li key={s.n} style={box}>
             <p style={{ color: "var(--color-accent)", fontFamily: "var(--font-mono)", fontSize: "0.8rem" }}>Step {s.n}</p>
@@ -41,7 +41,7 @@ export default function BookingFunnelInfo() {
       <h3 className="mt-10 font-serif font-bold" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.35rem", color: "var(--color-text)" }}>
         How we are different
       </h3>
-      <ul className="ph-swipe mt-4 grid gap-4 md:grid-cols-3" style={{ listStyle: "none", padding: 0 }}>
+      <ul className="mt-4 grid gap-4 md:grid-cols-3" style={{ listStyle: "none", padding: 0 }}>
         {diffs.map((d) => (
           <li key={d.t} style={box}>
             <p className="font-bold" style={{ color: "var(--color-text)" }}>{d.t}</p>
@@ -50,7 +50,7 @@ export default function BookingFunnelInfo() {
         ))}
       </ul>
 
-      <div className="ph-swipe mt-10 grid gap-4 md:grid-cols-2">
+      <div className="mt-10 grid gap-4 md:grid-cols-2">
         <div style={box}>
           <p className="font-bold" style={{ color: "var(--color-text)" }}>Who this is for</p>
           <p className="mt-1 text-sm" style={{ color: "var(--color-text-muted)" }}>

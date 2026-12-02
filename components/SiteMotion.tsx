@@ -49,7 +49,7 @@ export default function SiteMotion() {
          candidates, so the long list costs one short task instead of hundreds of ms of style/layout.
          Everything past the cap simply stays visible (no hidden text, no shift). */
       const targets = Array.from(document.querySelectorAll<HTMLElement>(sel)).slice(0, 120).filter((el) => {
-        if (el.closest('[data-rv],.reveal,.rh,[class*="pin"],[class*="scroll"],.pb-swipe,.pb-lead,.pb-clamp')) return false;
+        if (el.closest('[data-rv],.reveal,.rh,[class*="pin"],[class*="scroll"]')) return false;
         if (el.style.opacity || el.closest('[style*="opacity"]')) return false;
         if (el.parentElement && el.parentElement.closest('.sm-pre')) return false; // nested: parent reveals it
         return el.getBoundingClientRect().top > vh * 0.95;

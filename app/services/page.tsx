@@ -148,7 +148,7 @@ export default function ServicesPage() {
 
       {/* Services list */}
       <section className="mx-auto max-w-content px-6 lg:px-8 pb-24">
-        <div className="ph-swipe grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
             <article
               key={s.id}

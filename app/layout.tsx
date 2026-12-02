@@ -13,7 +13,6 @@ import AttributionCapture from "@/components/AttributionCapture";
 import ContactChecks from "@/components/ContactChecks";
 import ConsentBanner from "@/components/ConsentBanner";
 import SiteMotion from "@/components/SiteMotion";
-import PhoneBlocks from "@/components/PhoneBlocks";
 import TemplateScroll from "@/components/TemplateScroll";
 import Preloader from "@/components/Preloader";
 import RouteFade from "@/components/RouteFade";
@@ -139,8 +138,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <script dangerouslySetInnerHTML={{ __html: "try{var d=document.documentElement,p=location.pathname;if(innerWidth<=700&&p!=='/'&&p.indexOf('/thank-you')!==0&&p.indexOf('/command-center')!==0&&p!=='/mental-health-audit'){d.classList.add('pb-pre','pbm');setTimeout(function(){d.classList.remove('pb-pre')},3500)}}catch(e){}" }} />
-        <style dangerouslySetInnerHTML={{ __html: 'html{background:#050505}' }} />
         {/* ── Google Tag Manager (GTM-TFSRXGS6) ───────────────────────────
               Added 2026-09-30. Additive only — runs alongside the existing
               gtag.js container below (GT-PB6FNVRG) and the Ads/GA4 config it
@@ -239,7 +236,6 @@ export default function RootLayout({
         <ContactChecks />
         <ConsentBanner />
         <SiteMotion />
-        <PhoneBlocks />
         <TemplateScroll />
 
         {/* ── Animation infrastructure ──────────────────────────────────── */}

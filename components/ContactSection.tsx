@@ -98,7 +98,7 @@ export default function ContactSection() {
           borderTop: "3px solid var(--ember)",
         }}
       >
-        <div className="mx-auto max-w-content px-6 lg:px-8 py-12 md:py-20 text-center">
+        <div className="mx-auto max-w-content px-6 lg:px-8 py-20 text-center">
           <h2
             id="cta-heading"
             className="font-serif font-bold text-white text-balance"
@@ -150,7 +150,7 @@ export default function ContactSection() {
       <section
         id="contact-form"
         aria-labelledby="form-heading"
-        className="py-12 md:py-24"
+        className="py-24"
         style={{ backgroundColor: "var(--color-bg)" }}
       >
         <div className="mx-auto max-w-content px-6 lg:px-8">
@@ -291,7 +291,7 @@ export default function ContactSection() {
 
             {/* Trust strip */}
             <div
-              className="mt-6 md:mt-10 flex flex-wrap justify-center items-center gap-x-6 gap-y-2 pt-5 md:pt-8"
+              className="mt-10 flex flex-wrap justify-center items-center gap-x-6 gap-y-2 pt-8"
               style={{
                 borderTop: "1px solid var(--color-border)",
                 fontSize: "0.8rem",

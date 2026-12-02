@@ -14,7 +14,7 @@
 .rh-rail{display:none}
 @media(min-width:1100px){
  .rh-rail{display:flex;position:fixed;left:0;top:60px;bottom:0;width:44px;z-index:5;border-right:1px solid var(--wire);flex-direction:column;align-items:center;justify-content:space-between;padding:28px 0;font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--smoke)}
- .rh-rail-t{writing-mode:vertical-rl;transform:rotate(180deg);text-transform:uppercase;color:#9a958b}
+ .rh-rail-t{writing-mode:vertical-rl;transform:rotate(180deg);text-transform:uppercase;opacity:.7}
 }
 
 .rh-eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--smoke);margin:0 0 20px}
@@ -77,11 +77,8 @@
 .rh-band{background:rgba(13,13,13,.72);border-top:1px solid var(--wire);border-bottom:1px solid var(--wire)}
 .rh-split{display:grid;gap:40px;align-items:center}
 @media(min-width:900px){.rh-split{grid-template-columns:1fr 1fr}.rh-sticky{position:sticky;top:120px}}
-[data-rv]{transition:opacity .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1)}
-/* #968: content is hidden only once the tiny inline reveal script (page.tsx) has set .rvj, so it is never stuck at opacity 0 waiting on lazy JS */
-.rvj [data-rv]:not(.rv-in){opacity:0;transform:translateY(28px)}
+[data-rv]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
 [data-rv].rv-in{opacity:1;transform:none}
-.rv-now[data-rv]{transition:none}
 .rh-list{list-style:none;margin:30px 0;padding:0;border-top:1px solid var(--wire);max-width:460px}
 .rh-list li{display:grid;grid-template-columns:34px 1fr auto;gap:8px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--wire)}
 .rh-list span{font-family:var(--mono);font-size:10px;color:var(--smoke)}
@@ -186,9 +183,9 @@
 .rh-marq-t{display:flex;width:max-content;animation:rhMarq 38s linear infinite;font-family:var(--font-display),serif;font-size:clamp(22px,3vw,40px);color:var(--chalk);white-space:nowrap}
 .rh-marq-t i{font-style:normal;color:var(--gold);margin:0 .6em}
 @keyframes rhMarq{to{transform:translate3d(-50%,0,0)}}
-.rvj [data-rv]:not(.rv-in){transform:translateY(40px) scale(.98)}
+[data-rv]{transform:translateY(40px) scale(.98)}
 .rh-list li,.rh-steps li{transition:background .3s}
-.rh-sticky [data-rv]:nth-child(2){transition-delay:.05s}.rh-sticky [data-rv]:nth-child(3){transition-delay:.1s}.rh-sticky [data-rv]:nth-child(4){transition-delay:.15s}
+.rh-sticky [data-rv]:nth-child(2){transition-delay:.08s}.rh-sticky [data-rv]:nth-child(3){transition-delay:.16s}.rh-sticky [data-rv]:nth-child(4){transition-delay:.24s}
 .rh-radar-in{position:absolute;inset:0;transform:translate3d(0,var(--py,0px),0)}
 .rh-radar[data-rv]{transition-property:opacity}
 .rh-radar[data-rv].rv-in{opacity:1}
@@ -422,87 +419,12 @@
  .rh-hs-view{margin-top:12px}
 }
 
-/* booking calendar, right under the hero (GoHighLevel embed, loads on interaction) */
-.rh-book{padding:clamp(40px,5vw,80px) 0}
-.rh-book-grid{display:grid;gap:22px;align-items:center}
+/* booking calendar, right under the hero */
+.rh-book{padding:clamp(48px,6vw,88px) 0}
+.rh-book-grid{display:grid;gap:28px;align-items:center}
+.rh-book-frame{min-height:360px;border:1px solid rgba(197,165,114,.3);border-radius:8px;overflow:hidden;background:rgba(13,13,13,.8)}
 .rh-book-pts{list-style:none;margin:18px 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--font-ui),system-ui,sans-serif;font-size:16px;color:var(--chalk)}
 .rh-book-pts li::before{content:"";display:inline-block;width:7px;height:7px;margin-right:9px;border-radius:50%;background:var(--gold);vertical-align:middle}
-.rh-book-frame{position:relative;height:640px;border:1px solid rgba(197,165,114,.35);border-radius:10px;overflow:hidden;background:#0d0d0d}
-.rh-book-frame iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;background:#fff}
-.rh-book-frame[data-ready="1"] .rh-book-ph{display:none}
-.rh-book-ph{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;width:100%;background:#0d0d0d;border:0;cursor:pointer;color:var(--chalk)}
-.rh-skel{display:grid;grid-template-columns:repeat(7,34px);gap:10px}
-.rh-skel i{aspect-ratio:1;border-radius:50%;background:rgba(197,165,114,.16);animation:rhSk 1.8s ease-in-out infinite}
-.rh-skel i:nth-child(3n){animation-delay:.3s}.rh-skel i:nth-child(3n+1){animation-delay:.6s}
-@keyframes rhSk{50%{background:rgba(197,165,114,.55);scale:1.08}}
-.rh-skel-t{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold);padding:14px 22px;border-radius:2px}
-@media(min-width:900px){.rh-book-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}.rh-book-frame{height:600px}}
-@media(max-width:700px){.rh-book{padding:36px 0 44px}.rh-book-frame{height:600px;margin:0 -8px}.rh-book-copy .rh-body,.rh-book-pts{display:none}.rh-book-copy .rh-h2{font-size:clamp(34px,10.4vw,46px)}.rh-book-copy .rh-eyebrow{margin-bottom:10px}.rh-book-copy .rh-link{margin-top:4px;min-height:40px}.rh-skel{grid-template-columns:repeat(7,30px)}}
-
-/* ── PHONE PASS (Gio 2026-11-29, card #968): same richness as desktop at 390 wide ── */
-@media(max-width:700px){
- /* hero: big type, one primary action, the live feed card right under it */
- .rh-hero{padding:74px 0 0;min-height:0}
- .rh-hero-grid{min-height:0;gap:0}
- .rh-h1{font-size:clamp(50px,15.4vw,66px);letter-spacing:-.035em}
- .rh-lead{font-size:17px;margin-top:14px}
- .rh-hero .rh-cta-row{flex-direction:row;flex-wrap:wrap;gap:10px;margin-top:20px}
- .rh-hero .rh-cta-row .rh-btn{flex:1 1 100%;min-height:58px}
- .rh-hero .rh-cta-row .rh-link:nth-child(2){display:none}
- .rh-hero .rh-cta-row .rh-link{flex:1 1 100%;min-height:50px}
- .rh-visual{height:300px;margin:6px -22px 0}
- .rh-card{top:2%}
- .rh-marq{padding:10px 0}
- /* services: native swipe with peek, snap, dots feel from the next card showing */
- .rh-ch{width:80vw}
- .rh-hs-view{scroll-padding-left:22px;scroll-snap-type:x mandatory;gap:0}
- .rh-hs-track{gap:12px}
- .rh-ch{scroll-snap-align:start}
- /* who we serve + cases: swipe rows instead of long stacks */
- .rh-two,.rh-cases{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;margin:26px -22px 0;padding:0 22px 14px;scroll-padding-left:22px;scrollbar-width:none}
- .rh-two::-webkit-scrollbar,.rh-cases::-webkit-scrollbar{display:none}
- .rh-two>.rh-big,.rh-cases>.rh-case{flex:0 0 82%;scroll-snap-align:start;margin:0;min-height:260px}
- .rh-cases>.rh-case{min-height:200px}
- .rh-big{padding:24px 20px}.rh-big strong{font-size:36px}
- .rh-sec{padding:44px 0}
- .rh-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
- .rh-stats b{font-size:64px}.rh-stats span{font-size:15px}.rh-stats small{grid-column:1/-1}
- .rh-list li{padding:14px 0}
- .rh-close{padding:52px 0 84px}
-}
-@media(max-width:700px){.rh-hero .rh-cta-row .rh-link{border:1px solid var(--wire)}}
-
-/* phone hero visual: a flat, readable "live feed" card (the tilted 3D stack is unreadable at 390) */
-@media(max-width:700px){
- .rh-visual{height:auto;margin:22px 0 4px;perspective:none;overflow:visible}
- .rh-tilt{position:relative;transform:none!important}
- .rh-ribbons,.rh-wires,.rh-card-2,.rh-card-3,.rh-chip-b{display:none}
- .rh-card-1{position:relative;left:auto;top:auto;width:100%;aspect-ratio:auto;transform:none;animation:rhFloatFlat 6s ease-in-out infinite;padding:16px;gap:12px;box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 0 1px rgba(197,165,114,.12)}
- .rh-feed{min-height:132px;flex:none;height:132px}
- .rh-ev{height:38px;font-size:14px}.rh-ev-k{font-size:11px}
- .rh-ev[data-s="1"]{transform:translate3d(0,46px,0)}.rh-ev[data-s="2"]{transform:translate3d(0,92px,0)}
- .rh-card-top{font-size:20px}
- .rh-card-btns b{font-size:11px;padding:10px 2px}
- .rh-chip-a{right:10px;top:-16px;font-size:13px}
-}
-@keyframes rhFloatFlat{50%{transform:translateY(-6px)}}
-
-/* Phone top screen (card #968 r2): proof row, bigger action, live glow */
-.rh-proof{display:none}
-@media(max-width:700px){
- .rh-proof{display:flex;align-items:center;gap:14px;margin-top:18px;padding:10px 14px 10px 10px;border:1px solid rgba(197,165,114,.35);border-radius:999px;background:rgba(197,165,114,.08);width:max-content;max-width:100%}
- .rh-faces{display:flex}
- .rh-faces img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);background:#111}
- .rh-faces img+img{margin-left:-12px}
- .rh-proof-t{font-family:var(--font-ui),system-ui,sans-serif;font-size:14px;line-height:1.3;color:var(--ash)}
- .rh-proof-t b{color:var(--chalk);font-weight:600}
- .rh-h1{font-size:clamp(52px,16.2vw,70px);line-height:.95}
- .rh-hero .rh-cta-row .rh-btn{min-height:64px;font-size:19px;font-weight:700;box-shadow:inset 0 1px 0 rgba(255,244,214,.6),inset 0 -1px 0 rgba(140,106,60,.5),0 0 0 0 rgba(197,165,114,.5);animation:rhPulse 2.6s ease-out 1.2s infinite}
- .rh-hero .rh-cta-row .rh-link{border-color:rgba(232,228,220,.4);color:var(--chalk)}
-}
-@keyframes rhPulse{0%{box-shadow:inset 0 1px 0 rgba(255,244,214,.6),0 0 0 0 rgba(197,165,114,.55)}70%,100%{box-shadow:inset 0 1px 0 rgba(255,244,214,.6),0 0 0 16px rgba(197,165,114,0)}}
-@media(prefers-reduced-motion:reduce){.rh-hero .rh-cta-row .rh-btn{animation:none}}
-
 /* ── Booking picker (card #968): our own slot picker, replaces the 1 MB widget ── */
 .rh-book-frame.rh-bk{height:auto;min-height:430px;overflow:visible;margin:0;padding:18px;background:#0d0d0d;border-color:rgba(197,165,114,.35)}
 .rh-book-frame.rh-bk[data-state="fb"]{height:600px;padding:0;overflow:hidden}
@@ -539,33 +461,4 @@
 @media(max-width:700px){.rh-book-frame.rh-bk{margin:0;padding:14px;min-height:400px}.rh-bk-times{grid-template-columns:repeat(3,1fr);gap:8px}.rh-bk-sel{font-size:20px}}
 .rh-book-grid{grid-template-columns:minmax(0,1fr)}
 .rh-book-grid>*,.rh-bk-in{min-width:0}
-@media(min-width:900px){.rh-book-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
-
-/* Speed Index (card #968e): on phones the hero is painted in its final state on first paint (no word/line entrance fade);
-   the end state is identical, desktop keeps the entrance. */
-@media (max-width:700px){.rh-w,.rh-up{opacity:1;transform:none;animation:none}}
-
-/* Phone hero visual (card #968 r3): real founders photos above the fold, 2 small webp (about 14 KB), fixed aspect so nothing shifts. Desktop keeps its own visual. */
-.rh-founders{display:none}
-@media(max-width:700px){
- .rh-founders{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
- .rh-founders figure{position:relative;margin:0;aspect-ratio:4/3.3;border-radius:18px;overflow:hidden;border:1px solid rgba(197,165,114,.5);background:#111;box-shadow:0 14px 36px -16px rgba(197,165,114,.45)}
- .rh-founders img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
- .rh-founders figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(8,8,8,.92));pointer-events:none}
- .rh-founders figure::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(110deg,transparent 35%,rgba(232,200,140,.28) 50%,transparent 65%);transform:translateX(-120%);animation:rhSheen 5s 1.2s ease-in-out infinite}
- .rh-founders figcaption{position:absolute;left:12px;right:12px;bottom:10px;z-index:3;display:flex;flex-direction:column;gap:2px}
- .rh-founders figcaption b{font-family:var(--font-display),Georgia,serif;font-weight:400;font-size:22px;color:var(--chalk);line-height:1}
- .rh-founders figcaption span{font-family:var(--font-ui),system-ui,sans-serif;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
- .rh-proof{display:none}
-}
-@keyframes rhSheen{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
-@media(prefers-reduced-motion:reduce){.rh-founders figure::before{animation:none}}
-
-/* #988 small-text floor on phones (body copy and links 16px, labels 14px; CLIENT-STANDARD-CHECKS item 144) */
-@media(max-width:700px){
- .rh-bk-day b,.rh-bk-day span{font-size:16px}
- .rh-ch-k{font-size:16px}
- .rh-stats span,.rh-stats b span{font-size:16px}
- .rh-bk-tz,.rh-bk-hint,.rh-bk-note{font-size:16px;letter-spacing:.02em}
- .rh-founders figcaption span{font-size:16px;letter-spacing:0;text-transform:none;line-height:1.2}
-}
+@media(min-width:900px){.rh-book-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}}

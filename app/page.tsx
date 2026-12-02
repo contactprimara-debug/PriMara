@@ -27,7 +27,10 @@ const organizationSchema = {
   ],
 };
 
-import HomeLazy from "@/components/home/HomeLazy";
+import HomeMotion from "@/components/home/HomeMotion";
+import HomeMotionPlus from "@/components/home/HomeMotionPlus";
+import HomeScrollScenes from "@/components/home/HomeScrollScenes";
+import HomeScene3D from "@/components/home/HomeScene3D";
 import BookCalendar from "@/components/home/BookCalendar";
 import ChannelArt from "@/components/home/ChannelArt";
 import ContactFinal from "@/components/ContactFinal";
@@ -108,18 +111,8 @@ export default function HomePage() {
             <p className="rh-lead rh-up" style={{ animationDelay: "0.06s" }}>
               More patient calls and forms from Google search, AI answers and your Google Business Profile. Healthcare practices only.
             </p>
-            <div className="rh-founders rh-up" style={{ animationDelay: "0.08s" }}>
-              <figure>
-                <img src="/founders/liam-480.webp" alt="Liam of Primara365" width={320} height={480} decoding="async" fetchPriority="low" />
-                <figcaption><b>Liam</b><span>Answers your call</span></figcaption>
-              </figure>
-              <figure>
-                <img src="/founders/gio-480.webp" alt="Gio of Primara365" width={320} height={480} decoding="async" fetchPriority="low" />
-                <figcaption><b>Gio</b><span>Builds your system</span></figcaption>
-              </figure>
-            </div>
             <div className="rh-cta-row rh-up" style={{ animationDelay: "0.1s" }}>
-              <a href="#book" className="rh-btn" data-cta="home-hero-book">
+              <a href="#contact-form" className="rh-btn" data-cta="home-hero-book">
                 Book a call <span aria-hidden="true">↗</span>
               </a>
               <a href="#how" className="rh-link" data-cta="home-hero-explore">
@@ -341,7 +334,7 @@ export default function HomePage() {
           <h2 className="rh-h2 rh-h2-xl" data-split>Let&rsquo;s put your practice on the map.</h2>
           <p className="rh-body" data-rv>Two founders. No account managers. Tell us about your practice and we will show you what we would fix first.</p>
           <div className="rh-cta-row" data-rv>
-            <a href="#book" className="rh-btn" data-cta="home-close-book">Book a call <span aria-hidden="true">↗</span></a>
+            <a href="#contact-form" className="rh-btn" data-cta="home-close-book">Book a call <span aria-hidden="true">↗</span></a>
             <a href={`tel:${siteConfig.phone}`} className="rh-link rh-nowrap" data-cta="home-close-call">Call {siteConfig.phoneDisplay.replace(/ /g, " ")}</a>
           </div>
         </div>
@@ -349,9 +342,11 @@ export default function HomePage() {
 
       {/* Existing lead form kept on home so form -> /thank-you conversion path is unchanged */}
       <ContactFinal />
-      <script dangerouslySetInnerHTML={{ __html: "(function(){try{var r=document.querySelector('.rh');if(!r||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var e=r.querySelectorAll('[data-rv]'),h=innerHeight,i,b;r.classList.add('rvj');var io=new IntersectionObserver(function(l){for(var k=0;k<l.length;k++){if(l[k].isIntersecting){l[k].target.classList.add('rv-in');io.unobserve(l[k].target)}}},{rootMargin:'0px 0px 30% 0px',threshold:0});for(i=0;i<e.length;i++){b=e[i].getBoundingClientRect();if(b.top<h*1.1){e[i].classList.add('rv-in','rv-now')}else{io.observe(e[i])}}}catch(x){}})();" }} />
       <TypeAnimations />
-      <HomeLazy />
+      <HomeMotion />
+      <HomeMotionPlus />
+      <HomeScrollScenes />
+      <HomeScene3D />
     </main>
   );
 }

@@ -117,7 +117,7 @@ export default function ConsentBanner() {
   return (
     <div ref={boxRef} role="dialog" aria-label="Privacy choice" className="cb" data-tucked={tucked ? "1" : "0"} aria-hidden={tucked || undefined}>
       <p className="cb-t">
-        <span className="cb-long">We use analytics and ad cookies only if you accept. Decline and nothing is stored on your device.</span><span className="cb-short">Analytics and ad cookies only if you accept.</span>{" "}
+        We use analytics and ad cookies only if you accept. Decline and nothing is stored on your device.{" "}
         <a href="/privacy" style={{ color: "var(--gold)", textDecoration: "underline" }}>Privacy</a>
       </p>
       <div className="cb-b">
