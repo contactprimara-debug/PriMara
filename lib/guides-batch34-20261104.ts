@@ -951,7 +951,7 @@ export const guidesPartThirtySeven: Guide[] = [
       "Define the office network as internal traffic in Google Analytics 4, switch the internal-traffic filter from testing to active, and tag staff and test submissions so they never count as leads. Check the result a week later. Without this, a small practice's own visits can inflate its numbers.",
     author: "Gio LaRoche",
     publishDate: "2026-11-04T15:00:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-02",
     readMinutes: 6,
     sections: [
       h2("Why a small site needs this"),
@@ -974,7 +974,7 @@ export const guidesPartThirtySeven: Guide[] = [
       ),
       h2("The limits of an IP filter"),
       p(
-        "An IP filter only catches visits from the office network. Staff working from home, on a phone or on a mobile connection will still count. If your office IP address changes, which is common on residential-grade internet, the rule stops working until you update it."
+        "An IP filter only catches visits from the office network. Staff working from home, on a phone or on a mobile connection will still count. If your office IP address changes, which is common on residential-grade internet, the rule stops working until you update it. Past reports also depend on how long Google Analytics keeps event-level data, and the [data retention setting explained for a counseling practice website](/guides/google-analytics-4-data-retention-setting-explained-for-a-counseling-practice-website-and-what-changes-in-reports) shows what that choice changes."
       ),
       table(
         ["Source of noise", "Better fix"],

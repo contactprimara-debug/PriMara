@@ -19,7 +19,7 @@ export const guidesPartTwelve: Guide[] = [
     answer: "Google Search Console is a free tool that shows how your website performs in Google Search. For a practice, check three things: the Performance report for clicks and impressions by page and query, the Pages report for what is indexed, and the Sitemaps report. Review monthly, and act on drops that last several weeks.",
     author: "Gio LaRoche",
     publishDate: "2026-10-05T09:00:00Z",
-    dateModified: "2026-11-09",
+    dateModified: "2026-12-02",
     readMinutes: 6,
     sections: [
       {
@@ -53,7 +53,7 @@ export const guidesPartTwelve: Guide[] = [
       },
       {
         "type": "p",
-        "text": "The Pages report, under Indexing, lists URLs Google knows about and whether each is indexed. Not every URL belongs in the index, since login pages and thank-you pages are often excluded on purpose. Focus on the pages you want patients to find: service pages, location pages, and provider pages. If one of those appears under a status such as discovered but not indexed, or crawled but not indexed, treat it as a content or linking problem to investigate. The URL Inspection tool lets you test a single page and see what Google last crawled. Average position is one of several rank sources, and our guide on [tracking local search rankings for a practice](/guides/how-to-track-local-search-rankings-for-a-medical-practice) compares them. When the report shows duplicates, the URL Inspection tool can show which canonical Google chose; see [canonical tags and duplicate content on a medical practice website](/guides/canonical-tags-and-duplicate-content-on-a-medical-practice-website) for how to respond. For what each status in the indexing report means and which ones need action, read our [page indexing report explainer for a medical practice website](/guides/page-indexing-report-in-google-search-console-explained-for-a-medical-practice-website)."
+        "text": "The Pages report, under Indexing, lists URLs Google knows about and whether each is indexed. Not every URL belongs in the index, since login pages and thank-you pages are often excluded on purpose. Focus on the pages you want patients to find: service pages, location pages, and provider pages. If one of those appears under a status such as discovered but not indexed, or crawled but not indexed, treat it as a content or linking problem to investigate. The URL Inspection tool lets you test a single page and see what Google last crawled. Average position is one of several rank sources, and our guide on [tracking local search rankings for a practice](/guides/how-to-track-local-search-rankings-for-a-medical-practice) compares them. When the report shows duplicates, the URL Inspection tool can show which canonical Google chose; see [canonical tags and duplicate content on a medical practice website](/guides/canonical-tags-and-duplicate-content-on-a-medical-practice-website) for how to respond. For what each status in the indexing report means and which ones need action, read our [page indexing report explainer for a medical practice website](/guides/page-indexing-report-in-google-search-console-explained-for-a-medical-practice-website). When you want to see how often Google visits the site at all, the [crawl stats report for a medical practice website](/guides/reading-the-search-console-crawl-stats-report-for-a-medical-practice-website-and-when-to-ignore-it) shows crawl requests and explains when its warnings can be ignored."
       },
       {
         "type": "h2",

@@ -883,7 +883,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "Track the click that opens the booking tool and, where the vendor allows it, the confirmation step, using events that carry no names or visit reasons. Many hosted schedulers limit what you can install, so check the vendor's documentation, keep a clean record of where bookings come from and never pass health details into analytics.",
     author: "Liam Costello",
     publishDate: "2026-10-15T11:40:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-02",
     readMinutes: 6,
     sections: [
       h2("The gap between a click and a booking"),
@@ -891,7 +891,7 @@ export const guidesPartTwentyTwo: Guide[] = [
         "Most practices use a third-party scheduling tool, either embedded in a page or opened on the vendor's own domain. That is convenient for scheduling and awkward for analytics, because the part that matters, the confirmed appointment, happens somewhere your tracking code may not reach."
       ),
       p(
-        "Without a plan, reports show visits to the booking page and nothing about whether anyone booked. Marketing decisions then rest on guesses. The goal is a trustworthy count of booking starts and, where possible, completions, with no personal details attached."
+        "Without a plan, reports show visits to the booking page and nothing about whether anyone booked. Marketing decisions then rest on guesses. The goal is a trustworthy count of booking starts and, where possible, completions, with no personal details attached. A [funnel exploration from landing page to form request on a primary care practice website](/guides/google-analytics-funnel-exploration-from-landing-page-to-form-request-for-a-primary-care-practice-website) shows drop-off step by step for forms, and the same idea carries over to booking starts."
       ),
       h2("Three setups, and what you can measure"),
       table(
