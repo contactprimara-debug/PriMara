@@ -79,3 +79,8 @@
   .rh-case em, .rh-bk-day span, .rh-bk-form label span, .rh-list em, .rh-stats span, .rh-bk-note { font-size: 15px; }
   .rh-case .rh-link { font-size: 15px; }
 }
+
+@media (max-width: 767px) {
+  /* card #1045: homepage phone text floor. Day picker, timezone/hint lines and channel index at 16px; html body prefix beats the later-loaded home.css single-class rules */
+  html body .rh-bk-day b, html body .rh-bk-day span, html body .rh-bk-tz, html body .rh-bk-hint, html body .rh-ch-k { font-size: 16px; }
+}
