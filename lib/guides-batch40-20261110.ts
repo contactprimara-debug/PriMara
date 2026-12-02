@@ -914,7 +914,7 @@ export const guidesPartForty3: Guide[] = [
         "Set a date six months out to ask whether it is still needed."
       ),
       p(
-        "An unused plugin is a cost with no benefit. Remove what you do not use, and ask the web company to confirm what was taken out."
+        "An unused plugin is a cost with no benefit. Remove what you do not use, and ask the web company to confirm what was taken out. After any plugin goes live, confirm that counting still works by following [the plain checklist for confirming the Google Analytics tag still fires after a theme or plugin update](/guides/plain-checklist-for-confirming-the-google-analytics-tag-still-fires-after-a-website-theme-or-plugin-update-on-a-medical-practice-site), which takes about ten minutes."
       ),
     ],
     faqs: [

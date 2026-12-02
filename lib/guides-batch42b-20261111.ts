@@ -129,7 +129,7 @@ export const guidesPartForty5B: Guide[] = [
         ["Pop-ups", "Anything covering the number or button"]
       ),
       p(
-        "Send the record to the person who made the change, and only then tell the team the change is live. If you keep a [marketing change log](/guides/marketing-change-log-for-a-medical-practice-so-a-drop-can-be-traced-to-a-change), add the date and what you checked. Our [guide on choosing a day and time to publish changes](/guides/choosing-a-day-and-time-to-publish-website-changes-at-a-primary-care-practice-so-the-front-desk-is-not-caught-off-guard) pairs well with this check."
+        "Send the record to the person who made the change, and only then tell the team the change is live. If you keep a [marketing change log](/guides/marketing-change-log-for-a-medical-practice-so-a-drop-can-be-traced-to-a-change), add the date and what you checked. Our [guide on choosing a day and time to publish changes](/guides/choosing-a-day-and-time-to-publish-website-changes-at-a-primary-care-practice-so-the-front-desk-is-not-caught-off-guard) pairs well with this check. To choose which browsers and phones to test first, take the top two of each from [the Google Analytics Tech details report guide for a counseling practice website](/guides/reading-the-google-analytics-tech-details-report-to-see-which-phones-and-browsers-visitors-use-on-a-counseling-practice-website), so the check matches what visitors really use."
       ),
     ],
     faqs: [

@@ -199,7 +199,7 @@ export const guidesPartForty6A: Guide[] = [
         "Who to tell if something looks wrong: a name."
       ),
       p(
-        "If your practice already keeps a [change log for marketing and website edits](/guides/marketing-change-log-for-a-medical-practice-so-a-drop-can-be-traced-to-a-change), add the huddle date to the same entry. It makes a later drop in calls easier to trace to a cause."
+        "If your practice already keeps a [change log for marketing and website edits](/guides/marketing-change-log-for-a-medical-practice-so-a-drop-can-be-traced-to-a-change), add the huddle date to the same entry. It makes a later drop in calls easier to trace to a cause. Add one more item to the same day, which is [the plain checklist for confirming the Google Analytics tag still fires after a theme or plugin update](/guides/plain-checklist-for-confirming-the-google-analytics-tag-still-fires-after-a-website-theme-or-plugin-update-on-a-medical-practice-site), so a silent break in counting is caught early."
       ),
     ],
     faqs: [
