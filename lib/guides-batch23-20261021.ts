@@ -825,9 +825,9 @@ export const guidesPartTwentySix: Guide[] = [
     title: "Preventive Visit Versus Problem Visit Billing Explained on a Primary Care Practice Website",
     metaTitle: "Preventive vs Problem Visit Billing for a Primary Care Site",
     metaDescription:
-      "How a primary care practice can explain why a checkup can turn into two charges when a new concern comes up, in plain words. Call (561) 291-2681.",
+      "Is a routine check booked differently from a problem visit? How a primary care practice can explain why a checkup can turn into two charges. (561) 291-2681.",
     answer:
-      "A preventive visit and a problem visit are billed differently. If a new concern is addressed during a checkup, the office may bill both, and the patient may owe a copay or deductible for the second part. A short, plain explanation on the website and at scheduling keeps this from surprising anyone.",
+      "A routine checkup and a problem visit are booked and billed as different services. If a new concern is addressed during a checkup, the office may bill both, and the patient may owe a copay or deductible for the second part. A short, plain explanation on the website and at scheduling keeps this from surprising anyone.",
     author: "Liam Costello",
     publishDate: "2026-10-21T09:00:00Z",
     dateModified: "2026-11-11",

@@ -1007,7 +1007,7 @@ export const guidesPartThirtyFour: Guide[] = [
     title: "Response Time Target and Inquiry Log for Counseling",
     metaTitle: "Response Time Target and Inquiry Log for Counseling",
     metaDescription:
-      "How a counseling practice can set a reply-time target for new inquiries and keep a simple log so calls and forms become sessions. Call (561) 291-2681.",
+      "How quickly should a therapy practice respond to new client inquiries? Set one reply-time target and keep a simple log. Call (561) 291-2681.",
     answer:
       "Pick one reply-time target for new inquiries, such as the same business day, and write down who answers calls, forms and messages. Log each inquiry with the date received, the date answered and the result, with no health details. Review the log weekly to see where inquiries are slipping away.",
     author: "Gio LaRoche",
@@ -1022,7 +1022,7 @@ export const guidesPartThirtyFour: Guide[] = [
       p(
         "That makes reply time one of the few parts of marketing that costs nothing to improve. It does not require a new page or a bigger budget. It requires a target and a way to see whether the office is meeting it. When a callback goes unanswered, write down what happens next, as in our guide to a [second-attempt follow-up for a new inquiry who does not answer](/guides/second-attempt-follow-up-when-a-new-patient-inquiry-does-not-answer-the-callback-for-a-primary-care-practice)."
       ),
-      h2("Set one target the office can keep"),
+      h2("How quickly a therapy practice should respond to new client inquiries"),
       table(
         ["Channel", "A target many small practices can meet"],
         ["Phone during office hours", "Answered live or returned within two hours."],

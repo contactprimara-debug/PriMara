@@ -869,7 +869,7 @@ export const guidesPartThirtyThree: Guide[] = [
     title: "NPI Registry and Insurance Directory Accuracy Checklist",
     metaTitle: "NPI Registry and Insurance Directory Accuracy Checklist",
     metaDescription:
-      "A checklist for keeping a medical practice's NPI registry record, CAQH profile and insurance directory listings accurate. Call (561) 291-2681.",
+      "How to keep a physician profile and NPI information current: a checklist for the NPI registry, CAQH and insurance directories. Call (561) 291-2681.",
     answer:
       "Keep the practice's NPI registry record, CAQH profile and each insurer's provider directory matching the address, phone and name on your website and Google profile. Update them whenever something changes, review CAQH on its re-attestation schedule, and check each directory every quarter, since errors there send patients elsewhere.",
     author: "Gio LaRoche",
@@ -896,7 +896,7 @@ export const guidesPartThirtyThree: Guide[] = [
       p(
         "Covered providers are expected to keep their NPPES information current, and the rule calls for reporting changes within thirty days. Check the CMS site for the current wording. For the CAQH profile, log in to the account on its re-attestation date, review each section and confirm the practice location, phone and hours. The [yearly check of provider names, titles and licenses against the state lookup](/guides/annual-check-of-provider-names-titles-and-license-details-on-a-primary-care-practice-website-against-the-state-licensing-lookup) is a good time to review the NPI record as well."
       ),
-      h2("A quarterly accuracy routine"),
+      h2("How to keep physician profile and NPI information current: a quarterly routine"),
       ol(
         "Pull a master sheet of the practice's exact name, address with suite, phone, hours and website as they should appear everywhere.",
         "Search each clinician's name in the NPI registry and compare the location and phone to the sheet.",
