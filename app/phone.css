@@ -60,7 +60,7 @@
   .ft-cities, .ph-swipe, :has(> table.sm-pre) { -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
   :has(> table.sm-pre) { overflow-x: auto; scrollbar-width: none; }
   /* small-text floor: no tag or timezone line under 14px */
-  .rh-bk-tz, .rh-bk-hint, .rh-ch-k { font-size: 15px; }
+  html body .rh-bk-tz, html body .rh-bk-hint, html body .rh-bk-note, .rh-ch-k { font-size: 15px; }
 }
 
 @media (max-width: 767px) {
