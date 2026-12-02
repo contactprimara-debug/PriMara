@@ -397,7 +397,7 @@ export const guidesPartForty4: Guide[] = [
       ),
       h3("What to say back to the patient"),
       p(
-        "A short note is enough: thank you for letting us know, the number is corrected, please call this one. If they ask how it happened, say you are checking the listings and do not guess about a cause."
+        "A short note is enough: thank you for letting us know, the number is corrected, please call this one. If they ask how it happened, say you are checking the listings and do not guess about a cause. The office can also give its own patients an easy way to correct their record through [a contact details update request page for existing patients or clients who changed phone, address or name](/guides/contact-details-update-request-page-for-existing-patients-or-clients-who-changed-phone-address-or-name), which staff then confirm by phone."
       ),
       h2("Stop it from happening again"),
       ul(

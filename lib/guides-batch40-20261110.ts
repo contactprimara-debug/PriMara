@@ -326,7 +326,7 @@ export const guidesPartForty3: Guide[] = [
       ),
       h2("Keep it from becoming noise"),
       p(
-        "If the alert fires on common words, tighten it. Quotation marks help, and a once-a-week digest is plenty for most offices. Delete alerts you no longer need; Google's page explains how to edit or delete one."
+        "If the alert fires on common words, tighten it. Quotation marks help, and a once-a-week digest is plenty for most offices. Delete alerts you no longer need; Google's page explains how to edit or delete one. A practice that watches its name this way can also measure how often people search it, since [the branded queries filter in the Search Console Performance report](/guides/separating-branded-from-non-branded-queries-in-the-search-console-performance-report-for-a-primary-care-practice) counts searches that include the practice name."
       ),
       p(
         "Add a recurring line to the [weekly 15-minute marketing check](/guides/a-weekly-15-minute-marketing-check-for-a-medical-practice-manager) so someone opens the alert emails on a set day and clears them."

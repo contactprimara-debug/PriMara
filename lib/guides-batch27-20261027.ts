@@ -780,7 +780,7 @@ export const guidesPartThirty: Guide[] = [
       ),
       h3("Tell staff what to do when a client breaks the rule"),
       p(
-        "Clients will sometimes text something clinical anyway. Write one short reply that every staff member can send: thank you for reaching out, text messages are not private or monitored all day, please call the office or bring this to your next session, and call 988 if you need help right now. Review any message that suggests risk with the clinician right away, and document how it was handled in the way your policies require."
+        "Clients will sometimes text something clinical anyway. Write one short reply that every staff member can send: thank you for reaching out, text messages are not private or monitored all day, please call the office or bring this to your next session, and call 988 if you need help right now. Review any message that suggests risk with the clinician right away, and document how it was handled in the way your policies require. The same plain approach applies when the clinician is delayed, as shown in [the running-late message template for a counseling practice that mentions no health details](/guides/therapist-running-late-message-for-a-counseling-practice-that-mentions-no-health-details), which keeps the text to a clock time and a phone number."
       ),
     ],
     faqs: [

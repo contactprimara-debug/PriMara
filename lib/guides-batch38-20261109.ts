@@ -449,7 +449,7 @@ export const guidesPartForty1: Guide[] = [
       ),
       h2("Signs the first month went well"),
       p(
-        "You can name what was done. You can open the things that changed. You know your baseline for calls, forms and visits. You have a plan for month two with specific items. And nobody asked you to give up ownership of anything, or promised a result they cannot control. If that is not what you have after 30 days, ask for it in writing, and read [how to read a marketing proposal](/guides/how-to-read-a-marketing-proposal-for-a-medical-practice-and-spot-guaranteed-ranking-promises) again with the contract beside it."
+        "You can name what was done. You can open the things that changed. You know your baseline for calls, forms and visits. You have a plan for month two with specific items. And nobody asked you to give up ownership of anything, or promised a result they cannot control. If that is not what you have after 30 days, ask for it in writing, and read [how to read a marketing proposal](/guides/how-to-read-a-marketing-proposal-for-a-medical-practice-and-spot-guaranteed-ranking-promises) again with the contract beside it. One number worth asking for early is the split between searches that name the practice and searches for care, which [the branded versus non-branded queries view in Search Console](/guides/separating-branded-from-non-branded-queries-in-the-search-console-performance-report-for-a-primary-care-practice) provides once the filter is available."
       ),
     ],
     faqs: [
