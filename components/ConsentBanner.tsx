@@ -39,6 +39,7 @@ function apply(granted: boolean) {
 export default function ConsentBanner() {
   const [open, setOpen] = useState(false);
   const [tucked, setTucked] = useState(false);
+  const [mini, setMini] = useState(false); // phones only: steps aside after the first scroll
   const firstBtn = useRef<HTMLButtonElement>(null);
   const boxRef = useRef<HTMLDivElement>(null);
 
@@ -107,6 +108,14 @@ export default function ConsentBanner() {
     };
   }, [open]);
 
+  useEffect(() => {
+    if (!open) { setMini(false); return; }
+    const mq = window.matchMedia("(max-width: 767px)");
+    const onScroll = () => { if (mq.matches && window.scrollY > 120) setMini(true); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [open]);
+
   function choose(granted: boolean) {
     try { localStorage.setItem(KEY, JSON.stringify({ a: granted, t: Date.now(), v: 1 })); } catch { /* ignore */ }
     apply(granted);
@@ -115,7 +124,7 @@ export default function ConsentBanner() {
 
   if (!open) return null;
   return (
-    <div ref={boxRef} role="dialog" aria-label="Privacy choice" className="cb" data-tucked={tucked ? "1" : "0"} aria-hidden={tucked || undefined}>
+    <div ref={boxRef} role="dialog" aria-label="Privacy choice" className="cb" data-tucked={tucked ? "1" : "0"} data-min={mini ? "1" : "0"} aria-hidden={tucked || mini || undefined}>
       <p className="cb-t">
         <span className="cb-long">We use analytics and ad cookies only if you accept. Decline and nothing is stored on your device.</span><span className="cb-short">Cookies only if you accept.</span>{" "}
         <a href="/privacy" style={{ color: "var(--gold)", textDecoration: "underline" }}>Privacy</a>
