@@ -372,7 +372,7 @@ export const guidesPartForty28: Guide[] = [
     title: "GA4 Data Redaction for a Counseling Practice Site",
     metaTitle: "GA4 Data Redaction for a Counseling Practice",
     metaDescription:
-      "How a counseling practice uses Google Analytics data redaction to keep emails and query parameters out of reports, and what it cannot catch. Call (561) 291-2681.",
+      "Turn on Google Analytics data redaction to keep emails and URL parameters out of reports at a counseling practice. Call (561) 291-2681.",
     answer:
       "Data redaction in Google Analytics 4 removes likely email addresses and any URL parameters you list from events before they are collected. A counseling practice turns it on under the web data stream, lists parameter names such as email, name or phone, tests the result, and still keeps private details out of page addresses.",
     author: "Gio LaRoche",
@@ -581,7 +581,7 @@ export const guidesPartForty28: Guide[] = [
     title: "Locked-Out Portal Help Page for a Primary Care Practice",
     metaTitle: "Locked-Out Portal Help Page, Primary Care",
     metaDescription:
-      "What a help page for patients locked out of the portal should say: why accounts lock, the reset steps and who to call, with no health details. Call (561) 291-2681.",
+      "What a portal help page for locked-out patients should say: why accounts lock, the reset steps and who to call. Call (561) 291-2681.",
     answer:
       "A locked-out portal help page tells a patient why the account locked, how to use the portal's own reset link or wait out the lock, and which office number to call if that fails. It asks for no health details, no password and no full birth date, and it never promises the office can unlock the account.",
     author: "Gio LaRoche",
