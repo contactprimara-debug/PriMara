@@ -52,3 +52,17 @@
   .pf span { margin-top: 10px; font: 600 17px/1.2 var(--font-ui), system-ui, sans-serif; color: var(--chalk); }
   .pf em { font: 400 14px/1 ui-monospace, Menlo, monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--smoke); font-style: normal; }
 }
+
+@media (max-width: 767px) {
+  /* swipe affordances: right-edge fade on rows and wide tables that scroll sideways */
+  .ft-cities, .ph-swipe, :has(> table.sm-pre) { -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
+  :has(> table.sm-pre) { overflow-x: auto; scrollbar-width: none; }
+  /* small-text floor: no tag or timezone line under 14px */
+  .rh-bk-tz, .rh-bk-hint, .rh-ch-k { font-size: 14px; }
+  .cb-t { line-height: 1.25; }
+}
+
+@media (max-width: 767px) {
+  /* inline-styled buttons that were fixed 40px tall: let long labels wrap instead of clipping */
+  main a[style*="height: 40px"], main a[style*="height:40px"] { height: auto !important; min-height: 48px; padding-top: 10px !important; padding-bottom: 10px !important; text-align: center; line-height: 1.3; }
+}
