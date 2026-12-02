@@ -57,6 +57,9 @@ const RESOURCES_LINKS = [
   { label: "Guides", href: "/guides" },
   { label: "Blog", href: "/blog" },
   { label: "FAQ", href: "/faq" },
+  { label: "Our Work", href: "/work" },
+  { label: "Practice Assessment", href: "/assessment" },
+  { label: "Mental Health Audit", href: "/mental-health-audit" },
 ];
 
 /* PERF (site-health #190, 2026-09-17): `cities` arrives as a PROP from the

@@ -454,7 +454,7 @@ export const guidesPartForty26: Guide[] = [
     links: [
       { href: "/guides/search-console-sitemaps-report-to-submit-a-sitemap-and-check-its-status-for-a-medical-practice-website", label: "Search Console Sitemaps Report", description: "Check the list Google reads." },
       { href: "/guides/page-indexing-report-in-google-search-console-explained-for-a-medical-practice-website", label: "Page Indexing Report Explained", description: "Where discovery problems show." },
-      { href: "/guides/questions-to-ask-a-web-host-or-maintenance-provider-about-support-response-time-for-a-medical-practice", label: "Questions For A Web Host", description: "Support response time." },
+      { href: "/guides/questions-to-ask-a-web-host-or-maintenance-provider-about-support-response-time-for-a-medical-practice-website", label: "Questions For A Web Host", description: "Support response time." },
       LOC,
     ],
   },
