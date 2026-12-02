@@ -1148,3 +1148,6 @@ html:not(.amb) :is(.rh-glow-a,.rh-glow-b,.rh-glow-c,.rh-mesh .m1,.rh-mesh .m2,.r
 
 /* card #917: ContactSection inputs are white; default placeholder was 2.5:1 */
 #contact-form input::placeholder { color: #595959; opacity: 1; }
+
+/* phone-only short consent copy (card #1027); shown only by phone.css */
+.cb-short { display: none; }

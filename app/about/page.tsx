@@ -1,3 +1,4 @@
+import PhoneFounders from "@/components/PhoneFounders";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { siteConfig } from "@/lib/siteConfig";
@@ -50,6 +51,8 @@ export default function AboutPage() {
         <p className="mt-2 text-base max-w-2xl" style={{ color: "var(--color-text-muted)" }}>
           Founder-led, nationwide.
         </p>
+
+        <PhoneFounders />
 
         <div className="mt-12 max-w-2xl">
           <h2 className="font-serif font-bold mb-4" style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem" }}>

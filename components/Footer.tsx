@@ -414,6 +414,7 @@ export default function Footer({
             Cities We Serve
           </p>
           <ul
+            className="ft-cities"
             style={{
               listStyle: "none",
               padding: 0,

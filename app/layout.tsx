@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Syne } from "next/font/google";
 import GAPageViews from "@/components/GAPageViews";
 import "./globals.css";
+import "./phone.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { footerCities } from "@/lib/location-links";
