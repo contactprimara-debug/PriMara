@@ -16,7 +16,7 @@ def shoot(base, out, widths, paths):
     with sync_playwright() as p:
         b = p.chromium.launch()
         for w in widths:
-            ctx = b.new_context(viewport={"width": w, "height": 900}, device_scale_factor=1)
+            ctx = b.new_context(viewport={"width": w, "height": 900}, device_scale_factor=1, reduced_motion=("reduce" if os.environ.get("REDUCE") else "no-preference"))
             pg = ctx.new_page()
             for path in paths:
                 pg.goto(base + path, wait_until="networkidle", timeout=60000)
@@ -42,9 +42,13 @@ def diff(a, b, tol):
             print(f"{f}: SIZE {A.size} vs {B.size}"); bad += 1; continue
         d = np.array(ImageChops.difference(A, B)).max(axis=2) > 24
         pct = 100.0 * d.mean()
+        # dense-block metric: sparse animated particles never fill a 64x64 block; a real layout/type change does
+        H, W = d.shape; hh, ww = H // 64 * 64, W // 64 * 64
+        blk = d[:hh, :ww].reshape(hh // 64, 64, ww // 64, 64).mean(axis=(1, 3))
+        dense = int((blk > 0.06).sum()); pct = max(pct, 100.0 if dense > 2 else 0.0)
         ys = np.where(d.any(axis=1))[0]
         rng = f" rows {ys.min()}-{ys.max()}" if len(ys) else ""
-        print(f"{f}: {pct:.3f}% px differ{rng} {'FAIL' if pct > tol else 'ok'}")
+        print(f"{f}: {100.0*d.mean():.3f}% px differ, {dense} dense blocks{rng} {'FAIL' if pct > tol else 'ok'}")
         if pct > tol:
             bad += 1
             Image.fromarray((d * 255).astype("uint8")).save(f"{b}/DIFF-{f}")

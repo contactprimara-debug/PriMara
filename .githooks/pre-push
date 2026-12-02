@@ -1,0 +1,9 @@
+#!/bin/sh
+# Desktop visual regression guard (card #1027). Blocks a push that changes desktop pixels.
+# Skip only when a desktop change was explicitly asked for: DESKTOP_CHANGE_OK=1 git push
+[ "$DESKTOP_CHANGE_OK" = "1" ] && exit 0
+cd "$(git rev-parse --show-toplevel)" || exit 0
+git diff --name-only origin/main...HEAD 2>/dev/null | grep -qE '^(app/.*\.(tsx|css)|components/|tailwind\.config)' || exit 0
+echo "pre-push: building and running desktop guard (1440, key pages)..."
+npx next build >/dev/null 2>&1 || { echo "build failed"; exit 1; }
+python3 scripts/desktop_guard.py || { echo "Desktop changed. If that was asked for: DESKTOP_CHANGE_OK=1 git push"; exit 1; }
