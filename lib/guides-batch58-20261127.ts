@@ -901,7 +901,7 @@ export const guidesPartForty21: Guide[] = [
         "If a directory lists an old address, fix it through the directory and your citation sheet. If a service page has almost no internal links, add a sentence linking to it from a related page, written as a real sentence rather than a list of links. If a link looks odd, do not rush to disavow it; note it and ask your SEO person."
       ),
       p(
-        "Do not buy links to raise the count. Earn them by being listed, by speaking in the community and by being useful to the people who refer to you."
+        "Do not buy links to raise the count. Earn them by being listed, by speaking in the community and by being useful to the people who refer to you. For a wider monthly summary that shows clicks, pages and queries together, see [the Search Console Insights guide to a plain monthly summary](/guides/reading-search-console-insights-for-a-medical-practice-website-as-a-plain-monthly-summary)."
       ),
     ],
     faqs: [

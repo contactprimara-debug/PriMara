@@ -311,7 +311,7 @@ export const guidesPartForty8: Guide[] = [
       ),
       h2("Do not treat calls as the whole picture"),
       p(
-        "Phone calls are one door. Patients also use forms and online requests, so add the form count from the same month before drawing a conclusion. A [monthly lead count sheet](/guides/monthly-lead-count-sheet-for-a-primary-care-practice) keeps calls and forms side by side."
+        "Phone calls are one door. Patients also use forms and online requests, so add the form count from the same month before drawing a conclusion. A [monthly lead count sheet](/guides/monthly-lead-count-sheet-for-a-primary-care-practice) keeps calls and forms side by side. To see how many website visitors who reach the appointment page go on to ask, build [a funnel exploration from landing page to form request for a primary care practice website](/guides/google-analytics-funnel-exploration-from-landing-page-to-form-request-for-a-primary-care-practice-website) alongside the call count."
       ),
       p(
         "Reports from different tools rarely agree to the digit, because each counts a call differently. Our guide to [comparing two marketing reports](/guides/comparing-two-marketing-reports-from-different-vendors-that-count-calls-and-forms-differently-for-a-practice-owner) explains what to expect. If your site reports key events in Google Analytics, that page describes how those events are defined, and a click on a phone link there is a different thing from a call that connects."

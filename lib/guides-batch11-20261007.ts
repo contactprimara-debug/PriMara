@@ -545,7 +545,7 @@ export const guidesPartFourteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Open Reports, then Acquisition, then Traffic acquisition. The default grouping sorts sessions by channel, such as Organic Search, Direct, Referral, Organic Social and Paid Search. For a practice, Organic Search is the channel your local SEO work should grow, and Direct often includes people typing your address or opening a saved link. Note whether Organic Search grew or shrank against last month, and treat a small change in a low-traffic month as noise rather than a trend."
+        "text": "Open Reports, then Acquisition, then Traffic acquisition. The default grouping sorts sessions by channel, such as Organic Search, Direct, Referral, Organic Social and Paid Search. For a practice, Organic Search is the channel your local SEO work should grow, and Direct often includes people typing your address or opening a saved link. Note whether Organic Search grew or shrank against last month, and treat a small change in a low-traffic month as noise rather than a trend. For a closer look at each channel row and the two traps that distort the table, read [the traffic acquisition report for a counseling practice website](/guides/reading-the-google-analytics-traffic-acquisition-report-to-see-how-visitors-reach-a-counseling-practice-website) before you write the numbers in your monthly log."
       },
       {
         "type": "h2",

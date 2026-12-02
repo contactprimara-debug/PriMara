@@ -621,7 +621,7 @@ export const guidesPartForty3: Guide[] = [
       ),
       h2("Turn it into one fix per month"),
       p(
-        "Pick the busiest landing page with the fewest key events. Change one thing: move the contact option up, rewrite the opening sentence to match the question people ask, or add a short FAQ. Write down the date, then look again after four to six weeks."
+        "Pick the busiest landing page with the fewest key events. Change one thing: move the contact option up, rewrite the opening sentence to match the question people ask, or add a short FAQ. Write down the date, then look again after four to six weeks. To see where visitors leave between that page and the request, build [a funnel exploration from landing page to form request for a primary care practice website](/guides/google-analytics-funnel-exploration-from-landing-page-to-form-request-for-a-primary-care-practice-website) and read the biggest drop first."
       ),
       p(
         "Do not treat a one-month change as proof. A small practice may have only a few dozen landing sessions per page, so small differences can be chance. Keep the notes in the same sheet as your monthly [Search Console query review](/guides/reading-the-top-search-console-queries-each-month-to-find-the-questions-new-clients-ask-a-counseling-practice) so you can see which questions lead to which pages."

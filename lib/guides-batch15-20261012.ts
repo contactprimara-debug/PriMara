@@ -1133,7 +1133,7 @@ export const guidesPartEighteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "In Google Analytics 4, open the traffic acquisition report and add the source and medium or campaign as a column. Look for your labels, then compare sessions, engaged sessions and key events such as form submissions or call taps for each placement."
+        "text": "In Google Analytics 4, open the traffic acquisition report and add the source and medium or campaign as a column. Look for your labels, then compare sessions, engaged sessions and key events such as form submissions or call taps for each placement. Our walkthrough of [the traffic acquisition report for a counseling practice website](/guides/reading-the-google-analytics-traffic-acquisition-report-to-see-how-visitors-reach-a-counseling-practice-website) explains each channel row and shows where tagged links appear beside organic search and direct visits."
       },
       {
         "type": "p",

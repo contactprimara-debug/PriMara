@@ -104,7 +104,7 @@ export const guidesPartForty23: Guide[] = [
         "Google tries to crawl a sitemap as soon as you submit it. After a successful read, it keeps recrawling the file at its own pace, separate from the normal crawl of your pages. Google also says that it may not crawl every URL in the list, since that depends on the size and activity of the site."
       ),
       p(
-        "That matters when you report to an owner. A Success status says the file was read. It does not say a page is indexed. For that, check the page itself with the [URL Inspection tool](/guides/checking-a-newly-published-page-with-the-search-console-url-inspection-tool-at-a-medical-practice) or read the [page indexing report](/guides/page-indexing-report-in-google-search-console-explained-for-a-medical-practice-website)."
+        "That matters when you report to an owner. A Success status says the file was read. It does not say a page is indexed. For that, check the page itself with the [URL Inspection tool](/guides/checking-a-newly-published-page-with-the-search-console-url-inspection-tool-at-a-medical-practice) or read the [page indexing report](/guides/page-indexing-report-in-google-search-console-explained-for-a-medical-practice-website). If new pages still seem slow to appear even with a healthy sitemap, [the Search Console Crawl Stats report for a medical practice website](/guides/reading-the-search-console-crawl-stats-report-for-a-medical-practice-website-and-when-to-ignore-it) shows whether Google is reaching the server at all."
       ),
       h2("When to resubmit and what the report leaves out"),
       p(
@@ -217,7 +217,7 @@ export const guidesPartForty23: Guide[] = [
       ),
       h2("Write down the result"),
       p(
-        "Keep a short note with the date, the device, what you tapped and what appeared. If the event later drops to zero, that note tells the next person what a healthy test looked like. It also gives you something to compare against the office call log described in our guide to [tracking phone calls from a medical website](/guides/tracking-phone-calls-from-a-medical-website)."
+        "Keep a short note with the date, the device, what you tapped and what appeared. If the event later drops to zero, that note tells the next person what a healthy test looked like. It also gives you something to compare against the office call log described in our guide to [tracking phone calls from a medical website](/guides/tracking-phone-calls-from-a-medical-website). Once the test passes, spend ten minutes with [the Google Analytics Events report guide for a primary care practice website](/guides/reading-the-google-analytics-events-report-to-see-which-actions-visitors-take-on-a-primary-care-practice-website) a day later to confirm the new event count looks sensible beside page views."
       ),
     ],
     faqs: [

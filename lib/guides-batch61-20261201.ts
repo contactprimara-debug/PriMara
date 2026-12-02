@@ -688,7 +688,7 @@ export const guidesPartForty24: Guide[] = [
         "That last point matters most for a counseling practice. A person who lands, finds the number and taps it has done what the page was built for. Pair the engagement numbers with your phone-tap and form events from [setting up GA4 key events for phone calls and form requests](/guides/setting-up-ga4-key-events-for-phone-calls-and-form-requests-on-a-counseling-practice-website). The pair tells you whether a quiet page still produced contact."
       ),
       p(
-        "Write the three numbers in a short note, add one sentence about what you will change or leave alone, and file it. Over a year, twelve notes will show you which pages are carrying the site."
+        "Write the three numbers in a short note, add one sentence about what you will change or leave alone, and file it. Over a year, twelve notes will show you which pages are carrying the site. If engagement looks healthy but requests stay low, [a funnel exploration from landing page to form request for a primary care practice website](/guides/google-analytics-funnel-exploration-from-landing-page-to-form-request-for-a-primary-care-practice-website) shows which step loses the visitors."
       ),
     ],
     faqs: [

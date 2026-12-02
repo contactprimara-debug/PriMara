@@ -959,7 +959,7 @@ export const guidesPartThirtySeven: Guide[] = [
         "A medical practice website might get a few hundred visits a month. Staff open it to check hours, managers test the contact form, a marketer clicks around after each update. On a site that small, those visits are a visible share of the total, and a test form submission can show up as a lead that never was."
       ),
       p(
-        "Inflated numbers cause bad decisions. A practice that believes it received eight form leads when five were tests may stop looking for the reason leads are low. Cleaning the data is a one-time task that makes every later report more trustworthy."
+        "Inflated numbers cause bad decisions. A practice that believes it received eight form leads when five were tests may stop looking for the reason leads are low. Cleaning the data is a one-time task that makes every later report more trustworthy. Staff sessions usually land in the Direct row, so open [the traffic acquisition report for a counseling practice website](/guides/reading-the-google-analytics-traffic-acquisition-report-to-see-how-visitors-reach-a-counseling-practice-website) before and after the filter is active to see how much that row changes."
       ),
       h2("Step by step"),
       ol(
