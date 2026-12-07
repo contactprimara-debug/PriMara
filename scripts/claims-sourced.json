@@ -1,0 +1,81 @@
+{
+ "note": "Duration claims already present on this site's own pages at rollout (2026-12-07, card #1099). New claims must be added here WITH the client page they are quoted from.",
+ "claims": [
+  {
+   "claim": "3 minute",
+   "source": "Primara365 site content: as published in app/assessment/page.tsx (e.g. \"3 Minutes\")"
+  },
+  {
+   "claim": "4 hour",
+   "source": "Primara365 site content: as published in lib/case-studies.ts (e.g. \"4 hours\")"
+  },
+  {
+   "claim": "5 minute",
+   "source": "Primara365 site content: as published in lib/guides-batch38-20261109.ts (e.g. \"5 min\")"
+  },
+  {
+   "claim": "6 hour",
+   "source": "Primara365 site content: as published in lib/case-studies.ts (e.g. \"6 hours\")"
+  },
+  {
+   "claim": "9 hour",
+   "source": "Primara365 site content: as published in lib/guides-batch56-20261125.ts (e.g. \"9 hours\")"
+  },
+  {
+   "claim": "10 minute",
+   "source": "Primara365 site content: as published in app/api/book/done/route.ts, lib/guides-batch38-20261109.ts (+2 more) (e.g. \"10 minutes\")"
+  },
+  {
+   "claim": "12 hour",
+   "source": "Primara365 site content: as published in lib/guides-batch57-20261126.ts (e.g. \"12 hours\")"
+  },
+  {
+   "claim": "15 minute",
+   "source": "Primara365 site content: as published in lib/guides-batch15-20261012.ts, lib/guides-batch16-20261012.ts (+11 more) (e.g. \"15-minute\")"
+  },
+  {
+   "claim": "20 hour",
+   "source": "Primara365 site content: as published in lib/guides-batch48-20261118.ts (e.g. \"20 hours\")"
+  },
+  {
+   "claim": "20 minute",
+   "source": "Primara365 site content: as published in lib/guides-batch11-20261007.ts, lib/guides-batch17-20261013.ts (+5 more) (e.g. \"20-minute\")"
+  },
+  {
+   "claim": "24 hour",
+   "source": "Primara365 site content: as published in app/contact/page.tsx, app/thank-you/page.tsx (+11 more) (e.g. \"24 hours\")"
+  },
+  {
+   "claim": "25 minute",
+   "source": "Primara365 site content: as published in lib/guides-batch38-20261109.ts (e.g. \"25 min\")"
+  },
+  {
+   "claim": "30 minute",
+   "source": "Primara365 site content: as published in app/api/book/done/route.ts, app/api/book/route.ts (+21 more) (e.g. \"30 minute\")"
+  },
+  {
+   "claim": "40 minute",
+   "source": "Primara365 site content: as published in lib/guides-batch17-20261013.ts (e.g. \"40 minutes\")"
+  },
+  {
+   "claim": "48 hour",
+   "source": "Primara365 site content: as published in app/assessment/quiz/page.tsx, app/locations/review-generation-west-palm-beach/page.tsx (+15 more) (e.g. \"48 hours\")"
+  },
+  {
+   "claim": "50 minute",
+   "source": "Primara365 site content: as published in lib/guides-batch17-20261013.ts (e.g. \"50 minutes\")"
+  },
+  {
+   "claim": "60 minute",
+   "source": "Primara365 site content: as published in app/how-it-works/page.tsx, lib/guides-batch17-20261013.ts (e.g. \"60-minute\")"
+  },
+  {
+   "claim": "72 hour",
+   "source": "Primara365 site content: as published in lib/case-studies.ts, lib/guides-batch4-20260925.ts (e.g. \"72-hour\")"
+  },
+  {
+   "claim": "500 hour",
+   "source": "Primara365 site content: as published in lib/guides-batch25-20261023.ts (e.g. \"500 hours\")"
+  }
+ ]
+}
