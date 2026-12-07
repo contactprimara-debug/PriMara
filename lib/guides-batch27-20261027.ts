@@ -741,7 +741,7 @@ export const guidesPartThirty: Guide[] = [
       "A texting between sessions policy page says which texts the practice accepts, such as scheduling, tells clients to keep clinical content out of text messages, gives realistic response times, explains how to use the secure portal, and states that texting is not for emergencies. It includes consent and opt out wording and the 988 number.",
     author: "Gio LaRoche",
     publishDate: "2026-10-27T09:00:00Z",
-    dateModified: "2026-11-02",
+    dateModified: "2026-12-07",
     readMinutes: 6,
     sections: [
       h2("Why clients text, and why the practice needs a policy"),
@@ -1311,7 +1311,7 @@ export const guidesPartThirty: Guide[] = [
       ),
       h3("Set a date to reopen or review"),
       p(
-        "A closed panel is rarely permanent. Put a monthly reminder on the practice manager's calendar to review the status, and update the date on the page each time, even when nothing changes. A page that says it was updated last spring tells visitors it may be out of date. Counseling practices that close their schedule can use [what to pause in marketing when a counseling practice is full](/guides/what-to-pause-in-marketing-when-a-counseling-practice-has-a-full-caseload-and-a-waitlist) for the ad, listing and profile side of the same decision."
+        "A closed panel is rarely permanent. Put a monthly reminder on the practice manager's calendar to review the status, and update the date on the page each time, even when nothing changes. A page that says it was updated last spring tells visitors it may be out of date. Counseling practices that close their schedule can use [what to pause in marketing when a counseling practice is full](/guides/what-to-pause-in-marketing-when-a-counseling-practice-has-a-full-caseload-and-a-waitlist) for the ad, listing and profile side of the same decision. When a place opens up, a three-sentence offer such as the one in [this earlier-appointment waitlist message guide](/guides/a-message-that-offers-an-earlier-appointment-from-the-waitlist-for-a-primary-care-practice-without-health-details) lets the front desk move quickly without revealing anything about anyone else."
       ),
     ],
     faqs: [

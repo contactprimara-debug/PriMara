@@ -356,7 +356,7 @@ export const guidesPartForty21: Guide[] = [
       "A page about photo ID and insurance cards should give the real reason the office asks, say what happens to the copy, and say what to do if the patient has neither with them. Never ask patients to email scans of either. Invite questions by phone.",
     author: "Gio LaRoche",
     publishDate: "2026-11-27T15:15:00Z",
-    dateModified: "2026-11-27",
+    dateModified: "2026-12-07",
     readMinutes: 5,
     sections: [
       h2("The request that surprises people"),
@@ -385,7 +385,7 @@ export const guidesPartForty21: Guide[] = [
       ),
       h2("Wording that does not alarm"),
       p(
-        "Keep the tone routine. Something like: we ask every new patient to bring a photo ID and the current insurance card, so we can match the visit to the right record and the right plan. Avoid fraud language on the request itself. Save the warning for the line about messages the practice will never send. Patients the office already knows need a different page when their plan changes, so link this one to an [insurance card update request page for existing patients](/guides/insurance-card-update-request-page-for-existing-patients-of-a-primary-care-practice-without-sharing-health-details) that asks only for the new plan details."
+        "Keep the tone routine. Something like: we ask every new patient to bring a photo ID and the current insurance card, so we can match the visit to the right record and the right plan. Avoid fraud language on the request itself. Save the warning for the line about messages the practice will never send. Patients the office already knows need a different page when their plan changes, so link this one to an [insurance card update request page for existing patients](/guides/insurance-card-update-request-page-for-existing-patients-of-a-primary-care-practice-without-sharing-health-details) that asks only for the new plan details. When a caller says they are switching from another doctor, the desk can point them to [a transferring care from another doctor page for a primary care practice](/guides/transferring-care-from-another-doctor-page-for-a-primary-care-practice) for what to request and bring."
       ),
       ul(
         "Do not make claims about how your system prevents identity theft.",

@@ -827,7 +827,7 @@ export const guidesPartThirtyOne: Guide[] = [
         "If you need a space to feed or change a baby, ask at check-in and we will tell you what we can offer."
       ),
       p(
-        "Read each line aloud with the front desk and change anything they would not say naturally. A policy that sounds like a warning drives families away, while one that sounds like a plan keeps them. Review it once a year, and update it the same day if the lobby, the lease or the insurance terms change."
+        "Read each line aloud with the front desk and change anything they would not say naturally. A policy that sounds like a warning drives families away, while one that sounds like a plan keeps them. Review it once a year, and update it the same day if the lobby, the lease or the insurance terms change. The same attention to what others can see applies to a check-in screen, which [this guide to a privacy note for a check-in tablet](/guides/a-privacy-note-for-the-check-in-tablet-or-kiosk-in-a-primary-care-waiting-room-that-mentions-no-health-details) covers."
       ),
     ],
     faqs: [

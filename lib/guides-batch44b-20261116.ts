@@ -159,7 +159,7 @@ export const guidesPartForty7B: Guide[] = [
       "For a staff training day, state the date, say the office is closed, and tell patients exactly what to do instead: who to call for urgent needs and when you reopen. Put the same wording on the website, the Google Business Profile special hours and the phone greeting, and remove all three the next morning.",
     author: "Liam Costello",
     publishDate: "2026-11-16T14:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-07",
     readMinutes: 4,
     sections: [
       h2("A closure that is not a holiday"),

@@ -819,7 +819,7 @@ export const guidesPartThirtyFour: Guide[] = [
       "State on the website that sessions are by appointment only, list the days and times clinicians usually see clients, and give a phone number and form for requests. On Google, enter the real session days as hours, or mark the profile appointment only if the option fits, and keep every listing identical.",
     author: "Gio LaRoche",
     publishDate: "2026-10-30T15:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-07",
     readMinutes: 5,
     sections: [
       h2("Appointment only does not mean hours do not matter"),
@@ -851,7 +851,7 @@ export const guidesPartThirtyFour: Guide[] = [
       ),
       h3("Tell people when a human will answer"),
       p(
-        "Callers care most about the reply time. A single sentence such as \"Calls and messages are answered Monday to Friday; we return messages within one business day\" sets that expectation. If the practice closes for a stretch, follow the approach in our guide to [out-of-office coverage notices](/guides/vacation-and-out-of-office-coverage-notices-for-a-therapy-practice)."
+        "Callers care most about the reply time. A single sentence such as \"Calls and messages are answered Monday to Friday; we return messages within one business day\" sets that expectation. If the practice closes for a stretch, follow the approach in our guide to [out-of-office coverage notices](/guides/vacation-and-out-of-office-coverage-notices-for-a-therapy-practice). On days the whole office is shut for training, use the notice described in [closed-for-a-staff-training-day wording for the website, Google profile and phone greeting](/guides/closed-for-a-staff-training-day-wording-on-the-website-google-profile-and-phone-greeting-of-a-medical-or-counseling-practice) on the site, the profile and the phone greeting."
       ),
       h2("Keep the check simple"),
       ol(
@@ -1161,7 +1161,7 @@ export const guidesPartThirtyFour: Guide[] = [
       ),
       h2("An example month, for illustration only"),
       p(
-        "Imagine a practice that logs 24 first-time calls and 11 online requests in a month, which makes 35 inquiries. Suppose 19 of them end with a booked first visit. That is a little over half, and the sheet shows where the rest went: six were out of network, five never answered the callback and five could not find a time. The owner now has three separate problems with three separate fixes, instead of one vague feeling that marketing is not working. These numbers are made up to show the method, not a benchmark. Once you have three months of numbers, [setting simple monthly goals for calls and forms](/guides/setting-simple-monthly-goals-for-calls-and-forms-for-a-small-medical-practice-website) shows how to turn the average into a modest goal and a named plan. The totals from the sheet can feed a [plain monthly note to the owner](/guides/plain-monthly-note-to-a-practice-owner-summarizing-calls-forms-and-one-change-made-without-technical-terms) that fits on half a page."
+        "Imagine a practice that logs 24 first-time calls and 11 online requests in a month, which makes 35 inquiries. Suppose 19 of them end with a booked first visit. That is a little over half, and the sheet shows where the rest went: six were out of network, five never answered the callback and five could not find a time. The owner now has three separate problems with three separate fixes, instead of one vague feeling that marketing is not working. These numbers are made up to show the method, not a benchmark. Once you have three months of numbers, [setting simple monthly goals for calls and forms](/guides/setting-simple-monthly-goals-for-calls-and-forms-for-a-small-medical-practice-website) shows how to turn the average into a modest goal and a named plan. The totals from the sheet can feed a [plain monthly note to the owner](/guides/plain-monthly-note-to-a-practice-owner-summarizing-calls-forms-and-one-change-made-without-technical-terms) that fits on half a page. You can add a tab to the same sheet for search data, which [this guide to exporting Search Console performance data each month](/guides/exporting-search-console-performance-data-to-a-spreadsheet-each-month-for-a-primary-care-practice-website) shows how to fill from a single export."
       ),
     ],
     faqs: [
@@ -1431,7 +1431,7 @@ export const guidesPartThirtyFour: Guide[] = [
       ),
       h2("Train the desk with a two-minute drill"),
       p(
-        "Role-play three calls with the team: a person who wants to become a patient, a caller whose plan you do not accept and a wrong number. Practice filling in the seven fields for each. Staff who rehearse the log find it quick, and the wording of outcomes becomes consistent, which makes the monthly count trustworthy. A [quarterly secret-shopper test](/guides/a-quarterly-secret-shopper-test-of-the-website-and-phone-line-for-a-counseling-practice-using-staff-and-no-real-patients) using a staff member and made-up details checks the same calls from the caller's side."
+        "Role-play three calls with the team: a person who wants to become a patient, a caller whose plan you do not accept and a wrong number. Practice filling in the seven fields for each. Staff who rehearse the log find it quick, and the wording of outcomes becomes consistent, which makes the monthly count trustworthy. A [quarterly secret-shopper test](/guides/a-quarterly-secret-shopper-test-of-the-website-and-phone-line-for-a-counseling-practice-using-staff-and-no-real-patients) using a staff member and made-up details checks the same calls from the caller's side. When the patient does not pick up the callback, the desk can send the wording in [a second-attempt follow-up for a new patient inquiry that does not answer the callback](/guides/second-attempt-follow-up-when-a-new-patient-inquiry-does-not-answer-the-callback-for-a-primary-care-practice) so the second try is polite and short."
       ),
     ],
     faqs: [

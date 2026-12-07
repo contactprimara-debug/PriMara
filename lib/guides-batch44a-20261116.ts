@@ -424,7 +424,7 @@ export const guidesPartForty7A: Guide[] = [
       "Send practice email from a name patients know, such as the practice name, and use a plain subject line that says what the message is without health details: 'Your appointment on Tuesday' or 'Message from Riverside Family Medicine'. Avoid all caps, urgency tricks and anything that reveals a diagnosis, visit reason or provider specialty.",
     author: "Liam Costello",
     publishDate: "2026-11-16T14:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-07",
     readMinutes: 5,
     sections: [
       h2("Two lines decide whether the email is read"),

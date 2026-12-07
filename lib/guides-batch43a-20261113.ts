@@ -271,7 +271,7 @@ export const guidesPartForty6A: Guide[] = [
       ),
       h3("The emergency line"),
       p(
-        "Whatever the hours, include a plain note that emergencies should be handled by calling 911 and that the website and voicemail are not monitored for urgent needs. The [office versus 911 page](/guides/when-to-call-the-office-versus-911-or-urgent-care-page-for-a-primary-care-practice) has wording to adapt."
+        "Whatever the hours, include a plain note that emergencies should be handled by calling 911 and that the website and voicemail are not monitored for urgent needs. The [office versus 911 page](/guides/when-to-call-the-office-versus-911-or-urgent-care-page-for-a-primary-care-practice) has wording to adapt. Record the after-hours message with [the voicemail greeting script for a counseling practice that protects privacy](/guides/voicemail-greeting-script-for-a-counseling-practice-that-protects-privacy), so callers hear the hours and the call-back promise without any health details."
       ),
       h2("What to do on Google Business Profile"),
       p(

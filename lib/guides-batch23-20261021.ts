@@ -681,7 +681,7 @@ export const guidesPartTwentySix: Guide[] = [
       ),
       h2("Crisis information in both languages"),
       p(
-        "The 988 Lifeline offers support in Spanish, and the page should state how to reach it in both versions. Keep the crisis box at the top of the Spanish page where it is as prominent as on the English one."
+        "The 988 Lifeline offers support in Spanish, and the page should state how to reach it in both versions. Keep the crisis box at the top of the Spanish page where it is as prominent as on the English one. The phone line should match the page, so record the greeting in both languages using [this bilingual voicemail greeting guide for a primary care practice](/guides/a-bilingual-voicemail-greeting-wording-page-for-a-primary-care-practice-without-clinical-claims) as a model."
       ),
       p(
         "Check the Spanish page whenever the English one changes. Pages drift apart quietly, and a Spanish hours line that is a month out of date sends a person to a locked door."

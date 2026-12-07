@@ -279,7 +279,7 @@ export const guidesPartForty18: Guide[] = [
       "Let a patient type a phone number the way they write it, with spaces, dashes or parentheses. Use a telephone field, do not force one format, clean the number after the form is sent, and show a plain example under the label so nobody is rejected for punctuation.",
     author: "Gio LaRoche",
     publishDate: "2026-11-25T20:00:00Z",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-07",
     readMinutes: 5,
     sections: [
       h2("The number that gets bounced"),
@@ -732,7 +732,7 @@ export const guidesPartForty18: Guide[] = [
       "When a new patient inquiry does not answer your callback, try once more the same day by a different method, leave a short voicemail with only the practice name and number, send a brief email, and stop after a set number of tries. Log every attempt.",
     author: "Gio LaRoche",
     publishDate: "2026-11-25T20:00:00Z",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-07",
     readMinutes: 6,
     sections: [
       h2("The inquiry that goes quiet"),

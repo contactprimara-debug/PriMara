@@ -355,7 +355,7 @@ export const guidesPartThirtyFive: Guide[] = [
         "Hello, this is the front desk at [Practice name]. Thank you for coming in on [day]. To book your next visit, use [link] or call [number]. For an emergency, call 911, or call or text 988. Reply STOP to end texts."
       ),
       p(
-        "That is the whole message. It names no service, no clinician and no reason. If the client chose email, use the same words with a subject line that is just the practice name, and add the portal link for non-urgent questions."
+        "That is the whole message. It names no service, no clinician and no reason. If the client chose email, use the same words with a subject line that is just the practice name, and add the portal link for non-urgent questions. Tell the client in the same message how and when the clinician replies to texts, as set out in [this texting between sessions policy page for a counseling practice](/guides/texting-between-sessions-policy-page-for-a-counseling-practice), so expectations are clear from week one."
       ),
       p(
         "Read it as if you were a roommate glancing at the lock screen. If anything in it would tell you why someone is in treatment, take it out and send the plainer version."
@@ -536,7 +536,7 @@ export const guidesPartThirtyFive: Guide[] = [
         "Review again each quarter, because patient habits and your schedule change."
       ),
       p(
-        "This works best when the page fits the rest of your same-day messaging. Pair it with the advice in [getting found for same-day and walk-in visits](/guides/getting-found-for-same-day-and-walk-in-visits-as-a-primary-care-practice) and your [cancellation list guide](/guides/cancellation-list-and-same-day-openings-for-a-primary-care-practice), and use the same tone as your [call-to-action wording](/guides/call-to-action-button-wording-on-a-counseling-practice-website-book-request-or-contact) elsewhere."
+        "This works best when the page fits the rest of your same-day messaging. Pair it with the advice in [getting found for same-day and walk-in visits](/guides/getting-found-for-same-day-and-walk-in-visits-as-a-primary-care-practice) and your [cancellation list guide](/guides/cancellation-list-and-same-day-openings-for-a-primary-care-practice), and use the same tone as your [call-to-action wording](/guides/call-to-action-button-wording-on-a-counseling-practice-website-book-request-or-contact) elsewhere. When a cancelled slot should go to someone already waiting, [a short message that offers the earlier time and a reply deadline](/guides/a-message-that-offers-an-earlier-appointment-from-the-waitlist-for-a-primary-care-practice-without-health-details) keeps the process fair and quick."
       ),
       h2("Where the button should sit"),
       ul(
@@ -636,7 +636,7 @@ export const guidesPartThirtyFive: Guide[] = [
         "Keep the change if the gap shrinks. If it does not, try the next cause."
       ),
       p(
-        "Google's counts and your phone logs are measured differently, so expect them not to match exactly. Look at the trend over weeks, not the difference on a single day. The monthly [search terms report on the same profile](/guides/reading-the-google-business-profile-search-terms-report-each-month-to-see-how-patients-find-a-primary-care-practice) shows what people typed before they tapped, which can help you read a rise or fall in call taps. If you also use a tracking number, the [monthly call report guide](/guides/reading-a-monthly-call-report-from-a-tracking-number-for-a-medical-practice-without-recordings-or-caller-names) shows how to read its answered and missed columns next to these taps."
+        "Google's counts and your phone logs are measured differently, so expect them not to match exactly. Look at the trend over weeks, not the difference on a single day. The monthly [search terms report on the same profile](/guides/reading-the-google-business-profile-search-terms-report-each-month-to-see-how-patients-find-a-primary-care-practice) shows what people typed before they tapped, which can help you read a rise or fall in call taps. If you also use a tracking number, the [monthly call report guide](/guides/reading-a-monthly-call-report-from-a-tracking-number-for-a-medical-practice-without-recordings-or-caller-names) shows how to read its answered and missed columns next to these taps. If callers keep phoning outside set hours, [by-appointment-only hours wording for a counseling practice website and Google profile](/guides/by-appointment-only-hours-wording-for-a-counseling-practice-website-and-google-profile) explains how to say so on the website and the Google profile."
       ),
     ],
     faqs: [

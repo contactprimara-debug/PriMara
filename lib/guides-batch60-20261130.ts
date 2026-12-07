@@ -499,7 +499,7 @@ export const guidesPartForty23: Guide[] = [
         "Say that the office will not answer medical questions by text, and point to the phone line instead."
       ),
       p(
-        "Texting rules matter here. If your office uses text for check-in, link to your [text message opt-in wording](/guides/text-message-opt-in-wording-on-web-forms-for-a-primary-care-practice) so patients agree to receive replies before they arrive. Our guide to [text message marketing compliance](/guides/text-message-marketing-compliance-for-a-medical-practice) explains why a check-in text should stay separate from promotional messages."
+        "Texting rules matter here. If your office uses text for check-in, link to your [text message opt-in wording](/guides/text-message-opt-in-wording-on-web-forms-for-a-primary-care-practice) so patients agree to receive replies before they arrive. Our guide to [text message marketing compliance](/guides/text-message-marketing-compliance-for-a-medical-practice) explains why a check-in text should stay separate from promotional messages. Patients who do come inside may use a tablet at the desk, where [a short privacy note and a few screen settings](/guides/a-privacy-note-for-the-check-in-tablet-or-kiosk-in-a-primary-care-waiting-room-that-mentions-no-health-details) keep the next person from seeing the last entry."
       ),
       h2("Prepare the front desk"),
       p(

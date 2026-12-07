@@ -927,7 +927,7 @@ export const guidesPartTwentyTwo: Guide[] = [
         "Once a month, compare three numbers: booking button clicks in analytics, completed bookings in the scheduling system, and new patients reported at check-in. They will never match exactly, but the ratio between them should stay roughly stable. A sudden fall in clicks suggests a design or tracking problem; a fall in completions with steady clicks suggests the booking tool itself has become harder to use."
       ),
       p(
-        "Write down what you find each month. The context matters more than the exact figures, and it makes next quarter's report much easier to read. The booking button click counts you compare each month come from the Events report, which is explained step by step in [the Google Analytics Events report guide for a primary care practice website](/guides/reading-the-google-analytics-events-report-to-see-which-actions-visitors-take-on-a-primary-care-practice-website)."
+        "Write down what you find each month. The context matters more than the exact figures, and it makes next quarter's report much easier to read. The booking button click counts you compare each month come from the Events report, which is explained step by step in [the Google Analytics Events report guide for a primary care practice website](/guides/reading-the-google-analytics-events-report-to-see-which-actions-visitors-take-on-a-primary-care-practice-website). After the tracking is working, [a Google Analytics path exploration](/guides/using-a-google-analytics-path-exploration-to-see-which-pages-visitors-open-after-the-contact-page-of-a-counseling-practice) can show which pages visitors opened just before they reached the booking step."
       ),
     ],
     faqs: [

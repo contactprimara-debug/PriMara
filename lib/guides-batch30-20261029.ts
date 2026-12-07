@@ -744,7 +744,7 @@ export const guidesPartThirtyThree: Guide[] = [
         "Log how many missed-call texts go out each week and how many produce a reply or a booked visit. If you already track calls from your website and your Google profile, as described in the guide to [tracking phone calls from a medical website](/guides/tracking-phone-calls-from-a-medical-website), compare the share of calls answered before and after. A practice that answers most calls live may find the text back barely used, and that is fine. Write down at the same time when the office returns calls and portal messages, as laid out in a [message return window page for a primary care practice](/guides/message-return-window-page-for-a-primary-care-practice-that-says-when-the-office-returns-calls-and-portal-messages), so the text and the page promise the same thing."
       ),
       p(
-        "Fix the cause too. If missed calls cluster at one time of day, a schedule change or a [phone menu that does not lose new patients](/guides/phone-menus-and-call-routing-for-a-medical-practice-that-do-not-lose-new-patients) will do more than any text. Treat the text back as the safety net and staffing as the answer. A similar standard reply can cover Facebook and Instagram, as shown in the [reply rule for social media messages](/guides/reply-rule-for-facebook-and-instagram-messages-to-a-medical-practice-page-without-health-details)."
+        "Fix the cause too. If missed calls cluster at one time of day, a schedule change or a [phone menu that does not lose new patients](/guides/phone-menus-and-call-routing-for-a-medical-practice-that-do-not-lose-new-patients) will do more than any text. Treat the text back as the safety net and staffing as the answer. A similar standard reply can cover Facebook and Instagram, as shown in the [reply rule for social media messages](/guides/reply-rule-for-facebook-and-instagram-messages-to-a-medical-practice-page-without-health-details). If the first text also goes unanswered, the next contact should use different words, such as [a second-attempt follow-up for a new patient inquiry that does not answer the callback](/guides/second-attempt-follow-up-when-a-new-patient-inquiry-does-not-answer-the-callback-for-a-primary-care-practice), instead of repeating the first message."
       ),
     ],
     faqs: [
@@ -1306,7 +1306,7 @@ export const guidesPartThirtyThree: Guide[] = [
       "An auto reply to a new client inquiry should confirm the message arrived, say who will answer and when, give the office phone number, point to 988 and 911 for emergencies and ask for no health details. Send it from a real practice address, keep it short and only promise the reply time you reliably meet.",
     author: "Gio LaRoche",
     publishDate: "2026-10-29T15:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-07",
     readMinutes: 5,
     sections: [
       h2("The minute after someone presses send"),

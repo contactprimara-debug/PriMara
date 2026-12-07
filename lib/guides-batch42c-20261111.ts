@@ -348,7 +348,7 @@ export const guidesPartForty5C: Guide[] = [
         "A vendor changed the form or reminder tool and nobody rechecked delivery."
       ),
       p(
-        "Any one of these is a reason to ask your provider for a delivery test the same week. If patients report fake messages sent in your name, see what to tell them in [scam texts and emails that impersonate a medical practice](/guides/scam-texts-and-emails-that-impersonate-a-medical-practice-what-to-tell-patients)."
+        "Any one of these is a reason to ask your provider for a delivery test the same week. If patients report fake messages sent in your name, see what to tell them in [scam texts and emails that impersonate a medical practice](/guides/scam-texts-and-emails-that-impersonate-a-medical-practice-what-to-tell-patients). Authentication gets the message delivered, but a recognizable sender name and subject line get it opened, as [a subject line and sender name checklist for practice emails](/guides/email-subject-line-and-sender-name-checklist-for-practice-emails-so-patients-recognize-them-and-spam-filters-do-not-hide-them) shows."
       ),
     ],
     faqs: [
@@ -557,7 +557,7 @@ export const guidesPartForty5C: Guide[] = [
       ),
       h2("When a vendor asks for more access"),
       p(
-        "Sometimes a vendor asks for a higher role for a specific task, such as owner access to transfer a profile or administrator access to link another account. Ask what the task is, how long it will take and whether you can do the step yourself while they watch. If a higher role is needed, grant it for the task, write the date in your change log and lower it afterward."
+        "Sometimes a vendor asks for a higher role for a specific task, such as owner access to transfer a profile or administrator access to link another account. Ask what the task is, how long it will take and whether you can do the step yourself while they watch. If a higher role is needed, grant it for the task, write the date in your change log and lower it afterward. When an owner only needs to look at one report, [a shared view link from the Search Console Share button](/guides/sharing-a-search-console-performance-report-view-with-a-practice-owner-by-link-without-giving-account-access) avoids adding a user at all."
       ),
     ],
     faqs: [

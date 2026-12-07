@@ -316,7 +316,7 @@ export const guidesPartThirtySix: Guide[] = [
       "A counseling voicemail greeting should name the practice, state when calls are returned, say what to leave and what not to leave, and give 988 for emergencies. It must never confirm that a caller is a client or name a clinician in a way that reveals who is being seen.",
     author: "Gio LaRoche",
     publishDate: "2026-11-03T15:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-07",
     readMinutes: 5,
     sections: [
       h2("Why the greeting matters more than it looks"),
@@ -364,7 +364,7 @@ export const guidesPartThirtySix: Guide[] = [
         "Once a quarter, call the office from a mobile phone after hours. Listen for the pause before the beep, the volume, and whether the recording matches your current hours. Compare it with what the website and Google profile say, using the checks in [after-hours calls and voicemail at a medical practice](/guides/how-to-handle-after-hours-calls-and-voicemail-at-a-medical-practice). A mismatch between the greeting and the profile is a small trust loss that is easy to fix. A [quarterly test of the website and phone line](/guides/a-quarterly-secret-shopper-test-of-the-website-and-phone-line-for-a-counseling-practice-using-staff-and-no-real-patients) run by someone from outside the front desk can include this after-hours call."
       ),
       p(
-        "Finally, decide who checks the mailbox and how often. A greeting that promises one business day is a promise to a person who may have been struggling that week, and a missed message is the costly part. The greeting should also match the [by-appointment-only hours wording](/guides/by-appointment-only-hours-wording-for-a-counseling-practice-website-and-google-profile) published on the website and Google profile."
+        "Finally, decide who checks the mailbox and how often. A greeting that promises one business day is a promise to a person who may have been struggling that week, and a missed message is the costly part. The greeting should also match the [by-appointment-only hours wording](/guides/by-appointment-only-hours-wording-for-a-counseling-practice-website-and-google-profile) published on the website and Google profile. Offices with Spanish-speaking callers can record the same script twice, following [this bilingual voicemail greeting guide](/guides/a-bilingual-voicemail-greeting-wording-page-for-a-primary-care-practice-without-clinical-claims) for order and review by a qualified translator."
       ),
     ],
     faqs: [
