@@ -95,6 +95,13 @@ export const guidesPartForty30: Guide[] = [
       p(
         "Keep the markup honest. It should describe only what is on the page, and for a healthcare practice that means no clinical claims and no invented credentials. The broader [explainer on schema markup](/guides/schema-markup-for-a-medical-practice-website-explained) covers which item types suit a practice."
       ),
+      h2("Keep a short record of each test"),
+      p(
+        "A one-line log is enough: the date, the page address, which tool you used, how many items it detected and whether any errors appeared. When a theme update or a vendor change touches the page, the log tells you what a healthy result looked like before, so you are comparing with a real record and not a memory."
+      ),
+      p(
+        "Share the log with whoever edits the site. A developer who can see that the question block was detected last month will know straight away when it stops appearing, and the fix is usually a small one if it is caught the same week."
+      ),
     ],
     faqs: [
       {
@@ -186,6 +193,13 @@ export const guidesPartForty30: Guide[] = [
         "Google says archiving permanently removes an audience and it cannot be restored.",
         "Never put names, numbers or health details in an audience name or description."
       ),
+      h2("Review the audience every quarter"),
+      p(
+        "Once a quarter, open the audience list and ask whether each group still earns its place. If the phone tappers group has not been used in a report, archive it, remembering Google says archiving cannot be undone. If it is used, check that its name and description still say reporting only."
+      ),
+      p(
+        "At the same time, look at whether the property has been linked to Google Ads since the last review. A link made by a vendor for another reason would change how audiences are shared, so confirm the setting and ask who made any change."
+      ),
     ],
     faqs: [
       {
@@ -272,6 +286,13 @@ export const guidesPartForty30: Guide[] = [
       p(
         "Google also says the Share button creates a link to the current view only. If you simply need to show an owner the screen, a shared view link is the lighter option, and the export is the right choice when you want numbers to keep."
       ),
+      h2("Read the record every quarter"),
+      p(
+        "Every three months, read down the clicks column and the notes column together. Mark the months where the practice edited pages, added guides or changed titles, and look at whether the line moved afterwards. Two or three clear steps are more convincing than a daily chart that wobbles."
+      ),
+      p(
+        "Write a short paragraph for the practice owner with three sentences: what changed, what stayed the same and what the practice will do next. Keep the tone plain, and keep the spreadsheet itself as the evidence behind it."
+      ),
     ],
     faqs: [
       {
@@ -355,6 +376,13 @@ export const guidesPartForty30: Guide[] = [
       ),
       p(
         "One caution: treat the link as you would any internal document. Do not post it on a public page or in a group chat with people outside the practice. Search phrases and page addresses are not patient information, but there is no reason to share them widely."
+      ),
+      h2("Check the view before you send it"),
+      p(
+        "Before copying the link, read the filter strip and the date range once more. A view limited to a single folder, or to the last week, can mislead a reader who assumes it covers the whole site. If the view is deliberately narrow, say so in your message."
+      ),
+      p(
+        "It also helps to open the link yourself in a private browsing window if your account setup allows it, to see what the recipient will see. If the page does not open as expected, send a screenshot of the report instead and explain the filters in a sentence."
       ),
     ],
     faqs: [
@@ -443,6 +471,13 @@ export const guidesPartForty30: Guide[] = [
       ),
       p(
         "Speed work should never cost the practice its phone tracking or its accessibility. After any change, confirm the call button still works and the [monthly accessibility check](/guides/monthly-lighthouse-accessibility-check-of-five-key-pages-of-a-primary-care-practice-website) still passes."
+      ),
+      h2("How often to check, and what to write down"),
+      p(
+        "Check once a month and after any theme, plugin or script change, because those are the moments speed usually slips. Write down the three numbers with the date and what changed, so a bad reading can be matched to an edit instead of becoming a mystery."
+      ),
+      p(
+        "If a number moves the wrong way right after a change, reverse that change first and test again. Fixing one thing at a time is slower on the day and faster over the quarter, because you always know which edit helped."
       ),
     ],
     faqs: [

@@ -280,6 +280,13 @@ export const guidesPartForty29: Guide[] = [
       p(
         "Finally, the report is a picture of the website, not of any person. Keep reading it as totals and trends, and never try to work out who a visitor was."
       ),
+      h2("A five-minute monthly routine"),
+      p(
+        "Set the date range to the previous full month, sort by views and write down the top ten pages with their views and average engagement time. Next month, do the same and note which pages moved up or down. Keep the notes in one file so the pattern builds up without effort."
+      ),
+      p(
+        "Pick one page from the list to improve each month. A sharper first paragraph or a visible phone number is often enough. Then use the comparison habit from your date picker to check the result after four weeks."
+      ),
     ],
     faqs: [
       {
@@ -368,6 +375,13 @@ export const guidesPartForty29: Guide[] = [
         "An error usually means a missing parenthesis or a stray character, so retype the pattern slowly.",
         "Choose Doesn't match regex to exclude a pattern, for example to hide your own practice name.",
         "Remember that Google omits some anonymized queries, so a short list is normal for a small site."
+      ),
+      h2("Keep your own list of patterns"),
+      p(
+        "Google's page does not describe saving a filter for later, so keep your own note of each pattern you use, what it finds and the date you last ran it. A short text file works well, and anyone covering for you can paste the patterns back in a minute."
+      ),
+      p(
+        "Review the patterns each quarter. Add words your own patients use, remove patterns that return nothing useful and retire ones tied to a service the practice no longer offers."
       ),
     ],
     faqs: [

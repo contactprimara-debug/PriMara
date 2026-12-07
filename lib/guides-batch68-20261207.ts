@@ -94,6 +94,13 @@ export const guidesPartForty31: Guide[] = [
       p(
         "The notice only works if the policy it points to is easy to find. The [late-arrival and missed appointment page for a primary care practice](/guides/late-arrival-and-missed-appointment-policy-page-for-a-primary-care-practice) shows how a policy page reads in plain words, and the gentler [no-show follow-up message](/guides/no-show-follow-up-message-for-a-counseling-practice-that-is-kind-and-mentions-no-health-details) covers the case where the client never called at all. Review the notice with the clinicians once a year, so the practice sounds the same everywhere."
       ),
+      h2("Prepare the front desk"),
+      p(
+        "Hold a ten-minute practice session where two staff members read the notice aloud and answer the two most likely replies. Agree who may make an exception and how that is recorded, without discussing any amounts in the message thread."
+      ),
+      p(
+        "Keep one approved copy of the wording where everyone can find it, and replace it everywhere when it changes. Consistency matters more than the exact phrasing, because clients compare what they were told."
+      ),
     ],
     faqs: [
       {
@@ -183,6 +190,13 @@ export const guidesPartForty31: Guide[] = [
       p(
         "Review the wording after a month of use. If patients keep replying with questions, add the missing piece, such as the arrival time or the check-in steps from the [waiting room and check-in page](/guides/waiting-room-and-check-in-expectations-page-for-a-primary-care-practice)."
       ),
+      h2("Keep the list fair and the record clean"),
+      p(
+        "Work the list in the order people joined it unless the earlier time cannot suit the first person, and note the reason in the schedule when you skip someone. A simple rule applied the same way each time prevents hard feelings."
+      ),
+      p(
+        "After each offer, record whether it was accepted, declined or unanswered. A month of those notes shows whether the reply deadline is too short or the message is unclear."
+      ),
     ],
     faqs: [
       {
@@ -267,6 +281,13 @@ export const guidesPartForty31: Guide[] = [
       ),
       p(
         "Your overall check-in routine should read the same on the website and at the desk, so link the two. The [waiting room and check-in expectations page](/guides/waiting-room-and-check-in-expectations-page-for-a-primary-care-practice) and the [curbside check-in wording](/guides/curbside-or-parking-lot-check-in-by-text-or-phone-wording-page-for-a-primary-care-practice-without-health-details) cover the other doors a patient might use. Test the tablet with a staff member once a month, looking only at what an onlooker could see."
+      ),
+      h2("Plan for a tablet that is down"),
+      p(
+        "Keep a paper alternative ready, but design it so nobody can read the previous entries. A single card to fill in and hand to the desk is safer than a sign-in sheet that lists everyone who arrived before."
+      ),
+      p(
+        "Agree who restarts the tablet, who checks the timeout setting after an update and where the printed note is kept. Add the tablet to the same monthly check as the front door sign and the phone greeting."
       ),
     ],
     faqs: [
@@ -356,6 +377,13 @@ export const guidesPartForty31: Guide[] = [
       p(
         "The wider privacy habits for recorded messages are in the [voicemail greeting script for a counseling practice](/guides/voicemail-greeting-script-for-a-counseling-practice-that-protects-privacy), and the same care applies on a primary care line. Where a website page tells Spanish speakers how to reach the office, mirror the greeting and match the language tag as the [language declaration guide](/guides/declaring-the-language-of-a-counseling-practice-page-and-of-a-spanish-phrase-inside-an-english-page) describes."
       ),
+      h2("Keep the greeting current"),
+      p(
+        "Re-record the greeting whenever hours, holiday closures or the call-back promise change, and change both languages in the same sitting. A greeting that is correct in English and out of date in Spanish sends the wrong message to exactly the callers you meant to help."
+      ),
+      p(
+        "Call the line once a month from a different phone and listen to the full recording. Note the date in a small log, along with who checked it, so the check does not depend on one person's memory."
+      ),
     ],
     faqs: [
       {
@@ -441,6 +469,13 @@ export const guidesPartForty31: Guide[] = [
       ),
       p(
         "A caption check belongs in the routine accessibility review the [website accessibility statement guide](/guides/website-accessibility-statement-and-how-to-report-a-barrier-for-a-medical-practice) describes, so a visitor who finds a missing caption has a clear way to report it. If a patient is shown on video, get written permission first, as the [photo and video release wording guide](/guides/patient-photo-and-video-release-wording-for-images-on-a-medical-practice-website) explains."
+      ),
+      h2("Check the result on a phone"),
+      p(
+        "Open the page on a phone, turn the sound off and play the whole video. Confirm that the captions stay inside the screen, that the text is large enough to read at arm's length and that it contrasts with the picture behind it."
+      ),
+      p(
+        "Then read the transcript on the same phone to be sure it wraps without sideways scrolling. If a caption line is cut off or the transcript runs wide, fix the layout before you announce the video to patients."
       ),
     ],
     faqs: [
