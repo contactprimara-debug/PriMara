@@ -177,12 +177,36 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* 02 Beneath the surface */}
-      <section id="beneath" className="rh-sec" data-sec="02" aria-label="Where patients find you">
+      {/* 02 Proof: real, dated numbers only */}
+      <section className="rh-sec rh-band" data-sec="02" aria-label="Proof">
         <span className="rh-ghost" data-ghost="01" data-par="0.14" aria-hidden="true" />
+        <div className="rh-wrap">
+          <p className="rh-eyebrow" data-rv>01 / Our clients</p>
+          <h2 className="rh-h2" data-split>Built around independent practices.</h2>
+          <div className="rh-stats" data-rv>
+            <div><b><span data-count="100">100</span>+</b><span>Physicians and clinicians across our clients</span></div>
+            <div><b><span data-count="20">20</span>+</b><span>Patient locations across our client roster</span></div>
+            <small>As of August 2026</small>
+          </div>
+          <div className="rh-cases">
+            {caseStudies.map((c, ci) => (
+              <Link prefetch={false} key={c.slug} href={`/case-studies/${c.slug}`} className="rh-case" data-sc="case" data-cta={`home-case-${c.slug}`}>
+                <strong>{c.shortName}</strong>
+                <em>{c.kind}</em>
+                <span className="rh-link">Read the case study <span aria-hidden="true">↗</span></span>
+              </Link>
+            ))}
+          </div>
+          <Link prefetch={false} href="/case-studies" className="rh-link" data-cta="home-all-cases">All case studies <span aria-hidden="true">↗</span></Link>
+        </div>
+      </section>
+
+      {/* 03 Beneath the surface */}
+      <section id="beneath" className="rh-sec" data-sec="03" aria-label="Where patients find you">
+        <span className="rh-ghost" data-ghost="02" data-par="0.14" aria-hidden="true" />
         <div className="rh-wrap rh-split">
           <div className="rh-sticky">
-            <p className="rh-eyebrow" data-rv>01 / Where patients look</p>
+            <p className="rh-eyebrow" data-rv>02 / Where patients look</p>
             <h2 className="rh-h2" data-split>Every search is a possible patient.</h2>
             <p className="rh-body" data-rv>Before anyone calls, they look. We make sure they find you, and that your phone and form are ready.</p>
             <ul className="rh-list" data-rv>
@@ -202,11 +226,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 03 Who we serve */}
-      <section className="rh-sec rh-band" data-sec="03" aria-label="Who we serve">
-        <span className="rh-ghost" data-ghost="02" data-par="0.14" aria-hidden="true" />
+      {/* 04 Who we serve */}
+      <section className="rh-sec rh-band" data-sec="04" aria-label="Who we serve">
+        <span className="rh-ghost" data-ghost="03" data-par="0.14" aria-hidden="true" />
         <div className="rh-wrap">
-          <p className="rh-eyebrow" data-rv>02 / Who we serve</p>
+          <p className="rh-eyebrow" data-rv>03 / Who we serve</p>
           <h2 className="rh-h2" data-split>The right practice. The right patient.</h2>
           <div className="rh-two">
             <Link prefetch={false} href="/primary-care" className="rh-big" data-sc="big" data-cta="home-primary-care">
@@ -225,11 +249,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 04 Channels: pinned horizontal scroller */}
-      <section className="rh-hs" data-hs data-sec="04" aria-label="What we run">
+      {/* 05 Channels: pinned horizontal scroller */}
+      <section className="rh-hs" data-hs data-sec="05" aria-label="What we run">
         <div className="rh-hs-stick">
           <div className="rh-wrap rh-hs-head">
-            <p className="rh-eyebrow">03 / What we run</p>
+            <p className="rh-eyebrow">04 / What we run</p>
             <h2 className="rh-h2">Every channel. One connection.</h2>
             <div className="rh-hs-meta" aria-hidden="true">
               <span data-hs-n>01</span><span>/ {String(CHANNELS.length).padStart(2, "0")}</span><span className="rh-hs-name" data-hs-name>{CHANNELS[0].t}</span>
@@ -259,11 +283,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 05 How it works */}
-      <section id="how" className="rh-sec rh-pinsec" data-sec="05" data-pin aria-label="How it works">
+      {/* 06 How it works */}
+      <section id="how" className="rh-sec rh-pinsec" data-sec="06" data-pin aria-label="How it works">
         <div className="rh-pin-stick">
         <div className="rh-wrap">
-          <p className="rh-eyebrow" data-rv>04 / How it works</p>
+          <p className="rh-eyebrow" data-rv>05 / How it works</p>
           <h2 className="rh-h2" data-split>Look. Fix. Track.</h2>
           <div className="rh-steps-wrap" data-steps>
             <span className="rh-conn" aria-hidden="true"><i data-conn /><b data-conn-dot /></span>
@@ -300,30 +324,6 @@ export default function HomePage() {
               <div className="rh-dchips" data-dp="5"><span>Search</span><span>Maps</span><span>AI answers</span></div>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* 06 Proof: real, dated numbers only */}
-      <section className="rh-sec rh-band" data-sec="06" aria-label="Proof">
-        <span className="rh-ghost" data-ghost="05" data-par="0.14" aria-hidden="true" />
-        <div className="rh-wrap">
-          <p className="rh-eyebrow" data-rv>05 / Our clients</p>
-          <h2 className="rh-h2" data-split>Built around independent practices.</h2>
-          <div className="rh-stats" data-rv>
-            <div><b><span data-count="100">100</span>+</b><span>Physicians and clinicians across our clients</span></div>
-            <div><b><span data-count="20">20</span>+</b><span>Patient locations across our client roster</span></div>
-            <small>As of August 2026</small>
-          </div>
-          <div className="rh-cases">
-            {caseStudies.map((c, ci) => (
-              <Link prefetch={false} key={c.slug} href={`/case-studies/${c.slug}`} className="rh-case" data-sc="case" data-cta={`home-case-${c.slug}`}>
-                <strong>{c.shortName}</strong>
-                <em>{c.kind}</em>
-                <span className="rh-link">Read the case study <span aria-hidden="true">↗</span></span>
-              </Link>
-            ))}
-          </div>
-          <Link prefetch={false} href="/case-studies" className="rh-link" data-cta="home-all-cases">All case studies <span aria-hidden="true">↗</span></Link>
         </div>
       </section>
 
