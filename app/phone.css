@@ -12,7 +12,6 @@
   .cb-b { flex: 0 0 auto; flex-direction: row; gap: 6px; }
   .cb-yes, .cb-no { flex: 0 0 auto; font-size: 15px; padding: 0 12px; min-height: 40px; }
   /* after the first scroll the notice steps aside (consent stays denied; footer "Privacy choices" reopens it) */
-  .cb[data-min="1"] { transform: translateY(160%); opacity: 0; visibility: hidden; pointer-events: none; }
 
   /* footer: 2 columns, cities as one swipe row */
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 26px 16px; }
