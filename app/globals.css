@@ -701,6 +701,7 @@ nav[aria-label="Primary navigation"], nav[aria-label="Primary navigation"] * { w
   border: 1px solid var(--gold); border-radius: 3px; padding: 9px 14px; min-height: 39px;
   transition: background 0.2s, color 0.2s;
 }
+.nav-phone { margin-left: 16px; }
 .nav-phone:hover { background: rgba(201,168,76,0.14); }
 .nav-audit-short { display: none; }
 @media (max-width: 1439px) {
