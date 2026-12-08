@@ -693,7 +693,7 @@ section + section blockquote {
    Desktop header: the phone is a real outlined button, never a 11px grey link.
    Nav links never wrap. Below 1440 the gaps tighten and the audit label shortens;
    below 1280 the call button is icon-only (aria-label keeps the number). */
-.nav-link { white-space: nowrap; }
+nav[aria-label="Primary navigation"], nav[aria-label="Primary navigation"] * { white-space: nowrap; }
 .nav-phone {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
