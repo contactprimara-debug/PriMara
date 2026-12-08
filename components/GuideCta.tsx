@@ -6,7 +6,7 @@ import { siteConfig } from "@/lib/siteConfig";
    variant "mid"  = full block after the opening sections
    Tel links are tracked by the global phone_call listener in app/layout.tsx.
    No prices, no clinical claims. */
-export default function GuideCta({ variant }: { variant: "top" | "mid" }) {
+export default function GuideCta({ variant, formHref = "#contact-form" }: { variant: "top" | "mid"; formHref?: string }) {
   const phone = siteConfig.phoneDisplay.replace(/ /g, " ");
   const btn = {
     display: "inline-block",
@@ -30,7 +30,7 @@ export default function GuideCta({ variant }: { variant: "top" | "mid" }) {
         data-cta="guide-top"
         style={{ display: "flex", alignItems: "center", gap: "14px 20px", flexWrap: "wrap", marginTop: "1.25rem" }}
       >
-        <a href="#contact-form" style={btn}>
+        <a href={formHref} style={btn}>
           Get my free audit
         </a>
         <span style={{ fontFamily: "var(--font-mono)", fontSize: "0.85rem", color: "var(--smoke)" }}>

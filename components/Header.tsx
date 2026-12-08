@@ -480,17 +480,12 @@ export default function Header() {
             href={`tel:${siteConfig.phone}`}
             aria-label={`Call Primara365 at ${siteConfig.phoneDisplay}`}
             className="nav-phone"
-            style={{
-              fontFamily: "system-ui, sans-serif",
-              fontSize: "11px",
-              letterSpacing: "0.06em",
-              color: "var(--smoke)",
-              textDecoration: "none",
-              transition: "color 0.2s",
-              whiteSpace: "nowrap",
-            }}
+            data-cta="header-call"
           >
-            {siteConfig.phoneDisplay}
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 2.5h2.5L6.5 5.5l-1.5 1.5a8 8 0 003.5 3.5L10 9l3 1v2.5A1.5 1.5 0 0111.5 14C5.7 14 1 9.3 1 3.5A1.5 1.5 0 013 2z" fill="currentColor" />
+            </svg>
+            <span className="nav-phone-num">{siteConfig.phoneDisplay}</span>
           </a>
 
           <a
@@ -512,7 +507,8 @@ export default function Header() {
               whiteSpace: "nowrap",
             }}
           >
-            Get My Free Audit
+            <span className="nav-audit-long">Get My Free Audit</span>
+            <span className="nav-audit-short">Free Audit</span>
           </a>
         </div>
 

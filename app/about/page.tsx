@@ -1,4 +1,5 @@
 import PhoneFounders from "@/components/PhoneFounders";
+import GuideCta from "@/components/GuideCta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { siteConfig } from "@/lib/siteConfig";
@@ -51,6 +52,7 @@ export default function AboutPage() {
         <p className="mt-2 text-base max-w-2xl" style={{ color: "var(--color-text-muted)" }}>
           Founder-led, nationwide.
         </p>
+        <GuideCta variant="top" formHref="/contact#contact-form" />
 
         <PhoneFounders />
 
