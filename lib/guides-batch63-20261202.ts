@@ -61,7 +61,7 @@ export const guidesPartForty26: Guide[] = [
       "The traffic acquisition report in Google Analytics 4 shows which channels bring visitors to a counseling practice website, such as Organic Search, Direct and Referral. Open Reports, then Acquisition, then Traffic acquisition, and compare sessions and engaged sessions beside each channel once a month.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T18:00:00Z",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("One report answers the question most owners ask"),
@@ -112,7 +112,7 @@ export const guidesPartForty26: Guide[] = [
       ),
       h3("Two traps that distort the table"),
       p(
-        "Staff visits are the first trap. If the front desk opens the site every day, those sessions land in Direct and inflate it. Links inside text messages and some email apps are the second, because they arrive with no source, so a reminder message that links to the scheduling page counts as Direct unless the link carries a tag."
+        "Staff visits are the first trap. If the front desk opens the site every day, those sessions land in Direct and inflate it. Links inside text messages and some email apps are the second, because they arrive with no source, so a reminder message that links to the scheduling page counts as Direct unless the link carries a tag. The [rules Google uses to sort visits into Direct, Email and the social channels](/guides/what-direct-organic-search-paid-social-organic-social-and-email-mean-as-default-channel-groups-in-google-analytics-for-a-counseling-practice-website) explain why an untagged link behaves that way."
       ),
       h2("What the report cannot tell you"),
       p(

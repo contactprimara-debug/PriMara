@@ -1055,7 +1055,7 @@ export const guidesPartEighteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "A UTM tag is a set of labels added to the end of a link. When a person clicks it, the labels travel with the visit, and Analytics records where it came from. That lets a practice see whether the Google profile is sending visitors at all."
+        "text": "A UTM tag is a set of labels added to the end of a link. When a person clicks it, the labels travel with the visit, and Analytics records where it came from. That lets a practice see whether the Google profile is sending visitors at all. The medium you choose also decides the channel, as [the guide to default channel groups for a counseling practice](/guides/what-direct-organic-search-paid-social-organic-social-and-email-mean-as-default-channel-groups-in-google-analytics-for-a-counseling-practice-website) shows for Email, Organic Social and Paid Social."
       },
       {
         "type": "h2",
