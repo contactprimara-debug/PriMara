@@ -612,7 +612,7 @@ export const guidesPartThirtyEight: Guide[] = [
       "A text opt-in on a web form should be a separate, unchecked box that names the practice, says what kinds of messages will be sent and how often, mentions that message and data rates may apply, explains how to stop, and is not required to submit the form. Keep health details out of every message.",
     author: "Gio LaRoche",
     publishDate: "2026-11-05T11:00:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("The checkbox is a promise"),
@@ -641,7 +641,7 @@ export const guidesPartThirtyEight: Guide[] = [
       ),
       h3("Keep reminders separate from marketing"),
       p(
-        "Reminders about a booked appointment and promotional texts are different kinds of messages. If the practice only wants to send reminders, say so and do not add marketing language. If it wants to send both, use two boxes. For the wording of the reminders themselves, see our guide to [appointment reminder text and email wording](/guides/appointment-reminder-text-and-email-wording-for-a-primary-care-practice-without-health-details). If the same number also receives arrival texts, the [curbside check-in wording page](/guides/curbside-or-parking-lot-check-in-by-text-or-phone-wording-page-for-a-primary-care-practice-without-health-details) shows what a patient may send and what must stay out of the message."
+        "Reminders about a booked appointment and promotional texts are different kinds of messages. If the practice only wants to send reminders, say so and do not add marketing language. If it wants to send both, use two boxes. For the wording of the reminders themselves, see our guide to [appointment reminder text and email wording](/guides/appointment-reminder-text-and-email-wording-for-a-primary-care-practice-without-health-details). If the same number also receives arrival texts, the [curbside check-in wording page](/guides/curbside-or-parking-lot-check-in-by-text-or-phone-wording-page-for-a-primary-care-practice-without-health-details) shows what a patient may send and what must stay out of the message. Before the very first message, [confirming the preferred number and whether voicemail or text is allowed](/guides/a-message-that-confirms-the-preferred-phone-number-and-whether-voicemail-or-text-is-allowed-before-first-contact-with-a-counseling-practice) keeps the opt-in honest."
       ),
       h2("Record the consent"),
       p(

@@ -864,7 +864,7 @@ export const guidesPartForty21: Guide[] = [
       "The Links report in Search Console lists the sites that link to yours, the pages they link to, and the anchor text, plus how your own pages link to each other. It is a sample, not a full list. Read it monthly for new directory and referral links, and for pages with no inbound links.",
     author: "Liam Costello",
     publishDate: "2026-11-27T15:45:00Z",
-    dateModified: "2026-11-27",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("Why the report is worth ten minutes a month"),
@@ -898,7 +898,7 @@ export const guidesPartForty21: Guide[] = [
       ),
       h2("What to do with what you find"),
       p(
-        "If a directory lists an old address, fix it through the directory and your citation sheet. If a service page has almost no internal links, add a sentence linking to it from a related page, written as a real sentence rather than a list of links. If a link looks odd, do not rush to disavow it; note it and ask your SEO person."
+        "If a directory lists an old address, fix it through the directory and your citation sheet. If a service page has almost no internal links, add a sentence linking to it from a related page, written as a real sentence rather than a list of links. If a link looks odd, do not rush to disavow it; note it and ask your SEO person. To see how many visitors arriving from a linking site then land on one page, [add Page path as a secondary dimension in the Traffic acquisition report](/guides/adding-page-path-as-a-secondary-dimension-in-the-google-analytics-traffic-acquisition-report-to-see-which-sources-lead-to-one-counseling-practice-page)."
       ),
       p(
         "Do not buy links to raise the count. Earn them by being listed, by speaking in the community and by being useful to the people who refer to you. For a wider monthly summary that shows clicks, pages and queries together, see [the Search Console Insights guide to a plain monthly summary](/guides/reading-search-console-insights-for-a-medical-practice-website-as-a-plain-monthly-summary)."

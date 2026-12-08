@@ -1042,7 +1042,7 @@ export const guidesPartEighteen: Guide[] = [
     "answer": "A UTM link is your normal web address with a few labels added, such as source and medium. Put one on your Google Business Profile website button and on each directory listing, and Google Analytics 4 will show which listing sent the visit. Never put patient information in any label.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-12T09:00:00Z",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-08",
     "readMinutes": 7,
     "sections": [
       {
@@ -1133,7 +1133,7 @@ export const guidesPartEighteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "In Google Analytics 4, open the traffic acquisition report and add the source and medium or campaign as a column. Look for your labels, then compare sessions, engaged sessions and key events such as form submissions or call taps for each placement. Our walkthrough of [the traffic acquisition report for a counseling practice website](/guides/reading-the-google-analytics-traffic-acquisition-report-to-see-how-visitors-reach-a-counseling-practice-website) explains each channel row and shows where tagged links appear beside organic search and direct visits."
+        "text": "In Google Analytics 4, open the traffic acquisition report and add the source and medium or campaign as a column. Look for your labels, then compare sessions, engaged sessions and key events such as form submissions or call taps for each placement. Our walkthrough of [the traffic acquisition report for a counseling practice website](/guides/reading-the-google-analytics-traffic-acquisition-report-to-see-how-visitors-reach-a-counseling-practice-website) explains each channel row and shows where tagged links appear beside organic search and direct visits. To narrow that report to one page, [adding Page path as a secondary dimension](/guides/adding-page-path-as-a-secondary-dimension-in-the-google-analytics-traffic-acquisition-report-to-see-which-sources-lead-to-one-counseling-practice-page) shows which sources send visitors to your contact page or a single service page."
       },
       {
         "type": "p",
@@ -1232,7 +1232,7 @@ export const guidesPartEighteen: Guide[] = [
     "answer": "Once a week, spend fifteen minutes on six things: answer new reviews, test the phone line, glance at the Google profile, submit nothing but check the form inbox, open the website on a phone, and write down one number. A small routine catches most problems before patients notice.",
     "author": "Liam Costello",
     "publishDate": "2026-10-12T09:00:00Z",
-    "dateModified": "2026-11-11",
+    "dateModified": "2026-12-08",
     "readMinutes": 7,
     "sections": [
       {
@@ -1334,7 +1334,7 @@ export const guidesPartEighteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "If you track more, keep it simple. Our guide on [how to measure ROI on medical practice marketing](/guides/how-to-measure-roi-on-medical-practice-marketing) explains the next step when you want one. Add a short tally of the practical questions callers asked this week, using the privacy-safe sheet in [choosing counseling page topics from what clients say on calls and forms](/guides/using-the-phrases-patients-say-on-calls-and-forms-to-choose-page-topics-for-a-counseling-practice), so each month ends with a page idea. When one of these weekly checks shows a sharp fall instead of a small slip, switch to the [first-hour checklist for a sudden drop in calls or traffic](/guides/what-to-check-in-the-first-hour-when-calls-or-traffic-drop-on-a-medical-practice-website) and write down what you find. For the monthly, quarterly and yearly checks that sit around this weekly one, a [yearly calendar with a named owner and a date for each](/guides/a-yearly-calendar-of-website-google-profile-and-phone-checks-for-a-primary-care-practice-with-named-owners-and-dates) keeps them from slipping. Requests from the front desk can arrive through a [website change request form](/guides/website-change-request-form-for-staff-at-a-medical-practice-so-edits-to-hours-providers-and-notices-reach-the-right-person) so the weekly check starts with a short, dated list."
+        "text": "If you track more, keep it simple. Our guide on [how to measure ROI on medical practice marketing](/guides/how-to-measure-roi-on-medical-practice-marketing) explains the next step when you want one. Add a short tally of the practical questions callers asked this week, using the privacy-safe sheet in [choosing counseling page topics from what clients say on calls and forms](/guides/using-the-phrases-patients-say-on-calls-and-forms-to-choose-page-topics-for-a-counseling-practice), so each month ends with a page idea. When one of these weekly checks shows a sharp fall instead of a small slip, switch to the [first-hour checklist for a sudden drop in calls or traffic](/guides/what-to-check-in-the-first-hour-when-calls-or-traffic-drop-on-a-medical-practice-website) and write down what you find. For the monthly, quarterly and yearly checks that sit around this weekly one, a [yearly calendar with a named owner and a date for each](/guides/a-yearly-calendar-of-website-google-profile-and-phone-checks-for-a-primary-care-practice-with-named-owners-and-dates) keeps them from slipping. Requests from the front desk can arrive through a [website change request form](/guides/website-change-request-form-for-staff-at-a-medical-practice-so-edits-to-hours-providers-and-notices-reach-the-right-person) so the weekly check starts with a short, dated list. When you open the Search Console chart during that check, set the view to weekly so a quiet weekend does not look like a drop, as [choosing the hourly, daily, weekly or monthly view](/guides/choosing-the-hourly-daily-weekly-or-monthly-view-in-the-search-console-performance-chart-for-a-primary-care-practice-website) explains."
       },
       {
         "type": "h2",

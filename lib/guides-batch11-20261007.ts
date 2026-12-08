@@ -17,7 +17,7 @@ export const guidesPartFourteen: Guide[] = [
     "answer": "A title tag is the clickable headline Google may show for your page. Give every page a unique title that puts what the page is about first, adds the city or provider where it fits, and ends with your practice name. Keep it readable, not stuffed, and check Google's rewrites in Search Console.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-07T09:00:00Z",
-    "dateModified": "2026-10-07",
+    "dateModified": "2026-12-08",
     "readMinutes": 6,
     "sections": [
       {
@@ -83,7 +83,7 @@ export const guidesPartFourteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Give each page its own title based on the one question it answers. If two pages end up with nearly identical titles, that usually means they cover the same topic and one of them should be merged or retargeted. Our guide on [writing a service page that ranks](/guides/how-to-write-a-medical-service-page-that-ranks) covers how to choose one intent per page."
+        "text": "Give each page its own title based on the one question it answers. If two pages end up with nearly identical titles, that usually means they cover the same topic and one of them should be merged or retargeted. Our guide on [writing a service page that ranks](/guides/how-to-write-a-medical-service-page-that-ranks) covers how to choose one intent per page. After changing a title, judge the effect with the right numbers, and [what an impression, a click and an average position mean](/guides/what-an-impression-a-click-and-an-average-position-mean-in-the-search-console-performance-report-for-a-primary-care-practice-website) is the place to learn which ones to read."
       },
       {
         "type": "h2",
@@ -524,7 +524,7 @@ export const guidesPartFourteen: Guide[] = [
     "answer": "Once a month, open four things in Google Analytics 4: traffic acquisition to see where visitors came from, pages and screens to see what they read, engagement rate to see whether they stayed, and key events to see who called or submitted a form. Compare each to the prior month and write down what changed.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-07T09:00:00Z",
-    "dateModified": "2026-11-11",
+    "dateModified": "2026-12-08",
     "readMinutes": 6,
     "sections": [
       {
@@ -561,7 +561,7 @@ export const guidesPartFourteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "GA4 reports engagement rate, which is the share of sessions that were engaged. Google's definition counts a session as engaged if it lasted longer than ten seconds, had a key event or had at least two page or screen views. Google explains this in its help on [engagement rate and bounce rate](https://support.google.com/analytics/answer/12195621). A falling engagement rate on an important page suggests the page is not meeting what visitors expected, though a single month is rarely conclusive. If you want to know which listing sent a visit, add [UTM labels on listing links](/guides/utm-links-to-track-google-business-profile-and-directory-clicks-for-a-medical-practice), and then read the source column in the acquisition report each month."
+        "text": "GA4 reports engagement rate, which is the share of sessions that were engaged. Google's definition counts a session as engaged if it lasted longer than ten seconds, had a key event or had at least two page or screen views. Google explains this in its help on [engagement rate and bounce rate](https://support.google.com/analytics/answer/12195621). A falling engagement rate on an important page suggests the page is not meeting what visitors expected, though a single month is rarely conclusive. If you want to know which listing sent a visit, add [UTM labels on listing links](/guides/utm-links-to-track-google-business-profile-and-directory-clicks-for-a-medical-practice), and then read the source column in the acquisition report each month. When you note the user count, write down which metric it is, and [the guide on total, active, new and returning users](/guides/total-users-active-users-new-users-and-returning-users-in-google-analytics-for-a-primary-care-practice-website) explains the four choices."
       },
       {
         "type": "h2",

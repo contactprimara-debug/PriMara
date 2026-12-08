@@ -578,7 +578,7 @@ export const guidesPartForty3: Guide[] = [
       "In Google Analytics 4, open Reports, then Engagement, then Landing page. The report lists the first page of each visit with sessions and key events. Sort by sessions, check that your top pages show the phone number and a contact option, and fix the busiest page that produces no inquiries first.",
     author: "Gio LaRoche",
     publishDate: "2026-11-10T14:50:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("Why the entry page matters more than the home page"),
@@ -624,7 +624,7 @@ export const guidesPartForty3: Guide[] = [
         "Pick the busiest landing page with the fewest key events. Change one thing: move the contact option up, rewrite the opening sentence to match the question people ask, or add a short FAQ. Write down the date, then look again after four to six weeks. To see where visitors leave between that page and the request, build [a funnel exploration from landing page to form request for a primary care practice website](/guides/google-analytics-funnel-exploration-from-landing-page-to-form-request-for-a-primary-care-practice-website) and read the biggest drop first."
       ),
       p(
-        "Do not treat a one-month change as proof. A small practice may have only a few dozen landing sessions per page, so small differences can be chance. Keep the notes in the same sheet as your monthly [Search Console query review](/guides/reading-the-top-search-console-queries-each-month-to-find-the-questions-new-clients-ask-a-counseling-practice) so you can see which questions lead to which pages. The landing page report shows only where visits begin, so check [the Pages and screens report guide for a primary care practice website](/guides/reading-the-google-analytics-pages-and-screens-report-to-find-the-pages-visitors-view-most-on-a-primary-care-practice-website) when you want views of every page, including the ones reached later in a visit."
+        "Do not treat a one-month change as proof. A small practice may have only a few dozen landing sessions per page, so small differences can be chance. Keep the notes in the same sheet as your monthly [Search Console query review](/guides/reading-the-top-search-console-queries-each-month-to-find-the-questions-new-clients-ask-a-counseling-practice) so you can see which questions lead to which pages. The landing page report shows only where visits begin, so check [the Pages and screens report guide for a primary care practice website](/guides/reading-the-google-analytics-pages-and-screens-report-to-find-the-pages-visitors-view-most-on-a-primary-care-practice-website) when you want views of every page, including the ones reached later in a visit. A low engagement figure for one landing page is worth a second look, and [engagement rate and bounce rate in Google Analytics](/guides/engagement-rate-and-bounce-rate-in-google-analytics-and-what-counts-as-an-engaged-session-on-a-counseling-practice-website) explains exactly what counts as an engaged session."
       ),
       h3("What not to change because of this report"),
       ul(

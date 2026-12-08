@@ -61,7 +61,7 @@ export const guidesPartForty23: Guide[] = [
       "In Search Console, open the Sitemaps report, paste the address of your sitemap file into the Add a new sitemap box and click Submit. Google fetches it right away and shows a status of Success, Couldn't fetch or Sitemap had errors. Submitting tells Google where the file is. It does not promise that every page will be crawled.",
     author: "Gio LaRoche",
     publishDate: "2026-11-30T20:00:00Z",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("What the Sitemaps report does"),
@@ -104,7 +104,7 @@ export const guidesPartForty23: Guide[] = [
         "Google tries to crawl a sitemap as soon as you submit it. After a successful read, it keeps recrawling the file at its own pace, separate from the normal crawl of your pages. Google also says that it may not crawl every URL in the list, since that depends on the size and activity of the site."
       ),
       p(
-        "That matters when you report to an owner. A Success status says the file was read. It does not say a page is indexed. For that, check the page itself with the [URL Inspection tool](/guides/checking-a-newly-published-page-with-the-search-console-url-inspection-tool-at-a-medical-practice) or read the [page indexing report](/guides/page-indexing-report-in-google-search-console-explained-for-a-medical-practice-website). If new pages still seem slow to appear even with a healthy sitemap, [the Search Console Crawl Stats report for a medical practice website](/guides/reading-the-search-console-crawl-stats-report-for-a-medical-practice-website-and-when-to-ignore-it) shows whether Google is reaching the server at all."
+        "That matters when you report to an owner. A Success status says the file was read. It does not say a page is indexed. For that, check the page itself with the [URL Inspection tool](/guides/checking-a-newly-published-page-with-the-search-console-url-inspection-tool-at-a-medical-practice) or read the [page indexing report](/guides/page-indexing-report-in-google-search-console-explained-for-a-medical-practice-website). If new pages still seem slow to appear even with a healthy sitemap, [the Search Console Crawl Stats report for a medical practice website](/guides/reading-the-search-console-crawl-stats-report-for-a-medical-practice-website-and-when-to-ignore-it) shows whether Google is reaching the server at all. A sitemap should list the address you want credited, since [Search Console assigns clicks to the canonical URL Google chooses](/guides/why-search-console-credits-clicks-to-one-canonical-url-when-a-counseling-practice-page-can-be-reached-at-several-addresses)."
       ),
       h2("When to resubmit and what the report leaves out"),
       p(
@@ -264,7 +264,7 @@ export const guidesPartForty23: Guide[] = [
       "Write down the change date, then in the Search Console Performance report filter to that one page and compare equal date ranges before and after, using clicks, impressions, click-through rate and average position. Wait for Google to recrawl the page first. Google says that can take a few days to a few weeks.",
     author: "Gio LaRoche",
     publishDate: "2026-11-30T20:10:00Z",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("The question behind the comparison"),
@@ -301,7 +301,7 @@ export const guidesPartForty23: Guide[] = [
       ),
       h3("Wait for the recrawl"),
       p(
-        "Google's guidance on title links says it has to recrawl and reprocess a page to notice updates, which may take a few days to a few weeks. A comparison started the day after the edit is mostly comparing the old title with itself. Plan to read the result about a month after the change."
+        "Google's guidance on title links says it has to recrawl and reprocess a page to notice updates, which may take a few days to a few weeks. A comparison started the day after the edit is mostly comparing the old title with itself. Plan to read the result about a month after the change. Switching the chart to a weekly view, as [the guide on hourly, daily, weekly and monthly views](/guides/choosing-the-hourly-daily-weekly-or-monthly-view-in-the-search-console-performance-chart-for-a-primary-care-practice-website) describes, keeps weekend dips from clouding that one-month comparison."
       ),
       h2("Know what Google may do with your title"),
       p(
@@ -459,7 +459,7 @@ export const guidesPartForty23: Guide[] = [
       "A curbside check-in page tells a patient who may wait in the car, which number to text or call on arrival, what to say and how the office will come get them. It asks for a name and appointment time only, never a reason for the visit, and it offers a normal check-in to anyone who prefers it.",
     author: "Gio LaRoche",
     publishDate: "2026-11-30T20:20:00Z",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("Who this page helps"),
@@ -499,7 +499,7 @@ export const guidesPartForty23: Guide[] = [
         "Say that the office will not answer medical questions by text, and point to the phone line instead."
       ),
       p(
-        "Texting rules matter here. If your office uses text for check-in, link to your [text message opt-in wording](/guides/text-message-opt-in-wording-on-web-forms-for-a-primary-care-practice) so patients agree to receive replies before they arrive. Our guide to [text message marketing compliance](/guides/text-message-marketing-compliance-for-a-medical-practice) explains why a check-in text should stay separate from promotional messages. Patients who do come inside may use a tablet at the desk, where [a short privacy note and a few screen settings](/guides/a-privacy-note-for-the-check-in-tablet-or-kiosk-in-a-primary-care-waiting-room-that-mentions-no-health-details) keep the next person from seeing the last entry."
+        "Texting rules matter here. If your office uses text for check-in, link to your [text message opt-in wording](/guides/text-message-opt-in-wording-on-web-forms-for-a-primary-care-practice) so patients agree to receive replies before they arrive. Our guide to [text message marketing compliance](/guides/text-message-marketing-compliance-for-a-medical-practice) explains why a check-in text should stay separate from promotional messages. Patients who do come inside may use a tablet at the desk, where [a short privacy note and a few screen settings](/guides/a-privacy-note-for-the-check-in-tablet-or-kiosk-in-a-primary-care-waiting-room-that-mentions-no-health-details) keep the next person from seeing the last entry. The same care applies to paper at the desk, and [a clear-counter routine for reception](/guides/a-clear-counter-routine-so-printed-schedules-and-sign-in-notes-are-not-visible-to-people-in-a-primary-care-reception-area) shows how to keep schedules and notes out of sight."
       ),
       h2("Prepare the front desk"),
       p(

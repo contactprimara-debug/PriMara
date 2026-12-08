@@ -163,7 +163,7 @@ export const guidesPartTwentyEight: Guide[] = [
       "An accessible intake form uses large text, one question per label, plain words and clear error messages, works with a screen reader and a keyboard, and always offers a phone option. Ask only what the first visit needs. A patient who cannot finish the form online should be able to finish it by calling.",
     author: "Gio LaRoche",
     publishDate: "2026-10-23T09:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("Who gets stuck on a typical intake form"),
@@ -197,7 +197,7 @@ export const guidesPartTwentyEight: Guide[] = [
       ),
       h2("Ask for less"),
       p(
-        "The easiest form to finish is a short one. For a first request, name, phone number, preferred time and a few words about what the patient wants are usually enough, and the front desk can collect the rest on the phone. Our guide to [online appointment request form fields](/guides/online-appointment-request-form-fields-for-a-primary-care-practice-what-to-ask-and-what-to-leave-out) lists what to ask and what to leave out, including health details that should never be typed into a web form. For a first request, also let the phone fill in the name, email and number by marking each box with its purpose, as shown in [autofill and phone keyboard settings on a practice contact form](/guides/autofill-and-phone-keyboard-settings-on-the-contact-form-of-a-medical-practice-website-so-a-new-patient-types-less). Repeated fields are a common source of that fatigue, so use our guide on [not asking a new client to type the same details twice](/guides/not-asking-a-new-patient-to-type-the-same-details-twice-on-a-booking-or-contact-form-of-a-counseling-practice) to find and remove them from a multi-step form."
+        "The easiest form to finish is a short one. For a first request, name, phone number, preferred time and a few words about what the patient wants are usually enough, and the front desk can collect the rest on the phone. Our guide to [online appointment request form fields](/guides/online-appointment-request-form-fields-for-a-primary-care-practice-what-to-ask-and-what-to-leave-out) lists what to ask and what to leave out, including health details that should never be typed into a web form. For a first request, also let the phone fill in the name, email and number by marking each box with its purpose, as shown in [autofill and phone keyboard settings on a practice contact form](/guides/autofill-and-phone-keyboard-settings-on-the-contact-form-of-a-medical-practice-website-so-a-new-patient-types-less). Repeated fields are a common source of that fatigue, so use our guide on [not asking a new client to type the same details twice](/guides/not-asking-a-new-patient-to-type-the-same-details-twice-on-a-booking-or-contact-form-of-a-counseling-practice) to find and remove them from a multi-step form. A plain language question, such as the wording in [a language-preference question for the new patient form](/guides/a-language-preference-question-on-a-new-patient-form-that-asks-only-which-language-the-patient-prefers-for-visits-and-papers), keeps the form short and asks nothing more."
       ),
       h2("Always give a way that is not a form"),
       p(

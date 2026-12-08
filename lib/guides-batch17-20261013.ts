@@ -192,7 +192,7 @@ export const guidesPartTwenty: Guide[] = [
     "answer": "List the languages your clinicians and staff actually speak at the visit, say how interpreter help is arranged for others, and keep the wording identical on your website, Google Business Profile and directories. Never list a language that no one on site can use, and never charge patients for interpreter help.",
     "author": "Liam Costello",
     "publishDate": "2026-10-13T09:20:00Z",
-    "dateModified": "2026-12-01",
+    "dateModified": "2026-12-08",
     "readMinutes": 6,
     "sections": [
       {
@@ -268,7 +268,7 @@ export const guidesPartTwenty: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Listing a language and translating the website are not the same thing. If you publish pages in Spanish, have a fluent person who understands healthcare vocabulary write or review them rather than relying only on automatic translation, and give each translated page its own address with a clear language tag. Our guide on [bilingual Spanish and English SEO for a Florida medical practice](/guides/bilingual-spanish-english-seo-for-a-florida-medical-practice) covers that setup. Once the profile lists Spanish, the website should back it up with a page that says which sessions are offered in Spanish, as in our [bilingual counseling page](/guides/bilingual-spanish-english-counseling-page-for-a-counseling-practice-without-clinical-claims) guide."
+        "text": "Listing a language and translating the website are not the same thing. If you publish pages in Spanish, have a fluent person who understands healthcare vocabulary write or review them rather than relying only on automatic translation, and give each translated page its own address with a clear language tag. Our guide on [bilingual Spanish and English SEO for a Florida medical practice](/guides/bilingual-spanish-english-seo-for-a-florida-medical-practice) covers that setup. Once the profile lists Spanish, the website should back it up with a page that says which sessions are offered in Spanish, as in our [bilingual counseling page](/guides/bilingual-spanish-english-counseling-page-for-a-counseling-practice-without-clinical-claims) guide. A single question on the new patient form, as in [a language-preference question for visits and papers](/guides/a-language-preference-question-on-a-new-patient-form-that-asks-only-which-language-the-patient-prefers-for-visits-and-papers), tells the office which language to plan for before the first visit."
       },
       {
         "type": "p",
@@ -759,7 +759,7 @@ export const guidesPartTwenty: Guide[] = [
     "answer": "A care team page introduces the people a new patient will meet in order: front desk, medical assistants, nurses and clinicians. Use real names, roles and photos with permission, one plain sentence each, and credentials only if the person confirms them. Leave out outcomes, rankings and anything you cannot document.",
     "author": "Liam Costello",
     "publishDate": "2026-10-13T10:20:00Z",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-08",
     "readMinutes": 6,
     "sections": [
       {
@@ -843,7 +843,7 @@ export const guidesPartTwenty: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Here is how a single entry might read on the page, with invented details you should replace. Maria Lopez, front desk coordinator: Maria books your visit, checks you in and answers questions about forms and paperwork. She speaks English and Spanish. Notice what is missing. There is no claim about being the best, no promise about wait times and no mention of any condition. It tells the patient who to look for and what that person helps with, and that is the whole job of the page."
+        "text": "Here is how a single entry might read on the page, with invented details you should replace. Maria Lopez, front desk coordinator: Maria books your visit, checks you in and answers questions about forms and paperwork. She speaks English and Spanish. Notice what is missing. There is no claim about being the best, no promise about wait times and no mention of any condition. It tells the patient who to look for and what that person helps with, and that is the whole job of the page. The people on that page also keep the desk tidy, and [a clear-counter routine](/guides/a-clear-counter-routine-so-printed-schedules-and-sign-in-notes-are-not-visible-to-people-in-a-primary-care-reception-area) is a short habit that helps them do it."
       },
       {
         "type": "p",

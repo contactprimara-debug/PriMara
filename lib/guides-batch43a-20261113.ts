@@ -153,7 +153,7 @@ export const guidesPartForty6A: Guide[] = [
       "After any change to the practice website, hold a five-minute huddle: show the changed page on a phone, say in one sentence what is different, tell the front desk what patients may ask, and agree who fixes anything that looks wrong. A written one-line note afterward keeps everyone's answers the same.",
     author: "Liam Costello",
     publishDate: "2026-11-13T14:00:00Z",
-    dateModified: "2026-11-13",
+    dateModified: "2026-12-08",
     readMinutes: 4,
     sections: [
       h2("Why the front desk needs to know first"),
@@ -186,7 +186,7 @@ export const guidesPartForty6A: Guide[] = [
       ),
       h3("A new form, button or phone number"),
       p(
-        "Tap it on a phone while the team watches. If it is a phone number, call it from a desk line and confirm it rings where it should. If it is a form, confirm who receives the submissions and who answers them, using a [shared role mailbox](/guides/shared-role-mailbox-instead-of-a-staff-members-inbox-for-website-forms-at-a-medical-practice) instead of one person's inbox."
+        "Tap it on a phone while the team watches. If it is a phone number, call it from a desk line and confirm it rings where it should. If it is a form, confirm who receives the submissions and who answers them, using a [shared role mailbox](/guides/shared-role-mailbox-instead-of-a-staff-members-inbox-for-website-forms-at-a-medical-practice) instead of one person's inbox. Include a look at the screens during the same huddle, as [the front-desk monitor position and screen lock routine](/guides/a-front-desk-monitor-position-and-screen-lock-routine-so-a-patient-at-the-counter-cannot-read-the-schedule-at-a-primary-care-practice) describes."
       ),
       h2("The one-line note afterward"),
       p(

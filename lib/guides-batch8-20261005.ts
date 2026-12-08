@@ -19,7 +19,7 @@ export const guidesPartEleven: Guide[] = [
     answer: "AI Overviews are Google's generated summaries at the top of some search results. They answer part of a question before anyone clicks, so informational searches can send fewer visitors to your site. Searches with local or booking intent, like 'family doctor near me,' depend far more on your Google Business Profile and a clear service page.",
     author: "Gio LaRoche",
     publishDate: "2026-10-05T09:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       {
@@ -28,7 +28,7 @@ export const guidesPartEleven: Guide[] = [
       },
       {
         "type": "p",
-        "text": "An AI Overview is a short generated summary that Google places above the normal results for some searches. It pulls together an answer from several web pages and shows links to the sources beside or beneath it. Google documents how its AI features choose pages in its Search Central guidance, and the main point for a practice owner is simple: the page that gets cited is the same kind of page that already ranks well, not a special format you have to buy."
+        "text": "An AI Overview is a short generated summary that Google places above the normal results for some searches. It pulls together an answer from several web pages and shows links to the sources beside or beneath it. Google documents how its AI features choose pages in its Search Central guidance, and the main point for a practice owner is simple: the page that gets cited is the same kind of page that already ranks well, not a special format you have to buy. Google says a click on an external link in an overview counts as an ordinary click, and [how Search Console counts AI Overview and AI Mode links](/guides/how-search-console-counts-links-in-ai-overviews-and-ai-mode-as-impressions-clicks-and-position-for-a-counseling-practice-website) shows what that means for your own report."
       },
       {
         "type": "p",
@@ -1265,7 +1265,7 @@ export const guidesPartEleven: Guide[] = [
     answer: "For most single-location practices, spend first on the local pack by completing your Google Business Profile and earning reviews, because it costs the least and sits above organic results for nearby searches. Fix your service pages second. Add Google Ads third, when the foundation can convert the clicks you pay for.",
     author: "Gio LaRoche",
     publishDate: "2026-10-05T09:00:00Z",
-    dateModified: "2026-11-03",
+    dateModified: "2026-12-08",
     readMinutes: 7,
     sections: [
       {
@@ -1274,7 +1274,7 @@ export const guidesPartEleven: Guide[] = [
       },
       {
         "type": "p",
-        "text": "A search for a nearby provider can show three kinds of results. The local pack is the map and three listings pulled from Google Business Profiles. Organic results are the regular blue links to web pages. Ads sit at the top and bottom, labeled as sponsored, and you pay when someone clicks. Each has a different cost, a different speed, and a different job. Because results differ by location, a single manual search misleads, which our guide on [tracking local rankings](/guides/how-to-track-local-search-rankings-for-a-medical-practice) explains. For the searcher who types doctor near me, the first thing they see is the map, which this guide to [near me searches for a primary care practice](/guides/near-me-searches-and-how-a-primary-care-practice-shows-up-for-them) explains in plain terms."
+        "text": "A search for a nearby provider can show three kinds of results. The local pack is the map and three listings pulled from Google Business Profiles. Organic results are the regular blue links to web pages. Ads sit at the top and bottom, labeled as sponsored, and you pay when someone clicks. Each has a different cost, a different speed, and a different job. Because results differ by location, a single manual search misleads, which our guide on [tracking local rankings](/guides/how-to-track-local-search-rankings-for-a-medical-practice) explains. For the searcher who types doctor near me, the first thing they see is the map, which this guide to [near me searches for a primary care practice](/guides/near-me-searches-and-how-a-primary-care-practice-shows-up-for-them) explains in plain terms. Google's help page notes that ads do not occupy a search position, a detail [the guide on impressions, clicks and average position in Search Console](/guides/what-an-impression-a-click-and-an-average-position-mean-in-the-search-console-performance-report-for-a-primary-care-practice-website) explains when you read your own numbers."
       },
       {
         "type": "h2",

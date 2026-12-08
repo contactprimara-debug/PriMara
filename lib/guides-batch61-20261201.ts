@@ -522,7 +522,7 @@ export const guidesPartForty24: Guide[] = [
       "Export your page list from Search Console, crawl the site with a free crawler or read the live pages, and sort by title. Any page with an empty title, or the same title as another page, needs a new one. Google says every page should have a distinct, descriptive title.",
     author: "Gio LaRoche",
     publishDate: "2026-12-01T16:00:00Z",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-08",
     readMinutes: 7,
     sections: [
       h2("Why titles are worth an hour"),
@@ -571,7 +571,7 @@ export const guidesPartForty24: Guide[] = [
         "Do not promise outcomes or use superlatives."
       ),
       p(
-        "Title changes are small edits, but they change what searchers see, so write the old and new title in the sheet. After about a month, compare each page's clicks with the earlier export. Our guide to [comparing Search Console performance before and after a page title change](/guides/comparing-search-console-performance-before-and-after-a-page-title-change-at-a-medical-practice-website) shows how to read that comparison fairly."
+        "Title changes are small edits, but they change what searchers see, so write the old and new title in the sheet. After about a month, compare each page's clicks with the earlier export. Our guide to [comparing Search Console performance before and after a page title change](/guides/comparing-search-console-performance-before-and-after-a-page-title-change-at-a-medical-practice-website) shows how to read that comparison fairly. When two pages cover similar ground, [comparing two pages side by side in the Performance report](/guides/comparing-two-pages-side-by-side-in-the-search-console-performance-report-with-compare-and-the-difference-column-at-a-primary-care-practice) shows which one earns more clicks before you decide which title to rewrite."
       ),
       h2("Step five: check the fix and ask Google to notice"),
       p(

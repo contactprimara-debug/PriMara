@@ -1121,7 +1121,7 @@ export const guidesPartThirtyFour: Guide[] = [
       "Count three numbers every month: calls from new patients, online requests, and new patient visits actually booked. Add where each came from when you know it. One small sheet, filled in by the front desk and read by the owner, shows whether marketing is bringing in patients and where the leaks are.",
     author: "Gio LaRoche",
     publishDate: "2026-10-30T15:00:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("Why clicks and rankings are not the number"),
@@ -1154,7 +1154,7 @@ export const guidesPartThirtyFour: Guide[] = [
       ),
       h2("How to read it"),
       p(
-        "If calls and requests are healthy but booked visits are low, the problem is after the inquiry: reply speed, insurance questions or open appointment slots. If inquiries are low, the problem sits earlier, in visibility or in the pages people land on. The rule of thumb is the same for any practice: fix the biggest drop first, and change one thing at a time."
+        "If calls and requests are healthy but booked visits are low, the problem is after the inquiry: reply speed, insurance questions or open appointment slots. If inquiries are low, the problem sits earlier, in visibility or in the pages people land on. The rule of thumb is the same for any practice: fix the biggest drop first, and change one thing at a time. To see which pages the phone taps start from, [showing the Key events column in the Pages and screens report](/guides/showing-the-key-events-column-in-the-google-analytics-pages-and-screens-report-for-phone-taps-on-a-counseling-practice-website) breaks the tap events down by page."
       ),
       p(
         "Set aside fifteen minutes on the same day each month, perhaps as part of the [weekly marketing check](/guides/a-weekly-15-minute-marketing-check-for-a-medical-practice-manager) for the practice manager. Save each month's sheet in a folder so you can compare quarters. For the bigger picture of cost per patient, read our guide to [measuring return on marketing](/guides/how-to-measure-roi-on-medical-practice-marketing). Bring the filled-in sheet to a [monthly 30-minute marketing meeting](/guides/monthly-30-minute-marketing-meeting-agenda-for-a-practice-owner-and-office-manager) so the owner and office manager can decide on one action for the coming month. After a new website has been live for three months, the [ninety-day review of a new practice website](/guides/ninety-day-review-of-a-new-practice-website-five-counts-a-counseling-practice-owner-can-read-without-technical-skills) reads the same counts alongside this sheet so early numbers are not mistaken for a trend."
@@ -1384,7 +1384,7 @@ export const guidesPartThirtyFour: Guide[] = [
       "Record seven things on every new patient call: date and time, first name or initials, phone ending, how they found you, what they asked for in general terms, the outcome and the next step with a date. Leave out symptoms, diagnoses and insurance numbers so the log stays safe to review.",
     author: "Gio LaRoche",
     publishDate: "2026-10-30T15:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("The call is where most new patients are won or lost"),
@@ -1420,7 +1420,7 @@ export const guidesPartThirtyFour: Guide[] = [
       ),
       h3("Measure what the front desk can control"),
       p(
-        "Two numbers from the log are worth watching: how many calls ended with a booked visit, and how many ended in call back needed. A high call-back count means staff cannot reach people or cannot book on the spot, which is a scheduling and staffing question. Review [phone menus and call routing](/guides/phone-menus-and-call-routing-for-a-medical-practice-that-do-not-lose-new-patients) that may send callers to voicemail and check whether the [front desk and care team page](/guides/front-desk-and-care-team-page-for-a-medical-practice-who-patients-meet-first) sets the right expectations. The same log is what you check against a vendor's numbers when [two marketing reports disagree on calls and forms](/guides/comparing-two-marketing-reports-from-different-vendors-that-count-calls-and-forms-differently-for-a-practice-owner). A contact page with [separate paths for new and existing patients](/guides/separate-contact-paths-for-new-and-existing-patients-on-a-primary-care-practice-website) makes the first number easier to read, because refill calls stop mixing in."
+        "Two numbers from the log are worth watching: how many calls ended with a booked visit, and how many ended in call back needed. A high call-back count means staff cannot reach people or cannot book on the spot, which is a scheduling and staffing question. Review [phone menus and call routing](/guides/phone-menus-and-call-routing-for-a-medical-practice-that-do-not-lose-new-patients) that may send callers to voicemail and check whether the [front desk and care team page](/guides/front-desk-and-care-team-page-for-a-medical-practice-who-patients-meet-first) sets the right expectations. The same log is what you check against a vendor's numbers when [two marketing reports disagree on calls and forms](/guides/comparing-two-marketing-reports-from-different-vendors-that-count-calls-and-forms-differently-for-a-practice-owner). A contact page with [separate paths for new and existing patients](/guides/separate-contact-paths-for-new-and-existing-patients-on-a-primary-care-practice-website) makes the first number easier to read, because refill calls stop mixing in. Add a column for the contact choice the caller gave, using [wording that confirms phone, voicemail and text permission before first contact](/guides/a-message-that-confirms-the-preferred-phone-number-and-whether-voicemail-or-text-is-allowed-before-first-contact-with-a-counseling-practice)."
       ),
       h2("Turn the log into a monthly number"),
       ol(

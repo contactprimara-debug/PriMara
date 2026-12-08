@@ -149,7 +149,7 @@ export const guidesPartTwentySix: Guide[] = [
       "A click-to-call button is a link that starts with tel: and shows the real phone number. Put one at the top of every page and again after the main content, make it at least 44 pixels tall, and keep the number as visible text too. Then count taps so you know the button is working.",
     author: "Gio LaRoche",
     publishDate: "2026-10-21T09:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("The phone is still the front door"),
@@ -198,7 +198,7 @@ export const guidesPartTwentySix: Guide[] = [
         "Set up your analytics to record a tap on any tel: link as an event, then compare the count to the calls the front desk actually receives. Do not record the caller's number or anything about the visit. If you use a call-tracking number, make sure the number on the website, the Google profile and the directories is handled the way your analytics provider documents, so the public listing stays consistent. Which number the button dials matters as much as where it sits, and our guide on [toll-free versus local numbers for a medical practice](/guides/toll-free-versus-local-phone-number-on-a-medical-practice-website-and-google-profile) helps you choose."
       ),
       p(
-        "Review the numbers monthly. A page with many visitors and no taps may be hiding the button, or may answer the question so well that nobody needs to call. Both are worth knowing. When the tap becomes a call, the person answering should follow the [new patient intake phone script for the front desk](/guides/new-patient-intake-phone-script-for-the-front-desk-of-a-primary-care-practice), which says what to ask and what to skip. To see the layout the way an older phone shows it, follow the [second browser and older phone check](/guides/checking-a-website-change-in-a-second-browser-and-on-an-older-phone-before-telling-the-team-it-is-live) after each change. A line of helper text beside the phone button should call it by its label and not by its shape, which is the idea behind [booking page instructions that name the button](/guides/instructions-that-name-a-button-by-color-or-position-on-a-booking-page-of-a-practice-website-so-every-patient-can-follow-them). Before judging the button, check how large the phone audience is in [the Google Analytics Tech details report guide for a counseling practice website](/guides/reading-the-google-analytics-tech-details-report-to-see-which-phones-and-browsers-visitors-use-on-a-counseling-practice-website), because a small mobile share changes which fix comes first."
+        "Review the numbers monthly. A page with many visitors and no taps may be hiding the button, or may answer the question so well that nobody needs to call. Both are worth knowing. When the tap becomes a call, the person answering should follow the [new patient intake phone script for the front desk](/guides/new-patient-intake-phone-script-for-the-front-desk-of-a-primary-care-practice), which says what to ask and what to skip. To see the layout the way an older phone shows it, follow the [second browser and older phone check](/guides/checking-a-website-change-in-a-second-browser-and-on-an-older-phone-before-telling-the-team-it-is-live) after each change. A line of helper text beside the phone button should call it by its label and not by its shape, which is the idea behind [booking page instructions that name the button](/guides/instructions-that-name-a-button-by-color-or-position-on-a-booking-page-of-a-practice-website-so-every-patient-can-follow-them). Before judging the button, check how large the phone audience is in [the Google Analytics Tech details report guide for a counseling practice website](/guides/reading-the-google-analytics-tech-details-report-to-see-which-phones-and-browsers-visitors-use-on-a-counseling-practice-website), because a small mobile share changes which fix comes first. Once the tap event is marked as a key event, [the Key events column in the Pages and screens report](/guides/showing-the-key-events-column-in-the-google-analytics-pages-and-screens-report-for-phone-taps-on-a-counseling-practice-website) shows which pages those taps follow."
       ),
     ],
     faqs: [
@@ -635,7 +635,7 @@ export const guidesPartTwentySix: Guide[] = [
       "A bilingual counseling page should say which clinicians conduct sessions in Spanish, whether paperwork and reminders are also in Spanish, and how to book. Write the Spanish version by a fluent person, not by machine translation alone, and claim only the language ability the clinician actually has.",
     author: "Liam Costello",
     publishDate: "2026-10-21T09:00:00Z",
-    dateModified: "2026-10-21",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("Language is part of access"),
@@ -673,7 +673,7 @@ export const guidesPartTwentySix: Guide[] = [
         "Give the Spanish version its own address, such as a page under the counseling section, and label the language in the code. Google's overview of [multilingual sites](https://developers.google.com/search/docs/specialty/international/localized-versions) explains how to connect the two versions so each is shown to the right reader. Do not auto-redirect visitors by browser language, because some people prefer the other version. Many winter visitors and residents prefer to read in Spanish, so link your language page to a [seasonal resident counseling page for Florida](/guides/seasonal-resident-and-snowbird-counseling-page-for-a-florida-counseling-practice-without-clinical-claims) that explains scheduling and licensure for part year clients."
       ),
       p(
-        "Our article on [bilingual SEO for a Florida medical practice](/guides/bilingual-spanish-english-seo-for-a-florida-medical-practice) covers the technical side across a whole site, and the guide to [listing languages spoken and interpreter access](/guides/how-to-list-languages-spoken-and-interpreter-access-on-a-medical-practice-website-and-profile) explains how to show the same facts on Google. On the Spanish page, set the page language to Spanish in the code, and mark any Spanish phrase left on the English page, using [declaring the language of a page and of a Spanish phrase inside an English page](/guides/declaring-the-language-of-a-counseling-practice-page-and-of-a-spanish-phrase-inside-an-english-page)."
+        "Our article on [bilingual SEO for a Florida medical practice](/guides/bilingual-spanish-english-seo-for-a-florida-medical-practice) covers the technical side across a whole site, and the guide to [listing languages spoken and interpreter access](/guides/how-to-list-languages-spoken-and-interpreter-access-on-a-medical-practice-website-and-profile) explains how to show the same facts on Google. On the Spanish page, set the page language to Spanish in the code, and mark any Spanish phrase left on the English page, using [declaring the language of a page and of a Spanish phrase inside an English page](/guides/declaring-the-language-of-a-counseling-practice-page-and-of-a-spanish-phrase-inside-an-english-page). On the intake side, [a one-question language preference on the new patient form](/guides/a-language-preference-question-on-a-new-patient-form-that-asks-only-which-language-the-patient-prefers-for-visits-and-papers) tells the office which clients want Spanish papers."
       ),
       h3("Interpreters and rights"),
       p(
@@ -1340,7 +1340,7 @@ export const guidesPartTwentySix: Guide[] = [
       "A good new patient phone script greets the caller by the practice name, asks only what is needed to book, such as name, phone, insurance and preferred times, explains what to bring and what happens next, and avoids asking about symptoms. Review it quarterly and keep a log of why calls do not end in a booking.",
     author: "Gio LaRoche",
     publishDate: "2026-10-21T09:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("The first call decides a lot"),
@@ -1388,7 +1388,7 @@ export const guidesPartTwentySix: Guide[] = [
         "Flag calls that ended without a booking and review them weekly."
       ),
       p(
-        "Role-play the script in a staff meeting once a quarter. People find the weak spots quickly when they hear themselves say it. Include the plain answers about visit types and lengths from [the visit types guide](/guides/how-to-explain-visit-types-and-appointment-lengths-on-a-primary-care-practice-website) so every caller hears the same thing. Callers often ask why a first visit needs a long form, so give the front desk the same reasons that a [pre-visit questionnaire page explaining why each question is asked](/guides/pre-visit-questionnaire-page-for-a-primary-care-practice-that-explains-why-each-question-is-asked-and-what-stays-private) prints beside the form."
+        "Role-play the script in a staff meeting once a quarter. People find the weak spots quickly when they hear themselves say it. Include the plain answers about visit types and lengths from [the visit types guide](/guides/how-to-explain-visit-types-and-appointment-lengths-on-a-primary-care-practice-website) so every caller hears the same thing. Callers often ask why a first visit needs a long form, so give the front desk the same reasons that a [pre-visit questionnaire page explaining why each question is asked](/guides/pre-visit-questionnaire-page-for-a-primary-care-practice-that-explains-why-each-question-is-asked-and-what-stays-private) prints beside the form. While role-playing, also check what a patient at the counter could read on the monitor, using [the front-desk monitor position and screen lock routine](/guides/a-front-desk-monitor-position-and-screen-lock-routine-so-a-patient-at-the-counter-cannot-read-the-schedule-at-a-primary-care-practice)."
       ),
       p(
         "Keep the script short enough to fit on one page, and update it when anything changes, such as hours, insurance or the forms process. Some callers will say they cannot use the internet at all, and a [paper forms and phone registration page for patients without internet](/guides/paper-forms-and-phone-registration-option-for-patients-without-internet-page-for-a-primary-care-practice) gives the front desk one link and a consistent set of options to describe."

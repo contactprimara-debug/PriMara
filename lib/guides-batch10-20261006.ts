@@ -546,7 +546,7 @@ export const guidesPartThirteen: Guide[] = [
     "answer": "Track a short list of patient searches on a fixed schedule, using more than one source. Google Search Console shows average position for your website, the Google Business Profile performance report shows the searches that found your listing, and a map-grid scan shows where you appear around your office. Searching yourself shows only your own view.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-06T09:00:00Z",
-    "dateModified": "2026-10-06",
+    "dateModified": "2026-12-08",
     "readMinutes": 6,
     "sections": [
       {
@@ -636,7 +636,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Local SEO moves slowly, as our guide on [how long local SEO takes](/guides/how-long-does-local-seo-take-for-a-medical-practice) explains. Judge a change over at least eight weeks, and do not change three things at once, or you will not know which one worked."
+        "text": "Local SEO moves slowly, as our guide on [how long local SEO takes](/guides/how-long-does-local-seo-take-for-a-medical-practice) explains. Judge a change over at least eight weeks, and do not change three things at once, or you will not know which one worked. The same patience applies to Search Console charts, where [switching to a weekly or monthly view](/guides/choosing-the-hourly-daily-weekly-or-monthly-view-in-the-search-console-performance-chart-for-a-primary-care-practice-website) smooths day-to-day swings so you judge the trend and not one quiet day."
       }
     ],
     "faqs": [
@@ -1380,7 +1380,7 @@ export const guidesPartThirteen: Guide[] = [
     "answer": "Write ten to fifteen questions a patient would ask, run each in ChatGPT, Gemini and Perplexity, repeat each a few times, and record whether your practice is named, whether the facts are right and which sources are cited. Answers vary by person, place and day, so treat the result as a sample. Never type patient information.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-06T09:00:00Z",
-    "dateModified": "2026-11-04",
+    "dateModified": "2026-12-08",
     "readMinutes": 6,
     "sections": [
       {
@@ -1470,7 +1470,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "If you are missing, review whether your site has clear, factual pages for each service and provider, as described in our guide on [getting into AI search answers](/guides/get-a-medical-practice-into-ai-search-answers). If a tool states something wrong, follow the steps in our guide on [fixing wrong information in an AI answer](/guides/fix-wrong-information-about-your-practice-in-an-ai-chatbot-answer). Do not expect one fix to change the answers overnight, and do not promise yourself a result. Nobody can guarantee an assistant will mention a practice."
+        "text": "If you are missing, review whether your site has clear, factual pages for each service and provider, as described in our guide on [getting into AI search answers](/guides/get-a-medical-practice-into-ai-search-answers). If a tool states something wrong, follow the steps in our guide on [fixing wrong information in an AI answer](/guides/fix-wrong-information-about-your-practice-in-an-ai-chatbot-answer). Do not expect one fix to change the answers overnight, and do not promise yourself a result. Nobody can guarantee an assistant will mention a practice. For the click side of the picture, [how Search Console counts links in AI Overviews and AI Mode](/guides/how-search-console-counts-links-in-ai-overviews-and-ai-mode-as-impressions-clicks-and-position-for-a-counseling-practice-website) explains what Google does and does not record."
       },
       {
         "type": "p",

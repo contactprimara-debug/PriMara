@@ -951,7 +951,7 @@ export const guidesPartThirtySeven: Guide[] = [
       "Define the office network as internal traffic in Google Analytics 4, switch the internal-traffic filter from testing to active, and tag staff and test submissions so they never count as leads. Check the result a week later. Without this, a small practice's own visits can inflate its numbers.",
     author: "Gio LaRoche",
     publishDate: "2026-11-04T15:00:00Z",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("Why a small site needs this"),
@@ -992,7 +992,7 @@ export const guidesPartThirtySeven: Guide[] = [
         "A week after switching the filter to Active, open the Realtime report from the office and confirm your own visit does not appear in the filtered data. Then compare the month's sessions with the month before. A small drop is normal and means the cleaning worked. Our walkthrough of [setting up Google Analytics 4 for a medical practice](/guides/how-to-set-up-google-analytics-4-for-a-medical-practice) shows where this fits among the other setup steps. With the filter active, [the landing pages report](/guides/reading-the-google-analytics-landing-pages-report-to-see-which-pages-new-visitors-enter-on-at-a-counseling-practice) gives a cleaner view of which pages new visitors enter on. The same Realtime view is the quickest way to test a new event, and [testing a phone-tap or form event in Realtime](/guides/testing-a-new-phone-tap-or-form-event-with-the-google-analytics-realtime-report-before-relying-on-it-at-a-counseling-practice) lists the steps and the results to expect. Once staff visits are filtered out, engagement numbers become honest enough to read, as our guide to [engagement time and scrolling in Google Analytics](/guides/reading-engagement-time-and-scrolling-on-a-service-page-in-google-analytics-to-see-whether-visitors-read-it-at-a-counseling-practice) explains."
       ),
       p(
-        "Do not use the data to identify patients, and do not collect any personal details in analytics. The filter is about removing your own staff from the counts, nothing else. Another Admin setting worth a look in the same sitting is [Google Analytics data redaction, which removes likely email addresses and listed parameters from events](/guides/using-google-analytics-data-redaction-to-keep-email-addresses-and-names-out-of-page-addresses-on-a-counseling-practice-website) before they are collected. When you later check whether an edit helped, [comparing two date ranges in a Google Analytics report](/guides/comparing-two-date-ranges-in-a-google-analytics-report-to-check-whether-a-page-change-helped-a-counseling-practice-website) works best if the staff filter was active for both of the periods."
+        "Do not use the data to identify patients, and do not collect any personal details in analytics. The filter is about removing your own staff from the counts, nothing else. Another Admin setting worth a look in the same sitting is [Google Analytics data redaction, which removes likely email addresses and listed parameters from events](/guides/using-google-analytics-data-redaction-to-keep-email-addresses-and-names-out-of-page-addresses-on-a-counseling-practice-website) before they are collected. When you later check whether an edit helped, [comparing two date ranges in a Google Analytics report](/guides/comparing-two-date-ranges-in-a-google-analytics-report-to-check-whether-a-page-change-helped-a-counseling-practice-website) works best if the staff filter was active for both of the periods. After the filter is active, [total, active, new and returning users in Google Analytics](/guides/total-users-active-users-new-users-and-returning-users-in-google-analytics-for-a-primary-care-practice-website) shows how each user count is defined so you read the cleaned numbers correctly."
       ),
     ],
     faqs: [
@@ -1127,7 +1127,7 @@ export const guidesPartThirtySeven: Guide[] = [
       "On a phone, a pop-up, cookie banner or chat widget that covers the page can hide the call button and drive visitors away. Keep overlays small, delay them, make them easy to close, and test the page on a real phone to confirm the phone number and booking button stay visible.",
     author: "Gio LaRoche",
     publishDate: "2026-11-04T15:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("Why overlays hurt on a phone"),
@@ -1135,7 +1135,7 @@ export const guidesPartThirtySeven: Guide[] = [
         "On a desktop screen a small banner is an annoyance. On a phone screen the same banner can cover half the page. A person searching for a doctor, often with one hand, lands on your page and sees a cookie notice, a chat bubble and a newsletter pop-up before they see a phone number. Many close the page instead of closing three boxes. A quick way to see whether an overlay is hiding your message is the five-second test in [what a new patient sees on a phone in the first five seconds](/guides/what-a-new-patient-sees-on-a-phone-in-the-first-five-seconds-of-a-primary-care-practice-home-page)."
       ),
       p(
-        "Google has also said that intrusive interstitials, pop-ups that cover the main content right after a user arrives from search, can make a page harder to use and can affect how it is evaluated. You do not need to remove every overlay. You need to make sure they do not block what the visitor came for."
+        "Google has also said that intrusive interstitials, pop-ups that cover the main content right after a user arrives from search, can make a page harder to use and can affect how it is evaluated. You do not need to remove every overlay. You need to make sure they do not block what the visitor came for. After adding or removing one, [engagement rate and bounce rate in Google Analytics](/guides/engagement-rate-and-bounce-rate-in-google-analytics-and-what-counts-as-an-engaged-session-on-a-counseling-practice-website) is a fair way to see whether visits became more engaged."
       ),
       h2("A mobile checklist"),
       table(

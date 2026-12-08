@@ -784,7 +784,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "Treat a therapist directory profile as a landing page you do not control. Use the same name, address, phone and license details as your website, write in plain words without outcome claims, link to a page on your own site and check the profile twice a year. Paid listings should earn their cost in calls or booked consults.",
     author: "Gio LaRoche",
     publishDate: "2026-10-15T11:20:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("Why directories still matter for therapists"),
@@ -832,7 +832,7 @@ export const guidesPartTwentyTwo: Guide[] = [
         "Directories change their features and fees often, so assign one person to review each profile twice a year and write the date in a simple list. Look at the photo, the statement, the specialties, the fees and the availability. If a clinician leaves the practice, remove or update the profile right away, because a former clinician's page can keep sending calls to the wrong person for months."
       ),
       p(
-        "Search for your own name now and then to see which profiles appear first, and ask any directory to correct inaccurate information that you did not provide. A hospital or health system directory is another listing worth having, so follow [getting listed in a hospital or health system provider directory](/guides/getting-listed-in-a-hospital-or-health-system-provider-directory). A free [Google Alert on the practice and provider names](/guides/setting-up-a-free-google-alert-for-the-practice-name-and-provider-names-to-catch-wrong-listings-and-impersonation) will email you when a new page or directory listing appears, so you do not have to remember to search."
+        "Search for your own name now and then to see which profiles appear first, and ask any directory to correct inaccurate information that you did not provide. A hospital or health system directory is another listing worth having, so follow [getting listed in a hospital or health system provider directory](/guides/getting-listed-in-a-hospital-or-health-system-provider-directory). A free [Google Alert on the practice and provider names](/guides/setting-up-a-free-google-alert-for-the-practice-name-and-provider-names-to-catch-wrong-listings-and-impersonation) will email you when a new page or directory listing appears, so you do not have to remember to search. Once a profile is live, [the guide on finding which sources lead to one page in Google Analytics](/guides/adding-page-path-as-a-secondary-dimension-in-the-google-analytics-traffic-acquisition-report-to-see-which-sources-lead-to-one-counseling-practice-page) shows whether visitors from the directory actually reach your contact page."
       ),
     ],
     faqs: [
@@ -883,7 +883,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "Track the click that opens the booking tool and, where the vendor allows it, the confirmation step, using events that carry no names or visit reasons. Many hosted schedulers limit what you can install, so check the vendor's documentation, keep a clean record of where bookings come from and never pass health details into analytics.",
     author: "Liam Costello",
     publishDate: "2026-10-15T11:40:00Z",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("The gap between a click and a booking"),
@@ -927,7 +927,7 @@ export const guidesPartTwentyTwo: Guide[] = [
         "Once a month, compare three numbers: booking button clicks in analytics, completed bookings in the scheduling system, and new patients reported at check-in. They will never match exactly, but the ratio between them should stay roughly stable. A sudden fall in clicks suggests a design or tracking problem; a fall in completions with steady clicks suggests the booking tool itself has become harder to use."
       ),
       p(
-        "Write down what you find each month. The context matters more than the exact figures, and it makes next quarter's report much easier to read. The booking button click counts you compare each month come from the Events report, which is explained step by step in [the Google Analytics Events report guide for a primary care practice website](/guides/reading-the-google-analytics-events-report-to-see-which-actions-visitors-take-on-a-primary-care-practice-website). After the tracking is working, [a Google Analytics path exploration](/guides/using-a-google-analytics-path-exploration-to-see-which-pages-visitors-open-after-the-contact-page-of-a-counseling-practice) can show which pages visitors opened just before they reached the booking step."
+        "Write down what you find each month. The context matters more than the exact figures, and it makes next quarter's report much easier to read. The booking button click counts you compare each month come from the Events report, which is explained step by step in [the Google Analytics Events report guide for a primary care practice website](/guides/reading-the-google-analytics-events-report-to-see-which-actions-visitors-take-on-a-primary-care-practice-website). After the tracking is working, [a Google Analytics path exploration](/guides/using-a-google-analytics-path-exploration-to-see-which-pages-visitors-open-after-the-contact-page-of-a-counseling-practice) can show which pages visitors opened just before they reached the booking step. If you also track phone taps, [the Key events column in the Pages and screens report](/guides/showing-the-key-events-column-in-the-google-analytics-pages-and-screens-report-for-phone-taps-on-a-counseling-practice-website) can show which pages they happen on."
       ),
     ],
     faqs: [

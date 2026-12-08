@@ -294,7 +294,7 @@ export const guidesPartForty2: Guide[] = [
       "Once a month, open the Queries table in Search Console's Performance report, sort by impressions, and read the top 50. Sort what you see into questions, services, insurance and location words, then pick one page to improve or one question to answer. The list shows what people typed, not who they are.",
     author: "Gio LaRoche",
     publishDate: "2026-11-09T19:20:00Z",
-    dateModified: "2026-11-09",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("What the queries table tells a counseling practice"),
@@ -329,7 +329,7 @@ export const guidesPartForty2: Guide[] = [
       ),
       h2("Where to look first for a quick win"),
       p(
-        "Search for queries where your page appears often but the average position is below the first page. These are pages Google already finds relevant. A clearer opening answer, a plain heading and a link from a related page can help more than writing something new. Our [guide to reading Search Console](/guides/how-to-read-google-search-console-for-a-medical-practice-website) explains the screens."
+        "Search for queries where your page appears often but the average position is below the first page. These are pages Google already finds relevant. A clearer opening answer, a plain heading and a link from a related page can help more than writing something new. Our [guide to reading Search Console](/guides/how-to-read-google-search-console-for-a-medical-practice-website) explains the screens. Before copying any query number, check the filter row, because [the Search type filter](/guides/what-the-search-type-filter-in-search-console-means-and-which-type-a-counseling-practice-should-read) limits the report to web text, image, video or news searches and cannot be removed."
       ),
       h3("Questions that deserve a careful answer"),
       p(
@@ -394,7 +394,7 @@ export const guidesPartForty2: Guide[] = [
       "A page inventory is a spreadsheet with one row per page: its address, its title, one sentence on who it is for and what action it should lead to, who owns it, when it was last checked, and whether to keep, update, merge or remove it. Build it from your sitemap, then review it twice a year.",
     author: "Gio LaRoche",
     publishDate: "2026-11-09T19:30:00Z",
-    dateModified: "2026-11-09",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("Why a practice website needs a page list"),
@@ -440,7 +440,7 @@ export const guidesPartForty2: Guide[] = [
         "Insurance page: lists accepted plans, with the date it was last verified."
       ),
       p(
-        "When two pages have the same purpose line, you have found a duplicate. Google's guidance on duplicates explains that you can point a weaker page to a stronger one with a redirect or a canonical, and that redirects are the choice when you are removing the duplicate for good. Once the list exists, use it for [a monthly orphan-page and click-depth check](/guides/monthly-orphan-page-and-click-depth-check-so-every-page-of-a-counseling-practice-website-is-reachable-from-another-page) so every page has a link pointing to it."
+        "When two pages have the same purpose line, you have found a duplicate. Google's guidance on duplicates explains that you can point a weaker page to a stronger one with a redirect or a canonical, and that redirects are the choice when you are removing the duplicate for good. Once the list exists, use it for [a monthly orphan-page and click-depth check](/guides/monthly-orphan-page-and-click-depth-check-so-every-page-of-a-counseling-practice-website-is-reachable-from-another-page) so every page has a link pointing to it. To decide which of two pages with the same purpose line should stay, [a side-by-side comparison in Search Console](/guides/comparing-two-pages-side-by-side-in-the-search-console-performance-report-with-compare-and-the-difference-column-at-a-primary-care-practice) shows their clicks and impressions with a Difference column."
       ),
       h2("Use it twice a year"),
       p(

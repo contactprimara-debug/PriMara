@@ -191,7 +191,7 @@ export const guidesPartForty22: Guide[] = [
       "Paste the new page address into the URL Inspection tool in Search Console. It shows whether Google has indexed that page and which canonical Google picked. The live test checks whether Google can reach the page right now. Neither result promises the page will appear in search results.",
     author: "Gio LaRoche",
     publishDate: "2026-11-30T15:05:00Z",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("When this check is useful"),
@@ -214,7 +214,7 @@ export const guidesPartForty22: Guide[] = [
       ),
       h3("Read the canonical line"),
       p(
-        "The page indexing section shows the canonical Google selected. For a new page this should be its own address. If Google chose a different page, your two pages look too alike or a tag points the wrong way. Fix the content or the canonical tag, then inspect again."
+        "The page indexing section shows the canonical Google selected. For a new page this should be its own address. If Google chose a different page, your two pages look too alike or a tag points the wrong way. Fix the content or the canonical tag, then inspect again. To see why Search Console credits clicks to that address and not to its variants, read [why Search Console credits clicks to one canonical URL](/guides/why-search-console-credits-clicks-to-one-canonical-url-when-a-counseling-practice-page-can-be-reached-at-several-addresses)."
       ),
       h2("What the live test can and cannot tell you"),
       ul(

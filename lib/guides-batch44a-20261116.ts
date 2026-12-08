@@ -64,7 +64,7 @@ export const guidesPartForty7A: Guide[] = [
       "For most counseling practices a short callback request (name, phone, best time) gets more first contacts than a long form, because nothing private is asked up front. Use the longer form only when a clinician needs details before replying. Either way, name one person who answers within one business day.",
     author: "Liam Costello",
     publishDate: "2026-11-16T14:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-08",
     readMinutes: 5,
     sections: [
       h2("The two options in plain terms"),
@@ -107,7 +107,7 @@ export const guidesPartForty7A: Guide[] = [
       ),
       h2("Count which one works for you"),
       p(
-        "You do not have to guess. Run one version for a month, count the requests, then run the other and compare. Count real first contacts, not button clicks, and exclude your own test messages. A [monthly lead count sheet](/guides/monthly-lead-count-sheet-for-a-primary-care-practice) keeps the tally simple. Many practices end up offering both: a callback button high on the page and the longer form for people who prefer to write. Whichever you choose, a person using only a keyboard must be able to reach the button and see where they are, which the [keyboard focus and tab order check](/guides/keyboard-focus-outline-and-tab-order-on-the-booking-and-contact-pages-of-a-counseling-practice-website) lets you test in a few minutes. Whatever you name the callback button, use that exact name in the header, the sticky bar and the footer, as the guide to [the same button words on every page](/guides/the-same-button-words-for-the-same-action-on-every-page-of-a-practice-website-such-as-request-a-visit) suggests."
+        "You do not have to guess. Run one version for a month, count the requests, then run the other and compare. Count real first contacts, not button clicks, and exclude your own test messages. A [monthly lead count sheet](/guides/monthly-lead-count-sheet-for-a-primary-care-practice) keeps the tally simple. Many practices end up offering both: a callback button high on the page and the longer form for people who prefer to write. Whichever you choose, a person using only a keyboard must be able to reach the button and see where they are, which the [keyboard focus and tab order check](/guides/keyboard-focus-outline-and-tab-order-on-the-booking-and-contact-pages-of-a-counseling-practice-website) lets you test in a few minutes. Whatever you name the callback button, use that exact name in the header, the sticky bar and the footer, as the guide to [the same button words on every page](/guides/the-same-button-words-for-the-same-action-on-every-page-of-a-practice-website-such-as-request-a-visit) suggests. Whichever you pick, [confirming the preferred phone number and whether voicemail or text is allowed](/guides/a-message-that-confirms-the-preferred-phone-number-and-whether-voicemail-or-text-is-allowed-before-first-contact-with-a-counseling-practice) belongs in the first reply."
       ),
     ],
     faqs: [

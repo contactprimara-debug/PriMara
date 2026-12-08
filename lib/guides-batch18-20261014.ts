@@ -1470,7 +1470,7 @@ export const guidesPartTwentyOne: Guide[] = [
       "A check-in page should explain how to arrive, where to enter, how to check in, what the front desk will ask for, how waiting works and what to do if the wait feels long. Keep it factual, avoid time promises you cannot keep, and never ask patients to describe their symptoms on the page.",
     author: "Liam Costello",
     publishDate: "2026-10-14T13:40:00Z",
-    dateModified: "2026-10-28",
+    dateModified: "2026-12-08",
     readMinutes: 6,
     sections: [
       h2("The first five minutes shape the whole visit"),
@@ -1506,7 +1506,7 @@ export const guidesPartTwentyOne: Guide[] = [
       ),
       h2("Protect privacy in the room"),
       p(
-        "Some patients worry about being overheard at the desk. If the practice has a quiet check-in option, such as a form or a private window, mention it. Do not claim a level of privacy the layout cannot deliver, and instruct staff not to call out a patient's reason for coming."
+        "Some patients worry about being overheard at the desk. If the practice has a quiet check-in option, such as a form or a private window, mention it. Do not claim a level of privacy the layout cannot deliver, and instruct staff not to call out a patient's reason for coming. A tidy counter helps with that worry, and [a clear-counter routine for the reception desk](/guides/a-clear-counter-routine-so-printed-schedules-and-sign-in-notes-are-not-visible-to-people-in-a-primary-care-reception-area) shows how to keep schedules and sign-in notes out of sight."
       ),
       p(
         "Also mention the emergency instruction at the end: patients who feel very unwell should tell the desk right away, and in a true emergency, call 911."

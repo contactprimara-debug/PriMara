@@ -560,7 +560,7 @@ export const guidesPartFifteen: Guide[] = [
   "answer": "Put each video on a page patients would actually visit, add captions and a text transcript, and describe the video with VideoObject structured data so Google can understand it. Captions make it usable without sound, the transcript gives search engines text to read, and the markup is optional help, not a ranking guarantee.",
   "author": "Liam Costello",
   "publishDate": "2026-10-08T09:00:00Z",
-  "dateModified": "2026-10-08",
+  "dateModified": "2026-12-08",
   "readMinutes": 7,
   "sections": [
     {
@@ -573,7 +573,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Video also carries risks that plain text does not: it can be slow to load, it is unusable without captions for people who are deaf or hard of hearing or watching on a muted phone, and search engines cannot read what is spoken unless you give them text. The steps below deal with each. On the home page of a counseling practice, a video that starts by itself needs a visible pause control, as described in [pausing carousels, sliders and autoplay video](/guides/pausing-carousels-sliders-and-autoplay-video-on-the-home-page-of-a-counseling-practice-website)."
+      "text": "Video also carries risks that plain text does not: it can be slow to load, it is unusable without captions for people who are deaf or hard of hearing or watching on a muted phone, and search engines cannot read what is spoken unless you give them text. The steps below deal with each. On the home page of a counseling practice, a video that starts by itself needs a visible pause control, as described in [pausing carousels, sliders and autoplay video](/guides/pausing-carousels-sliders-and-autoplay-video-on-the-home-page-of-a-counseling-practice-website). If a welcome video ever shows in Google's own video tab, [the Search type filter in Search Console](/guides/what-the-search-type-filter-in-search-console-means-and-which-type-a-counseling-practice-should-read) is where you would look at those impressions apart from ordinary web searches."
     },
     {
       "type": "h2",
@@ -943,7 +943,7 @@ export const guidesPartFifteen: Guide[] = [
   "answer": "A canonical tag tells Google which version of a page is the main one when the same content can be reached at more than one address. Give every page one self-referencing canonical, redirect old or alternate addresses to it, and avoid publishing near-copies of the same page. Google treats canonicals as a strong hint, not a command.",
   "author": "Gio LaRoche",
   "publishDate": "2026-10-08T09:00:00Z",
-  "dateModified": "2026-11-11",
+  "dateModified": "2026-12-08",
   "readMinutes": 7,
   "sections": [
     {
@@ -1029,7 +1029,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "If two pages cover the same topic, a canonical tag between them hides one but leaves a thin site. Usually the better fix is to combine them into the stronger page and redirect the other. This matters especially for service and location pages, where templates make near-copies easy to produce. Our guide to [internal linking](/guides/internal-linking-for-a-medical-practice-website) and the [site migration guide](/guides/how-to-migrate-a-medical-practice-website-to-a-new-domain) both touch on redirects and consolidation. When two pages answer the same search and neither is a copy of the other, a canonical tag alone will not settle it, so use the steps in [two pages competing for the same service keyword](/guides/two-pages-for-the-same-service-keyword-cannibalization-on-a-medical-practice-website). A downloadable PDF copy of a page can compete with the page itself, so see [retiring old PDF forms and outdated documents still indexed on a practice website](/guides/retiring-old-pdf-forms-and-outdated-documents-still-indexed-on-a-medical-practice-website) for how to replace or redirect the older file. A [page inventory that records what each page is for](/guides/a-page-inventory-spreadsheet-listing-every-page-on-a-medical-practice-website-and-what-each-page-is-for) is the easiest way to spot two pages with the same purpose before they compete. A forgotten test copy is a common source of duplicate pages, so see how to keep a [staging copy out of Google](/guides/staging-copy-of-a-medical-practice-website-and-testing-changes-before-they-go-live). A print-friendly version of a page needs the same care, and [print-friendly version of a new patient information page](/guides/print-friendly-version-of-a-new-patient-information-page-so-a-primary-care-patient-can-print-directions-and-what-to-bring) covers how it should relate to the main page."
+      "text": "If two pages cover the same topic, a canonical tag between them hides one but leaves a thin site. Usually the better fix is to combine them into the stronger page and redirect the other. This matters especially for service and location pages, where templates make near-copies easy to produce. Our guide to [internal linking](/guides/internal-linking-for-a-medical-practice-website) and the [site migration guide](/guides/how-to-migrate-a-medical-practice-website-to-a-new-domain) both touch on redirects and consolidation. When two pages answer the same search and neither is a copy of the other, a canonical tag alone will not settle it, so use the steps in [two pages competing for the same service keyword](/guides/two-pages-for-the-same-service-keyword-cannibalization-on-a-medical-practice-website). A downloadable PDF copy of a page can compete with the page itself, so see [retiring old PDF forms and outdated documents still indexed on a practice website](/guides/retiring-old-pdf-forms-and-outdated-documents-still-indexed-on-a-medical-practice-website) for how to replace or redirect the older file. A [page inventory that records what each page is for](/guides/a-page-inventory-spreadsheet-listing-every-page-on-a-medical-practice-website-and-what-each-page-is-for) is the easiest way to spot two pages with the same purpose before they compete. A forgotten test copy is a common source of duplicate pages, so see how to keep a [staging copy out of Google](/guides/staging-copy-of-a-medical-practice-website-and-testing-changes-before-they-go-live). A print-friendly version of a page needs the same care, and [print-friendly version of a new patient information page](/guides/print-friendly-version-of-a-new-patient-information-page-so-a-primary-care-patient-can-print-directions-and-what-to-bring) covers how it should relate to the main page. Before merging two similar pages, [compare their clicks and impressions side by side](/guides/comparing-two-pages-side-by-side-in-the-search-console-performance-report-with-compare-and-the-difference-column-at-a-primary-care-practice) so the stronger page is the one you keep."
     },
     {
       "type": "callout",
