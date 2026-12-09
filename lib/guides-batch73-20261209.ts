@@ -76,7 +76,7 @@ export const guidesPartForty36: Guide[] = [
       table(
         ["What the visitor does", "How it is counted"],
         ["Reads three pages in ten minutes, then closes the tab", "One session"],
-        ["Opens the site, leaves the tab alone for 45 minutes, then clicks a link", "Two sessions, because the first one timed out"],
+        ["Opens the site, leaves the tab alone past the timeout, then clicks a link", "Two sessions, because the first one timed out"],
         ["Keeps browsing for two hours without a 30-minute gap", "One session, because there is no length limit"],
         ["Visits on a phone in the morning and again in the evening", "Two sessions"]
       ),
