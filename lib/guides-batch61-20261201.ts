@@ -522,7 +522,7 @@ export const guidesPartForty24: Guide[] = [
       "Export your page list from Search Console, crawl the site with a free crawler or read the live pages, and sort by title. Any page with an empty title, or the same title as another page, needs a new one. Google says every page should have a distinct, descriptive title.",
     author: "Gio LaRoche",
     publishDate: "2026-12-01T16:00:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     readMinutes: 7,
     sections: [
       h2("Why titles are worth an hour"),
@@ -534,7 +534,7 @@ export const guidesPartForty24: Guide[] = [
       ),
       h2("Step one: list the pages that matter"),
       p(
-        "Open the Performance report in Search Console, switch to the Pages tab and export the table for the last three months. That list contains every page Google has shown to a searcher, which is the group worth fixing first. Pages that have never shown can wait."
+        "Open the Performance report in Search Console, switch to the Pages tab and export the table for the last three months. That list contains every page Google has shown to a searcher, which is the group worth fixing first. Pages that have never shown can wait. Before sorting that exported sheet, read [why dashes and tildes turn into zeros in a Search Console download](/guides/why-dashes-and-tildes-in-a-search-console-report-turn-into-zeros-in-the-exported-spreadsheet-for-a-primary-care-practice) so empty rows are not mistaken for real ones."
       ),
       p(
         "Be clear about what the report does not do. Search Console's reports show queries, clicks and impressions. They do not give you a ready list of missing or duplicate titles, so the next step supplies the titles."
@@ -558,7 +558,7 @@ export const guidesPartForty24: Guide[] = [
         ["Vague", "A title such as Home or Services that does not describe the page."]
       ),
       p(
-        "Google's documentation says to avoid vague descriptors like Home for a home page, and to avoid unnecessarily long titles. It also notes that long titles that vary by only a single piece of information are poor. Use those two lines as your test."
+        "Google's documentation says to avoid vague descriptors like Home for a home page, and to avoid unnecessarily long titles. It also notes that long titles that vary by only a single piece of information are poor. Use those two lines as your test. Once a title is rewritten, the analytics report can show the old and new wording as separate rows, and [the guide to the page path and page title columns](/guides/reading-the-page-path-and-page-title-columns-in-the-google-analytics-pages-and-screens-report-when-titles-differ-from-what-visitors-see-on-a-counseling-practice-website) explains how to keep them together."
       ),
       h2("Step four: write the new titles"),
       p(
@@ -629,7 +629,7 @@ export const guidesPartForty24: Guide[] = [
       "In Google Analytics, open the Pages and screens report and read average engagement time for the page. Then check the scroll event, which fires when a visitor first reaches 90 percent of the page. Together they show whether visitors stay with a page and reach its bottom.",
     author: "Gio LaRoche",
     publishDate: "2026-12-01T16:30:00Z",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-09",
     readMinutes: 7,
     sections: [
       h2("The question behind the numbers"),
@@ -655,7 +655,7 @@ export const guidesPartForty24: Guide[] = [
       ),
       h2("What the scroll event measures"),
       p(
-        "Google's page on enhanced measurement events says the scroll event fires the first time a user reaches the bottom of each page, when a 90 percent vertical depth becomes visible. It is one event per visitor per page, not a running tally of how far people went."
+        "Google's page on enhanced measurement events says the scroll event fires the first time a user reaches the bottom of each page, when a 90 percent vertical depth becomes visible. It is one event per visitor per page, not a running tally of how far people went. The same page lists the other enhanced measurement options, and [reviewing which of them a practice site should keep on](/guides/which-enhanced-measurement-events-google-analytics-collects-by-default-and-which-a-counseling-practice-website-should-review) is a sensible yearly check."
       ),
       p(
         "Read it as a yes or no. Of the people who arrived, how many reached the end? A page that is mostly a long list can show a low number simply because the bottom is far away, so compare pages of similar length."

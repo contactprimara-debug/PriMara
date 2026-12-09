@@ -192,7 +192,7 @@ export const guidesPartTwenty: Guide[] = [
     "answer": "List the languages your clinicians and staff actually speak at the visit, say how interpreter help is arranged for others, and keep the wording identical on your website, Google Business Profile and directories. Never list a language that no one on site can use, and never charge patients for interpreter help.",
     "author": "Liam Costello",
     "publishDate": "2026-10-13T09:20:00Z",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-09",
     "readMinutes": 6,
     "sections": [
       {
@@ -246,7 +246,7 @@ export const guidesPartTwenty: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Do not ask a patient to bring a family member or a child to interpret as a default. If a patient chooses to, record that it was their choice, but the standing offer on your page should be a qualified interpreter."
+        "text": "Do not ask a patient to bring a family member or a child to interpret as a default. If a patient chooses to, record that it was their choice, but the standing offer on your page should be a qualified interpreter. A neutral question at booking, such as whether anyone coming along also needs language help, is described in [asking whether a companion needs language help](/guides/asking-whether-a-companion-or-family-member-also-needs-language-help-when-booking-a-visit-at-a-primary-care-practice)."
       },
       {
         "type": "h2",

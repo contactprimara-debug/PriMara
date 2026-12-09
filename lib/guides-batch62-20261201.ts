@@ -263,7 +263,7 @@ export const guidesPartForty25: Guide[] = [
       "In the Search Console Performance report, open the Devices tab to see clicks, impressions, click-through rate and average position split by phone, desktop and tablet. Compare the same date range for each device. A gap shows where to look next, but it does not say why.",
     author: "Gio LaRoche",
     publishDate: "2026-12-01T21:00:00Z",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("Why the device split is worth five minutes"),
@@ -308,7 +308,7 @@ export const guidesPartForty25: Guide[] = [
       ),
       h2("Two cautions Google gives about this data"),
       p(
-        "Google says the table aggregates data by property when grouped by Devices, but by page when grouped by Pages, so totals can differ between views. It also says the chart totals can sometimes differ from the table totals. That is normal, and it is a reason not to chase a gap of a few clicks between two views."
+        "Google says the table aggregates data by property when grouped by Devices, but by page when grouped by Pages, so totals can differ between views. It also says the chart totals can sometimes differ from the table totals. That is normal, and it is a reason not to chase a gap of a few clicks between two views. The longer explanation of [why the chart totals and the table totals can differ](/guides/why-the-search-console-chart-totals-can-differ-from-the-table-totals-for-a-counseling-practice-website) covers every dimension, not only devices."
       ),
       p(
         "Google also notes that search results are specific to the time, place, device and recent history of the person searching. If you search for your own practice on your phone and see a different result than the report suggests, that is expected."

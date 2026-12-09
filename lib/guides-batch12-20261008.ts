@@ -204,7 +204,7 @@ export const guidesPartFifteen: Guide[] = [
   "answer": "Plain language means patients can find what they need, understand it the first time, and act on it. Use common words, short sentences and one idea per paragraph, and define any medical term you cannot avoid. A reading-level score is a rough check, not the goal; a real patient understanding the page is.",
   "author": "Liam Costello",
   "publishDate": "2026-10-08T09:00:00Z",
-  "dateModified": "2026-11-05",
+  "dateModified": "2026-12-09",
   "readMinutes": 6,
   "sections": [
     {
@@ -290,7 +290,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Readability formulas such as Flesch-Kincaid estimate a grade level from sentence length and word length. They are easy to run, and many word processors include one. They are also blunt: a short sentence full of jargon scores well, and a clear sentence with a long necessary word scores poorly. Use the number to spot dense paragraphs, then judge the page the way a patient would."
+      "text": "Readability formulas such as Flesch-Kincaid estimate a grade level from sentence length and word length. They are easy to run, and many word processors include one. They are also blunt: a short sentence full of jargon scores well, and a clear sentence with a long necessary word scores poorly. Use the number to spot dense paragraphs, then judge the page the way a patient would. A translated form needs its own review too, which [the guide to checking a machine-translated patient form with a qualified human](/guides/checking-a-machine-translated-patient-form-with-a-qualified-human-before-a-primary-care-practice-posts-it) lays out step by step."
     },
     {
       "type": "ol",

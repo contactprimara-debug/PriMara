@@ -264,7 +264,7 @@ export const guidesPartForty23: Guide[] = [
       "Write down the change date, then in the Search Console Performance report filter to that one page and compare equal date ranges before and after, using clicks, impressions, click-through rate and average position. Wait for Google to recrawl the page first. Google says that can take a few days to a few weeks.",
     author: "Gio LaRoche",
     publishDate: "2026-11-30T20:10:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("The question behind the comparison"),
@@ -276,7 +276,7 @@ export const guidesPartForty23: Guide[] = [
       ),
       h2("What the Performance report measures"),
       p(
-        "Google's help page explains that the Performance report shows how your site performs in Google Search results. It gives four metrics, and each one answers a different question."
+        "Google's help page explains that the Performance report shows how your site performs in Google Search results. It gives four metrics, and each one answers a different question. When you copy these four metrics into a sheet for the comparison, [check which values turn into zeros in the export](/guides/why-dashes-and-tildes-in-a-search-console-report-turn-into-zeros-in-the-exported-spreadsheet-for-a-primary-care-practice) before you trust a before and after row."
       ),
       table(
         ["Metric", "What it counts"],

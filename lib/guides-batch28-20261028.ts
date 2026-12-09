@@ -783,7 +783,7 @@ export const guidesPartThirtyOne: Guide[] = [
       "A children in the waiting room policy tells clients whether a child may wait in the lobby, that the adult is responsible for supervision, whether staff can watch children, and what to do if childcare falls through. It states the rule plainly and offers video sessions as an alternative.",
     author: "Gio LaRoche",
     publishDate: "2026-10-28T09:00:00Z",
-    dateModified: "2026-10-29",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("A question that arrives at the front desk"),
@@ -827,7 +827,7 @@ export const guidesPartThirtyOne: Guide[] = [
         "If you need a space to feed or change a baby, ask at check-in and we will tell you what we can offer."
       ),
       p(
-        "Read each line aloud with the front desk and change anything they would not say naturally. A policy that sounds like a warning drives families away, while one that sounds like a plan keeps them. Review it once a year, and update it the same day if the lobby, the lease or the insurance terms change. The same attention to what others can see applies to a check-in screen, which [this guide to a privacy note for a check-in tablet](/guides/a-privacy-note-for-the-check-in-tablet-or-kiosk-in-a-primary-care-waiting-room-that-mentions-no-health-details) covers."
+        "Read each line aloud with the front desk and change anything they would not say naturally. A policy that sounds like a warning drives families away, while one that sounds like a plan keeps them. Review it once a year, and update it the same day if the lobby, the lease or the insurance terms change. The same attention to what others can see applies to a check-in screen, which [this guide to a privacy note for a check-in tablet](/guides/a-privacy-note-for-the-check-in-tablet-or-kiosk-in-a-primary-care-waiting-room-that-mentions-no-health-details) covers. A parent with a child may especially value a quiet place, so [offering a quiet corner or private room for check-in questions](/guides/a-quiet-corner-or-private-room-option-for-check-in-questions-at-a-counseling-practice-reception-area) belongs in the same review."
       ),
     ],
     faqs: [

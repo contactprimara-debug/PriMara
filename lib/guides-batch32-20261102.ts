@@ -856,7 +856,7 @@ export const guidesPartThirtyFive: Guide[] = [
       "Calendar invites should carry the time and a neutral title such as Appointment, never the client's name, the clinician's specialty or the word therapy. Ask each client whether they want an invite at all, use the telehealth link only, and check that staff calendars are not shared more widely than intended.",
     author: "Gio LaRoche",
     publishDate: "2026-11-02T15:00:00Z",
-    dateModified: "2026-11-02",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("Why invites leak more than reminders"),
@@ -894,7 +894,7 @@ export const guidesPartThirtyFive: Guide[] = [
       ),
       h2("Wording to use at intake"),
       p(
-        "Ask the question in plain language on the intake form: May we send calendar invites for your appointments? If yes, which email address should we use? Invites will say Appointment and show only the time."
+        "Ask the question in plain language on the intake form: May we send calendar invites for your appointments? If yes, which email address should we use? Invites will say Appointment and show only the time. If a client later asks that messages go somewhere else, [a written confidential communications request form](/guides/one-page-written-request-form-for-confidential-communications-at-a-counseling-practice-that-asks-for-no-reason) keeps that change on record."
       ),
       p(
         "Record the answer where the front desk will see it before sending. Ask again once a year, and whenever a client mentions a new device, a new job or a change in who they live with, because any of those can change who sees the screen."

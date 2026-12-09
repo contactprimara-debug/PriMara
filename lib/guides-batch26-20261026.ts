@@ -1408,7 +1408,7 @@ export const guidesPartTwentyNine: Guide[] = [
       "Counseling reminders should say as little as possible: the time, the clinician's first name and a way to confirm or change, sent only to a number the client chose and with an easy opt out. Leave out the words therapy, counseling and diagnosis, because a lock screen or a shared phone may show the message to someone else.",
     author: "Gio LaRoche",
     publishDate: "2026-10-26T18:20:00Z",
-    dateModified: "2026-11-03",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("Why a reminder is a privacy decision"),
@@ -1447,7 +1447,7 @@ export const guidesPartTwentyNine: Guide[] = [
       ),
       h2("Test the message before it goes out"),
       p(
-        "Send a reminder to your own phone with the screen locked and see what appears. If you would not want a stranger at the next table to read it, change it. Review the wording each time the vendor or the template changes. The message that follows a missed session needs the same lock-screen test, and our guide to a [kind no-show follow-up message for a counseling practice](/guides/no-show-follow-up-message-for-a-counseling-practice-that-is-kind-and-mentions-no-health-details) gives three short versions that reveal nothing about the visit."
+        "Send a reminder to your own phone with the screen locked and see what appears. If you would not want a stranger at the next table to read it, change it. Review the wording each time the vendor or the template changes. The message that follows a missed session needs the same lock-screen test, and our guide to a [kind no-show follow-up message for a counseling practice](/guides/no-show-follow-up-message-for-a-counseling-practice-that-is-kind-and-mentions-no-health-details) gives three short versions that reveal nothing about the visit. If a client asks for reminders to go to a different number or to stop entirely, [a one-page confidential communications request form](/guides/one-page-written-request-form-for-confidential-communications-at-a-counseling-practice-that-asks-for-no-reason) gives the office a simple way to record it."
       ),
       h3("Write down what never goes in a message"),
       p(

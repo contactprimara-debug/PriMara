@@ -294,7 +294,7 @@ export const guidesPartForty2: Guide[] = [
       "Once a month, open the Queries table in Search Console's Performance report, sort by impressions, and read the top 50. Sort what you see into questions, services, insurance and location words, then pick one page to improve or one question to answer. The list shows what people typed, not who they are.",
     author: "Gio LaRoche",
     publishDate: "2026-11-09T19:20:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("What the queries table tells a counseling practice"),
@@ -313,7 +313,7 @@ export const guidesPartForty2: Guide[] = [
         "Write one action in the log: improve a page, add an answer, or do nothing this month."
       ),
       p(
-        "Google's own help page explains that the report groups data by dimension and that average position is the position of your topmost result, which is why a result can look different when you search it yourself. Use the numbers to find direction, not to prove anything about a single visit."
+        "Google's own help page explains that the report groups data by dimension and that average position is the position of your topmost result, which is why a result can look different when you search it yourself. Use the numbers to find direction, not to prove anything about a single visit. If you download that table, remember that [dashes and tildes in the report become zeros in the exported spreadsheet](/guides/why-dashes-and-tildes-in-a-search-console-report-turn-into-zeros-in-the-exported-spreadsheet-for-a-primary-care-practice), so a 0 in the file is not always a real count."
       ),
       h2("Sort the queries into five piles"),
       table(

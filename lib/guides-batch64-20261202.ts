@@ -251,7 +251,7 @@ export const guidesPartForty27: Guide[] = [
       "After a theme or plugin update, confirm the Google Analytics tag still fires by turning on debug mode for your own device through Tag Assistant, then opening DebugView and tapping the phone number and submitting a test form. If the events do not appear, tell the web provider the same day.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T20:10:00Z",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("A silent break is the expensive kind"),
@@ -278,7 +278,7 @@ export const guidesPartForty27: Guide[] = [
         "Click each event and confirm its parameters contain no names, numbers or message text."
       ),
       p(
-        "If page views appear but the phone tap or the form event does not, the tag is installed and a trigger broke. If nothing appears at all, the tag itself was removed or blocked."
+        "If page views appear but the phone tap or the form event does not, the tag is installed and a trigger broke. If nothing appears at all, the tag itself was removed or blocked. A missing source or landing page can also show up as (not set), and [what the value (not set) means in Google Analytics](/guides/what-the-value-not-set-means-in-google-analytics-reports-and-the-common-causes-for-a-primary-care-practice-website) lists the common causes by column."
       ),
       h2("Reading the three columns"),
       table(

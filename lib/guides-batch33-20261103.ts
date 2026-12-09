@@ -316,7 +316,7 @@ export const guidesPartThirtySix: Guide[] = [
       "A counseling voicemail greeting should name the practice, state when calls are returned, say what to leave and what not to leave, and give 988 for emergencies. It must never confirm that a caller is a client or name a clinician in a way that reveals who is being seen.",
     author: "Gio LaRoche",
     publishDate: "2026-11-03T15:00:00Z",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("Why the greeting matters more than it looks"),
@@ -357,7 +357,7 @@ export const guidesPartThirtySix: Guide[] = [
         "Promise a same-day return that the office cannot keep."
       ),
       p(
-        "On the return call, apply the same care. Staff should ask to speak to the person by name, leave a message with only a call-back number if someone else answers, and avoid naming the practice if the voicemail is not the caller's own. The wording for texts and calendar invites follows the same principle, as in [appointment reminder wording that protects client privacy](/guides/appointment-reminder-wording-for-a-counseling-practice-that-protects-client-privacy). A solo therapist can keep the personal number private with a [separate business phone line](/guides/separate-business-phone-line-for-a-solo-therapist-instead-of-a-personal-cell-number-on-the-website-and-google-profile) that carries this greeting."
+        "On the return call, apply the same care. Staff should ask to speak to the person by name, leave a message with only a call-back number if someone else answers, and avoid naming the practice if the voicemail is not the caller's own. The wording for texts and calendar invites follows the same principle, as in [appointment reminder wording that protects client privacy](/guides/appointment-reminder-wording-for-a-counseling-practice-that-protects-client-privacy). A solo therapist can keep the personal number private with a [separate business phone line](/guides/separate-business-phone-line-for-a-solo-therapist-instead-of-a-personal-cell-number-on-the-website-and-google-profile) that carries this greeting. The same habit applies at the desk, where [a routine for saying names and reasons for visits aloud](/guides/a-routine-for-how-front-desk-staff-say-names-and-reasons-for-visits-aloud-in-a-primary-care-reception-area) shows what to say in a shared room."
       ),
       h3("Check it like a caller would"),
       p(

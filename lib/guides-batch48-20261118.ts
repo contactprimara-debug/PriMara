@@ -759,7 +759,7 @@ export const guidesPartForty11: Guide[] = [
       "Every page should state its main language in the code, which is a lang value on the opening html tag. When a Spanish sentence, such as Hablamos español, sits inside an English page, wrap it with its own language marker so screen readers switch pronunciation. Check both in two minutes.",
     author: "Liam Costello",
     publishDate: "2026-11-18T15:20:00Z",
-    dateModified: "2026-11-18",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("Why a language setting matters to a visitor"),
@@ -790,7 +790,7 @@ export const guidesPartForty11: Guide[] = [
       ),
       h3("What to do if you offer a full Spanish version"),
       p(
-        "A complete Spanish page should have its own address and es declared on the page itself, as covered in our guides on [Spanish and English SEO for a Florida practice](/guides/bilingual-spanish-english-seo-for-a-florida-medical-practice) and the [bilingual counseling page](/guides/bilingual-spanish-english-counseling-page-for-a-counseling-practice-without-clinical-claims). Part marking is for the occasional phrase inside an otherwise English page."
+        "A complete Spanish page should have its own address and es declared on the page itself, as covered in our guides on [Spanish and English SEO for a Florida practice](/guides/bilingual-spanish-english-seo-for-a-florida-medical-practice) and the [bilingual counseling page](/guides/bilingual-spanish-english-counseling-page-for-a-counseling-practice-without-clinical-claims). Part marking is for the occasional phrase inside an otherwise English page. Declaring the language is a separate step from checking the translation, and [checking a machine-translated patient form with a qualified human](/guides/checking-a-machine-translated-patient-form-with-a-qualified-human-before-a-primary-care-practice-posts-it) covers the second."
       ),
       h2("A two-minute test with a screen reader"),
       p(

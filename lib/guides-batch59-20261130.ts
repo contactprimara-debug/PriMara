@@ -633,7 +633,7 @@ export const guidesPartForty22: Guide[] = [
       "In Google Analytics 4, a key event is any event you mark as important to your business. A counseling practice usually marks two: a tap on the phone number and a completed contact form request. Create each event first, send no names or health details with it, then mark it as a key event.",
     author: "Liam Costello",
     publishDate: "2026-11-30T15:30:00Z",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("What a key event is"),
@@ -655,7 +655,7 @@ export const guidesPartForty22: Guide[] = [
       ),
       h3("Fire on the thank-you page"),
       p(
-        "Count a form request only when the visitor lands on the confirmation page. A click on the submit button can happen even when the form fails, which inflates the number. A thank-you page that only appears after a real send gives you an honest count."
+        "Count a form request only when the visitor lands on the confirmation page. A click on the submit button can happen even when the form fails, which inflates the number. A thank-you page that only appears after a real send gives you an honest count. If the confirmation page sits on a vendor's domain, [cross-domain measurement](/guides/setting-up-cross-domain-measurement-in-google-analytics-so-one-visit-is-not-counted-as-two-when-a-practice-sends-people-to-a-scheduling-domain) has to be set up first, or the event will not belong to the same visit."
       ),
       h2("Keep health details out of the event"),
       p(
@@ -809,7 +809,7 @@ export const guidesPartForty22: Guide[] = [
       "A Haitian Creole contact page gives a patient the phone number, the way to ask for a free interpreter and the booking steps, written by a qualified translator and marked with the right language tag. It is a short page in Haitian Creole, not a machine translation of the whole website.",
     author: "Liam Costello",
     publishDate: "2026-11-30T15:40:00Z",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("Why a separate page can help"),
@@ -817,14 +817,14 @@ export const guidesPartForty22: Guide[] = [
         "Many Florida communities include residents who speak Haitian Creole at home and read English with difficulty. A parent or an older relative who cannot find the phone number, or who does not know that an interpreter can be requested, may simply not call. A single page in their language, linked from the contact page, can change that."
       ),
       p(
-        "This guide covers how to plan and publish the page. The Haitian Creole text itself must come from a qualified translator. Nothing in this guide supplies translated sentences."
+        "This guide covers how to plan and publish the page. The Haitian Creole text itself must come from a qualified translator. Nothing in this guide supplies translated sentences. The step of having a human review any machine draft before posting is laid out in [checking a machine-translated patient form with a qualified human](/guides/checking-a-machine-translated-patient-form-with-a-qualified-human-before-a-primary-care-practice-posts-it)."
       ),
       h2("What the federal rule says about interpreters and translators"),
       p(
         "The federal regulation on language access, 45 CFR 92.201, says a covered entity must take reasonable steps to provide meaningful access to individuals with limited English proficiency. It says language assistance must be free of charge, accurate and timely. It also says the entity must offer a qualified interpreter, use a qualified translator when translation is required, and have a human translator review machine translation in certain situations."
       ),
       p(
-        "The regulation also restricts relying on an accompanying adult or a minor child to interpret, with narrow exceptions. Whether the rule applies to your practice and how is a question for your compliance advisor. For the page, the takeaway is practical: say the interpreter is free and say how to ask."
+        "The regulation also restricts relying on an accompanying adult or a minor child to interpret, with narrow exceptions. Whether the rule applies to your practice and how is a question for your compliance advisor. For the page, the takeaway is practical: say the interpreter is free and say how to ask. Asking at booking whether a companion also needs help is one way to avoid that, and [a short booking question for companions](/guides/asking-whether-a-companion-or-family-member-also-needs-language-help-when-booking-a-visit-at-a-primary-care-practice) shows the wording."
       ),
       h2("What the page should contain"),
       table(

@@ -1470,7 +1470,7 @@ export const guidesPartTwentyOne: Guide[] = [
       "A check-in page should explain how to arrive, where to enter, how to check in, what the front desk will ask for, how waiting works and what to do if the wait feels long. Keep it factual, avoid time promises you cannot keep, and never ask patients to describe their symptoms on the page.",
     author: "Liam Costello",
     publishDate: "2026-10-14T13:40:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("The first five minutes shape the whole visit"),
@@ -1506,7 +1506,7 @@ export const guidesPartTwentyOne: Guide[] = [
       ),
       h2("Protect privacy in the room"),
       p(
-        "Some patients worry about being overheard at the desk. If the practice has a quiet check-in option, such as a form or a private window, mention it. Do not claim a level of privacy the layout cannot deliver, and instruct staff not to call out a patient's reason for coming. A tidy counter helps with that worry, and [a clear-counter routine for the reception desk](/guides/a-clear-counter-routine-so-printed-schedules-and-sign-in-notes-are-not-visible-to-people-in-a-primary-care-reception-area) shows how to keep schedules and sign-in notes out of sight."
+        "Some patients worry about being overheard at the desk. If the practice has a quiet check-in option, such as a form or a private window, mention it. Do not claim a level of privacy the layout cannot deliver, and instruct staff not to call out a patient's reason for coming. A tidy counter helps with that worry, and [a clear-counter routine for the reception desk](/guides/a-clear-counter-routine-so-printed-schedules-and-sign-in-notes-are-not-visible-to-people-in-a-primary-care-reception-area) shows how to keep schedules and sign-in notes out of sight. What the person at the desk says aloud matters as much as the room, and [a quiet corner or private room for check-in questions](/guides/a-quiet-corner-or-private-room-option-for-check-in-questions-at-a-counseling-practice-reception-area) describes the option to offer."
       ),
       p(
         "Also mention the emergency instruction at the end: patients who feel very unwell should tell the desk right away, and in a true emergency, call 911."
@@ -1517,7 +1517,7 @@ export const guidesPartTwentyOne: Guide[] = [
       ),
       h2("Involve the people who work the front desk"),
       p("The staff who greet patients know which questions come up every day. Ask them for the five most common ones and make sure the page answers each. Let them read the final draft and tell you where it does not match what really happens, since a page that describes an ideal check-in rather than the real one will disappoint on the first visit."),
-      p("Add a line about children, interpreters and patients who need extra time. Many families look for this information before they book, and a sentence that says how to ask for help can decide whether they come at all. Counseling offices face a sharper version of this question, and a [children in the waiting room policy page for a counseling practice](/guides/children-in-the-waiting-room-policy-page-for-a-counseling-practice) shows how to set the rule kindly."),
+      p("Add a line about children, interpreters and patients who need extra time. Many families look for this information before they book, and a sentence that says how to ask for help can decide whether they come at all. Counseling offices face a sharper version of this question, and a [children in the waiting room policy page for a counseling practice](/guides/children-in-the-waiting-room-policy-page-for-a-counseling-practice) shows how to set the rule kindly. On the phone or the booking form, [one short question about companions needing language help](/guides/asking-whether-a-companion-or-family-member-also-needs-language-help-when-booking-a-visit-at-a-primary-care-practice) lets the office plan before the day."),
       p("If your practice uses a texting system to say when a room is ready, explain it in one sentence and mention that patients may opt out. Remember that the message should never include the reason for the visit. Patients who would rather wait in the car can be offered a [curbside or parking-lot check-in by text or phone](/guides/curbside-or-parking-lot-check-in-by-text-or-phone-wording-page-for-a-primary-care-practice-without-health-details) with wording that asks for a first name and appointment time only."),
       h3("Pictures and extra help"),
       p("Photographs help if they are honest. A clear picture of the entrance from the parking lot, and another of the front desk, can save a patient from walking past the door. Add descriptive text for each image so the page works for patients who use screen readers, and avoid pictures that show other patients or visible paperwork."),

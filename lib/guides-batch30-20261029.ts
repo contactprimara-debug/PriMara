@@ -192,7 +192,7 @@ export const guidesPartThirtyThree: Guide[] = [
       "A balance due reminder should say who it is from, the amount, the date it was due, how to pay and who to call with questions, in a calm tone and without any session details. Keep the message about money only, send it by the channel the client agreed to, and leave collection and legal wording to your attorney.",
     author: "Gio LaRoche",
     publishDate: "2026-10-29T15:00:00Z",
-    dateModified: "2026-10-29",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("Why reminders deserve their own wording"),
@@ -227,7 +227,7 @@ export const guidesPartThirtyThree: Guide[] = [
         "Decide ahead of time how many reminders a client gets and how far apart they are, and write that rhythm into the fee policy the client signed. A single friendly first reminder, a second a couple of weeks later, and then a phone call from a person is easy to explain and easy to follow. Whatever your schedule, apply it the same way to every client, so no one is treated differently without a reason."
       ),
       p(
-        "Make the stop rules just as clear. If a client has asked for a payment arrangement, pause the automatic reminders until the arrangement is recorded, so a client who is cooperating does not get a message that sounds like they are not. Our guide to a [fee change notice letter](/guides/fee-change-notice-letter-for-a-counseling-practice-without-legal-advice) uses the same plain approach for the other money message clients dread."
+        "Make the stop rules just as clear. If a client has asked for a payment arrangement, pause the automatic reminders until the arrangement is recorded, so a client who is cooperating does not get a message that sounds like they are not. Our guide to a [fee change notice letter](/guides/fee-change-notice-letter-for-a-counseling-practice-without-legal-advice) uses the same plain approach for the other money message clients dread. A client who has paid in full and asks that the visit stay away from the plan is a different case, covered by [a written request form to restrict disclosure to a health plan](/guides/a-written-request-form-to-restrict-disclosure-to-a-health-plan-when-a-client-pays-in-full-at-a-counseling-practice)."
       ),
       h3("Where billing information lives on the website"),
       p(
@@ -1049,7 +1049,7 @@ export const guidesPartThirtyThree: Guide[] = [
       "A billing privacy page explains that when a client uses insurance, the plan may send statements to the policyholder, which can be someone other than the client, and that clients may ask the practice and the plan for confidential communications or choose to pay privately. It describes options and never promises that nothing will be seen.",
     author: "Gio LaRoche",
     publishDate: "2026-10-29T15:00:00Z",
-    dateModified: "2026-10-29",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("The question people ask before booking"),
@@ -1070,7 +1070,7 @@ export const guidesPartThirtyThree: Guide[] = [
       ),
       h3("Say what you do not control"),
       p(
-        "Never write that insurance is completely private or that nothing will arrive at home. A practice does not run the plan's mailings. What the page can do is explain what is likely, point the client to the plan's member services number, and describe the practice's own privacy habits."
+        "Never write that insurance is completely private or that nothing will arrive at home. A practice does not run the plan's mailings. What the page can do is explain what is likely, point the client to the plan's member services number, and describe the practice's own privacy habits. For a client who wants to ask the practice to limit what goes to the plan, [a written restriction request form](/guides/a-written-request-form-to-restrict-disclosure-to-a-health-plan-when-a-client-pays-in-full-at-a-counseling-practice) shows how to receive that request in writing."
       ),
       h2("What federal privacy rules allow"),
       p(

@@ -436,7 +436,7 @@ export const guidesPartTwentySix: Guide[] = [
       "A helpful 404 page tells the visitor the page is gone, links to the home page, services, locations and the phone number, and still returns a 404 status code. A site search box is optional for a small practice, but if added it should search only public pages and never record what patients type.",
     author: "Liam Costello",
     publishDate: "2026-10-21T09:00:00Z",
-    dateModified: "2026-11-09",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("Two small features, two different jobs"),
@@ -477,7 +477,7 @@ export const guidesPartTwentySix: Guide[] = [
       ),
       h2("Privacy and tracking"),
       p(
-        "A search box invites patients to type what is on their mind, and that may include a condition or a medication. Those words should not be sent to a third-party analytics tool. Turn off any setting that records search terms, or strip them from the page address, and follow the guidance in the [HIPAA Privacy Rule](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html) for pages where patients may share health details."
+        "A search box invites patients to type what is on their mind, and that may include a condition or a medication. Those words should not be sent to a third-party analytics tool. Turn off any setting that records search terms, or strip them from the page address, and follow the guidance in the [HIPAA Privacy Rule](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html) for pages where patients may share health details. Site search is one of the options Google can switch on automatically, so [the enhanced measurement review](/guides/which-enhanced-measurement-events-google-analytics-collects-by-default-and-which-a-counseling-practice-website-should-review) is where to confirm whether it is recording what people type."
       ),
       h3("Add a hint, not a diagnosis"),
       p(
@@ -1340,12 +1340,12 @@ export const guidesPartTwentySix: Guide[] = [
       "A good new patient phone script greets the caller by the practice name, asks only what is needed to book, such as name, phone, insurance and preferred times, explains what to bring and what happens next, and avoids asking about symptoms. Review it quarterly and keep a log of why calls do not end in a booking.",
     author: "Gio LaRoche",
     publishDate: "2026-10-21T09:00:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("The first call decides a lot"),
       p(
-        "A written script lets everyone who answers the phone give a new patient the same clear, private first experience. A new patient who calls is often comparing two or three practices at once. The one that answers kindly, asks clear questions and explains the next step tends to win. A script is not a robot. It is a short outline so that the caller always gets the same good experience, even on a busy morning."
+        "A written script lets everyone who answers the phone give a new patient the same clear, private first experience. A new patient who calls is often comparing two or three practices at once. The one that answers kindly, asks clear questions and explains the next step tends to win. A script is not a robot. It is a short outline so that the caller always gets the same good experience, even on a busy morning. At the desk the same consistency helps, and [a spoken routine for names and reasons for visits](/guides/a-routine-for-how-front-desk-staff-say-names-and-reasons-for-visits-aloud-in-a-primary-care-reception-area) is the in-person version of this script."
       ),
       h2("The outline"),
       ol(

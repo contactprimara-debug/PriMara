@@ -1384,7 +1384,7 @@ export const guidesPartThirtyFour: Guide[] = [
       "Record seven things on every new patient call: date and time, first name or initials, phone ending, how they found you, what they asked for in general terms, the outcome and the next step with a date. Leave out symptoms, diagnoses and insurance numbers so the log stays safe to review.",
     author: "Gio LaRoche",
     publishDate: "2026-10-30T15:00:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("The call is where most new patients are won or lost"),
@@ -1416,7 +1416,7 @@ export const guidesPartThirtyFour: Guide[] = [
         "Personal opinions, which do not belong in a business record."
       ),
       p(
-        "Keep the log in a system with restricted access and a record of who opened it. A printed sheet left at the desk is a privacy risk. If your practice management system already stores call notes, use it and add the source field. Callers who ask why the office wants a photo ID are best answered with the wording on a [photo ID and insurance card page for a primary care practice](/guides/photo-id-and-insurance-card-at-the-first-visit-page-for-a-primary-care-practice-that-explains-why-they-are-asked-for), so the log and the page agree."
+        "Keep the log in a system with restricted access and a record of who opened it. A printed sheet left at the desk is a privacy risk. If your practice management system already stores call notes, use it and add the source field. Callers who ask why the office wants a photo ID are best answered with the wording on a [photo ID and insurance card page for a primary care practice](/guides/photo-id-and-insurance-card-at-the-first-visit-page-for-a-primary-care-practice-that-explains-why-they-are-asked-for), so the log and the page agree. Privacy at the counter works the same way, and [a spoken routine for the front desk](/guides/a-routine-for-how-front-desk-staff-say-names-and-reasons-for-visits-aloud-in-a-primary-care-reception-area) covers what to avoid saying aloud in a shared reception area."
       ),
       h3("Measure what the front desk can control"),
       p(

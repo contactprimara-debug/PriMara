@@ -524,7 +524,7 @@ export const guidesPartFourteen: Guide[] = [
     "answer": "Once a month, open four things in Google Analytics 4: traffic acquisition to see where visitors came from, pages and screens to see what they read, engagement rate to see whether they stayed, and key events to see who called or submitted a form. Compare each to the prior month and write down what changed.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-07T09:00:00Z",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-09",
     "readMinutes": 6,
     "sections": [
       {
@@ -537,7 +537,7 @@ export const guidesPartFourteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Privacy comes first. Analytics tools can collect more than a medical site should, so confirm your setup follows our [HIPAA-safe tracking guide](/guides/hipaa-safe-tracking-for-a-medical-website) before you rely on any numbers. Nothing in a monthly review should require looking at an individual patient's activity."
+        "text": "Privacy comes first. Analytics tools can collect more than a medical site should, so confirm your setup follows our [HIPAA-safe tracking guide](/guides/hipaa-safe-tracking-for-a-medical-website) before you rely on any numbers. Nothing in a monthly review should require looking at an individual patient's activity. A related safeguard is that Google withholds some small rows on purpose, which [the data thresholds guide](/guides/why-google-analytics-withholds-some-rows-with-data-thresholds-on-a-small-counseling-practice-website-and-what-to-do-about-it) explains so a short table is not mistaken for broken tracking."
       },
       {
         "type": "h2",
@@ -561,7 +561,7 @@ export const guidesPartFourteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "GA4 reports engagement rate, which is the share of sessions that were engaged. Google's definition counts a session as engaged if it lasted longer than ten seconds, had a key event or had at least two page or screen views. Google explains this in its help on [engagement rate and bounce rate](https://support.google.com/analytics/answer/12195621). A falling engagement rate on an important page suggests the page is not meeting what visitors expected, though a single month is rarely conclusive. If you want to know which listing sent a visit, add [UTM labels on listing links](/guides/utm-links-to-track-google-business-profile-and-directory-clicks-for-a-medical-practice), and then read the source column in the acquisition report each month. When you note the user count, write down which metric it is, and [the guide on total, active, new and returning users](/guides/total-users-active-users-new-users-and-returning-users-in-google-analytics-for-a-primary-care-practice-website) explains the four choices."
+        "text": "GA4 reports engagement rate, which is the share of sessions that were engaged. Google's definition counts a session as engaged if it lasted longer than ten seconds, had a key event or had at least two page or screen views. Google explains this in its help on [engagement rate and bounce rate](https://support.google.com/analytics/answer/12195621). A falling engagement rate on an important page suggests the page is not meeting what visitors expected, though a single month is rarely conclusive. If you want to know which listing sent a visit, add [UTM labels on listing links](/guides/utm-links-to-track-google-business-profile-and-directory-clicks-for-a-medical-practice), and then read the source column in the acquisition report each month. When you note the user count, write down which metric it is, and [the guide on total, active, new and returning users](/guides/total-users-active-users-new-users-and-returning-users-in-google-analytics-for-a-primary-care-practice-website) explains the four choices. Because engagement rate is counted per session, it also helps to know [what starts a session and when one times out](/guides/what-counts-as-a-session-and-when-a-session-times-out-in-google-analytics-for-a-primary-care-practice-website), since a long pause in the middle of a visit splits it in two."
       },
       {
         "type": "h2",

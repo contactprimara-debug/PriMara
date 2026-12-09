@@ -527,7 +527,7 @@ export const guidesPartTwentyFour: Guide[] = [
       "An appointment reminder should name the practice, the date and time, the location or video link and how to confirm or reschedule, and should leave out the reason for the visit, the clinician's specialty detail and anything about a diagnosis. Send reminders to the contact method the patient chose, with a clear way to opt out.",
     author: "Liam Costello",
     publishDate: "2026-10-19T10:20:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("What a reminder is for"),
@@ -535,7 +535,7 @@ export const guidesPartTwentyFour: Guide[] = [
         "A reminder has one job: get the patient to the visit, or free the slot early if they cannot come. Everything else is a risk. A text can be read by someone else holding the phone, an email can land in a shared inbox, and a message that names a test or a condition has turned a scheduling note into a disclosure. A safe text can be as short as: Reminder from PRACTICE NAME, you have a visit on DAY at TIME. Reply C to confirm or call OFFICE PHONE to change it."
       ),
       p(
-        "Federal privacy rules permit appointment reminders, but they also expect reasonable care about what the message reveals. The easiest policy for a front desk is also the safest: say when and where, never why. If you also want to win back patients who have not visited in a while, our guide to a [reactivation letter that leaves out health details](/guides/patient-reactivation-letter-for-inactive-patients-of-a-primary-care-practice-without-health-details) covers the wording and the rules for building the list. The subject line of a reminder email follows the same rule, as covered in the [subject line and sender name checklist for practice emails](/guides/email-subject-line-and-sender-name-checklist-for-practice-emails-so-patients-recognize-them-and-spam-filters-do-not-hide-them)."
+        "Federal privacy rules permit appointment reminders, but they also expect reasonable care about what the message reveals. The easiest policy for a front desk is also the safest: say when and where, never why. If you also want to win back patients who have not visited in a while, our guide to a [reactivation letter that leaves out health details](/guides/patient-reactivation-letter-for-inactive-patients-of-a-primary-care-practice-without-health-details) covers the wording and the rules for building the list. The subject line of a reminder email follows the same rule, as covered in the [subject line and sender name checklist for practice emails](/guides/email-subject-line-and-sender-name-checklist-for-practice-emails-so-patients-recognize-them-and-spam-filters-do-not-hide-them). The same rules include a right to ask for another contact method, and [a one-page request form for confidential communications](/guides/one-page-written-request-form-for-confidential-communications-at-a-counseling-practice-that-asks-for-no-reason) shows how to take that request."
       ),
       h2("What belongs in the message"),
       ul(

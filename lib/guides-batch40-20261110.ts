@@ -578,7 +578,7 @@ export const guidesPartForty3: Guide[] = [
       "In Google Analytics 4, open Reports, then Engagement, then Landing page. The report lists the first page of each visit with sessions and key events. Sort by sessions, check that your top pages show the phone number and a contact option, and fix the busiest page that produces no inquiries first.",
     author: "Gio LaRoche",
     publishDate: "2026-11-10T14:50:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("Why the entry page matters more than the home page"),
@@ -586,7 +586,7 @@ export const guidesPartForty3: Guide[] = [
         "Most owners picture a new client arriving at the home page. In practice, many visitors land on a service page, a therapist bio, an article or a directory-linked page, because a search sent them there. The page they land on is the page that has to do the work of a front door."
       ),
       p(
-        "Google's help page describes the landing page dimension as the page path and query string of the first pageview in a session. In plain terms, it is the first page a visit saw."
+        "Google's help page describes the landing page dimension as the page path and query string of the first pageview in a session. In plain terms, it is the first page a visit saw. To see how that label differs from the page title shown beside it, read [the guide to the page path and page title columns](/guides/reading-the-page-path-and-page-title-columns-in-the-google-analytics-pages-and-screens-report-when-titles-differ-from-what-visitors-see-on-a-counseling-practice-website) before you compare rows."
       ),
       h2("Find the report"),
       ol(
@@ -608,7 +608,7 @@ export const guidesPartForty3: Guide[] = [
         ["New users", "Whether the page brings first-time visitors."]
       ),
       p(
-        "Google lists average engagement time per session, active users, key events, new users, sessions and total revenue as the default metrics, and editors can add or remove columns. Add a secondary dimension of session source and medium to see whether a page is reached from search, a directory or direct visits."
+        "Google lists average engagement time per session, active users, key events, new users, sessions and total revenue as the default metrics, and editors can add or remove columns. Add a secondary dimension of session source and medium to see whether a page is reached from search, a directory or direct visits. If a landing page row reads (not set), [the guide to the (not set) value](/guides/what-the-value-not-set-means-in-google-analytics-reports-and-the-common-causes-for-a-primary-care-practice-website) explains that this can happen when a session has no page view event."
       ),
       h2("Three questions for each top page"),
       ul(
@@ -624,7 +624,7 @@ export const guidesPartForty3: Guide[] = [
         "Pick the busiest landing page with the fewest key events. Change one thing: move the contact option up, rewrite the opening sentence to match the question people ask, or add a short FAQ. Write down the date, then look again after four to six weeks. To see where visitors leave between that page and the request, build [a funnel exploration from landing page to form request for a primary care practice website](/guides/google-analytics-funnel-exploration-from-landing-page-to-form-request-for-a-primary-care-practice-website) and read the biggest drop first."
       ),
       p(
-        "Do not treat a one-month change as proof. A small practice may have only a few dozen landing sessions per page, so small differences can be chance. Keep the notes in the same sheet as your monthly [Search Console query review](/guides/reading-the-top-search-console-queries-each-month-to-find-the-questions-new-clients-ask-a-counseling-practice) so you can see which questions lead to which pages. The landing page report shows only where visits begin, so check [the Pages and screens report guide for a primary care practice website](/guides/reading-the-google-analytics-pages-and-screens-report-to-find-the-pages-visitors-view-most-on-a-primary-care-practice-website) when you want views of every page, including the ones reached later in a visit. A low engagement figure for one landing page is worth a second look, and [engagement rate and bounce rate in Google Analytics](/guides/engagement-rate-and-bounce-rate-in-google-analytics-and-what-counts-as-an-engaged-session-on-a-counseling-practice-website) explains exactly what counts as an engaged session."
+        "Do not treat a one-month change as proof. A small practice may have only a few dozen landing sessions per page, so small differences can be chance. Keep the notes in the same sheet as your monthly [Search Console query review](/guides/reading-the-top-search-console-queries-each-month-to-find-the-questions-new-clients-ask-a-counseling-practice) so you can see which questions lead to which pages. The landing page report shows only where visits begin, so check [the Pages and screens report guide for a primary care practice website](/guides/reading-the-google-analytics-pages-and-screens-report-to-find-the-pages-visitors-view-most-on-a-primary-care-practice-website) when you want views of every page, including the ones reached later in a visit. A low engagement figure for one landing page is worth a second look, and [engagement rate and bounce rate in Google Analytics](/guides/engagement-rate-and-bounce-rate-in-google-analytics-and-what-counts-as-an-engaged-session-on-a-counseling-practice-website) explains exactly what counts as an engaged session. Landing page counts are counted per session, so [how a session starts and times out in Google Analytics](/guides/what-counts-as-a-session-and-when-a-session-times-out-in-google-analytics-for-a-primary-care-practice-website) is worth reading before you compare two small months."
       ),
       h3("What not to change because of this report"),
       ul(
@@ -774,12 +774,12 @@ export const guidesPartForty3: Guide[] = [
       "When a portal or forms vendor announces an update, list every link on your website that points to it, then open each one on a phone and a computer after the update. Look for error pages, redirects to a generic login, and forms that no longer submit. Fix broken links the same day.",
     author: "Gio LaRoche",
     publishDate: "2026-11-10T15:10:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-09",
     readMinutes: 5,
     sections: [
       h2("Why vendor updates break your links"),
       p(
-        "Your website sends patients to a portal, a booking page or an intake form run by another company. When that company updates its software, a web address can change, a login page can move, or an old form link can stop working. Your website does not know. The link still looks fine on your page, and the patient hits an error."
+        "Your website sends patients to a portal, a booking page or an intake form run by another company. When that company updates its software, a web address can change, a login page can move, or an old form link can stop working. Your website does not know. The link still looks fine on your page, and the patient hits an error. Whether those visits stay joined in your reports is a separate question, answered by [setting up cross-domain measurement for a scheduling domain](/guides/setting-up-cross-domain-measurement-in-google-analytics-so-one-visit-is-not-counted-as-two-when-a-practice-sends-people-to-a-scheduling-domain)."
       ),
       p(
         "Google's documentation on HTTP status codes explains how a missing page returns a 404 and a moved one should return a redirect. A patient does not see the code, only a page that does not work, so test the way a patient would."

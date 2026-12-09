@@ -489,7 +489,7 @@ export const guidesPartForty: Guide[] = [
       "Answer an insurance question with the same facts your website shows: which plans you are in network with, how to check benefits, and what self-pay looks like. Do not ask about symptoms, do not confirm that the writer is a client, and move the conversation to a phone call.",
     author: "Gio LaRoche",
     publishDate: "2026-11-06T17:20:00Z",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("The question is simple, the risk is in the reply"),
@@ -535,7 +535,7 @@ export const guidesPartForty: Guide[] = [
       ),
       h3("If you are not in network"),
       p(
-        "Say so kindly and give the options you offer, such as self-pay or an out-of-network receipt, and if your practice does so, a way to find an in-network colleague. A helpful no is remembered better than a silent one."
+        "Say so kindly and give the options you offer, such as self-pay or an out-of-network receipt, and if your practice does so, a way to find an in-network colleague. A helpful no is remembered better than a silent one. A client who pays the full fee and asks the practice not to send the visit to their plan can be given [a written request form for restricting disclosure to a health plan](/guides/a-written-request-form-to-restrict-disclosure-to-a-health-plan-when-a-client-pays-in-full-at-a-counseling-practice)."
       ),
     ],
     faqs: [

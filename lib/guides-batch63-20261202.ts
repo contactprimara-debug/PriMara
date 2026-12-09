@@ -61,7 +61,7 @@ export const guidesPartForty26: Guide[] = [
       "The traffic acquisition report in Google Analytics 4 shows which channels bring visitors to a counseling practice website, such as Organic Search, Direct and Referral. Open Reports, then Acquisition, then Traffic acquisition, and compare sessions and engaged sessions beside each channel once a month.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T18:00:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("One report answers the question most owners ask"),
@@ -91,7 +91,7 @@ export const guidesPartForty26: Guide[] = [
         ["Paid Search", "Clicks from search ads. It only appears if the practice runs ads and ad tagging is on."],
       ),
       p(
-        "Google explains that source data comes either from tags you add to destination links or from an integration with an advertising platform that tags links automatically. A practice with no ads and no tagged links will see mostly Organic Search, Direct and Referral, and that is normal."
+        "Google explains that source data comes either from tags you add to destination links or from an integration with an advertising platform that tags links automatically. A practice with no ads and no tagged links will see mostly Organic Search, Direct and Referral, and that is normal. If a row labeled Referral turns out to be your own booking or portal vendor, [spotting unwanted referrals](/guides/spotting-unwanted-referrals-in-google-analytics-when-a-patient-portal-or-booking-page-on-another-domain-splits-visits-at-a-counseling-practice) explains how to keep it out of the table."
       ),
       h2("Which columns to read first"),
       ul(
@@ -167,7 +167,7 @@ export const guidesPartForty26: Guide[] = [
       "The data retention setting in Google Analytics 4 controls how long event-level data is kept before Google deletes it. For standard properties the choices are 2 months or 14 months. The setting limits Explorations and other detailed reports, so a counseling practice should check it once.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T18:05:00Z",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("Why this one switch is worth five minutes"),
@@ -187,7 +187,7 @@ export const guidesPartForty26: Guide[] = [
         ["14 months", "Detailed event data for about fourteen months. Detail older than that is deleted in a monthly process."],
       ),
       p(
-        "Google also notes that a two-month retention period is always applied to age, gender and interest data, whatever you choose. A practice that does not collect those fields does not need to think about it."
+        "Google also notes that a two-month retention period is always applied to age, gender and interest data, whatever you choose. A practice that does not collect those fields does not need to think about it. Small counts in those same demographic fields are also why [Google Analytics withholds some rows with data thresholds](/guides/why-google-analytics-withholds-some-rows-with-data-thresholds-on-a-small-counseling-practice-website-and-what-to-do-about-it) on a low-traffic practice site."
       ),
       h2("Which reports are affected"),
       p(
@@ -268,7 +268,7 @@ export const guidesPartForty26: Guide[] = [
       "The Events report in Google Analytics 4 lists every event the site collects, with how many times each fired and how many users triggered it. A primary care practice opens it under Reports, then Engagement, then Events, and looks for its call tap and form request events first.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T18:10:00Z",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("The report that shows what visitors actually do"),
@@ -306,7 +306,7 @@ export const guidesPartForty26: Guide[] = [
         "Page views, to confirm the tag is firing at all and to give the other numbers some scale."
       ),
       p(
-        "If the call tap or the form event is missing from the table, that is the finding. The setup guide for calls and forms in Google Analytics walks through creating them, and the Realtime test guide shows how to prove they fire before you trust the monthly numbers."
+        "If the call tap or the form event is missing from the table, that is the finding. The setup guide for calls and forms in Google Analytics walks through creating them, and the Realtime test guide shows how to prove they fire before you trust the monthly numbers. When a column in the Events report reads (not set), [the guide to what that value means](/guides/what-the-value-not-set-means-in-google-analytics-reports-and-the-common-causes-for-a-primary-care-practice-website) lists the usual causes, such as a custom parameter registered less than a day ago."
       ),
       h2("Marking an event as a key event"),
       p(
@@ -569,7 +569,7 @@ export const guidesPartForty26: Guide[] = [
       "A funnel exploration in Google Analytics 4 lays out the steps visitors take, such as landing page, appointment page and form request, and shows how many reach each step. A primary care practice builds one three-step funnel, reads the drop between steps, and fixes only the biggest drop.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T18:25:00Z",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-09",
     readMinutes: 7,
     sections: [
       h2("Find out where visitors leave before they ask for an appointment"),
@@ -577,7 +577,7 @@ export const guidesPartForty26: Guide[] = [
         "A practice may get a fair number of visits and still hear little from the website. The gap is usually between two steps: people reach the site but do not reach the appointment page, or they reach it and do not submit the request. A funnel exploration puts numbers on that gap. Google describes it as a way to visualize the steps users take to complete a task and to see how well they are succeeding or failing at each step."
       ),
       p(
-        "This guide builds one small funnel for a primary care site. It uses page views and the form request event only. It does not need names, birth dates or any health detail, and it should never be used to follow an individual."
+        "This guide builds one small funnel for a primary care site. It uses page views and the form request event only. It does not need names, birth dates or any health detail, and it should never be used to follow an individual. If you plan to build that funnel from form events, [review which enhanced measurement events are switched on](/guides/which-enhanced-measurement-events-google-analytics-collects-by-default-and-which-a-counseling-practice-website-should-review) first, since several are on by default."
       ),
       h2("Pick three steps before you open the tool"),
       table(
@@ -622,7 +622,7 @@ export const guidesPartForty26: Guide[] = [
       ),
       h2("Limits to keep in mind"),
       p(
-        "Explorations use event-level data, so they are limited by the retention window set on the property, which is why the retention setting matters here. A funnel also counts only visitors whose browsers allow the tag to run, so treat it as a guide to proportions and not as an exact head count. Check that the tag still fires after any theme or plugin change, because a silent break flattens the last bar to zero."
+        "Explorations use event-level data, so they are limited by the retention window set on the property, which is why the retention setting matters here. A funnel also counts only visitors whose browsers allow the tag to run, so treat it as a guide to proportions and not as an exact head count. Check that the tag still fires after any theme or plugin change, because a silent break flattens the last bar to zero. Explorations can also withhold rows when counts are small, as [the guide to data thresholds](/guides/why-google-analytics-withholds-some-rows-with-data-thresholds-on-a-small-counseling-practice-website-and-what-to-do-about-it) describes."
       ),
       p(
         "Finally, keep the output at the level of counts. A funnel tells the office where the page loses people. It does not tell it who they were, and it should not be asked to."

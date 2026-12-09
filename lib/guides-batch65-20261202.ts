@@ -62,7 +62,7 @@ export const guidesPartForty28: Guide[] = [
       "Branded queries include the practice name or something closely tied to it. Non-branded queries are everything else, such as a service plus a city. Search Console can filter the Performance report into those two groups, so a primary care practice can see how many new people found it by searching for care and not by name.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T21:00:00Z",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("Two kinds of searches, two different questions"),
@@ -103,7 +103,7 @@ export const guidesPartForty28: Guide[] = [
         "A small practice site may not see the filter. The workaround is simple. Add a Query filter with the option for queries containing, type the practice name or its common short form, and read that as branded. Switch it to queries not containing and read the result as non-branded. Query filtering in the report is not case-sensitive, so one spelling covers capital letters."
       ),
       p(
-        "That manual version will miss misspellings, so treat it as a rough split. Write down which method you used so next month's number is comparable."
+        "That manual version will miss misspellings, so treat it as a rough split. Write down which method you used so next month's number is comparable. If the two groups do not add up to the chart total, [the guide on why chart and table totals differ](/guides/why-the-search-console-chart-totals-can-differ-from-the-table-totals-for-a-counseling-practice-website) explains what to check first."
       ),
       h2("Caveats worth remembering"),
       ul(
@@ -377,12 +377,12 @@ export const guidesPartForty28: Guide[] = [
       "Data redaction in Google Analytics 4 removes likely email addresses and any URL parameters you list from events before they are collected. A counseling practice turns it on under the web data stream, lists parameter names such as email, name or phone, tests the result, and still keeps private details out of page addresses.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T21:15:00Z",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("Page addresses carry more than people expect"),
       p(
-        "A page address can end with extra text, such as a question mark followed by a name or an email address. Forms, email links and booking tools sometimes build addresses that way. Google Analytics records the address of each page a visitor sees, so anything in it can land in the practice reports."
+        "A page address can end with extra text, such as a question mark followed by a name or an email address. Forms, email links and booking tools sometimes build addresses that way. Google Analytics records the address of each page a visitor sees, so anything in it can land in the practice reports. The path shown in a report stops before that question mark, a difference covered in [reading the page path and page title columns in the Pages and screens report](/guides/reading-the-page-path-and-page-title-columns-in-the-google-analytics-pages-and-screens-report-when-titles-differ-from-what-visitors-see-on-a-counseling-practice-website)."
       ),
       p(
         "For a counseling practice, the cleanest fix is to stop putting personal details in addresses at all. Data redaction is the second layer, for the cases that slip through."
@@ -484,7 +484,7 @@ export const guidesPartForty28: Guide[] = [
       "The Pages tab of the Search Console Performance report groups clicks, impressions, click-through rate and average position by page address. A practice sorts it by impressions, finds pages with many impressions and few clicks, and improves the title and opening answer of those pages first.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T21:20:00Z",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("Start with the pages Google already shows"),
@@ -503,7 +503,7 @@ export const guidesPartForty28: Guide[] = [
         ["Position", "The average position of that page in the results."],
       ),
       p(
-        "Google's help page also says the chart totals are aggregated by property while the table is aggregated by page, so the two can differ. That is normal. Compare table rows with other table rows."
+        "Google's help page also says the chart totals are aggregated by property while the table is aggregated by page, so the two can differ. That is normal. Compare table rows with other table rows. The reasons behind the gap, with a worked example, are in [why the Search Console chart totals can differ from the table totals](/guides/why-the-search-console-chart-totals-can-differ-from-the-table-totals-for-a-counseling-practice-website)."
       ),
       h2("A twenty-minute routine"),
       ol(

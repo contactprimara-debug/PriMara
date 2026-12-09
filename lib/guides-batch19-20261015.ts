@@ -883,7 +883,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "Track the click that opens the booking tool and, where the vendor allows it, the confirmation step, using events that carry no names or visit reasons. Many hosted schedulers limit what you can install, so check the vendor's documentation, keep a clean record of where bookings come from and never pass health details into analytics.",
     author: "Liam Costello",
     publishDate: "2026-10-15T11:40:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("The gap between a click and a booking"),
@@ -891,7 +891,7 @@ export const guidesPartTwentyTwo: Guide[] = [
         "Most practices use a third-party scheduling tool, either embedded in a page or opened on the vendor's own domain. That is convenient for scheduling and awkward for analytics, because the part that matters, the confirmed appointment, happens somewhere your tracking code may not reach."
       ),
       p(
-        "Without a plan, reports show visits to the booking page and nothing about whether anyone booked. Marketing decisions then rest on guesses. The goal is a trustworthy count of booking starts and, where possible, completions, with no personal details attached. A [funnel exploration from landing page to form request on a primary care practice website](/guides/google-analytics-funnel-exploration-from-landing-page-to-form-request-for-a-primary-care-practice-website) shows drop-off step by step for forms, and the same idea carries over to booking starts."
+        "Without a plan, reports show visits to the booking page and nothing about whether anyone booked. Marketing decisions then rest on guesses. The goal is a trustworthy count of booking starts and, where possible, completions, with no personal details attached. A [funnel exploration from landing page to form request on a primary care practice website](/guides/google-analytics-funnel-exploration-from-landing-page-to-form-request-for-a-primary-care-practice-website) shows drop-off step by step for forms, and the same idea carries over to booking starts. A booking vendor can also appear in your source table as if it sent new visitors, and [the guide to unwanted referrals](/guides/spotting-unwanted-referrals-in-google-analytics-when-a-patient-portal-or-booking-page-on-another-domain-splits-visits-at-a-counseling-practice) shows how to list that domain so it does not."
       ),
       h2("Three setups, and what you can measure"),
       table(
@@ -901,7 +901,7 @@ export const guidesPartTwentyTwo: Guide[] = [
         ["Vendor-hosted page with its own tag field", "Whatever the vendor allows, often a Google tag or a post-booking redirect."]
       ),
       p(
-        "Hosted platforms vary in what they let a practice install, so read the vendor's documentation or ask support before building anything. If the tool allows a redirect after booking, send patients to a confirmation page on your own site. That page then works like any other thank-you page; see our guide to a [contact form thank-you page](/guides/thank-you-page-after-a-contact-form-on-a-medical-practice-website-what-to-say-and-how-to-track-it). Before any tracking is added, review what the widget itself loads and collects, using the vendor questions in [embedding an appointment widget safely on the contact page](/guides/embedding-an-appointment-widget-safely-on-the-contact-page-of-a-counseling-practice). Ask the vendor whether the tool expires the page while a patient is still typing, and what warning it gives, using the questions in [session timeouts on a counseling practice booking page](/guides/session-timeout-and-expiring-booking-page-on-a-counseling-practice-website-so-a-slow-typist-does-not-lose-the-form)."
+        "Hosted platforms vary in what they let a practice install, so read the vendor's documentation or ask support before building anything. If the tool allows a redirect after booking, send patients to a confirmation page on your own site. That page then works like any other thank-you page; see our guide to a [contact form thank-you page](/guides/thank-you-page-after-a-contact-form-on-a-medical-practice-website-what-to-say-and-how-to-track-it). Before any tracking is added, review what the widget itself loads and collects, using the vendor questions in [embedding an appointment widget safely on the contact page](/guides/embedding-an-appointment-widget-safely-on-the-contact-page-of-a-counseling-practice). Ask the vendor whether the tool expires the page while a patient is still typing, and what warning it gives, using the questions in [session timeouts on a counseling practice booking page](/guides/session-timeout-and-expiring-booking-page-on-a-counseling-practice-website-so-a-slow-typist-does-not-lose-the-form). If the widget sits on a different domain, [cross-domain measurement](/guides/setting-up-cross-domain-measurement-in-google-analytics-so-one-visit-is-not-counted-as-two-when-a-practice-sends-people-to-a-scheduling-domain) is the setting that keeps the visit and the booking in one session, provided the vendor allows your tag."
       ),
       h2("A clean way to set it up"),
       ol(

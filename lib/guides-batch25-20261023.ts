@@ -994,7 +994,7 @@ export const guidesPartTwentyEight: Guide[] = [
       "A confidentiality page tells prospective clients that what they share is private, then states honestly the few situations where the law or safety requires a clinician to share information. Use plain words, link to the full signed agreement, and leave legal interpretation to an attorney and your license board.",
     author: "Gio LaRoche",
     publishDate: "2026-10-23T09:00:00Z",
-    dateModified: "2026-10-29",
+    dateModified: "2026-12-09",
     readMinutes: 6,
     sections: [
       h2("Why people look for this before they call"),
@@ -1028,7 +1028,7 @@ export const guidesPartTwentyEight: Guide[] = [
       ),
       h2("Say how privacy works in the real world"),
       p(
-        "Clients also worry about everyday privacy: a waiting room, a text on a lock screen, a bill that arrives at a shared address. Explain what the practice does about each of these, such as how appointment reminders are worded and how sessions are held, and link to the practice's [portal and messaging page](/guides/portal-login-and-messaging-expectations-page-for-a-counseling-practice) and [first-time contact form guide](/guides/first-time-client-contact-form-for-a-counseling-practice-fields-privacy-notice-and-response-time). Billing is a place where privacy questions come up, and our guide to an [insurance statements and billing privacy page for a counseling practice](/guides/insurance-statements-and-billing-privacy-page-for-a-counseling-practice-what-the-policyholder-may-see) explains what the policyholder may see and what clients can ask for."
+        "Clients also worry about everyday privacy: a waiting room, a text on a lock screen, a bill that arrives at a shared address. Explain what the practice does about each of these, such as how appointment reminders are worded and how sessions are held, and link to the practice's [portal and messaging page](/guides/portal-login-and-messaging-expectations-page-for-a-counseling-practice) and [first-time contact form guide](/guides/first-time-client-contact-form-for-a-counseling-practice-fields-privacy-notice-and-response-time). Billing is a place where privacy questions come up, and our guide to an [insurance statements and billing privacy page for a counseling practice](/guides/insurance-statements-and-billing-privacy-page-for-a-counseling-practice-what-the-policyholder-may-see) explains what the policyholder may see and what clients can ask for. A visible offer of [a quiet corner or private room for check-in questions](/guides/a-quiet-corner-or-private-room-option-for-check-in-questions-at-a-counseling-practice-reception-area) answers the waiting room part of that worry."
       ),
       h3("Teens and families"),
       p(
