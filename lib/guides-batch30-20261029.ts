@@ -1049,7 +1049,7 @@ export const guidesPartThirtyThree: Guide[] = [
       "A billing privacy page explains that when a client uses insurance, the plan may send statements to the policyholder, which can be someone other than the client, and that clients may ask the practice and the plan for confidential communications or choose to pay privately. It describes options and never promises that nothing will be seen.",
     author: "Gio LaRoche",
     publishDate: "2026-10-29T15:00:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("The question people ask before booking"),
@@ -1070,7 +1070,7 @@ export const guidesPartThirtyThree: Guide[] = [
       ),
       h3("Say what you do not control"),
       p(
-        "Never write that insurance is completely private or that nothing will arrive at home. A practice does not run the plan's mailings. What the page can do is explain what is likely, point the client to the plan's member services number, and describe the practice's own privacy habits. For a client who wants to ask the practice to limit what goes to the plan, [a written restriction request form](/guides/a-written-request-form-to-restrict-disclosure-to-a-health-plan-when-a-client-pays-in-full-at-a-counseling-practice) shows how to receive that request in writing."
+        "Never write that insurance is completely private or that nothing will arrive at home. A practice does not run the plan's mailings. What the page can do is explain what is likely, point the client to the plan's member services number, and describe the practice's own privacy habits. For a client who wants to ask the practice to limit what goes to the plan, [a written restriction request form](/guides/a-written-request-form-to-restrict-disclosure-to-a-health-plan-when-a-client-pays-in-full-at-a-counseling-practice) shows how to receive that request in writing. Clients who ask where their information has gone sometimes ask for a formal list, and [how the front desk routes an accounting of disclosures request](/guides/how-the-front-desk-routes-a-client-request-for-an-accounting-of-disclosures-at-a-primary-care-practice-without-health-details) explains who logs it and which dates the rule sets."
       ),
       h2("What federal privacy rules allow"),
       p(

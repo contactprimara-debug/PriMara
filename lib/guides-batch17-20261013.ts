@@ -1522,7 +1522,7 @@ export const guidesPartTwenty: Guide[] = [
     "answer": "A records request page explains how a patient asks for their own records: who to contact, what the request needs, how identity is checked, how long the office takes, and any permitted fee. Link to a request form that does not ask for health details, and give a phone number for help.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-13T12:00:00Z",
-    "dateModified": "2026-11-11",
+    "dateModified": "2026-12-10",
     "readMinutes": 6,
     "sections": [
       {
@@ -1574,7 +1574,7 @@ export const guidesPartTwenty: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Therapy practices keep different kinds of notes, and the rules about what a client may see can differ. Rather than explain these on the page, state the process: clients request records in writing, the clinician reviews the request, and the office replies within the timeline the law and the license board require. Refer questions to your attorney or professional association for wording. A clinician's departure often triggers a wave of records requests, so link the process from any [client transfer notice for a departing therapist](/guides/client-transfer-notice-when-a-therapist-leaves-a-counseling-practice) as well as from this page."
+        "text": "Therapy practices keep different kinds of notes, and the rules about what a client may see can differ. Rather than explain these on the page, state the process: clients request records in writing, the clinician reviews the request, and the office replies within the timeline the law and the license board require. Refer questions to your attorney or professional association for wording. A clinician's departure often triggers a wave of records requests, so link the process from any [client transfer notice for a departing therapist](/guides/client-transfer-notice-when-a-therapist-leaves-a-counseling-practice) as well as from this page. Behind the public page, the office needs an internal record of when each request arrived, and [a simple records request log with a received date](/guides/a-simple-log-with-the-received-date-for-a-records-request-so-the-30-day-response-clock-is-visible-at-a-counseling-practice) keeps the 30-day clock visible."
       },
       {
         "type": "h2",

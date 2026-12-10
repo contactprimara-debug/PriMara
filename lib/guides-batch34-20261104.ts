@@ -951,12 +951,12 @@ export const guidesPartThirtySeven: Guide[] = [
       "Define the office network as internal traffic in Google Analytics 4, switch the internal-traffic filter from testing to active, and tag staff and test submissions so they never count as leads. Check the result a week later. Without this, a small practice's own visits can inflate its numbers.",
     author: "Gio LaRoche",
     publishDate: "2026-11-04T15:00:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("Why a small site needs this"),
       p(
-        "A medical practice website might get a few hundred visits a month. Staff open it to check hours, managers test the contact form, a marketer clicks around after each update. On a site that small, those visits are a visible share of the total, and a test form submission can show up as a lead that never was."
+        "A medical practice website might get a few hundred visits a month. Staff open it to check hours, managers test the contact form, a marketer clicks around after each update. On a site that small, those visits are a visible share of the total, and a test form submission can show up as a lead that never was. Staff who visit the site receive the analytics cookies too, which [the guide to Google Analytics cookies and what to tell a client who asks](/guides/which-cookies-google-analytics-sets-on-a-practice-website-and-a-plain-sentence-staff-can-use-when-a-client-asks) explains alongside the lifespans Google lists."
       ),
       p(
         "Inflated numbers cause bad decisions. A practice that believes it received eight form leads when five were tests may stop looking for the reason leads are low. Cleaning the data is a one-time task that makes every later report more trustworthy. Staff sessions usually land in the Direct row, so open [the traffic acquisition report for a counseling practice website](/guides/reading-the-google-analytics-traffic-acquisition-report-to-see-how-visitors-reach-a-counseling-practice-website) before and after the filter is active to see how much that row changes. Staff visits land in Direct because of the rule described in [what each default channel group means for a counseling practice](/guides/what-direct-organic-search-paid-social-organic-social-and-email-mean-as-default-channel-groups-in-google-analytics-for-a-counseling-practice-website). Part of the reason staff visits pile up is how sessions are counted, and [what counts as a session and when it times out](/guides/what-counts-as-a-session-and-when-a-session-times-out-in-google-analytics-for-a-primary-care-practice-website) explains why a desk computer that sits idle and is used again can add visits."

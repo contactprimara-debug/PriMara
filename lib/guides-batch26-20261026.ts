@@ -1408,12 +1408,12 @@ export const guidesPartTwentyNine: Guide[] = [
       "Counseling reminders should say as little as possible: the time, the clinician's first name and a way to confirm or change, sent only to a number the client chose and with an easy opt out. Leave out the words therapy, counseling and diagnosis, because a lock screen or a shared phone may show the message to someone else.",
     author: "Gio LaRoche",
     publishDate: "2026-10-26T18:20:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("Why a reminder is a privacy decision"),
       p(
-        "A reminder is the most common message a counseling practice sends, and it travels to a place the practice does not control: a phone that may sit face up on a table, a shared tablet or an email inbox a spouse can open. The client may not want anyone to know they see a counselor. Wording that works for a dental office can cause real trouble here."
+        "A reminder is the most common message a counseling practice sends, and it travels to a place the practice does not control: a phone that may sit face up on a table, a shared tablet or an email inbox a spouse can open. The client may not want anyone to know they see a counselor. Wording that works for a dental office can cause real trouble here. A reminder is a message the practice sends, but an incoming call is another matter, and [the routine for verifying a caller before anything is shared](/guides/verifying-who-is-calling-before-the-front-desk-shares-anything-at-a-counseling-practice) sets out five steps for the desk."
       ),
       p(
         "Our guide to [appointment reminder wording for a primary care practice](/guides/appointment-reminder-text-and-email-wording-for-a-primary-care-practice-without-health-details) covers the general rules. This page adds the extra care a counseling office needs."

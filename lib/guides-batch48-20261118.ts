@@ -759,7 +759,7 @@ export const guidesPartForty11: Guide[] = [
       "Every page should state its main language in the code, which is a lang value on the opening html tag. When a Spanish sentence, such as Hablamos español, sits inside an English page, wrap it with its own language marker so screen readers switch pronunciation. Check both in two minutes.",
     author: "Liam Costello",
     publishDate: "2026-11-18T15:20:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Why a language setting matters to a visitor"),
@@ -767,7 +767,7 @@ export const guidesPartForty11: Guide[] = [
         "A screen reader needs to know which language it is speaking. If a page does not say, the reader may use the wrong voice, and an English sentence comes out mangled. The same thing happens in reverse when a Spanish phrase on an English page is read with English pronunciation, so a welcoming line becomes unintelligible to the person it was written for."
       ),
       p(
-        "The W3C has two criteria for this, and we read both before writing. Language of Page says the default human language of each page can be determined by software. Language of Parts says the language of each passage or phrase can be determined too, except for proper names, technical terms, words of indeterminate language and words that have become part of the surrounding language. The same language tag rules apply to a whole page in another language, such as a [Haitian Creole contact and interpreter page for a primary care practice](/guides/haitian-creole-contact-and-interpreter-information-page-for-a-florida-primary-care-practice)."
+        "The W3C has two criteria for this, and we read both before writing. Language of Page says the default human language of each page can be determined by software. Language of Parts says the language of each passage or phrase can be determined too, except for proper names, technical terms, words of indeterminate language and words that have become part of the surrounding language. The same language tag rules apply to a whole page in another language, such as a [Haitian Creole contact and interpreter page for a primary care practice](/guides/haitian-creole-contact-and-interpreter-information-page-for-a-florida-primary-care-practice). Once each page declares its language correctly, the practice should also check where its notice of language assistance sits, which [the placement guide for the language assistance notice](/guides/where-the-notice-of-availability-of-language-assistance-services-and-auxiliary-aids-goes-on-a-primary-care-practice-website) walks through."
       ),
       h2("Step one: the page language"),
       p(

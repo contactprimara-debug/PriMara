@@ -369,7 +369,7 @@ export const guidesPartThirtyTwo: Guide[] = [
       "A deaf and hard of hearing patient access page tells patients how to book without a voice call, how to ask for a sign language interpreter or other communication aid, and how the office will communicate during the visit. It names real contact routes and makes no promises about any individual patient's care.",
     author: "Gio LaRoche",
     publishDate: "2026-10-28T15:00:00Z",
-    dateModified: "2026-10-28",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("A phone number alone does not serve every patient"),
@@ -407,7 +407,7 @@ export const guidesPartThirtyTwo: Guide[] = [
         "A page for deaf and hard of hearing patients should work for them first. Any video on the practice site needs accurate captions, and any audio message needs a transcript. Our guide to a [website accessibility statement](/guides/website-accessibility-statement-and-how-to-report-a-barrier-for-a-medical-practice) shows how to invite patients to report a barrier, and the guide to [ADA web accessibility for a medical practice website](/guides/ada-web-accessibility-for-a-medical-practice-website) covers the wider checks. A screen reader test of the contact page, such as the [five-minute screen reader test for practice owners](/guides/five-minute-screen-reader-test-of-the-contact-and-booking-pages-that-a-practice-owner-can-run-without-technical-skills), shows whether headings and form labels read aloud sensibly. Hearing the page read aloud in an order that matches the screen matters too, and our guide to [reading order on a practice contact page](/guides/reading-order-of-a-counseling-practice-contact-page-when-the-phone-layout-moves-the-form-above-the-address) shows a two-minute Tab test for it."
       ),
       p(
-        "Link the page from the contact page, the footer and the booking page, using plain words such as Deaf and hard of hearing patients. Add the same information to the Google Business Profile description so someone searching on a phone sees it before they reach the site. A patient who needs written material in another format needs the same kind of clear route, which a [large-print and plain-language handout request page](/guides/large-print-and-plain-language-handout-request-page-for-a-primary-care-practice) sets out for printed handouts."
+        "Link the page from the contact page, the footer and the booking page, using plain words such as Deaf and hard of hearing patients. Add the same information to the Google Business Profile description so someone searching on a phone sees it before they reach the site. A patient who needs written material in another format needs the same kind of clear route, which a [large-print and plain-language handout request page](/guides/large-print-and-plain-language-handout-request-page-for-a-primary-care-practice) sets out for printed handouts. A patient may arrive with a companion who also needs help communicating, so [asking at booking whether a companion needs an auxiliary aid](/guides/asking-whether-a-companion-needs-an-auxiliary-aid-or-sign-language-interpreter-when-booking-a-visit-at-a-primary-care-practice) adds one neutral question to the scheduling script."
       ),
       h2("Review it with real feedback"),
       ul(

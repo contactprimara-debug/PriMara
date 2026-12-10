@@ -1384,12 +1384,12 @@ export const guidesPartThirtyFour: Guide[] = [
       "Record seven things on every new patient call: date and time, first name or initials, phone ending, how they found you, what they asked for in general terms, the outcome and the next step with a date. Leave out symptoms, diagnoses and insurance numbers so the log stays safe to review.",
     author: "Gio LaRoche",
     publishDate: "2026-10-30T15:00:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("The call is where most new patients are won or lost"),
       p(
-        "For a primary care office, the phone is still the main door. Someone searches, sees the number and calls. The next three minutes decide whether they book, call another office or give up. Yet most practices do not know how many first-time calls they get in a week, how many were answered live or how many ended in a booked visit."
+        "For a primary care office, the phone is still the main door. Someone searches, sees the number and calls. The next three minutes decide whether they book, call another office or give up. Yet most practices do not know how many first-time calls they get in a week, how many were answered live or how many ended in a booked visit. Staff who fill in this log should have been trained on what it may contain, which [a one-page privacy training log for new front desk staff](/guides/a-one-page-privacy-training-log-for-new-front-desk-staff-at-a-primary-care-practice) helps the office record."
       ),
       p(
         "A one-line log for each new patient call changes that. It takes under a minute per call once the fields are decided, and it gives the owner a number to work with at the end of the month. Many practices end the call with one more question, and [how-did-you-hear-about-us attribution for new patients](/guides/how-did-you-hear-about-us-attributing-new-patients-to-marketing) explains how to word it and record it. Requests that arrive through a [callback button instead of a long contact form](/guides/callback-request-button-versus-a-full-contact-form-for-a-counseling-practice-website-and-who-answers-it-within-one-business-day) belong in the same log, marked as web requests."

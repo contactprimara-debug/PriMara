@@ -409,12 +409,12 @@ export const guidesPartThirtyFive: Guide[] = [
       "If your primary care practice mails a new patient packet, say so on one page: what is inside, when it should arrive, what to fill in, and how to return it. Offer a download or pick-up option, ask for only what you need, and explain in plain words how the practice protects what patients send back.",
     author: "Liam Costello",
     publishDate: "2026-11-02T15:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Who still wants paper"),
       p(
-        "Plenty of new patients prefer an envelope to an online form. Some are older and not comfortable typing health details into a website, some do not have reliable internet, and some simply want to read everything at the kitchen table first. A page that describes the packet respects that choice and gives them a reason to call. Existing patients need a different route, so offer [separate contact paths for new and existing patients](/guides/separate-contact-paths-for-new-and-existing-patients-on-a-primary-care-practice-website) alongside the packet page."
+        "Plenty of new patients prefer an envelope to an online form. Some are older and not comfortable typing health details into a website, some do not have reliable internet, and some simply want to read everything at the kitchen table first. A page that describes the packet respects that choice and gives them a reason to call. Existing patients need a different route, so offer [separate contact paths for new and existing patients](/guides/separate-contact-paths-for-new-and-existing-patients-on-a-primary-care-practice-website) alongside the packet page. The packet that goes in the mail should point to the same privacy notice found online, and [where a practice posts its notice of privacy practices](/guides/where-the-notice-of-privacy-practices-is-posted-on-a-primary-care-practice-website-so-clients-can-find-it) lists where to put the link."
       ),
       p(
         "The same page helps patients who do plan to use the online forms. They can see what will be asked of them before they start, which makes it easier to gather an insurance card or a medication list in advance. For patients who choose online forms, a [welcome text or email a few days before the first visit](/guides/new-patient-welcome-text-or-email-for-a-medical-practice) can carry the link. If part of the packet is a downloadable form, label its fields and offer a phone option beside it, as covered in our guide to a [new patient PDF form a screen reader can read](/guides/downloadable-pdf-new-patient-form-that-a-screen-reader-can-read-with-an-online-or-phone-alternative-for-a-primary-care-practice)."
@@ -856,7 +856,7 @@ export const guidesPartThirtyFive: Guide[] = [
       "Calendar invites should carry the time and a neutral title such as Appointment, never the client's name, the clinician's specialty or the word therapy. Ask each client whether they want an invite at all, use the telehealth link only, and check that staff calendars are not shared more widely than intended.",
     author: "Gio LaRoche",
     publishDate: "2026-11-02T15:00:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Why invites leak more than reminders"),
@@ -894,7 +894,7 @@ export const guidesPartThirtyFive: Guide[] = [
       ),
       h2("Wording to use at intake"),
       p(
-        "Ask the question in plain language on the intake form: May we send calendar invites for your appointments? If yes, which email address should we use? Invites will say Appointment and show only the time. If a client later asks that messages go somewhere else, [a written confidential communications request form](/guides/one-page-written-request-form-for-confidential-communications-at-a-counseling-practice-that-asks-for-no-reason) keeps that change on record."
+        "Ask the question in plain language on the intake form: May we send calendar invites for your appointments? If yes, which email address should we use? Invites will say Appointment and show only the time. If a client later asks that messages go somewhere else, [a written confidential communications request form](/guides/one-page-written-request-form-for-confidential-communications-at-a-counseling-practice-that-asks-for-no-reason) keeps that change on record. If a client asks for a list of the disclosures the office has made about them, a calendar invite is not the place to answer, and [the front desk routing steps for an accounting of disclosures](/guides/how-the-front-desk-routes-a-client-request-for-an-accounting-of-disclosures-at-a-primary-care-practice-without-health-details) show where that request goes instead."
       ),
       p(
         "Record the answer where the front desk will see it before sending. Ask again once a year, and whenever a client mentions a new device, a new job or a change in who they live with, because any of those can change who sees the screen."

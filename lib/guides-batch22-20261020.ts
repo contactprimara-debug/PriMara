@@ -1339,7 +1339,7 @@ export const guidesPartTwentyFive: Guide[] = [
       "A service animal and accommodation page should state that service dogs are welcome, say what staff may ask, explain how to request an interpreter, a wheelchair-accessible room or extra time, and give a phone number and email for requests. It should never ask patients to describe their disability or condition on the page or in a form.",
     author: "Liam Costello",
     publishDate: "2026-10-20T09:00:00Z",
-    dateModified: "2026-10-29",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("Make the request easy before the visit"),
@@ -1371,7 +1371,7 @@ export const guidesPartTwentyFive: Guide[] = [
       ),
       h2("Do not ask for health details"),
       p(
-        "The most important rule on the page is the one about what not to ask. A request form should ask for a name, a phone number, the date of the appointment and the kind of help wanted. It should not ask for a diagnosis, and staff should not ask visitors to explain a disability. State that on the page. Patients who find noise and bright light hard to bear may also want a [sensory-friendly or quiet visit request page](/guides/sensory-friendly-or-quiet-visit-request-page-for-a-primary-care-practice) that lists what the office can adjust."
+        "The most important rule on the page is the one about what not to ask. A request form should ask for a name, a phone number, the date of the appointment and the kind of help wanted. It should not ask for a diagnosis, and staff should not ask visitors to explain a disability. State that on the page. Patients who find noise and bright light hard to bear may also want a [sensory-friendly or quiet visit request page](/guides/sensory-friendly-or-quiet-visit-request-page-for-a-primary-care-practice) that lists what the office can adjust. Requests for help do not always come from the patient alone, and [the booking question about a companion's auxiliary aid or interpreter](/guides/asking-whether-a-companion-needs-an-auxiliary-aid-or-sign-language-interpreter-when-booking-a-visit-at-a-primary-care-practice) shows how to ask without asking about a disability."
       ),
       p(
         "Because the form could be read as revealing a disability, keep it off third-party tools that collect data you do not control, and do not run advertising pixels on the page. Our guide on [HIPAA-safe tracking](/guides/hipaa-safe-tracking-for-a-medical-website) explains how to keep sensitive pages clean."

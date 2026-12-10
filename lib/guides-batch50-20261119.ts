@@ -218,7 +218,7 @@ export const guidesPartForty13: Guide[] = [
       "Press Tab through your page with the sticky header and cookie banner showing. If the link or button you land on slides out of sight behind them, a keyboard user is lost. The fix is usually a small style change that leaves room around the fixed bars.",
     author: "Gio LaRoche",
     publishDate: "2026-11-19T15:20:00Z",
-    dateModified: "2026-11-19",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Tabbing into the dark"),
@@ -252,7 +252,7 @@ export const guidesPartForty13: Guide[] = [
       ),
       h3("Which fixes the W3C names"),
       p(
-        "The page lists ways to pass. One is making the banner modal, so the visitor must deal with it before moving through the page. Another is adding space with a style setting called scroll padding, which keeps scrolled items clear of the fixed bar. A third is letting a notification close when focus leaves it. Its list of sufficient techniques is that one scroll padding method, and its failure example is a sticky header or footer completely hiding focused elements."
+        "The page lists ways to pass. One is making the banner modal, so the visitor must deal with it before moving through the page. Another is adding space with a style setting called scroll padding, which keeps scrolled items clear of the fixed bar. A third is letting a notification close when focus leaves it. Its list of sufficient techniques is that one scroll padding method, and its failure example is a sticky header or footer completely hiding focused elements. A practice that shows a banner should also be able to say in plain words what its analytics cookies do, and [the guide to which cookies Google Analytics sets](/guides/which-cookies-google-analytics-sets-on-a-practice-website-and-a-plain-sentence-staff-can-use-when-a-client-asks) gives staff a short sentence for that."
       ),
       h2("What to hand your web person"),
       p(

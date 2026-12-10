@@ -883,7 +883,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "Track the click that opens the booking tool and, where the vendor allows it, the confirmation step, using events that carry no names or visit reasons. Many hosted schedulers limit what you can install, so check the vendor's documentation, keep a clean record of where bookings come from and never pass health details into analytics.",
     author: "Liam Costello",
     publishDate: "2026-10-15T11:40:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("The gap between a click and a booking"),
@@ -913,7 +913,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       ),
       h3("What never goes into an event"),
       p(
-        "Do not send the appointment type, provider, reason for visit, insurance or any form answers. A booking for a specialist can reveal a condition on its own. HHS has warned that tracking technologies on pages where patients schedule care can disclose protected information, so keep the data to counts and page names. The principles are in our guide on [HIPAA-safe tracking](/guides/hipaa-safe-tracking-for-a-medical-website)."
+        "Do not send the appointment type, provider, reason for visit, insurance or any form answers. A booking for a specialist can reveal a condition on its own. HHS has warned that tracking technologies on pages where patients schedule care can disclose protected information, so keep the data to counts and page names. The principles are in our guide on [HIPAA-safe tracking](/guides/hipaa-safe-tracking-for-a-medical-website). When the form lives on another company's page the event name still matters, and [the guide to the generate_lead recommended event](/guides/the-generate-lead-recommended-event-for-a-form-request-in-google-analytics-on-a-counseling-practice-website) says what Google describes it as logging."
       ),
       h2("Reconcile with the real schedule"),
       p(
@@ -974,7 +974,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "Before adding a chat widget, confirm the vendor will sign a business associate agreement if messages can contain patient information, show a clear notice that chat is not for emergencies or health questions, route crisis words to 988 or 911 information, and keep transcripts out of general analytics. If these steps are not possible, use a simple contact form instead.",
     author: "Gio LaRoche",
     publishDate: "2026-10-15T12:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("Chat is convenient, and it is a data collection tool"),
@@ -1009,7 +1009,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       ),
       h2("Staffing and hours"),
       p(
-        "A live chat that nobody answers is worse than none. Show the chat only during staffed hours, or switch it to a message form after hours with a clear promise of when someone will reply. Give staff a short script and tell them to move any personal detail to the phone or the secure portal. Our guide on [handling after-hours calls and voicemail](/guides/how-to-handle-after-hours-calls-and-voicemail-at-a-medical-practice) covers the same idea for calls."
+        "A live chat that nobody answers is worse than none. Show the chat only during staffed hours, or switch it to a message form after hours with a clear promise of when someone will reply. Give staff a short script and tell them to move any personal detail to the phone or the secure portal. Our guide on [handling after-hours calls and voicemail](/guides/how-to-handle-after-hours-calls-and-voicemail-at-a-medical-practice) covers the same idea for calls. A chat tool is not the only thing that sets files in a visitor's browser, and [the plain guide to Google Analytics cookies and what staff can say](/guides/which-cookies-google-analytics-sets-on-a-practice-website-and-a-plain-sentence-staff-can-use-when-a-client-asks) covers the analytics ones."
       ),
       p(
         "Check how the widget behaves with the rest of your tracking. A script that records sessions or captures typed text can undo the privacy work on the rest of the site. The warning in the [HIPAA-safe tracking guide](/guides/hipaa-safe-tracking-for-a-medical-website) applies to chat tools as well. The same questions apply to any new script, and [what to ask a web company before it adds a plugin](/guides/what-to-ask-a-web-company-before-it-adds-a-new-plugin-or-script-to-a-medical-practice-website) gives a short written list."

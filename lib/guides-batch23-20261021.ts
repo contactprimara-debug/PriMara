@@ -1340,7 +1340,7 @@ export const guidesPartTwentySix: Guide[] = [
       "A good new patient phone script greets the caller by the practice name, asks only what is needed to book, such as name, phone, insurance and preferred times, explains what to bring and what happens next, and avoids asking about symptoms. Review it quarterly and keep a log of why calls do not end in a booking.",
     author: "Gio LaRoche",
     publishDate: "2026-10-21T09:00:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("The first call decides a lot"),
@@ -1391,7 +1391,7 @@ export const guidesPartTwentySix: Guide[] = [
         "Role-play the script in a staff meeting once a quarter. People find the weak spots quickly when they hear themselves say it. Include the plain answers about visit types and lengths from [the visit types guide](/guides/how-to-explain-visit-types-and-appointment-lengths-on-a-primary-care-practice-website) so every caller hears the same thing. Callers often ask why a first visit needs a long form, so give the front desk the same reasons that a [pre-visit questionnaire page explaining why each question is asked](/guides/pre-visit-questionnaire-page-for-a-primary-care-practice-that-explains-why-each-question-is-asked-and-what-stays-private) prints beside the form. While role-playing, also check what a patient at the counter could read on the monitor, using [the front-desk monitor position and screen lock routine](/guides/a-front-desk-monitor-position-and-screen-lock-routine-so-a-patient-at-the-counter-cannot-read-the-schedule-at-a-primary-care-practice)."
       ),
       p(
-        "Keep the script short enough to fit on one page, and update it when anything changes, such as hours, insurance or the forms process. Some callers will say they cannot use the internet at all, and a [paper forms and phone registration page for patients without internet](/guides/paper-forms-and-phone-registration-option-for-patients-without-internet-page-for-a-primary-care-practice) gives the front desk one link and a consistent set of options to describe."
+        "Keep the script short enough to fit on one page, and update it when anything changes, such as hours, insurance or the forms process. Some callers will say they cannot use the internet at all, and a [paper forms and phone registration page for patients without internet](/guides/paper-forms-and-phone-registration-option-for-patients-without-internet-page-for-a-primary-care-practice) gives the front desk one link and a consistent set of options to describe. A script is only as good as the training behind it, so [the one-page privacy training log for new front desk staff](/guides/a-one-page-privacy-training-log-for-new-front-desk-staff-at-a-primary-care-practice) gives the office a way to show who learned it and when."
       ),
 
       { type: "h3", text: "Count what the script produces" },

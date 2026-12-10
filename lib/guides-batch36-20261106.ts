@@ -581,7 +581,7 @@ export const guidesPartThirtyNine: Guide[] = [
       "A patient who is moving needs three things from the practice: a clear way to request records, the date their care here will end, and the patient's own choice of a new office. Say so in plain words, route records requests through one form, and let the patient pick the new practice.",
     author: "Liam Costello",
     publishDate: "2026-11-06T11:00:00Z",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Moving is a records question, not a goodbye"),
@@ -602,7 +602,7 @@ export const guidesPartThirtyNine: Guide[] = [
       ),
       h2("Let the patient choose the new office"),
       p(
-        "Avoid wording that steers a departing patient toward a particular practice unless that is a documented partnership. Say the practice can send records to any office the patient names, and suggest asking the new insurance plan for in-network offices. Federal rules give individuals a right to access their health information and to direct a copy to a person they designate, which is why the request should be simple to make. A patient who needs home health after a move faces the same question about who arranges the agency, which our [home health referral wording page](/guides/home-health-referral-wording-page-for-a-primary-care-practice-that-explains-who-arranges-the-agency) answers in plain steps."
+        "Avoid wording that steers a departing patient toward a particular practice unless that is a documented partnership. Say the practice can send records to any office the patient names, and suggest asking the new insurance plan for in-network offices. Federal rules give individuals a right to access their health information and to direct a copy to a person they designate, which is why the request should be simple to make. A patient who needs home health after a move faces the same question about who arranges the agency, which our [home health referral wording page](/guides/home-health-referral-wording-page-for-a-primary-care-practice-that-explains-who-arranges-the-agency) answers in plain steps. A patient who is moving may also notice an old address or a wrong spelling in the file, and [the form for asking to amend a client record](/guides/a-one-page-request-form-for-amending-an-entry-in-a-client-record-at-a-counseling-practice-written-in-plain-words) shows how the office can take that request in writing before records are sent."
       ),
       h3("Phrases to use"),
       ul(

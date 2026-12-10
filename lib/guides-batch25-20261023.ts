@@ -163,7 +163,7 @@ export const guidesPartTwentyEight: Guide[] = [
       "An accessible intake form uses large text, one question per label, plain words and clear error messages, works with a screen reader and a keyboard, and always offers a phone option. Ask only what the first visit needs. A patient who cannot finish the form online should be able to finish it by calling.",
     author: "Gio LaRoche",
     publishDate: "2026-10-23T09:00:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("Who gets stuck on a typical intake form"),
@@ -171,7 +171,7 @@ export const guidesPartTwentyEight: Guide[] = [
         "Most practice forms are built for a person with good eyesight, a large screen and a high comfort level with reading. A lot of patients are not that person. Some have low vision or cataracts, some read slowly in English because it is their second language, and some left school early and avoid long forms because they feel embarrassed. Others are simply tired, in pain or holding a phone in one hand."
       ),
       p(
-        "When a form defeats these patients, they do not complain. They close the page and call another practice. The fix is mostly a matter of removing friction, and almost all of it costs nothing once the form is being built."
+        "When a form defeats these patients, they do not complain. They close the page and call another practice. The fix is mostly a matter of removing friction, and almost all of it costs nothing once the form is being built. A form that is easy to read can still leave out a companion who needs another format, which is why [asking whether a companion needs an auxiliary aid at booking](/guides/asking-whether-a-companion-needs-an-auxiliary-aid-or-sign-language-interpreter-when-booking-a-visit-at-a-primary-care-practice) belongs in the same planning."
       ),
       h2("Make the text and layout easy to see"),
       ul(

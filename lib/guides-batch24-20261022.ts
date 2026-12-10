@@ -367,7 +367,7 @@ export const guidesPartTwentySeven: Guide[] = [
       "A first-time client form for a counseling practice should feel safe to fill in. Ask for a first name, a phone or email the person has marked as private, and a preferred contact time. Skip the story of why they are reaching out. Add a short privacy notice, a crisis line and an honest reply time.",
     author: "Liam Costello",
     publishDate: "2026-10-22T09:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("A different kind of form"),
@@ -393,7 +393,7 @@ export const guidesPartTwentySeven: Guide[] = [
       h2("The notice that sits beside the button"),
       h3("Say what the form is and is not"),
       p(
-        "Place three or four plain sentences beside the submit button. Say who reads the form, that it is not for emergencies, and where to call if the person is in crisis. For example: This form goes to our front office. It is not monitored around the clock. If you are in crisis, call or text 988 or call 911. The guide to a [what-happens-next note under a medical practice contact form](/guides/what-happens-after-you-submit-note-under-a-medical-practice-contact-form-when-to-expect-a-reply-and-what-not-to-include) gives three-line wording that fits most practices."
+        "Place three or four plain sentences beside the submit button. Say who reads the form, that it is not for emergencies, and where to call if the person is in crisis. For example: This form goes to our front office. It is not monitored around the clock. If you are in crisis, call or text 988 or call 911. The guide to a [what-happens-next note under a medical practice contact form](/guides/what-happens-after-you-submit-note-under-a-medical-practice-contact-form-when-to-expect-a-reply-and-what-not-to-include) gives three-line wording that fits most practices. A privacy line beside the form is useful, and so is a findable notice, so [the guide to where the notice of privacy practices is posted on a practice website](/guides/where-the-notice-of-privacy-practices-is-posted-on-a-primary-care-practice-website-so-clients-can-find-it) lists four places visitors look."
       ),
       h3("Say how the information is handled"),
       p(

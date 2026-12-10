@@ -269,7 +269,7 @@ export const guidesPartForty21: Guide[] = [
       "A handout request page should list the formats the office can really supply, such as large print or a plain-language version, and give one phone number and one short form to ask. Do not ask the patient to explain a disability. Say how many days a request usually takes, if you track it.",
     author: "Liam Costello",
     publishDate: "2026-11-27T15:10:00Z",
-    dateModified: "2026-11-27",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("The handout is part of the visit"),
@@ -281,7 +281,7 @@ export const guidesPartForty21: Guide[] = [
       ),
       h2("What the ADA page says about formats"),
       p(
-        "The ADA.gov page on effective communication uses the term auxiliary aids and services. For people who are blind or have vision loss it lists a qualified reader, information in large print, Braille or electronic form for screen reading programs, and audio recordings of printed material. It also says a covered entity may ask for reasonable advance notice based on how long an aid takes to obtain, may not impose excessive notice requirements, and must honor walk-in requests to the extent possible."
+        "The ADA.gov page on effective communication uses the term auxiliary aids and services. For people who are blind or have vision loss it lists a qualified reader, information in large print, Braille or electronic form for screen reading programs, and audio recordings of printed material. It also says a covered entity may ask for reasonable advance notice based on how long an aid takes to obtain, may not impose excessive notice requirements, and must honor walk-in requests to the extent possible. A handout request page works best when the notice that aids are free sits beside it, as [the guide to placing the language assistance and auxiliary aids notice](/guides/where-the-notice-of-availability-of-language-assistance-services-and-auxiliary-aids-goes-on-a-primary-care-practice-website) explains."
       ),
       p(
         "Your page is not a legal document, and your adviser should review any statement about obligations. Its job is practical: list the formats you can supply, say how to ask, and avoid demanding notice you cannot justify."

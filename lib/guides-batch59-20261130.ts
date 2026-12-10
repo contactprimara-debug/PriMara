@@ -103,7 +103,7 @@ export const guidesPartForty22: Guide[] = [
       "An informed consent summary page tells a new client, in plain words, what the signed form covers: how sessions work, fees, who else may be involved, and where confidentiality has limits. It never replaces the form or the conversation with the clinician. Its job is to remove surprises before the first session.",
     author: "Liam Costello",
     publishDate: "2026-11-30T15:00:00Z",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Why a summary page helps before the first session"),
@@ -130,7 +130,7 @@ export const guidesPartForty22: Guide[] = [
       ),
       h3("Keep each line short"),
       p(
-        "Aim for one sentence per row and a reading level that a tired adult can follow in a waiting room. Our guide to [plain language and reading level for patient-facing web content](/guides/plain-language-and-reading-level-for-patient-facing-web-content) shows a quick way to check this. Read the page aloud once; any sentence that makes you stumble will make a client stumble too."
+        "Aim for one sentence per row and a reading level that a tired adult can follow in a waiting room. Our guide to [plain language and reading level for patient-facing web content](/guides/plain-language-and-reading-level-for-patient-facing-web-content) shows a quick way to check this. Read the page aloud once; any sentence that makes you stumble will make a client stumble too. Once a client has read the summary and wants a detail in their own record corrected, [a plain one-page form for asking to amend a record entry](/guides/a-one-page-request-form-for-amending-an-entry-in-a-client-record-at-a-counseling-practice-written-in-plain-words) keeps that request in writing instead of in a hallway comment."
       ),
       h2("What the page must not do"),
       ul(
@@ -633,7 +633,7 @@ export const guidesPartForty22: Guide[] = [
       "In Google Analytics 4, a key event is any event you mark as important to your business. A counseling practice usually marks two: a tap on the phone number and a completed contact form request. Create each event first, send no names or health details with it, then mark it as a key event.",
     author: "Liam Costello",
     publishDate: "2026-11-30T15:30:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("What a key event is"),
@@ -659,7 +659,7 @@ export const guidesPartForty22: Guide[] = [
       ),
       h2("Keep health details out of the event"),
       p(
-        "Never put a name, phone number, email address, message text or reason for visit into an event. A counseling practice should send only the event name and the page. Our guide to [HIPAA-safe tracking for a medical website](/guides/hipaa-safe-tracking-for-a-medical-website) explains what to leave out. If your developer proposes capturing the form fields for convenience, say no."
+        "Never put a name, phone number, email address, message text or reason for visit into an event. A counseling practice should send only the event name and the page. Our guide to [HIPAA-safe tracking for a medical website](/guides/hipaa-safe-tracking-for-a-medical-website) explains what to leave out. If your developer proposes capturing the form fields for convenience, say no. Before a form event is marked as a key event, it helps to know the name Google recommends, which [the generate_lead recommended event guide](/guides/the-generate-lead-recommended-event-for-a-form-request-in-google-analytics-on-a-counseling-practice-website) explains for a counseling practice form."
       ),
       h2("Mark the events as key events"),
       p(
@@ -809,7 +809,7 @@ export const guidesPartForty22: Guide[] = [
       "A Haitian Creole contact page gives a patient the phone number, the way to ask for a free interpreter and the booking steps, written by a qualified translator and marked with the right language tag. It is a short page in Haitian Creole, not a machine translation of the whole website.",
     author: "Liam Costello",
     publishDate: "2026-11-30T15:40:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Why a separate page can help"),
@@ -824,7 +824,7 @@ export const guidesPartForty22: Guide[] = [
         "The federal regulation on language access, 45 CFR 92.201, says a covered entity must take reasonable steps to provide meaningful access to individuals with limited English proficiency. It says language assistance must be free of charge, accurate and timely. It also says the entity must offer a qualified interpreter, use a qualified translator when translation is required, and have a human translator review machine translation in certain situations."
       ),
       p(
-        "The regulation also restricts relying on an accompanying adult or a minor child to interpret, with narrow exceptions. Whether the rule applies to your practice and how is a question for your compliance advisor. For the page, the takeaway is practical: say the interpreter is free and say how to ask. Asking at booking whether a companion also needs help is one way to avoid that, and [a short booking question for companions](/guides/asking-whether-a-companion-or-family-member-also-needs-language-help-when-booking-a-visit-at-a-primary-care-practice) shows the wording."
+        "The regulation also restricts relying on an accompanying adult or a minor child to interpret, with narrow exceptions. Whether the rule applies to your practice and how is a question for your compliance advisor. For the page, the takeaway is practical: say the interpreter is free and say how to ask. Asking at booking whether a companion also needs help is one way to avoid that, and [a short booking question for companions](/guides/asking-whether-a-companion-or-family-member-also-needs-language-help-when-booking-a-visit-at-a-primary-care-practice) shows the wording. The notice that language help and aids are free also belongs on the website in a conspicuous place, and [where the language assistance notice goes on a practice website](/guides/where-the-notice-of-availability-of-language-assistance-services-and-auxiliary-aids-goes-on-a-primary-care-practice-website) lists the places the rule names."
       ),
       h2("What the page should contain"),
       table(
@@ -898,7 +898,7 @@ export const guidesPartForty22: Guide[] = [
       "A seasonal resident page tells part-year patients how to book while in Florida, how records move between their two doctors, and what to check about their insurance plan's service area. It describes the practice's own process, not medical advice, and it links to the records request steps.",
     author: "Gio LaRoche",
     publishDate: "2026-11-30T15:45:00Z",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("The patient this page serves"),
@@ -917,7 +917,7 @@ export const guidesPartForty22: Guide[] = [
       ),
       h2("Records between two offices"),
       p(
-        "The federal rule on access, 45 CFR 164.524, describes an individual's right of access to inspect and obtain a copy of protected health information in a designated record set, with listed exceptions. That is a summary, not a legal opinion. The practical page lines are simple: patients may ask their other doctor to send records here, and may ask this office to send records there."
+        "The federal rule on access, 45 CFR 164.524, describes an individual's right of access to inspect and obtain a copy of protected health information in a designated record set, with listed exceptions. That is a summary, not a legal opinion. The practical page lines are simple: patients may ask their other doctor to send records here, and may ask this office to send records there. Seasonal patients often ask for records on short notice, so [a simple log with the received date for a records request](/guides/a-simple-log-with-the-received-date-for-a-records-request-so-the-30-day-response-clock-is-visible-at-a-counseling-practice) helps the office keep every request on its clock."
       ),
       table(
         ["Step", "What the page tells the patient"],

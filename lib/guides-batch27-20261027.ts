@@ -472,7 +472,7 @@ export const guidesPartThirty: Guide[] = [
       "A practice closing notice for a counseling practice gives the closing date, names who will hold client records and how to reach them, explains how clients can request records or a referral, and lists crisis resources. It also updates the website, Google profile and phone greeting so no one is left guessing.",
     author: "Gio LaRoche",
     publishDate: "2026-10-27T09:00:00Z",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-10",
     readMinutes: 7,
     sections: [
       h2("The notice clients need most"),
@@ -493,7 +493,7 @@ export const guidesPartThirty: Guide[] = [
       ),
       h2("Name the custodian clearly"),
       p(
-        "Choose the custodian before the notice goes live, and give a real phone number and mailing address that will still work after the closing. A voicemail that is full or a number tied to the office line leaves clients stuck. Our guide to a [medical records request page](/guides/medical-records-request-page-for-a-practice-how-patients-ask-for-their-records) shows how to word a request process, and the same structure works for counseling records."
+        "Choose the custodian before the notice goes live, and give a real phone number and mailing address that will still work after the closing. A voicemail that is full or a number tied to the office line leaves clients stuck. Our guide to a [medical records request page](/guides/medical-records-request-page-for-a-practice-how-patients-ask-for-their-records) shows how to word a request process, and the same structure works for counseling records. A client who spots a wrong entry in a record the practice still holds can ask for a correction, and [a one-page amendment request form](/guides/a-one-page-request-form-for-amending-an-entry-in-a-client-record-at-a-counseling-practice-written-in-plain-words) gives the office a written place to log that request and its dates."
       ),
       h2("Update every place a client might look"),
       ul(
@@ -651,7 +651,7 @@ export const guidesPartThirty: Guide[] = [
       "A practice staff email signature should show a name, role, practice name, phone number, website and address in a consistent format, plus a short confidentiality footer that says the message may be private and asks a mistaken recipient to notify the sender. A footer is not a safeguard by itself, and it should never replace secure messaging for health information.",
     author: "Liam Costello",
     publishDate: "2026-10-27T09:00:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("Why the signature matters"),
@@ -659,7 +659,7 @@ export const guidesPartThirty: Guide[] = [
         "Staff emails reach patients, referring offices, vendors and insurers every day. The signature at the bottom is often the only place where a stranger sees the practice's exact name, phone number and web address. If those lines differ from person to person, the inconsistency shows up in more than email: people copy them into directories and notes, and mismatched details can find their way onto listings."
       ),
       p(
-        "A standard, short signature also builds trust. A message that ends with a full name, a role and a direct phone number looks more like the practice than one that ends with a first name and a mobile number. The sender name and subject line matter just as much, and our [checklist for practice email subject lines](/guides/email-subject-line-and-sender-name-checklist-for-practice-emails-so-patients-recognize-them-and-spam-filters-do-not-hide-them) lists what to use and avoid."
+        "A standard, short signature also builds trust. A message that ends with a full name, a role and a direct phone number looks more like the practice than one that ends with a first name and a mobile number. The sender name and subject line matter just as much, and our [checklist for practice email subject lines](/guides/email-subject-line-and-sender-name-checklist-for-practice-emails-so-patients-recognize-them-and-spam-filters-do-not-hide-them) lists what to use and avoid. Staff who are asked who has seen a client's information should not improvise an answer, because [the routing checklist for an accounting of disclosures request](/guides/how-the-front-desk-routes-a-client-request-for-an-accounting-of-disclosures-at-a-primary-care-practice-without-health-details) names the role that answers it."
       ),
       h2("What to include"),
       table(

@@ -163,7 +163,7 @@ export const guidesPartForty23: Guide[] = [
       "Open the Realtime report in Google Analytics, then tap your own phone number link and send a clearly marked test request from a second device. Within a minute or two the event name should appear in the event count card. If it does not, the event is not ready, and its numbers should not be trusted yet.",
     author: "Liam Costello",
     publishDate: "2026-11-30T20:05:00Z",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Why test before you rely on a number"),
@@ -195,7 +195,7 @@ export const guidesPartForty23: Guide[] = [
         "Check that the form event or the thank-you page view shows in the same cards."
       ),
       p(
-        "Use only test words in the form. Never put a real client name, phone number or reason for visit into a test. Our guide to [HIPAA-safe tracking for a medical website](/guides/hipaa-safe-tracking-for-a-medical-website) explains what must stay out of analytics, and the same rule applies to your tests."
+        "Use only test words in the form. Never put a real client name, phone number or reason for visit into a test. Our guide to [HIPAA-safe tracking for a medical website](/guides/hipaa-safe-tracking-for-a-medical-website) explains what must stay out of analytics, and the same rule applies to your tests. A test of a form event should confirm that one submission produces one event, a check that [the generate_lead event guide for a counseling practice form](/guides/the-generate-lead-recommended-event-for-a-form-request-in-google-analytics-on-a-counseling-practice-website) lays out step by step."
       ),
       h3("Read what you see"),
       table(

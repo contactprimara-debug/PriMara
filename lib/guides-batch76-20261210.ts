@@ -156,7 +156,7 @@ export const guidesPartForty39: Guide[] = [
     title: "How the Front Desk Routes an Accounting of Disclosures Request",
     metaTitle: "Routing an Accounting of Disclosures Request",
     metaDescription:
-      "A front desk checklist for logging and routing a request for an accounting of disclosures, with the rule's dates and no health details. Call (561) 291-2681.",
+      "A desk checklist for logging and routing a request for an accounting of disclosures, with the rule's dates and no health details. Call (561) 291-2681.",
     answer:
       "A request for an accounting of disclosures under 45 CFR 164.528 covers disclosures made in the six years before the request, and the practice must act within 60 days. The front desk does not compile it. The desk logs the date, confirms the contact method and passes the request to the privacy lead.",
     author: "Liam Costello",

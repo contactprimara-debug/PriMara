@@ -159,7 +159,7 @@ export const guidesPartForty7B: Guide[] = [
       "For a staff training day, state the date, say the office is closed, and tell patients exactly what to do instead: who to call for urgent needs and when you reopen. Put the same wording on the website, the Google Business Profile special hours and the phone greeting, and remove all three the next morning.",
     author: "Liam Costello",
     publishDate: "2026-11-16T14:00:00Z",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-10",
     readMinutes: 4,
     sections: [
       h2("A closure that is not a holiday"),
@@ -167,7 +167,7 @@ export const guidesPartForty7B: Guide[] = [
         "Holidays are expected. A training day is not. Patients may find the door locked or the phone unanswered with no explanation, and the easy assumption is that something is wrong. Short, specific wording prevents that."
       ),
       p(
-        "Our guide to [holiday and closure notices](/guides/holiday-and-closure-notices-for-a-medical-practice-website-google-profile-and-phone-greeting) covers the general pattern. A training day has a few differences worth calling out."
+        "Our guide to [holiday and closure notices](/guides/holiday-and-closure-notices-for-a-medical-practice-website-google-profile-and-phone-greeting) covers the general pattern. A training day has a few differences worth calling out. A closed day for training is a good moment to finish privacy training for new hires too, and [a one-page privacy training log](/guides/a-one-page-privacy-training-log-for-new-front-desk-staff-at-a-primary-care-practice) gives the office a record of who was trained and when."
       ),
       h2("The four facts every notice needs"),
       ol(

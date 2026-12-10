@@ -171,7 +171,7 @@ export const guidesPartForty8: Guide[] = [
       "Add a short table to your contact page with one row each for scheduling, billing, medical records and referrals. Give each row the right number or email, the hours that person answers, and one plain sentence. Callers reach the right desk the first time, and no health details appear on the page.",
     author: "Gio LaRoche",
     publishDate: "2026-11-16T20:05:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Why callers get passed around"),
@@ -179,7 +179,7 @@ export const guidesPartForty8: Guide[] = [
         "Most small practices publish one phone number and one email address. That works until a caller with a billing question reaches the scheduling line, or an outside office that needs records waits on hold behind new-patient calls. Each transfer costs the caller a minute and costs the front desk another interruption."
       ),
       p(
-        "A short list on the contact page sends people to the right desk before they dial. It is different from a phone menu, which works after the call connects. Our guide to [phone menus and call routing](/guides/phone-menus-and-call-routing-for-a-medical-practice-that-do-not-lose-new-patients) covers that side, and the two work best together."
+        "A short list on the contact page sends people to the right desk before they dial. It is different from a phone menu, which works after the call connects. Our guide to [phone menus and call routing](/guides/phone-menus-and-call-routing-for-a-medical-practice-that-do-not-lose-new-patients) covers that side, and the two work best together. Once a call reaches the right person, the next question is who is on the line, which [verifying who is calling before the front desk shares anything](/guides/verifying-who-is-calling-before-the-front-desk-shares-anything-at-a-counseling-practice) answers with a short routine."
       ),
       h2("What the list looks like"),
       table(

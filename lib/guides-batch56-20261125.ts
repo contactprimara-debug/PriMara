@@ -184,7 +184,7 @@ export const guidesPartForty19: Guide[] = [
       "A second-opinion visit page should say what the clinician will do, which is read records from another office and talk through questions. Explain how records reach you, what the patient brings, and what you cannot promise, such as a different answer. Never imply the visit replaces the treating doctor.",
     author: "Gio LaRoche",
     publishDate: "2026-11-25T21:00:00Z",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Patients search for this in their own words"),
@@ -200,7 +200,7 @@ export const guidesPartForty19: Guide[] = [
         "Most delays happen here, so spell it out. The federal rule on access to health information, 45 CFR 164.524, gives an individual the right to inspect and obtain a copy of their records held by a covered provider, with exceptions such as psychotherapy notes. The same rule says that when the individual directs the provider to send a copy straight to a person they name, the provider must send it there."
       ),
       p(
-        "The rule also sets the clock. A provider must act on a request within 30 days, and may extend once by up to 30 more days if it gives the patient a written reason and a date. For the patient this means asking early. For your page it means a sentence such as: Ask the other office to send your records to us, or request a copy yourself and bring it. This is a plain-language summary, not legal advice, so have your compliance contact review any wording about timing."
+        "The rule also sets the clock. A provider must act on a request within 30 days, and may extend once by up to 30 more days if it gives the patient a written reason and a date. For the patient this means asking early. For your page it means a sentence such as: Ask the other office to send your records to us, or request a copy yourself and bring it. This is a plain-language summary, not legal advice, so have your compliance contact review any wording about timing. A request to send records to another doctor still needs a date logged on arrival, and [the simple records request log for a counseling practice](/guides/a-simple-log-with-the-received-date-for-a-records-request-so-the-30-day-response-clock-is-visible-at-a-counseling-practice) shows the columns to keep."
       ),
       table(
         ["Route", "Who does the work, and what it suits"],

@@ -316,12 +316,12 @@ export const guidesPartThirtySix: Guide[] = [
       "A counseling voicemail greeting should name the practice, state when calls are returned, say what to leave and what not to leave, and give 988 for emergencies. It must never confirm that a caller is a client or name a clinician in a way that reveals who is being seen.",
     author: "Gio LaRoche",
     publishDate: "2026-11-03T15:00:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Why the greeting matters more than it looks"),
       p(
-        "For many people the voicemail is the first contact with a counselor. They may have gathered courage for days, called after hours and reached a machine. What they hear in the next twenty seconds decides whether they leave a message or hang up and keep looking. Someone calling about a loss may reach this message before they see the [grief counseling page](/guides/grief-counseling-page-for-a-counseling-practice-without-clinical-claims), so keep the wording gentle."
+        "For many people the voicemail is the first contact with a counselor. They may have gathered courage for days, called after hours and reached a machine. What they hear in the next twenty seconds decides whether they leave a message or hang up and keep looking. Someone calling about a loss may reach this message before they see the [grief counseling page](/guides/grief-counseling-page-for-a-counseling-practice-without-clinical-claims), so keep the wording gentle. The greeting protects privacy before anyone speaks to a person, and [verifying who is calling before the front desk shares anything](/guides/verifying-who-is-calling-before-the-front-desk-shares-anything-at-a-counseling-practice) covers what happens once someone answers."
       ),
       p(
         "It is also a privacy moment. A caller may be in a car, at work or at home with others nearby, and a client may be playing the message on speaker. The greeting should say nothing that would let a listener work out who is being seen. State the same times in the greeting that the website uses for [phone-answered hours versus office hours](/guides/phone-answered-hours-versus-office-hours-on-a-medical-practice-website-and-google-profile) so callers hear one consistent answer."
