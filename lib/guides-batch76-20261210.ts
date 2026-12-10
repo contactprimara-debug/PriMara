@@ -309,6 +309,20 @@ export const guidesPartForty39: Guide[] = [
       p(
         "Make a table with one row per document, a column for whether the notice appears, and a column for the date checked. A practice with 20 documents can finish this in an afternoon, and the sheet becomes the record that the check happened."
       ),
+      h2("Two ways the rule lets a practice meet the duty"),
+      p(
+        "Paragraph (c)(1) asks for the notice on an annual basis to participants, beneficiaries, enrollees and applicants of the health program, and paragraph (c)(2) asks for it on request. For a practice that sees the same patients year after year, the annual step needs an owner and a date on the calendar."
+      ),
+      p(
+        "Paragraph (d) then describes two options that count as compliance with respect to an individual. Under the first, the practice offers the person each year a chance to opt out of receiving the notice in their primary language and through auxiliary aids. The rule says the practice may not make any aid or benefit depend on that decision. It must tell the person they can still get the notice on request, and that opting out does not waive their right to language assistance or auxiliary aids. It must also document the opt out for that year, and it may not treat silence as an opt out."
+      ),
+      p(
+        "Under the second option, the practice documents the person's primary language and any appropriate auxiliary aids. It then either provides all materials and communications in that language and format, or provides the notice in that language and format in every communication on the paragraph (c)(5) list."
+      ),
+      h3("What the paperwork should hold"),
+      p(
+        "Whichever option a practice picks, the record is a dated note about how a person prefers to communicate. Keep the note to language and format only, and ask your counsel which option fits your patients."
+      ),
       h2("After a website redesign"),
       p(
         "Redesigns drop footers. Add one line to your launch checklist: confirm the notice link appears on the home page, contact page and forms page, and that every translated version still loads. Do that on a phone as well as a desktop screen."
@@ -407,6 +421,17 @@ export const guidesPartForty39: Guide[] = [
       ),
       p(
         "If the practice cannot provide an aid in time, call the patient early and offer another time. Do not suggest that the companion bring their own interpreter as the plan."
+      ),
+      h2("Reading paragraph (b) as a test"),
+      p(
+        "Paragraph (b) gives the office a plain test for any request. An aid is appropriate where it is necessary to give the person an equal opportunity to participate in, and enjoy the benefits of, the health program or activity. For a companion, the practical question is whether they can follow the conversation the patient has invited them into."
+      ),
+      p(
+        "Paragraph (a) adds the comparison the office measures against, which is whether communications with the person are as effective as communications with people who do not have a disability. The standards it points to are covered in the closing note of this guide."
+      ),
+      h3("A note the next shift can read"),
+      p(
+        "Write the arrangement in the scheduling note in terms of the aid, such as an interpreter for the day of the visit, and add the date it was confirmed. The rule's words on privacy and independence are a reminder to keep that note where only the people who need it will see it."
       ),
       h2("Wording for the website"),
       p(
@@ -509,6 +534,20 @@ export const guidesPartForty39: Guide[] = [
       p(
         "Marking an event as a key event is its own decision, covered in a separate guide. The recommended event is the label. The key event setting decides whether the event is counted as a conversion in reports."
       ),
+      h2("The rest of the lead generation set"),
+      p(
+        "Google groups generate_lead with five sibling events in a lead generation section of the same page. They are qualify_lead, disqualify_lead, working_lead, close_convert_lead and close_unconvert_lead, and Google describes the set as a way to measure the full lead generation funnel for online and offline activity. The siblings cover a person being marked as fitting the criteria to become a qualified lead, being marked as disqualified, contacting or being contacted by a representative, becoming a converted lead, and being marked as not becoming one."
+      ),
+      p(
+        "For a counseling practice, that later part of the funnel happens inside the office, in the scheduling system, and it involves a person who may have asked for help. Sending those steps to Analytics would tie an individual's request to a status. Most practices should stop at generate_lead and keep every later step in their own records."
+      ),
+      p(
+        "The first event is enough to answer the question owners actually ask, which is how many requests came in from the website this week and which pages they started from."
+      ),
+      h3("Check it in DebugView first"),
+      p(
+        "Google's page tells site owners to monitor recommended events after setup using the DebugView tool, and says the Realtime report shows events arriving from real users. DebugView is the better first stop because it shows each event in order, so a double fire is easy to spot before anyone reads a report."
+      ),
       h2("What stays out of the event"),
       ul(
         "No name, email address or phone number of the person.",
@@ -599,6 +638,17 @@ export const guidesPartForty39: Guide[] = [
         "Ask whether anyone has changed the cookie settings, and whether Tag Manager sets them instead.",
         "Record the current setting and the date in the practice's tracking notes.",
         "Do not change the setting without writing the reason."
+      ),
+      h2("Two settings in the cookie override"),
+      p(
+        "Google's page lists two choices once Override default cookie settings is checked. The first is Cookie expiration, which can be set anywhere from immediately to 25 months. The second is Cookie update, which offers Set cookie expiration time relative to most recent visit or Set cookie expiration time relative to first visit."
+      ),
+      p(
+        "The difference matters when the front desk is asked how long a cookie lasts. With the first visit option, the clock is measured from the visitor's first visit. With the most recent visit option, it is measured from the latest one. Say which setting the practice uses, and only after someone has checked it."
+      ),
+      h3("Cookies are not required to send data"),
+      p(
+        "Google also states that the GA4 libraries do not require you to set cookies to transmit data to Google Analytics. That is a statement about the tag, not a promise about any one website. A practice that wants to know what its own pages do should have the person who built the site list every cookie the pages set, including any that come from tools other than Analytics, and write the list down with the date."
       ),
       h2("A sentence staff can use"),
       p(
@@ -706,6 +756,23 @@ export const guidesPartForty39: Guide[] = [
       ),
       p(
         "If the practice also posts a notice of language assistance, link the two from the same footer area. A guide on that notice is [where the language assistance notice goes](/guides/where-the-notice-of-availability-of-language-assistance-services-and-auxiliary-aids-goes-on-a-primary-care-practice-website)."
+      ),
+      h2("Electronic delivery and a first visit by video"),
+      p(
+        "Paragraph (c)(3) also covers sending the notice electronically. Paragraph (c)(3)(ii) lets a covered entity provide the notice by email if the individual agrees to electronic notice and has not withdrawn that agreement. If the practice knows an email transmission failed, it must provide a paper copy."
+      ),
+      p(
+        "Paragraph (c)(3)(iii) deals with a first service that is delivered electronically. In that case the provider must give electronic notice automatically and contemporaneously in response to the individual's first request for service, and the effort to obtain a written acknowledgment applies to that electronic notice too."
+      ),
+      p(
+        "A practice that takes first visit requests online may want the link in its booking confirmation as well as the footer, so the notice reaches the person at the first request."
+      ),
+      p(
+        "Paragraph (c)(2)(ii) asks the provider, outside an emergency, to make a good faith effort to obtain a written acknowledgment that the notice was received. If it is not obtained, the practice documents its efforts and the reason. A short field on the new patient checklist for that reason keeps the record in one place and out of the clinical chart."
+      ),
+      h3("A line for the intake packet"),
+      p(
+        "Add a sentence to the packet and the booking confirmation telling the person they may ask for a paper copy at any time. It repeats the right in paragraph (c)(3)(iv) in plain words and costs nothing to add."
       ),
       h2("When the notice changes"),
       p(
@@ -823,6 +890,21 @@ export const guidesPartForty39: Guide[] = [
       p(
         "Name one role, usually the privacy lead or office manager. On the first of each quarter that person scans the log for hires with no training date. A blank in that column is the signal to act."
       ),
+      h2("Other records that sit beside the log"),
+      p(
+        "Training is one of several items in 45 CFR 164.530 that the practice must document, and the same six year retention in paragraph (j)(2) applies to all of them. A privacy lead can keep them together and review them on the same quarterly date."
+      ),
+      ul(
+        "Complaints. Paragraph (d) requires a process for individuals to make complaints about the practice's privacy policies and procedures, and paragraph (d)(2) requires the practice to document each complaint received and its disposition, if any.",
+        "Sanctions. Paragraph (e) requires appropriate sanctions against workforce members who fail to comply, and requires the practice to document any that are applied.",
+        "Policies. Paragraph (j)(1)(i) requires the policies and procedures themselves to be maintained in written or electronic form."
+      ),
+      p(
+        "A new front desk hire does not need those three records in hand on the first day. They do need to know who the privacy lead is, where a complaint goes, and that the practice keeps a written record of the answer. Add that as a topic label on the training log so it is covered and dated."
+      ),
+      p(
+        "Paragraph (g) adds that the practice may not intimidate, threaten, coerce, discriminate against or retaliate against anyone for exercising a right or filing a complaint. Tell new staff this in the first week, since the front desk is often where a complaint is first spoken."
+      ),
       h2("Keep it for six years"),
       p(
         "Store the log where it will outlive a laptop, and keep the paper or digital file after a staff member leaves. The six years run from creation or from when it was last in effect, whichever is later."
@@ -922,6 +1004,17 @@ export const guidesPartForty39: Guide[] = [
       p(
         "Paragraph (h)(2)(iv) says verification is met when a practice relies on professional judgment under the rules on family involvement, or a good faith belief under the rule on serious threats. Those decisions belong to the clinician. A desk should never decide that a situation counts."
       ),
+      h2("Why the rule says known and not known"),
+      p(
+        "The verification duty in paragraph (h)(1)(i) applies if the identity or authority of the person is not known to the covered entity. It also opens with an exception for disclosures under 45 CFR 164.510. That section was not read for this guide, so calls that touch it go to the clinician and not to a script at the desk."
+      ),
+      p(
+        "Paragraph (h)(2)(i) says that when a disclosure is conditioned on particular documentation, statements or representations, the practice may rely on ones that, on their face, meet the requirements, if that reliance is reasonable under the circumstances. For a desk, that means looking for the document, checking that it is complete on its face, and passing it to the privacy lead."
+      ),
+      h3("A person acting for an official"),
+      p(
+        "Paragraph (h)(2)(ii)(C) covers a person acting on behalf of a public official. It allows reliance on a written statement on appropriate government letterhead that the person is acting under the government's authority, or on other evidence such as a contract for services, a memorandum of understanding or a purchase order. A caller who says they work for an agency but has none of these is a caller to log and pass along, not one to answer."
+      ),
       h2("Train, then test"),
       p(
         "Run the routine in a short role play at each new hire's first week, and once a year after that. Use a made-up caller and a made-up name. Record the date on the training log."
@@ -1011,6 +1104,21 @@ export const guidesPartForty39: Guide[] = [
       h3("If an extension is needed"),
       p(
         "The written statement must give the reasons and the date the practice will finish, and it must go out within the original 30 days. The rule allows one extension per request, so the second date must be one the practice can keep."
+      ),
+      h2("What the response itself involves"),
+      p(
+        "The log tracks timing, but the person who picks up the request needs to know what the work looks like once the due date is set. Paragraph (c)(2) says that if the practice grants access, it provides the form and format the individual asked for when that is readily producible, and otherwise a readable hard copy or another form and format agreed with the individual. For records kept electronically, an electronic copy is provided in the electronic form and format requested if readily producible."
+      ),
+      p(
+        "Paragraph (c)(3)(i) lets the practice discuss the scope and format of the request with the individual as necessary to provide access on time. It calls for arranging a convenient time and place to inspect or obtain a copy, or mailing the copy at the individual's request. A call to clarify is part of the process, so the log should show the date of that call."
+      ),
+      h3("Sending a copy to someone else"),
+      p(
+        "Under paragraph (c)(3)(ii), when a request directs the practice to send the copy to another person, the request must be in writing, signed by the individual, and clearly identify the person and where to send it. Add a note on the log saying whether a request names a recipient, so the office checks for the signature before anything is sent."
+      ),
+      h3("If the answer is no"),
+      p(
+        "Paragraph (d)(1) says the practice must, to the extent possible, give access to any other information requested after setting aside the part it has a ground to deny. A denial must be timely, in writing and in plain language, and must give the basis, any review rights and how to complain, with the name or title and telephone number of the contact person. Draft the denial wording once, with your counsel, before any request needs it."
       ),
       h2("Where the log lives"),
       p(
