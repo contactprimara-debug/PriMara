@@ -768,7 +768,7 @@ export const guidesPartForty39: Guide[] = [
         "A practice that takes first visit requests online may want the link in its booking confirmation as well as the footer, so the notice reaches the person at the first request."
       ),
       p(
-        "Paragraph (c)(2)(ii) asks the provider, outside an emergency, to make a good faith effort to obtain a written acknowledgment that the notice was received. If it is not obtained, the practice documents its efforts and the reason. A short field on the new patient checklist for that reason keeps the record in one place and out of the clinical chart."
+        "Paragraph (c)(2)(ii) asks the provider, outside an emergency, to make a good faith effort to obtain a written acknowledgment that the notice was received. If it is not obtained, the practice documents its efforts and the reason. A short field on the new patient checklist for that reason keeps the record in one place."
       ),
       h3("A line for the intake packet"),
       p(
