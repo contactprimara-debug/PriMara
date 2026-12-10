@@ -460,7 +460,7 @@ export const guidesPartThirtyTwo: Guide[] = [
       "An emergency contact request on intake asks the client for one person's name, relationship and phone number, and explains in a sentence when the practice would use it. The form collects no clinical detail, the client may decline or name someone else, and the contact is not told that the person is a client.",
     author: "Gio LaRoche",
     publishDate: "2026-10-28T15:00:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("A small field that raises a large question"),
@@ -468,7 +468,7 @@ export const guidesPartThirtyTwo: Guide[] = [
         "Almost every intake packet asks for an emergency contact, and many clients pause on it. Who would the counselor call, and what would they say? A person who is seeing a counselor privately may not want a parent, partner or roommate to know. If the form and the practice's website say nothing, clients fill in a name reluctantly, leave the field empty or ask the front desk and wait for an answer."
       ),
       p(
-        "A short explanation next to the field answers the question before it is asked. It makes the request feel routine, it respects the client's privacy, and it gives the practice an accurate contact if a situation ever calls for one."
+        "A short explanation next to the field answers the question before it is asked. It makes the request feel routine, it respects the client's privacy, and it gives the practice an accurate contact if a situation ever calls for one. An emergency contact is not the same as a person who may act for the client, and the [one-page form for naming a personal representative](/guides/a-one-page-form-for-naming-a-personal-representative-who-may-act-for-an-adult-client-at-a-counseling-practice-without-legal-advice) shows how to record that second role separately."
       ),
       h2("What the field should ask for"),
       table(

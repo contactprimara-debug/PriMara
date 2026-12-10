@@ -82,7 +82,7 @@ export const guidesPartThirtyNine: Guide[] = [
       "When someone leaves a medical practice, remove their access to the practice's Google profile, website login, email, form notifications and shared passwords on the last day, in a set order, with a second person confirming. Keep a written list of every account so nothing is forgotten, and never share one login to avoid the work.",
     author: "Gio LaRoche",
     publishDate: "2026-11-06T09:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("The account list is the real problem"),
@@ -90,7 +90,7 @@ export const guidesPartThirtyNine: Guide[] = [
         "Most practices can name the obvious accounts: the email address, the practice management system and the building key. The ones that get missed are the quiet ones, such as the person who still gets every website form by email, the former front desk lead who is still listed as an owner on the Google Business Profile, or the marketing helper who still has the website login. Each of these keeps working long after the person has moved on, and each is a problem for patients if the account is ever misused."
       ),
       p(
-        "Federal security rules for practices that handle patient information expect written steps for ending a workforce member's access to that information when the arrangement ends. A short written checklist is the practical way to meet that. This page covers only the website, Google and email side of the job, not the clinical systems, and it is not legal advice. Ask your compliance advisor how your own written procedure should read."
+        "Federal security rules for practices that handle patient information expect written steps for ending a workforce member's access to that information when the arrangement ends. A short written checklist is the practical way to meet that. This page covers only the website, Google and email side of the job, not the clinical systems, and it is not legal advice. Ask your compliance advisor how your own written procedure should read. The record system is the account people forget, so a [role-based list of what each front desk job may open](/guides/a-role-based-list-of-what-each-job-at-a-primary-care-front-desk-may-open-in-the-patient-record-so-access-stays-limited-to-what-the-job-needs) tells the manager exactly which access to take away when someone leaves."
       ),
       h2("Remove access in this order"),
       table(
@@ -589,7 +589,7 @@ export const guidesPartThirtyNine: Guide[] = [
         "When a patient says they are moving out of state or out of the county, the front desk usually hears a sad news item. What the patient needs is practical: how to get their records to a new office, how long it takes and what to do about refills and open tests in the meantime. A short page and a short script prevent a week of phone tag."
       ),
       p(
-        "This page covers practical wording only. How quickly records must be provided, what may be charged, and what a practice owes a departing patient are set by federal and state rules, so have your attorney or compliance advisor confirm your own timelines and your own forms."
+        "This page covers practical wording only. How quickly records must be provided, what may be charged, and what a practice owes a departing patient are set by federal and state rules, so have your attorney or compliance advisor confirm your own timelines and your own forms. Two choices belong on the request form from the start, the format of the copy and any person the patient names to receive it, which the guide to [an electronic copy and named recipient on a records form](/guides/asking-on-a-records-request-form-for-an-electronic-copy-and-for-a-copy-to-be-sent-to-a-person-the-client-names-at-a-counseling-practice) walks through."
       ),
       h2("What the notice or page should say"),
       table(
@@ -663,7 +663,7 @@ export const guidesPartThirtyNine: Guide[] = [
       "Send website form notices to a shared role mailbox such as frontdesk@yourpractice.com, owned by the practice, read by at least two people, with a named person checking it each business day. Keep health details out of the notification and let the email only say that a message waits.",
     author: "Gio LaRoche",
     publishDate: "2026-11-06T11:20:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("The form that only one person can see"),
@@ -699,7 +699,7 @@ export const guidesPartThirtyNine: Guide[] = [
       ),
       h2("When someone leaves or goes on leave"),
       p(
-        "The point of the role address is that nothing changes when a person does. Remove the departing person from the mailbox's user list as part of the exit steps in our guide on [removing a former employee's access](/guides/removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice), add their replacement, and run the test again. During planned leave, confirm that the backup knows the box exists. The person who takes over the box should be added on their first day, as part of a [handoff map for a new office manager](/guides/what-to-hand-a-new-office-manager-on-day-one-about-the-practice-website-google-profile-and-marketing-accounts). A shared address is also the right destination for an online fax service, as discussed in [whether a practice should publish a fax number](/guides/fax-number-on-a-medical-practice-website-and-google-profile-whether-to-publish-it-and-what-to-tell-patients)."
+        "The point of the role address is that nothing changes when a person does. Remove the departing person from the mailbox's user list as part of the exit steps in our guide on [removing a former employee's access](/guides/removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice), add their replacement, and run the test again. During planned leave, confirm that the backup knows the box exists. The person who takes over the box should be added on their first day, as part of a [handoff map for a new office manager](/guides/what-to-hand-a-new-office-manager-on-day-one-about-the-practice-website-google-profile-and-marketing-accounts). A shared address is also the right destination for an online fax service, as discussed in [whether a practice should publish a fax number](/guides/fax-number-on-a-medical-practice-website-and-google-profile-whether-to-publish-it-and-what-to-tell-patients). Who may open the shared inbox is an access decision too, and the [role-based record access list for a primary care front desk](/guides/a-role-based-list-of-what-each-job-at-a-primary-care-front-desk-may-open-in-the-patient-record-so-access-stays-limited-to-what-the-job-needs) is a good model for writing it down by job."
       ),
       p(
         "If forms do not arrive, follow the [form email delivery test](/guides/contact-form-emails-going-to-spam-or-never-arriving-delivery-test-for-a-medical-practice-website) before blaming the site. Most missing messages are caught by spam filters or sent to an address that no longer exists. The same shared address works well as the receiver for a [staff form for website change requests](/guides/website-change-request-form-for-staff-at-a-medical-practice-so-edits-to-hours-providers-and-notices-reach-the-right-person), so edits survive staff turnover."

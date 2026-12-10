@@ -850,7 +850,7 @@ export const guidesPartTwentyFive: Guide[] = [
       "When a therapist leaves a counseling practice, clients need a clear notice with the last day of service, their options for staying or moving, how to get their records and who to call. The practice should tell clients directly before changing public pages, then update the website and listings and avoid saying where the therapist went without permission.",
     author: "Gio LaRoche",
     publishDate: "2026-10-20T09:00:00Z",
-    dateModified: "2026-11-23",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("Clients hear it first, the website hears it second"),
@@ -881,7 +881,7 @@ export const guidesPartTwentyFive: Guide[] = [
         ["Contact the therapist at her new office", "She may contact you directly if she is able to, and you may choose whoever you like."]
       ),
       p(
-        "Records need special care. Clients have rights to their records, and a practice should have a written process for authorization and delivery. Our guide on a [medical records request page](/guides/medical-records-request-page-for-a-practice-how-patients-ask-for-their-records) shows how to describe it, and the federal privacy guidance linked below sets the baseline. If the whole practice is closing, not just one clinician, follow our guide to a [practice closing and records custodian notice](/guides/practice-closing-and-records-custodian-notice-for-a-counseling-practice-without-legal-advice) so clients know who holds records and how to ask."
+        "Records need special care. Clients have rights to their records, and a practice should have a written process for authorization and delivery. Our guide on a [medical records request page](/guides/medical-records-request-page-for-a-practice-how-patients-ask-for-their-records) shows how to describe it, and the federal privacy guidance linked below sets the baseline. If the whole practice is closing, not just one clinician, follow our guide to a [practice closing and records custodian notice](/guides/practice-closing-and-records-custodian-notice-for-a-counseling-practice-without-legal-advice) so clients know who holds records and how to ask. The request form itself should ask how the client wants the copy and whether it goes to someone else, as the guide on [asking for an electronic copy and a named recipient on a records request form](/guides/asking-on-a-records-request-form-for-an-electronic-copy-and-for-a-copy-to-be-sent-to-a-person-the-client-names-at-a-counseling-practice) explains."
       ),
       {"type": "h2", "text": "When the leaving clinician has open items"},
       {"type": "p", "text": "Before the last day, the practice should name one covering clinician or manager who reviews anything still open for the departing therapist: pending requests, sessions booked after the last day, and any referral that was started but not finished. The client notice should say who to call about those items, without naming any client."},
@@ -1433,7 +1433,7 @@ export const guidesPartTwentyFive: Guide[] = [
       "A patient feedback and complaint page should tell patients who to contact, by phone or a short form, how quickly the practice replies, and what happens next, while asking them not to include health details. It should accept concerns privately before they become public reviews, and never discourage patients from posting honest reviews.",
     author: "Gio LaRoche",
     publishDate: "2026-10-20T09:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("Give unhappy patients a door that is not Google"),
@@ -1471,7 +1471,7 @@ export const guidesPartTwentyFive: Guide[] = [
       ),
       h3("Count and learn"),
       p(
-        "Keep a simple log with the date, the topic, such as wait time, billing or phone access, and the outcome. Do not record health details in it. After three months, read the topics together. Patterns usually point to one or two fixable processes, and a billing page or a refund procedure often removes half of them."
+        "Keep a simple log with the date, the topic, such as wait time, billing or phone access, and the outcome. Do not record health details in it. After three months, read the topics together. Patterns usually point to one or two fixable processes, and a billing page or a refund procedure often removes half of them. For privacy complaints in particular, a [one-line privacy complaint log with the date and the outcome](/guides/a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details) keeps the same record without any health details."
       ),
       h3("Where to link it"),
       p(

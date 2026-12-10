@@ -255,7 +255,7 @@ export const guidesPartTwentyEight: Guide[] = [
       "A senior-friendly primary care website has large readable text, a short menu, big buttons, one obvious phone number and a plain page for the family members and caregivers who often use the site on a patient's behalf. Fewer choices on each screen matter more than any special feature.",
     author: "Liam Costello",
     publishDate: "2026-10-23T09:00:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("Older patients and their families use the site together"),
@@ -288,7 +288,7 @@ export const guidesPartTwentyEight: Guide[] = [
         "Create one clear page for caregivers that explains how a family member can help a patient book visits, what the office needs to see before it can speak with them, and how a patient can name someone they trust. Keep the wording general and let the front desk handle the details by phone, since consent and permissions depend on the individual patient. Our guide to [caregiver and family communication policies](/guides/caregiver-and-family-member-communication-policy-page-for-a-medical-practice) covers what to say and what to avoid. Caregivers who search for a doctor who makes house calls need a clear answer too, and our guide to a [home visits and house calls page](/guides/home-visits-and-house-calls-page-for-a-primary-care-practice-without-clinical-claims) shows what to include."
       ),
       ul(
-        "State plainly that the practice will not discuss a patient's care with others without the patient's permission, and explain how the patient gives it.",
+        "State plainly that the practice will not discuss a patient's care with others without the patient's permission, and explain how the patient gives it. Where an adult patient has a court-appointed guardian or similar authority, the front desk can use the [personal representative form for an adult client](/guides/a-one-page-form-for-naming-a-personal-representative-who-may-act-for-an-adult-client-at-a-counseling-practice-without-legal-advice) to record the paper it was shown.",
         "Give the phone number for caregivers who are arranging a ride, a wheelchair-accessible entrance or an interpreter.",
         "Link to the portal page and describe who can log in. Do not ask for any health details on the page.",
         "Offer printed information at the front desk for patients who prefer paper."
@@ -620,7 +620,7 @@ export const guidesPartTwentyEight: Guide[] = [
       "Once a year, read every page of your counseling website as a new client would. Check clinicians and licenses, fees and insurance, forms and policies, crisis resources, phone numbers, links and the Google profile, and fix whatever has drifted. Write the date of the review so the next one is easy.",
     author: "Liam Costello",
     publishDate: "2026-10-23T09:00:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("Why a counseling site drifts out of date"),
@@ -667,7 +667,7 @@ export const guidesPartTwentyEight: Guide[] = [
       ),
       h2("Make the review a habit"),
       p(
-        "Choose the same month every year and assign each row of the table to a named person. Keep the finished checklist in a shared folder with the date, so you can see what changed from one year to the next. A practice that reviews its site once a year rarely needs a panic rewrite, and new clients meet a site that matches the front desk. To keep the weekly and quarterly checks in the same place, add them to [a yearly calendar with a named owner and date for each check](/guides/a-yearly-calendar-of-website-google-profile-and-phone-checks-for-a-primary-care-practice-with-named-owners-and-dates). Add a color contrast pass to the same review using the [ten-minute text and background contrast check](/guides/checking-text-and-background-color-contrast-on-a-medical-practice-website-in-ten-minutes), because a theme update can quietly make buttons and labels paler."
+        "Choose the same month every year and assign each row of the table to a named person. Keep the finished checklist in a shared folder with the date, so you can see what changed from one year to the next. A practice that reviews its site once a year rarely needs a panic rewrite, and new clients meet a site that matches the front desk. To keep the weekly and quarterly checks in the same place, add them to [a yearly calendar with a named owner and date for each check](/guides/a-yearly-calendar-of-website-google-profile-and-phone-checks-for-a-primary-care-practice-with-named-owners-and-dates). Add a color contrast pass to the same review using the [ten-minute text and background contrast check](/guides/checking-text-and-background-color-contrast-on-a-medical-practice-website-in-ten-minutes), because a theme update can quietly make buttons and labels paler. Add the notice of privacy practices to that review, and keep a [dated version log for the notice](/guides/a-dated-version-log-for-the-notice-of-privacy-practices-so-a-primary-care-practice-can-show-which-version-was-posted-and-when) so each year's check starts from the last posted version."
       ),
       p(
         "If you change a lot, such as a new clinician or a new fee schedule, republish the affected pages together and check the sitemap and Google profile the same day. Do the review in the same sitting as the [year-end marketing results summary](/guides/year-end-marketing-results-summary-for-the-owner-of-a-counseling-practice), so the pages that need work are chosen using the real numbers from the year."
@@ -806,7 +806,7 @@ export const guidesPartTwentyEight: Guide[] = [
       "A patient rights and complaint page links to the rights notice the practice already gives patients, explains in plain steps how to raise a concern with the office, and names the outside agencies a patient may also contact. Keep it short, calm and free of legal advice.",
     author: "Liam Costello",
     publishDate: "2026-10-23T09:00:00Z",
-    dateModified: "2026-10-23",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("What this page does"),
@@ -846,7 +846,7 @@ export const guidesPartTwentyEight: Guide[] = [
       ),
       h3("Keep the tone human"),
       p(
-        "Write as one person to another. Avoid wording that sounds defensive and avoid threats. Do not discuss any individual patient or incident, and never reply to a public review on this page. Our guide on [responding to a negative patient review](/guides/how-to-respond-to-a-negative-patient-review) covers the public side. Many practices also publish a [chaperone policy page](/guides/chaperone-policy-page-for-a-primary-care-practice) so patients know they may ask for another person to be present during a sensitive exam."
+        "Write as one person to another. Avoid wording that sounds defensive and avoid threats. Do not discuss any individual patient or incident, and never reply to a public review on this page. Our guide on [responding to a negative patient review](/guides/how-to-respond-to-a-negative-patient-review) covers the public side. Many practices also publish a [chaperone policy page](/guides/chaperone-policy-page-for-a-primary-care-practice) so patients know they may ask for another person to be present during a sensitive exam. Whatever the patient raises, the office should write down the date and the result in a [one-line privacy complaint log that holds no health details](/guides/a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details) kept by the privacy lead."
       ),
       h2("Keep the page honest and current"),
       p(

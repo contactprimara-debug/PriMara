@@ -430,7 +430,7 @@ export const guidesPartThirtyFive: Guide[] = [
       ),
       h2("The privacy notice belongs in the packet"),
       p(
-        "Practices covered by HIPAA must give new patients their notice of privacy practices and ask for acknowledgment of receipt. The packet is a natural place to do it. HHS publishes model notices that practices can adapt, and the page can link to the practice's own notice so patients can read it before the visit."
+        "Practices covered by HIPAA must give new patients their notice of privacy practices and ask for acknowledgment of receipt. The packet is a natural place to do it. HHS publishes model notices that practices can adapt, and the page can link to the practice's own notice so patients can read it before the visit. Because the packet carries the notice, a [version log with the effective date of each notice](/guides/a-dated-version-log-for-the-notice-of-privacy-practices-so-a-primary-care-practice-can-show-which-version-was-posted-and-when) tells the desk which version belongs in the envelope this month."
       ),
       h3("Ask for only what you need"),
       ul(

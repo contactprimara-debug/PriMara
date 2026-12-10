@@ -437,7 +437,7 @@ export const guidesPartTwentyThree: Guide[] = [
       "A caregiver communication page tells patients and their families that the office speaks about a patient's care only with people the patient has authorized in writing, explains how to name someone, and says what staff can do without that permission. It sets expectations before an anxious phone call, without sharing anything about any patient.",
     author: "Liam Costello",
     publishDate: "2026-10-16T10:20:00Z",
-    dateModified: "2026-10-28",
+    dateModified: "2026-12-10",
     readMinutes: 6,
     sections: [
       h2("What families call to ask"),
@@ -445,7 +445,7 @@ export const guidesPartTwentyThree: Guide[] = [
         "Adult children manage a parent's appointments. A spouse calls about a bill. A friend drives a patient and wants to know what happens next. Front-desk staff hear these calls every day, and without a clear policy each one becomes a judgment call made under pressure."
       ),
       p(
-        "A public page does not change the rules, which come from the HIPAA Privacy Rule and the practice's own forms. It simply states them before the call, so the answer sounds like a policy and not a refusal."
+        "A public page does not change the rules, which come from the HIPAA Privacy Rule and the practice's own forms. It simply states them before the call, so the answer sounds like a policy and not a refusal. When an adult has a court-appointed guardian or a signed designation, the desk needs a separate step, which the [one-page form for naming a personal representative](/guides/a-one-page-form-for-naming-a-personal-representative-who-may-act-for-an-adult-client-at-a-counseling-practice-without-legal-advice) lays out for a counseling practice."
       ),
       h2("What the page should explain"),
       ul(

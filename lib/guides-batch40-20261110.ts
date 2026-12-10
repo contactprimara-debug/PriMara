@@ -186,7 +186,7 @@ export const guidesPartForty3: Guide[] = [
       "Thank the reviewer in general terms, pass the kind words to the named person, and do not confirm that the reviewer was a patient or mention any visit. If the review has a complaint about a named staff member, invite the reviewer to call the office instead of discussing it in public.",
     author: "Liam Costello",
     publishDate: "2026-11-10T14:10:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Why a named staff member changes the reply"),
@@ -219,7 +219,7 @@ export const guidesPartForty3: Guide[] = [
         "'Thank you for telling us. We take feedback about our team seriously and would like to hear more. Please call the office at the number on this profile and ask for the practice manager.'"
       ),
       p(
-        "That is enough. Do not defend the named person, correct the facts or say what the record shows. Our guide on [responding to a negative patient review](/guides/how-to-respond-to-a-negative-patient-review) explains why a calm, short reply works better in public than a detailed one."
+        "That is enough. Do not defend the named person, correct the facts or say what the record shows. Our guide on [responding to a negative patient review](/guides/how-to-respond-to-a-negative-patient-review) explains why a calm, short reply works better in public than a detailed one. If a review turns out to be a privacy complaint, move the conversation offline and add one line to a [privacy complaint log with no health details](/guides/a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details) so the outcome is recorded."
       ),
       h2("Tell the staff member first, in private"),
       p(

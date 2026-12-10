@@ -178,7 +178,7 @@ export const guidesPartForty5A: Guide[] = [
       "Give staff one short change-request form with six fields: what to change, which page, the old wording, the new wording, the date it should take effect and who asked. Send every form to one person. That single inbox stops edits from getting lost in hallway talk and keeps the website, Google profile and phone greeting matching.",
     author: "Liam Costello",
     publishDate: "2026-11-11T14:10:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2026-12-10",
     readMinutes: 5,
     sections: [
       h2("Why edits get lost inside a practice"),
@@ -205,7 +205,7 @@ export const guidesPartForty5A: Guide[] = [
         "Pick one person, with one backup, to read every request. This is usually the office manager. Use a shared role address such as a website-changes mailbox rather than a person's own inbox; our guide on a [shared role mailbox for website forms](/guides/shared-role-mailbox-instead-of-a-staff-members-inbox-for-website-forms-at-a-medical-practice) explains why the address should outlive any one employee."
       ),
       p(
-        "The receiver does three things with each form: confirms it is correct, sends it to whoever edits the site, and replies to the staff member with the date it was done."
+        "The receiver does three things with each form: confirms it is correct, sends it to whoever edits the site, and replies to the staff member with the date it was done. When a request touches who may see which part of the patient record, the receiver can check it against a [role-based access list for the front desk](/guides/a-role-based-list-of-what-each-job-at-a-primary-care-front-desk-may-open-in-the-patient-record-so-access-stays-limited-to-what-the-job-needs) before saying yes."
       ),
       h3("What needs a second yes"),
       p(
