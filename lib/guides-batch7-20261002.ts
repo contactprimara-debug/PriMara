@@ -235,13 +235,13 @@ export const guidesPartTen: Guide[] = [
       "A backlink is another website linking to yours, and Google still treats earned, relevant links as a meaningful trust signal. The risk isn't backlinks themselves — it's acquiring them through paid link schemes, link farms, or bulk directory submissions, which Google's spam policies explicitly target and can demote or remove a site over.",
     author: "Gio LaRoche",
     publishDate: "2026-10-02T09:00:00Z",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-11",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "What a backlink is doing for you" },
       {
         type: "p",
-        text: "When another site links to yours, it's functioning as a small vote of relevance and trust — the logic underneath Google's original PageRank algorithm, and still a meaningful input today even as ranking has grown far more complex. A link from a hospital system you're credentialed with, a local chamber of commerce, or a health directory you're legitimately listed on tells Google that real, independent sites consider yours worth pointing to. That's genuinely useful and worth pursuing.",
+        text: "When another site links to yours, it's functioning as a small vote of relevance and trust — the logic underneath Google's original PageRank algorithm, and still a meaningful input today even as ranking has grown far more complex. A link from a hospital system you're credentialed with, a local chamber of commerce, or a health directory you're legitimately listed on tells Google that real, independent sites consider yours worth pointing to. That's genuinely useful and worth pursuing. If a link on your own site points to a paid listing or a reader comment, [choosing rel sponsored, ugc or nofollow on an outbound link](/guides/choosing-rel-sponsored-ugc-or-nofollow-on-an-outbound-link-from-a-medical-practice-website) explains which label Google describes for each case.",
       },
       { type: "h2", text: "What gets a practice penalized" },
       {

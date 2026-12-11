@@ -51,7 +51,7 @@ export const guidesPartForty37: Guide[] = [
       "A counseling practice can ask a client to make a confidential communications request in writing, and can ask how payment will be handled and for another address or contact method. The federal rule says a provider may not require an explanation of why. A one-page form should hold those fields and no reason box.",
     author: "Liam Costello",
     publishDate: "2026-12-09T17:00:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-11",
     readMinutes: 7,
     sections: [
       h2("Why a counseling practice needs this form ready"),
@@ -110,7 +110,7 @@ export const guidesPartForty37: Guide[] = [
       ),
       h2("Check the form against your reminders"),
       p(
-        "A form is only as good as the systems it reaches. Look at how appointment reminders and billing statements are sent, and be sure staff can change the destination for one person without changing it for everyone. If your reminder wording is not neutral yet, [appointment reminder wording without health details](/guides/appointment-reminder-text-and-email-wording-for-a-primary-care-practice-without-health-details) is a good first fix."
+        "A form is only as good as the systems it reaches. Look at how appointment reminders and billing statements are sent, and be sure staff can change the destination for one person without changing it for everyone. If your reminder wording is not neutral yet, [appointment reminder wording without health details](/guides/appointment-reminder-text-and-email-wording-for-a-primary-care-practice-without-health-details) is a good first fix. A change of mind about a signed release follows a similar written route, which [logging a client's written revocation of a signed release form](/guides/logging-a-clients-written-revocation-of-a-signed-release-form-at-a-counseling-practice) lays out for the desk."
       ),
     ],
     faqs: [

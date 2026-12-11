@@ -90,7 +90,7 @@ export const guidesPartForty10: Guide[] = [
       "A breadcrumb trail is the short path near the top of a page, such as Home, Services, then the page name. Use the same words as your menu and page titles, keep it to three or four steps, and make sure the markup behind it matches what a visitor sees.",
     author: "Gio LaRoche",
     publishDate: "2026-11-17T17:00:00Z",
-    dateModified: "2026-11-17",
+    dateModified: "2026-12-11",
     readMinutes: 5,
     sections: [
       h2("What a breadcrumb trail does for a patient"),
@@ -124,7 +124,7 @@ export const guidesPartForty10: Guide[] = [
       ),
       h3("When a page can be reached two ways"),
       p(
-        "A single page can sit under two sections, such as an anxiety counseling page reached from both Services and a conditions index. Google's documentation allows more than one trail for such a page. Choose the trail most visitors would follow and show only that one on the page, because a visible line with two paths confuses a reader."
+        "A single page can sit under two sections, such as an anxiety counseling page reached from both Services and a conditions index. Google's documentation allows more than one trail for such a page. Choose the trail most visitors would follow and show only that one on the page, because a visible line with two paths confuses a reader. A clear trail is one small part of the site structure that Google reads when it decides whether to show extra links under a result, which [what Google sitelinks are](/guides/what-google-sitelinks-are-and-how-the-structure-of-a-counseling-practice-website-influences-them) describes."
       ),
       h2("A five-step check you can do without a developer"),
       ol(
@@ -861,7 +861,7 @@ export const guidesPartForty10: Guide[] = [
       "Link text should say where the link goes, such as the name of the page, so it makes sense on its own. Search your site for click here, read more and learn more, then rewrite each one. The whole check takes about five minutes.",
     author: "Gio LaRoche",
     publishDate: "2026-11-17T18:20:00Z",
-    dateModified: "2026-11-17",
+    dateModified: "2026-12-11",
     readMinutes: 5,
     sections: [
       h2("Why generic links fail patients"),
@@ -909,7 +909,7 @@ export const guidesPartForty10: Guide[] = [
         "Descriptive links serve accessibility and clarity first. Our guide to [ADA web accessibility for a medical practice website](/guides/ada-web-accessibility-for-a-medical-practice-website) puts them among the other basics. They also help search engines, as covered in [internal linking for a medical practice website](/guides/internal-linking-for-a-medical-practice-website)."
       ),
       p(
-        "If a link opens a new tab or a document, say so in the text. Our guide on [external link and new tab wording](/guides/external-link-and-new-tab-wording-on-a-medical-practice-website) shows how, and the [website accessibility statement guide](/guides/website-accessibility-statement-and-how-to-report-a-barrier-for-a-medical-practice) explains how to invite a patient to report a link that confuses them. Once the words are right, check that each link also stands apart from the paragraph by more than color, as described in [links in body text that stand apart by more than color](/guides/links-inside-practice-page-text-that-stand-apart-by-more-than-color-for-patients-with-color-vision-difference)."
+        "If a link opens a new tab or a document, say so in the text. Our guide on [external link and new tab wording](/guides/external-link-and-new-tab-wording-on-a-medical-practice-website) shows how, and the [website accessibility statement guide](/guides/website-accessibility-statement-and-how-to-report-a-barrier-for-a-medical-practice) explains how to invite a patient to report a link that confuses them. Once the words are right, check that each link also stands apart from the paragraph by more than color, as described in [links in body text that stand apart by more than color](/guides/links-inside-practice-page-text-that-stand-apart-by-more-than-color-for-patients-with-color-vision-difference). When a link points to a paid listing or a reader comment, the link text can stay descriptive while [rel sponsored, ugc or nofollow on an outbound link](/guides/choosing-rel-sponsored-ugc-or-nofollow-on-an-outbound-link-from-a-medical-practice-website) handles the label in the code."
       ),
     ],
     faqs: [

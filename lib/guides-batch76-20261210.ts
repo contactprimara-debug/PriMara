@@ -161,7 +161,7 @@ export const guidesPartForty39: Guide[] = [
       "A request for an accounting of disclosures under 45 CFR 164.528 covers disclosures made in the six years before the request, and the practice must act within 60 days. The front desk does not compile it. The desk logs the date, confirms the contact method and passes the request to the privacy lead.",
     author: "Liam Costello",
     publishDate: "2026-12-10T12:30:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 7,
     sections: [
       h2("A request most front desks have never seen"),
@@ -215,7 +215,7 @@ export const guidesPartForty39: Guide[] = [
         "A public page can say that clients may ask for an accounting and whom to contact. It should not describe any individual's disclosures, and staff should not read disclosure details aloud on a call. Offer to send the answer by the contact method the client chose."
       ),
       p(
-        "Practice the routing once with a dummy request that uses a made-up name. Time how long each handoff takes in your own office, and fix the slowest one before a real request arrives."
+        "Practice the routing once with a dummy request that uses a made-up name. Time how long each handoff takes in your own office, and fix the slowest one before a real request arrives. Staff who miss a step in the routine should already know what follows, which [a one-page sanctions note for a privacy policy lapse](/guides/a-one-page-sanctions-note-so-staff-know-what-follows-a-privacy-policy-lapse-at-a-primary-care-practice) explains in plain words."
       ),
     ],
     faqs: [
@@ -903,7 +903,7 @@ export const guidesPartForty39: Guide[] = [
         "A new front desk hire does not need those three records in hand on the first day. They do need to know who the privacy lead is, where a complaint goes, and that the practice keeps a written record of the answer. Add that as a topic label on the training log so it is covered and dated."
       ),
       p(
-        "Paragraph (g) adds that the practice may not intimidate, threaten, coerce, discriminate against or retaliate against anyone for exercising a right or filing a complaint. Tell new staff this in the first week, since the front desk is often where a complaint is first spoken."
+        "Paragraph (g) adds that the practice may not intimidate, threaten, coerce, discriminate against or retaliate against anyone for exercising a right or filing a complaint. Tell new staff this in the first week, since the front desk is often where a complaint is first spoken. A practice can also give staff a short note on what follows a lapse, which [a one-page sanctions note for a privacy policy lapse](/guides/a-one-page-sanctions-note-so-staff-know-what-follows-a-privacy-policy-lapse-at-a-primary-care-practice) describes."
       ),
       h2("Keep it for six years"),
       p(
@@ -1064,7 +1064,7 @@ export const guidesPartForty39: Guide[] = [
       "Under 45 CFR 164.524(b)(2), a practice must act on a request for access to records within 30 days of receiving it, and may take one extension of no more than 30 days with a written reason and date sent inside the first 30. An internal log with a received date makes the deadline visible.",
     author: "Liam Costello",
     publishDate: "2026-12-10T14:15:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("The clock starts when the request arrives"),
@@ -1132,7 +1132,7 @@ export const guidesPartForty39: Guide[] = [
         "Create a dummy entry with a made-up name and push it through every column. Check that each role knows its step and that the due date is easy to see from across a desk."
       ),
       p(
-        "After any staffing change, re-run the dry run once. The log fails when the person who owned it leaves and nobody picks it up."
+        "After any staffing change, re-run the dry run once. The log fails when the person who owned it leaves and nobody picks it up. If a due date is missed, the staff note on [what follows a privacy policy lapse](/guides/a-one-page-sanctions-note-so-staff-know-what-follows-a-privacy-policy-lapse-at-a-primary-care-practice) says who decides what happens next and what gets written down."
       ),
     ],
     faqs: [

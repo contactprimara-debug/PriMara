@@ -364,7 +364,7 @@ export const guidesPartThirteen: Guide[] = [
     "answer": "Internal linking means pointing your own pages at each other using descriptive link text. Link every service page from your navigation and from related pages, give each provider bio and location page at least a few contextual links, and fix orphan pages that nothing links to. Google finds pages mainly by following links.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-06T09:00:00Z",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "readMinutes": 6,
     "sections": [
       {
@@ -466,7 +466,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "After a redesign or domain move, rerun the audit. Our [site migration guide](/guides/how-to-migrate-a-medical-practice-website-to-a-new-domain) shows how links break during a move. Internal links break whenever a page is renamed or removed, so keep a list of changed addresses and follow the process in [finding and fixing broken links and 404 errors on a medical practice website](/guides/how-to-find-and-fix-broken-links-and-404-errors-on-a-medical-practice-website) each time one moves. Pages with no links pointing to them can be found with [a monthly orphan-page and click-depth check](/guides/monthly-orphan-page-and-click-depth-check-so-every-page-of-a-counseling-practice-website-is-reachable-from-another-page)."
+        "text": "After a redesign or domain move, rerun the audit. Our [site migration guide](/guides/how-to-migrate-a-medical-practice-website-to-a-new-domain) shows how links break during a move. Internal links break whenever a page is renamed or removed, so keep a list of changed addresses and follow the process in [finding and fixing broken links and 404 errors on a medical practice website](/guides/how-to-find-and-fix-broken-links-and-404-errors-on-a-medical-practice-website) each time one moves. Pages with no links pointing to them can be found with [a monthly orphan-page and click-depth check](/guides/monthly-orphan-page-and-click-depth-check-so-every-page-of-a-counseling-practice-website-is-reachable-from-another-page). Google's sitelinks page says important pages should be linked from other relevant pages, and [Google sitelinks and the structure of a counseling practice website](/guides/what-google-sitelinks-are-and-how-the-structure-of-a-counseling-practice-website-influences-them) shows what that looks like."
       }
     ],
     "faqs": [

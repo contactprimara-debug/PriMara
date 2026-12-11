@@ -166,7 +166,7 @@ export const guidesPartForty15: Guide[] = [
       "Repeated menus should list their items in the same relative order on every page. A returning visitor, a person using screen magnification and a person using a screen reader all learn where the Contact link sits, and a menu that reshuffles from page to page takes that learning away.",
     author: "Liam Costello",
     publishDate: "2026-11-23T20:00:00Z",
-    dateModified: "2026-11-23",
+    dateModified: "2026-12-11",
     readMinutes: 5,
     sections: [
       h2("The menu that moves"),
@@ -178,7 +178,7 @@ export const guidesPartForty15: Guide[] = [
       ),
       h2("What the W3C asks for"),
       p(
-        "The Consistent Navigation criterion, which we read in full, says navigation that repeats across pages in a set must keep the same relative order each time, unless the visitor initiates a change. The W3C explains why: people with low vision who use screen magnification see only a small portion of the screen and rely on visual cues and page boundaries to find repeated content. People who use spatial memory, and blind visitors who move through a page one item at a time, benefit from the same predictability."
+        "The Consistent Navigation criterion, which we read in full, says navigation that repeats across pages in a set must keep the same relative order each time, unless the visitor initiates a change. The W3C explains why: people with low vision who use screen magnification see only a small portion of the screen and rely on visual cues and page boundaries to find repeated content. People who use spatial memory, and blind visitors who move through a page one item at a time, benefit from the same predictability. A steady menu also gives Google a consistent set of main pages to read, and [how site structure influences Google sitelinks](/guides/what-google-sitelinks-are-and-how-the-structure-of-a-counseling-practice-website-influences-them) explains why that helps."
       ),
       p(
         "The page is also clear about what is allowed. Same order does not forbid sub-menus or secondary navigation. A menu can expand to show sub-items. What it should not do is present the same links in a different relative order from one page to the next. The W3C lists presenting navigation links in a different relative order on different pages as a known failure of this criterion."

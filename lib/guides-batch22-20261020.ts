@@ -1238,7 +1238,7 @@ export const guidesPartTwentyFive: Guide[] = [
       "A medical practice website menu should have five to seven plain-language items, such as Services, Providers, New Patients, Insurance, Locations and Contact, plus a visible phone number. The footer should repeat the practice name, address, phone, hours and the pages every visitor needs, using the same details as the Google Business Profile.",
     author: "Gio LaRoche",
     publishDate: "2026-10-20T09:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("The menu is a map, not a sales pitch"),
@@ -1246,7 +1246,7 @@ export const guidesPartTwentyFive: Guide[] = [
         "Patients use the menu to answer a handful of questions: what do you treat, who are the doctors, how do I become a patient, do you take my insurance, and how do I reach you. A menu built around those questions works. A menu built around internal departments or clever labels does not."
       ),
       p(
-        "The same structure also tells Google how the site is organized. Items that are plainly labelled and linked from every page signal which pages matter, which is one of the cheapest forms of internal linking a practice has."
+        "The same structure also tells Google how the site is organized. Items that are plainly labelled and linked from every page signal which pages matter, which is one of the cheapest forms of internal linking a practice has. Google also says that a logical structure and short anchor text can improve the sitelinks it may show under a practice's name, as [Google sitelinks and counseling practice website structure](/guides/what-google-sitelinks-are-and-how-the-structure-of-a-counseling-practice-website-influences-them) explains."
       ),
       h2("A menu that works"),
       table(

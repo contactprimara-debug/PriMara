@@ -617,7 +617,7 @@ export const guidesPartThirtyThree: Guide[] = [
       "Choose button wording that matches exactly what happens when the visitor clicks. If a click books a time, say book. If a person must review the request first, say request. If it opens a phone call or message, say call or send a message. Honest wording gets more completed forms than vague phrases like get started.",
     author: "Gio LaRoche",
     publishDate: "2026-10-29T15:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-11",
     readMinutes: 5,
     sections: [
       h2("The button is the last sentence a visitor reads"),
@@ -625,7 +625,7 @@ export const guidesPartThirtyThree: Guide[] = [
         "A person who has decided to look for a counselor often arrives at a website already uncertain. They read a little, scan for the person who will see them, and look for the way in. The button wording is the final promise the page makes before they commit a name, a phone number or a minute of nerve. If the wording promises one thing and the next screen does another, many visitors simply leave."
       ),
       p(
-        "That is why button text deserves a deliberate choice instead of a default. This guide compares the common options and shows how to pick the one that matches your actual process."
+        "That is why button text deserves a deliberate choice instead of a default. This guide compares the common options and shows how to pick the one that matches your actual process. Once the words are chosen, check that each button is a real link in the page code, which [making book and request-an-appointment buttons real links Google can crawl](/guides/making-book-and-request-an-appointment-buttons-real-links-so-google-can-crawl-them-on-a-counseling-practice-website) walks through."
       ),
       h2("Match the words to what happens next"),
       table(

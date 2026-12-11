@@ -865,7 +865,7 @@ export const guidesPartThirtySix: Guide[] = [
       "Open outside links in the same tab by default. Use a new tab only for tasks where leaving would lose work, such as a form in progress, and tell visitors in the link text. Add rel noopener, write link text that says where it goes, and never hide a phone link behind vague words.",
     author: "Gio LaRoche",
     publishDate: "2026-11-03T15:00:00Z",
-    dateModified: "2026-11-03",
+    dateModified: "2026-12-11",
     readMinutes: 5,
     sections: [
       h2("A small choice that confuses real people"),
@@ -899,7 +899,7 @@ export const guidesPartThirtySix: Guide[] = [
       ),
       h2("The technical part"),
       p(
-        "When a link opens a new tab, the code uses a target attribute. Add rel noopener to those links, so the new page cannot reach back and control the page that opened it. Modern browsers apply this by default, but it is still good practice and costs nothing. Ask your developer to add it to every outside link at once, not one by one."
+        "When a link opens a new tab, the code uses a target attribute. Add rel noopener to those links, so the new page cannot reach back and control the page that opened it. Modern browsers apply this by default, but it is still good practice and costs nothing. Ask your developer to add it to every outside link at once, not one by one. A developer who is already editing those links can also check whether any of them is paid or user-submitted, which [rel sponsored, ugc or nofollow on an outbound link](/guides/choosing-rel-sponsored-ugc-or-nofollow-on-an-outbound-link-from-a-medical-practice-website) describes."
       ),
       h3("What about nofollow?"),
       p(

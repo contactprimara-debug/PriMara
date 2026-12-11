@@ -513,7 +513,7 @@ export const guidesPartForty38: Guide[] = [
       ),
       h3("Flag the record"),
       p(
-        "Mark the visits so that no claim, statement or report goes to the plan. The marker is the step that matters most, since a form that is filed and forgotten does nothing."
+        "Mark the visits so that no claim, statement or report goes to the plan. The marker is the step that matters most, since a form that is filed and forgotten does nothing. A client can also change their mind about a release in writing, and [logging a client's written revocation of a signed release form](/guides/logging-a-clients-written-revocation-of-a-signed-release-form-at-a-counseling-practice) shows the desk routine for it."
       ),
       h3("Tell the person plainly what happens"),
       p(

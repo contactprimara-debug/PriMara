@@ -64,7 +64,7 @@ export const guidesPartForty7A: Guide[] = [
       "For most counseling practices a short callback request (name, phone, best time) gets more first contacts than a long form, because nothing private is asked up front. Use the longer form only when a clinician needs details before replying. Either way, name one person who answers within one business day.",
     author: "Liam Costello",
     publishDate: "2026-11-16T14:00:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-11",
     readMinutes: 5,
     sections: [
       h2("The two options in plain terms"),
@@ -103,7 +103,7 @@ export const guidesPartForty7A: Guide[] = [
       ),
       h3("Cover the days someone is out"),
       p(
-        "A backup is part of the answer. Our [shared role mailbox guide](/guides/shared-role-mailbox-instead-of-a-staff-members-inbox-for-website-forms-at-a-medical-practice) explains how to keep requests from sitting in an absent person's inbox."
+        "A backup is part of the answer. Our [shared role mailbox guide](/guides/shared-role-mailbox-instead-of-a-staff-members-inbox-for-website-forms-at-a-medical-practice) explains how to keep requests from sitting in an absent person's inbox. Whichever button the practice uses, it should be an anchor with a real address behind it, and [making book and request-an-appointment buttons real links](/guides/making-book-and-request-an-appointment-buttons-real-links-so-google-can-crawl-them-on-a-counseling-practice-website) explains how to tell."
       ),
       h2("Count which one works for you"),
       p(

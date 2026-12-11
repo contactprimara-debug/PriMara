@@ -424,7 +424,7 @@ export const guidesPartForty40: Guide[] = [
         "Paragraph (c)(4) allows a reasonable, cost-based fee limited to labor for copying, supplies for portable media, postage and the preparation of an agreed summary. This page does not discuss amounts. If the practice charges anything, put its policy in a single plain sentence on the form so the client knows before signing."
       ),
       p(
-        "Keep the language on the form at a reading level anyone can follow, and offer the front desk phone number for questions. Review the form every year, and again whenever the record software changes what it can export."
+        "Keep the language on the form at a reading level anyone can follow, and offer the front desk phone number for questions. Review the form every year, and again whenever the record software changes what it can export. If the client later withdraws the signed release that named a recipient, [logging a written revocation of a signed release form](/guides/logging-a-clients-written-revocation-of-a-signed-release-form-at-a-counseling-practice) shows how the desk records it."
       ),
       h2("A short script for the desk"),
       p(

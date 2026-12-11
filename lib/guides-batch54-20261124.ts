@@ -329,7 +329,7 @@ export const guidesPartForty17: Guide[] = [
       "If the header says Book now, the home page says Get started and the footer says Schedule, a patient has to wonder whether they lead to the same place. Choose one phrase per action, such as Request a visit, and use it on every page where that action appears.",
     author: "Liam Costello",
     publishDate: "2026-11-24T20:00:00Z",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-11",
     readMinutes: 5,
     sections: [
       h2("Three buttons, one destination, three names"),
@@ -367,7 +367,7 @@ export const guidesPartForty17: Guide[] = [
         "Check that the accessible name a screen reader speaks matches the visible words, as in our [icon button guide](/guides/phone-and-menu-icon-buttons-that-need-a-spoken-name-on-a-primary-care-practice-website)."
       ),
       p(
-        "Phone numbers deserve the same treatment: show the number the same way each time and keep the label as Call the office. Consistency is a usability habit and not a legal claim, and we do not give legal advice."
+        "Phone numbers deserve the same treatment: show the number the same way each time and keep the label as Call the office. Consistency is a usability habit and not a legal claim, and we do not give legal advice. The same buttons should also be real links Google can follow, which [making book and request-an-appointment buttons real links](/guides/making-book-and-request-an-appointment-buttons-real-links-so-google-can-crawl-them-on-a-counseling-practice-website) shows how to check."
       ),
     ],
     faqs: [
