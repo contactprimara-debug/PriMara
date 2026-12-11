@@ -1079,9 +1079,9 @@ export const guidesPartTwentyEight: Guide[] = [
     keyword: "therapist credentials and license titles explained on a counseling practice website",
     category: "Checklist",
     title: "Therapist Credentials and License Titles Explained on a Counseling Website",
-    metaTitle: "Therapist License Titles Explained on a Counseling Website",
+    metaTitle: "Therapist Credentials and License Titles Explained",
     metaDescription:
-      "Explain LMFT, LCSW, LMHC and other license titles on a counseling website, with a license lookup link and no invented credentials. Call (561) 291-2681.",
+      "LMFT, LCSW, LMHC and other therapist credentials in plain words, with a license lookup link and no invented credentials. (561) 291-2681",
     answer:
       "Explain each clinician's license title in one plain sentence, show the full title as the state issues it, and link to the state license lookup so visitors can verify it. Never abbreviate in a way that suggests a higher credential, and never list a title you cannot confirm.",
     author: "Liam Costello",

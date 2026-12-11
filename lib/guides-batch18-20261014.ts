@@ -140,9 +140,9 @@ export const guidesPartTwentyOne: Guide[] = [
     keyword: "new patient welcome text or email for a medical practice",
     category: "How-to",
     title: "New Patient Welcome Text or Email for a Medical Practice",
-    metaTitle: "New Patient Welcome Text or Email for a Practice",
+    metaTitle: "New Patient Welcome Text or Email: What to Include",
     metaDescription:
-      "What to put in a welcome text or email to a new patient: date, address, parking, what to bring and a secure forms link, no health details. (561) 291-2681",
+      "A new patient welcome text or email: date, address, parking, what to bring and a secure forms link, with no health details. (561) 291-2681",
     answer:
       "A new patient welcome message should confirm the date and time, give the address and parking, list what to bring, link to a secure forms page and say how to reach the front desk. It should not mention the reason for the visit, and a text version needs clear opt-in and a way to stop.",
     author: "Gio LaRoche",

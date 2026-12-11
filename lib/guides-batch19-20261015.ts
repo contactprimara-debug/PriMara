@@ -1059,9 +1059,9 @@ export const guidesPartTwentyTwo: Guide[] = [
     keyword: "licensure and states served page for a telehealth counseling practice",
     category: "Checklist",
     title: "Licensure and States Served Page for a Telehealth Counseling Practice",
-    metaTitle: "Licensure and States Served Page for Telehealth",
+    metaTitle: "Telehealth Therapy Across State Lines: States Served Page",
     metaDescription:
-      "How a telehealth counseling practice can tell clients where each clinician is licensed to see them. Call (561) 291-2681.",
+      "Telehealth therapy across state lines: how a counseling practice tells clients which states each clinician is licensed to see them in. (561) 291-2681",
     answer:
       "A states-served page lists each clinician, the state or states where they hold a license, how to verify it, and a plain rule that clients must be physically located in a licensed state during a session. Use only what the licensing record shows, and do not describe interstate compacts as available until the clinician is actually authorized under them.",
     author: "Liam Costello",

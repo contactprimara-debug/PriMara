@@ -4,13 +4,13 @@ import { toJsonLd } from "@/lib/schema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "SEO for Medical Practices in Florida | Primara",
+  title: "Medical Practice SEO: Local, Technical and Content",
   description:
-    "SEO for independent primary care and mental health practices in Florida and nationwide: local SEO, on-page, technical and content. No long-term contracts.",
+    "SEO for independent primary care and mental health practices, nationwide: local SEO, on-page, technical and content. No long-term contracts. (561) 291-2681",
   alternates: { canonical: "https://primara365.com/services/seo" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "SEO for Medical Practices in Florida | Primara",
+    title: "Medical Practice SEO: Local, Technical and Content",
     description:
       "Primara provides end-to-end SEO for independent primary care and mental health practices. Local SEO, on-page optimization, and content strategy.",
     type: "website",

@@ -867,9 +867,9 @@ export const guidesPartThirtyThree: Guide[] = [
     keyword: "npi registry and insurance directory data accuracy for a medical practice",
     category: "Checklist",
     title: "NPI Registry and Insurance Directory Accuracy Checklist",
-    metaTitle: "NPI Registry and Insurance Directory Accuracy Checklist",
+    metaTitle: "NPI Registry and Directory Accuracy Checklist for Doctors",
     metaDescription:
-      "How to keep a physician profile and NPI information current: a checklist for the NPI registry, CAQH and insurance directories. Call (561) 291-2681.",
+      "Keep your physician profile and NPI information current: a checklist for the NPI registry, CAQH and insurance provider directories. (561) 291-2681",
     answer:
       "Keep the practice's NPI registry record, CAQH profile and each insurer's provider directory matching the address, phone and name on your website and Google profile. Update them whenever something changes, review CAQH on its re-attestation schedule, and check each directory every quarter, since errors there send patients elsewhere.",
     author: "Gio LaRoche",

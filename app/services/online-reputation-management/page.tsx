@@ -5,13 +5,13 @@ import { toJsonLd } from "@/lib/schema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Reputation Management for Doctors | Primara",
+  title: "Physician Reputation Management for Medical Practices",
   description:
-    "Primara manages online reviews and reputation for independent medical practices. Liam Costello & Gio LaRoche accept new clients. Call (561) 291-2681.",
+    "Physician reputation and review management for independent medical practices: asking for reviews the right way and answering them. Call (561) 291-2681.",
   alternates: { canonical: "https://primara365.com/services/online-reputation-management" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Reputation Management for Doctors | Primara",
+    title: "Physician Reputation Management for Medical Practices",
     description:
       "Primara manages online reviews and reputation for independent medical practices. Call (561) 291-2681.",
     type: "website",

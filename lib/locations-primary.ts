@@ -81,7 +81,7 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
     slug: "fort-lauderdale-fl",
     city: "Fort Lauderdale",
     state: "FL",
-    metaTitle: "Primary Care Marketing in Fort Lauderdale, FL | Primara",
+    metaTitle: "Fort Lauderdale Primary Care Marketing on Google Maps",
     metaDescription:
       "Primara helps independent Fort Lauderdale primary care practices compete with Broward Health and Memorial Healthcare on Google Maps. Call (561) 291-2681.",
     h1: "Digital Marketing for Independent Primary Care Practices in Fort Lauderdale",

@@ -521,9 +521,9 @@ export const guidesPartNine: Guide[] = [
     keyword: "schema markup for a medical practice website explained",
     category: "How-to",
     title: "Schema Markup for a Medical Practice Website, Explained",
-    metaTitle: "Schema Markup for Medical Practice Websites, Explained",
+    metaTitle: "Schema Markup for Medical Practices: Plain-Language Guide",
     metaDescription:
-      "What schema markup is, which types a medical practice needs, and how to check yours with Google's free testing tools. Plain language. (561) 291-2681",
+      "What schema markup is, which types a doctor or health practice site needs, and how to check yours with Google's free testing tools. (561) 291-2681",
     answer:
       "Schema markup is structured code added to a webpage that states facts directly to Google and AI search tools — your practice name, address, hours, services, and FAQ answers — instead of making them infer it from prose. A medical practice site should carry LocalBusiness or MedicalBusiness, Service, FAQPage, and BreadcrumbList schema at minimum, verified with Google's free Rich Results Test.",
     author: "Gio LaRoche",

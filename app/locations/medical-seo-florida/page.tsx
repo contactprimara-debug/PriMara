@@ -7,13 +7,13 @@ import LocationDepth from "@/components/LocationDepth";
 const PAGE_URL = `${SITE_URL}/locations/medical-seo-florida`;
 
 export const metadata: Metadata = {
-  title: "Florida Medical SEO Services for Practices | Primara",
+  title: "Healthcare SEO in Florida for Independent Practices",
   description:
-    "Florida medical SEO for independent primary care and mental health practices: Google Business Profile, local rankings, content. Free audit. (561) 291-2681.",
+    "Healthcare SEO in Florida for primary care and mental health practices: Google Business Profile, local rankings and content. (561) 291-2681",
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Florida Medical SEO Services for Practices | Primara",
+    title: "Healthcare SEO in Florida for Independent Practices",
     description:
       "Florida medical SEO from a Florida-based agency — local SEO, GBP, and content strategy for independent practices statewide.",
     type: "website",

@@ -843,9 +843,9 @@ export const guidesPartTwentyFive: Guide[] = [
     keyword: "client transfer notice when a therapist leaves a counseling practice",
     category: "How-to",
     title: "Client Transfer Notice When a Therapist Leaves a Counseling Practice",
-    metaTitle: "Client Transfer Notice When a Therapist Leaves a Practice",
+    metaTitle: "Telling Therapy Clients You're Leaving: Transfer Notice",
     metaDescription:
-      "How a counseling practice tells clients a therapist is leaving: the notice, last day, records, and updating the site and listings. (561) 291-2681",
+      "How a counseling practice tells clients a therapist is leaving: notice wording, last day, referrals, records and listings. (561) 291-2681",
     answer:
       "When a therapist leaves a counseling practice, clients need a clear notice with the last day of service, their options for staying or moving, how to get their records and who to call. The practice should tell clients directly before changing public pages, then update the website and listings and avoid saying where the therapist went without permission.",
     author: "Gio LaRoche",

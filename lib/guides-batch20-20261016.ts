@@ -1062,9 +1062,9 @@ export const guidesPartTwentyThree: Guide[] = [
     keyword: "hospital affiliation and admitting privileges statement on a medical practice website",
     category: "Checklist",
     title: "Hospital Affiliation and Admitting Privileges Statement on a Medical Practice Website",
-    metaTitle: "Hospital Affiliation Statement on a Practice Website",
+    metaTitle: "Hospital Affiliation Statement for a Medical Practice Site",
     metaDescription:
-      "How to word a hospital affiliation or admitting privileges statement on a medical practice website so it stays accurate. Call (561) 291-2681.",
+      "What a hospital affiliation means and how to word an admitting privileges statement on your site so it stays accurate. (561) 291-2681",
     answer:
       "A hospital affiliation statement should name the hospital only if a provider holds current privileges there, say which provider, and carry a last-checked date. It should not say the practice is part of or owned by the hospital unless that is true, and it should be removed the day privileges end.",
     author: "Gio LaRoche",

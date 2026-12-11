@@ -823,9 +823,9 @@ export const guidesPartTwentySix: Guide[] = [
     keyword: "preventive visit versus problem visit billing explained on a primary care practice website",
     category: "How-to",
     title: "Preventive Visit Versus Problem Visit Billing Explained on a Primary Care Practice Website",
-    metaTitle: "Preventive vs Problem Visit Billing for a Primary Care Site",
+    metaTitle: "Preventive vs Problem Visit: Why a Checkup Bills Twice",
     metaDescription:
-      "Is a routine check booked differently from a problem visit? How a primary care practice can explain why a checkup can turn into two charges. (561) 291-2681.",
+      "Is a routine check booked differently from a problem visit? Wording to explain why one checkup can mean two charges. (561) 291-2681",
     answer:
       "A routine checkup and a problem visit are booked and billed as different services. If a new concern is addressed during a checkup, the office may bill both, and the patient may owe a copay or deductible for the second part. A short, plain explanation on the website and at scheduling keeps this from surprising anyone.",
     author: "Liam Costello",
@@ -1333,9 +1333,9 @@ export const guidesPartTwentySix: Guide[] = [
     keyword: "new patient intake phone script for the front desk of a primary care practice",
     category: "Checklist",
     title: "New Patient Intake Phone Script for the Front Desk of a Primary Care Practice",
-    metaTitle: "New Patient Phone Script for a Primary Care Front Desk",
+    metaTitle: "Medical Office Phone Script for New Patient Intake",
     metaDescription:
-      "A new patient phone script for the front desk of a primary care practice: what to ask, what to skip, how to stay private and log the call. (561) 291-2681",
+      "A medical office phone script for new patient intake: what the front desk asks, what to skip, how to stay private and log the call. (561) 291-2681",
     answer:
       "A good new patient phone script greets the caller by the practice name, asks only what is needed to book, such as name, phone, insurance and preferred times, explains what to bring and what happens next, and avoids asking about symptoms. Review it quarterly and keep a log of why calls do not end in a booking.",
     author: "Gio LaRoche",

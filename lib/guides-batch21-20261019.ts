@@ -520,9 +520,9 @@ export const guidesPartTwentyFour: Guide[] = [
     keyword: "appointment reminder text and email wording for a primary care practice without health details",
     category: "Checklist",
     title: "Appointment Reminder Text and Email Wording for a Primary Care Practice Without Health Details",
-    metaTitle: "Appointment Reminder Wording for a Primary Care Practice",
+    metaTitle: "Medical Appointment Reminder Text and Email Wording",
     metaDescription:
-      "Copy-ready appointment reminder text and email wording for a primary care practice: time, place, how to confirm, and no health details. (561) 291-2681",
+      "Copy-ready medical appointment reminder text and email wording: date, place, how to confirm or reschedule, and no health details. (561) 291-2681",
     answer:
       "An appointment reminder should name the practice, the date and time, the location or video link and how to confirm or reschedule, and should leave out the reason for the visit, the clinician's specialty detail and anything about a diagnosis. Send reminders to the contact method the patient chose, with a clear way to opt out.",
     author: "Liam Costello",
@@ -1508,9 +1508,9 @@ export const guidesPartTwentyFour: Guide[] = [
     keyword: "scam texts and emails that impersonate a medical practice: what to tell patients",
     category: "Checklist",
     title: "Scam Texts and Emails That Impersonate a Medical Practice: What to Tell Patients",
-    metaTitle: "Scam Texts That Impersonate a Medical Practice",
+    metaTitle: "Scam Texts Posing as Your Medical Practice: Patient Notice",
     metaDescription:
-      "Scam texts or emails posing as your medical practice? The notice to post, what you never ask for by text, and where to report it. (561) 291-2681",
+      "Patients getting fake texts or emails in your practice's name? A notice to post, what you never ask for by text, and where to report it. (561) 291-2681",
     answer:
       "When scammers imitate a medical practice by text or email, the practice should tell patients in plain words how it really contacts them, what it will never ask for, and where to report a suspicious message, without describing any individual patient's situation. Post the notice on the website and voicemail and keep it short.",
     author: "Gio LaRoche",
