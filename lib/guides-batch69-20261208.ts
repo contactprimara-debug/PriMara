@@ -443,7 +443,7 @@ export const guidesPartForty32: Guide[] = [
       "Google says a click on an external link in an AI Overview or AI Mode counts as a normal click, standard impression rules apply, and an AI Overview takes one position shared by all its links. So a counseling practice cited there is counted inside its ordinary Search Console totals, not in a separate report.",
     author: "Gio LaRoche",
     publishDate: "2026-12-08T16:10:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-11",
     readMinutes: 7,
     sections: [
       h2("The question owners now ask"),
@@ -492,7 +492,7 @@ export const guidesPartForty32: Guide[] = [
       ),
       h2("What to tell the practice team"),
       p(
-        "Keep it short and true: Google counts AI links in the same totals as every other result, there is no AI-only number in Search Console, and the work that earns citations is the same work that earns ordinary rankings. That sentence will survive the next wave of claims better than any figure."
+        "Keep it short and true: Google counts AI links in the same totals as every other result, there is no AI-only number in Search Console, and the work that earns citations is the same work that earns ordinary rankings. That sentence will survive the next wave of claims better than any figure. A practice that wants to limit how much of a page is quoted can read about [max-snippet, nosnippet and data-nosnippet](/guides/using-data-nosnippet-or-nosnippet-so-a-practice-controls-what-google-shows-from-a-page-without-hiding-content-from-visitors), which Google says also apply to AI features."
       ),
     ],
     faqs: [

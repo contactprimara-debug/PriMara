@@ -264,7 +264,7 @@ export const guidesPartForty23: Guide[] = [
       "Write down the change date, then in the Search Console Performance report filter to that one page and compare equal date ranges before and after, using clicks, impressions, click-through rate and average position. Wait for Google to recrawl the page first. Google says that can take a few days to a few weeks.",
     author: "Gio LaRoche",
     publishDate: "2026-11-30T20:10:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-11",
     readMinutes: 5,
     sections: [
       h2("The question behind the comparison"),
@@ -305,7 +305,7 @@ export const guidesPartForty23: Guide[] = [
       ),
       h2("Know what Google may do with your title"),
       p(
-        "Google says its title links are generated automatically from several sources, including the title element, the main visible title, heading elements and other prominent text. It may therefore show something different from what you wrote, especially if the title is vague, stuffed with repeated words or does not match the heading on the page."
+        "Google says its title links are generated automatically from several sources, including the title element, the main visible title, heading elements and other prominent text. It may therefore show something different from what you wrote, especially if the title is vague, stuffed with repeated words or does not match the heading on the page. If the text under the title in results is not what you expected, [how nosnippet and data-nosnippet control what Google shows](/guides/using-data-nosnippet-or-nosnippet-so-a-practice-controls-what-google-shows-from-a-page-without-hiding-content-from-visitors) explains the page level and section level controls."
       ),
       p(
         "Search the page's address in the Performance report, then search the practice's service on Google yourself and see which title is shown. If Google has rewritten it, the comparison still tells you something, but you are comparing Google's title and not yours. Our guide to [breadcrumb trails and matching page titles](/guides/breadcrumb-trails-on-a-medical-practice-website-wording-structure-and-checking-they-match-page-titles) covers how to keep the visible title and the title element consistent."

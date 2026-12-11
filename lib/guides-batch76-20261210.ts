@@ -262,7 +262,7 @@ export const guidesPartForty39: Guide[] = [
       "Under 45 CFR 92.11(c)(3), a covered entity that has a health program website must provide its notice of availability of language assistance services and auxiliary aids at a conspicuous location on that website. The same section sets placement in the office and in a list of communications.",
     author: "Gio LaRoche",
     publishDate: "2026-12-10T13:00:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 7,
     sections: [
       h2("A notice that is easy to write and easy to misplace"),
@@ -325,7 +325,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("After a website redesign"),
       p(
-        "Redesigns drop footers. Add one line to your launch checklist: confirm the notice link appears on the home page, contact page and forms page, and that every translated version still loads. Do that on a phone as well as a desktop screen."
+        "Redesigns drop footers. Add one line to your launch checklist: confirm the notice link appears on the home page, contact page and forms page, and that every translated version still loads. Do that on a phone as well as a desktop screen. The same launch checklist can include the desk script for the private question about a companion interpreting, described in [when an adult companion may help interpret](/guides/when-an-adult-companion-may-help-interpret-and-the-private-question-a-front-desk-asks-first-at-a-primary-care-practice)."
       ),
       p(
         "This guide describes placement only and is not legal advice. The wording of the notice and the list of languages come from your counsel and the rule."
@@ -603,7 +603,7 @@ export const guidesPartForty39: Guide[] = [
       "Google says its GA4 tags set first-party cookies. The _ga cookie is used to distinguish users and the _ga_ cookie tied to the container ID persists session state, and each expires after two years by default. Staff can say what the cookies do without describing any individual visitor.",
     author: "Liam Costello",
     publishDate: "2026-12-10T14:30:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("A question the front desk does get"),
@@ -668,7 +668,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("When someone asks to opt out"),
       p(
-        "The desk should not improvise. Pass the request to the office manager, who can point to the practice's cookie banner or browser settings if the site has them. Log the date, the request and who answered."
+        "The desk should not improvise. Pass the request to the office manager, who can point to the practice's cookie banner or browser settings if the site has them. Log the date, the request and who answered. If the question is about the Google signals setting rather than cookies, pass it on and point to [Google signals in Google Analytics](/guides/google-signals-in-google-analytics-what-the-setting-does-and-how-a-counseling-practice-decides-whether-to-turn-it-on) for what the setting does."
       ),
     ],
     faqs: [
@@ -715,7 +715,7 @@ export const guidesPartForty39: Guide[] = [
       "45 CFR 164.520(c)(3)(i) says a covered entity with a website about its customer services or benefits must prominently post its notice of privacy practices on that website and make it available electronically there. This guide covers placement only, not the wording of the notice.",
     author: "Gio LaRoche",
     publishDate: "2026-12-10T12:15:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("Written once, then lost in the footer"),
@@ -787,7 +787,7 @@ export const guidesPartForty39: Guide[] = [
         "Posting is one duty among several. First-visit delivery, a good faith effort to obtain a written acknowledgment and joint notices are separate paragraphs, and each has its own rules for your counsel to apply."
       ),
       p(
-        "Put a recurring item on the office calendar to open the live link from a phone every quarter. A broken link on this page is easy to miss."
+        "Put a recurring item on the office calendar to open the live link from a phone every quarter. A broken link on this page is easy to miss. Test the privacy contact line printed beside the notice at the same time, using the routine in [naming the privacy contact by job title and phone number](/guides/naming-the-privacy-contact-by-job-title-and-phone-number-on-a-primary-care-practice-website-so-a-client-knows-whom-to-ask)."
       ),
     ],
     faqs: [
@@ -834,7 +834,7 @@ export const guidesPartForty39: Guide[] = [
       "45 CFR 164.530(b) requires training of workforce members on privacy policies and procedures, for new hires within a reasonable period after they join, and requires that the training be documented. Paragraph (j) sets retention at six years. A one-page log meets both with a few columns.",
     author: "Liam Costello",
     publishDate: "2026-12-10T13:15:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("Training that cannot be shown did not happen"),
@@ -907,7 +907,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("Keep it for six years"),
       p(
-        "Store the log where it will outlive a laptop, and keep the paper or digital file after a staff member leaves. The six years run from creation or from when it was last in effect, whichever is later."
+        "Store the log where it will outlive a laptop, and keep the paper or digital file after a staff member leaves. The six years run from creation or from when it was last in effect, whichever is later. Store the closing-time walk-through sheets in the same folder, following [a closing-time checklist for screens, papers and fax trays](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening)."
       ),
     ],
     faqs: [

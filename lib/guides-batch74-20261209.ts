@@ -157,7 +157,7 @@ export const guidesPartForty37: Guide[] = [
       "The federal language access rule text covers individuals with limited English proficiency, including companions with limited English proficiency. A primary care practice can add one neutral booking question, asking whether anyone coming along also needs language help, so the office can arrange it ahead of time and not at the front desk.",
     author: "Gio LaRoche",
     publishDate: "2026-12-09T17:30:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("The person who is not the patient"),
@@ -204,7 +204,7 @@ export const guidesPartForty37: Guide[] = [
       ),
       h2("Where this fits on the website"),
       p(
-        "A practice can add one sentence on its appointment page, near the booking button, such as: if anyone coming with you needs language help, tell us when you book and we will arrange it. Our guide on [a language assistance page for a primary care practice](/guides/how-to-list-languages-spoken-and-interpreter-access-on-a-medical-practice-website-and-profile) covers the full page, and this question is the small piece that goes next to the booking form."
+        "A practice can add one sentence on its appointment page, near the booking button, such as: if anyone coming with you needs language help, tell us when you book and we will arrange it. Our guide on [a language assistance page for a primary care practice](/guides/how-to-list-languages-spoken-and-interpreter-access-on-a-medical-practice-website-and-profile) covers the full page, and this question is the small piece that goes next to the booking form. If the companion later offers to interpret, the desk needs a private question for the client first, which [when an adult companion may help interpret](/guides/when-an-adult-companion-may-help-interpret-and-the-private-question-a-front-desk-asks-first-at-a-primary-care-practice) sets out step by step."
       ),
     ],
     faqs: [

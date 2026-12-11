@@ -25,7 +25,7 @@ export const guidesPartNine: Guide[] = [
       "A good meta description for a medical practice page is 140-155 characters, names the city and the specific service, and answers what the patient wants to know before they click — same-day availability, insurance accepted, or the fastest way to book. Google rewrites descriptions it judges unhelpful, so writing one well reduces how often that happens.",
     author: "Gio LaRoche",
     publishDate: "2026-10-01T09:00:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       { type: "h2", text: "What a meta description actually does" },
@@ -35,7 +35,7 @@ export const guidesPartNine: Guide[] = [
       },
       {
         type: "p",
-        text: "Google does not always use the description you write. Its systems choose whichever text on the page (or in the meta tag) best matches what the searcher typed, and Google's own documentation says that can mean pulling a different sentence from your body copy instead. Writing a strong, specific meta description lowers how often that happens — a vague one gives Google nothing better to work with than a rewrite. Rewrite a description whenever you refresh the page itself, as described in [how often to update old content on a medical practice website](/guides/how-often-to-update-old-content-on-a-medical-practice-website). The text a patient sees when a page link is shared by message comes from different tags, which [link preview text and image for a shared practice page](/guides/link-preview-text-and-image-when-a-primary-care-practice-page-is-shared-by-text-message-or-social-post) explains.",
+        text: "Google does not always use the description you write. Its systems choose whichever text on the page (or in the meta tag) best matches what the searcher typed, and Google's own documentation says that can mean pulling a different sentence from your body copy instead. Writing a strong, specific meta description lowers how often that happens — a vague one gives Google nothing better to work with than a rewrite. Rewrite a description whenever you refresh the page itself, as described in [how often to update old content on a medical practice website](/guides/how-often-to-update-old-content-on-a-medical-practice-website). The text a patient sees when a page link is shared by message comes from different tags, which [link preview text and image for a shared practice page](/guides/link-preview-text-and-image-when-a-primary-care-practice-page-is-shared-by-text-message-or-social-post) explains. If one repeated line keeps appearing under every title, [using data-nosnippet or nosnippet](/guides/using-data-nosnippet-or-nosnippet-so-a-practice-controls-what-google-shows-from-a-page-without-hiding-content-from-visitors) shows how to keep that section out of the snippet without hiding it from visitors.",
       },
       { type: "h2", text: "The four things that make a patient click" },
       {
@@ -528,7 +528,7 @@ export const guidesPartNine: Guide[] = [
       "Schema markup is structured code added to a webpage that states facts directly to Google and AI search tools — your practice name, address, hours, services, and FAQ answers — instead of making them infer it from prose. A medical practice site should carry LocalBusiness or MedicalBusiness, Service, FAQPage, and BreadcrumbList schema at minimum, verified with Google's free Rich Results Test.",
     author: "Gio LaRoche",
     publishDate: "2026-10-01T09:00:00Z",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-11",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "What schema markup actually is" },
@@ -556,7 +556,7 @@ export const guidesPartNine: Guide[] = [
       { type: "h2", text: "How to check if your schema is actually working" },
       {
         type: "p",
-        text: "Having schema on the page and having valid schema are different things — a single typo in the JSON-LD can silently invalidate the entire block, and Google will simply ignore it with no visible error on the page itself. Paste any live URL into Google's Rich Results Test, and it will list every schema type it detected and flag specific errors or warnings. Run this after any site change, redesign, or platform migration — we've seen a working schema graph get wiped entirely by a theme update with nothing on the visible page indicating it happened. Organization markup also supports recognition by Google's knowledge graph, as described in [what a Knowledge Panel is and whether a practice can get one](/guides/google-knowledge-panel-for-a-medical-practice). For a page-by-page routine, see [how to test and validate structured data on a medical practice website](/guides/how-to-test-and-validate-structured-data-on-a-medical-practice-website).",
+        text: "Having schema on the page and having valid schema are different things — a single typo in the JSON-LD can silently invalidate the entire block, and Google will simply ignore it with no visible error on the page itself. Paste any live URL into Google's Rich Results Test, and it will list every schema type it detected and flag specific errors or warnings. Run this after any site change, redesign, or platform migration — we've seen a working schema graph get wiped entirely by a theme update with nothing on the visible page indicating it happened. Organization markup also supports recognition by Google's knowledge graph, as described in [what a Knowledge Panel is and whether a practice can get one](/guides/google-knowledge-panel-for-a-medical-practice). For a page-by-page routine, see [how to test and validate structured data on a medical practice website](/guides/how-to-test-and-validate-structured-data-on-a-medical-practice-website). For the block that tells Google the name of the whole site, see [website structured data for a site name](/guides/website-structured-data-for-a-site-name-so-google-shows-a-counseling-practice-by-its-short-name-in-search-results).",
       },
       { type: "h2", text: "What not to do" },
       {

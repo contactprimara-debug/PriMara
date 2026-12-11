@@ -633,7 +633,7 @@ export const guidesPartForty22: Guide[] = [
       "In Google Analytics 4, a key event is any event you mark as important to your business. A counseling practice usually marks two: a tap on the phone number and a completed contact form request. Create each event first, send no names or health details with it, then mark it as a key event.",
     author: "Liam Costello",
     publishDate: "2026-11-30T15:30:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 5,
     sections: [
       h2("What a key event is"),
@@ -673,7 +673,7 @@ export const guidesPartForty22: Guide[] = [
       ),
       h2("Where the numbers show up"),
       p(
-        "Google says reports such as Landing pages and User acquisition include a Key events column, and the Advertising section shows how credit spreads across touchpoints. If you run Google Ads, a key event can also become a Google Ads conversion. Review the counts monthly with the [GA4 monthly reports guide](/guides/how-to-read-google-analytics-4-reports-each-month-for-a-medical-practice) and compare them with the real number of calls and requests the office logged. To judge whether a quiet page still produced contact, read its engagement time and scroll event beside the key events, as shown in [reading engagement time and scrolling on a service page](/guides/reading-engagement-time-and-scrolling-on-a-service-page-in-google-analytics-to-see-whether-visitors-read-it-at-a-counseling-practice). Google also applies the property's retention period to key events data, which [the Google Analytics 4 data retention setting for a counseling practice website](/guides/google-analytics-4-data-retention-setting-explained-for-a-counseling-practice-website-and-what-changes-in-reports) explains in plain words before you rely on a long date range. Once the phone tap event is marked as a key event, you can group everyone who fired it into a reporting-only group, as [this guide to building a Google Analytics audience of phone tappers](/guides/building-a-google-analytics-audience-of-visitors-who-tapped-to-call-without-names-or-health-details-for-a-counseling-practice) describes."
+        "Google says reports such as Landing pages and User acquisition include a Key events column, and the Advertising section shows how credit spreads across touchpoints. If you run Google Ads, a key event can also become a Google Ads conversion. Review the counts monthly with the [GA4 monthly reports guide](/guides/how-to-read-google-analytics-4-reports-each-month-for-a-medical-practice) and compare them with the real number of calls and requests the office logged. To judge whether a quiet page still produced contact, read its engagement time and scroll event beside the key events, as shown in [reading engagement time and scrolling on a service page](/guides/reading-engagement-time-and-scrolling-on-a-service-page-in-google-analytics-to-see-whether-visitors-read-it-at-a-counseling-practice). Google also applies the property's retention period to key events data, which [the Google Analytics 4 data retention setting for a counseling practice website](/guides/google-analytics-4-data-retention-setting-explained-for-a-counseling-practice-website-and-what-changes-in-reports) explains in plain words before you rely on a long date range. Once the phone tap event is marked as a key event, you can group everyone who fired it into a reporting-only group, as [this guide to building a Google Analytics audience of phone tappers](/guides/building-a-google-analytics-audience-of-visitors-who-tapped-to-call-without-names-or-health-details-for-a-counseling-practice) describes. Which source receives credit for a key event also depends on the property attribution settings, which [this guide to attribution settings](/guides/google-analytics-attribution-settings-and-the-reporting-attribution-model-explained-for-a-counseling-practice-website) walks through for a counseling practice."
       ),
     ],
     faqs: [
@@ -809,7 +809,7 @@ export const guidesPartForty22: Guide[] = [
       "A Haitian Creole contact page gives a patient the phone number, the way to ask for a free interpreter and the booking steps, written by a qualified translator and marked with the right language tag. It is a short page in Haitian Creole, not a machine translation of the whole website.",
     author: "Liam Costello",
     publishDate: "2026-11-30T15:40:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 5,
     sections: [
       h2("Why a separate page can help"),
@@ -851,7 +851,7 @@ export const guidesPartForty22: Guide[] = [
       ),
       h2("Review and keep it current"),
       p(
-        "Have a second qualified reader check the finished text, ideally someone from the community you serve. Test the page on a phone, test the tappable number, and note the review date on your internal checklist. If you also serve Spanish speakers, see our [Florida bilingual SEO guide](/guides/bilingual-spanish-english-seo-for-a-florida-medical-practice) for the pattern to reuse."
+        "Have a second qualified reader check the finished text, ideally someone from the community you serve. Test the page on a phone, test the tappable number, and note the review date on your internal checklist. If you also serve Spanish speakers, see our [Florida bilingual SEO guide](/guides/bilingual-spanish-english-seo-for-a-florida-medical-practice) for the pattern to reuse. Remember that the desk also needs a plain routine for a companion who offers to interpret, which [the private question a front desk asks first](/guides/when-an-adult-companion-may-help-interpret-and-the-private-question-a-front-desk-asks-first-at-a-primary-care-practice) covers in everyday words."
       ),
     ],
     faqs: [

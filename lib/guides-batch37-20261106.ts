@@ -393,7 +393,7 @@ export const guidesPartForty: Guide[] = [
       "Write down your legal name, your public name and the short forms you allow, then use the same forms in each insurance directory, the provider registry, Google and your website. Fix mismatches in the records that feed others first, and never add keywords to a name to look more relevant.",
     author: "Liam Costello",
     publishDate: "2026-11-06T17:00:00Z",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("One practice, five different names"),
@@ -436,7 +436,7 @@ export const guidesPartForty: Guide[] = [
       ),
       h2("Abbreviations: allowed, but chosen"),
       p(
-        "Abbreviations are a normal part of how people search, such as the name without its ending or a short form of a long name. They become a problem when each directory uses a different one. Choose the forms you allow and put them on the sheet. If an insurer's system limits the number of characters, use your allowed short form there, and note it so nobody undoes it later."
+        "Abbreviations are a normal part of how people search, such as the name without its ending or a short form of a long name. They become a problem when each directory uses a different one. Choose the forms you allow and put them on the sheet. If an insurer's system limits the number of characters, use your allowed short form there, and note it so nobody undoes it later. Once the short name is chosen, state it the same way in [website markup that tells Google the site name](/guides/website-structured-data-for-a-site-name-so-google-shows-a-counseling-practice-by-its-short-name-in-search-results), so the search result shows the name clients use."
       ),
       p(
         "Do not add words to your Google profile name to look more relevant. Our guide to [the business name on a Google Business Profile](/guides/business-name-on-a-google-business-profile-for-a-medical-practice-legal-name-credentials-and-keywords) explains why a stuffed name risks a suspension, and the guide to [NPI and insurance directory data accuracy](/guides/npi-registry-and-insurance-directory-data-accuracy-for-a-medical-practice) gives the routine for the registry and credentialing records."

@@ -475,7 +475,7 @@ export const guidesPartForty38: Guide[] = [
       "Under 45 CFR 164.522(a), a client can ask a practice to restrict certain uses and disclosures, and the practice is generally not required to agree. The exception is a request not to disclose to a health plan for payment or operations when the client has paid for the service in full. A form can capture that request.",
     author: "Liam Costello",
     publishDate: "2026-12-09T22:00:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-11",
     readMinutes: 7,
     sections: [
       h2("A different request from a different contact method"),
@@ -530,7 +530,7 @@ export const guidesPartForty38: Guide[] = [
       ),
       h2("Test the process once"),
       p(
-        "Fill in a dummy form with a made-up name and walk it through the office, from desk to billing to the record, and see where it would stall. Do not use a real client's name for a test. Fix the gap, and run the test again after any change in billing software."
+        "Fill in a dummy form with a made-up name and walk it through the office, from desk to billing to the record, and see where it would stall. Do not use a real client's name for a test. Fix the gap, and run the test again after any change in billing software. A release to another office is a separate document with its own required parts, which [a front desk checklist for a signed release form](/guides/a-checklist-the-front-desk-uses-to-confirm-a-signed-release-form-has-every-required-part-before-records-go-to-another-office-at-a-counseling-practice) lists."
       ),
     ],
     faqs: [

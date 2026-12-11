@@ -61,7 +61,7 @@ export const guidesPartForty26: Guide[] = [
       "The traffic acquisition report in Google Analytics 4 shows which channels bring visitors to a counseling practice website, such as Organic Search, Direct and Referral. Open Reports, then Acquisition, then Traffic acquisition, and compare sessions and engaged sessions beside each channel once a month.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T18:00:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("One report answers the question most owners ask"),
@@ -120,7 +120,7 @@ export const guidesPartForty26: Guide[] = [
       ),
       h2("Turn what you learn into one decision"),
       p(
-        "If Organic Search is the largest channel but key events are low, the problem is usually on the page, not in the ranking. The phone number may be hard to find or the request form may ask for too much. If Referral is rising from one directory, update that listing first. If Direct is flat, check that reminder and confirmation messages link to a tagged address."
+        "If Organic Search is the largest channel but key events are low, the problem is usually on the page, not in the ranking. The phone number may be hard to find or the request form may ask for too much. If Referral is rising from one directory, update that listing first. If Direct is flat, check that reminder and confirmation messages link to a tagged address. If the credit given to a channel changes after someone edits a setting, [attribution settings and the reporting attribution model in Google Analytics](/guides/google-analytics-attribution-settings-and-the-reporting-attribution-model-explained-for-a-counseling-practice-website) explains which switch moves it."
       ),
     ],
     faqs: [
@@ -167,7 +167,7 @@ export const guidesPartForty26: Guide[] = [
       "The data retention setting in Google Analytics 4 controls how long event-level data is kept before Google deletes it. For standard properties the choices are 2 months or 14 months. The setting limits Explorations and other detailed reports, so a counseling practice should check it once.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T18:05:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("Why this one switch is worth five minutes"),
@@ -210,7 +210,7 @@ export const guidesPartForty26: Guide[] = [
       ),
       h2("What happens when you change it"),
       p(
-        "Google explains that if you shorten the period, data older than the new window is deleted during the next monthly process. For example, moving from 26 months to 14 months removes anything older than 14 months. If you lengthen the period, the change applies to data you have already collected that has not yet been deleted, and it does not recover data that is already gone."
+        "Google explains that if you shorten the period, data older than the new window is deleted during the next monthly process. For example, moving from 26 months to 14 months removes anything older than 14 months. If you lengthen the period, the change applies to data you have already collected that has not yet been deleted, and it does not recover data that is already gone. Cohort explorations are limited in the same way, so a practice reading [a cohort exploration of returning visitors](/guides/reading-a-google-analytics-cohort-exploration-to-see-whether-first-time-visitors-to-a-counseling-practice-website-come-back) should keep the retention period in mind."
       ),
       p(
         "Google adds that after any change Analytics waits 24 hours before applying it, and that during those 24 hours you can revert the change and your data is unaffected. Use that day. If you shortened the period by mistake, change it back before the day is over."
@@ -221,7 +221,7 @@ export const guidesPartForty26: Guide[] = [
       ),
       h2("Two limits to remember"),
       p(
-        "Google also says that when a property grows into the Large tier, event-level retention is limited to 2 months. A small counseling or primary care site is very unlikely to reach that. And retention only governs what Google keeps. It says nothing about what the website sends in the first place, so keep health details out of page addresses and form fields no matter what period is chosen."
+        "Google also says that when a property grows into the Large tier, event-level retention is limited to 2 months. A small counseling or primary care site is very unlikely to reach that. And retention only governs what Google keeps. It says nothing about what the website sends in the first place, so keep health details out of page addresses and form fields no matter what period is chosen. Google signals is a separate switch with its own retention rule, which [Google signals in Google Analytics](/guides/google-signals-in-google-analytics-what-the-setting-does-and-how-a-counseling-practice-decides-whether-to-turn-it-on) explains for a counseling practice."
       ),
     ],
     faqs: [
@@ -569,7 +569,7 @@ export const guidesPartForty26: Guide[] = [
       "A funnel exploration in Google Analytics 4 lays out the steps visitors take, such as landing page, appointment page and form request, and shows how many reach each step. A primary care practice builds one three-step funnel, reads the drop between steps, and fixes only the biggest drop.",
     author: "Gio LaRoche",
     publishDate: "2026-12-02T18:25:00Z",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-11",
     readMinutes: 7,
     sections: [
       h2("Find out where visitors leave before they ask for an appointment"),
@@ -622,10 +622,10 @@ export const guidesPartForty26: Guide[] = [
       ),
       h2("Limits to keep in mind"),
       p(
-        "Explorations use event-level data, so they are limited by the retention window set on the property, which is why the retention setting matters here. A funnel also counts only visitors whose browsers allow the tag to run, so treat it as a guide to proportions and not as an exact head count. Check that the tag still fires after any theme or plugin change, because a silent break flattens the last bar to zero. Explorations can also withhold rows when counts are small, as [the guide to data thresholds](/guides/why-google-analytics-withholds-some-rows-with-data-thresholds-on-a-small-counseling-practice-website-and-what-to-do-about-it) describes."
+        "Explorations use event-level data, so they are limited by the retention window set on the property, which is why the retention setting matters here. A funnel also counts only visitors whose browsers allow the tag to run, so treat it as a guide to proportions and not as an exact head count. Check that the tag still fires after any theme or plugin change, because a silent break flattens the last bar to zero. Explorations can also withhold rows when counts are small, as [the guide to data thresholds](/guides/why-google-analytics-withholds-some-rows-with-data-thresholds-on-a-small-counseling-practice-website-and-what-to-do-about-it) describes. Cohort tables are explorations too, so [reading a cohort exploration for first-time visitors](/guides/reading-a-google-analytics-cohort-exploration-to-see-whether-first-time-visitors-to-a-counseling-practice-website-come-back) is limited by the same retention window."
       ),
       p(
-        "Finally, keep the output at the level of counts. A funnel tells the office where the page loses people. It does not tell it who they were, and it should not be asked to."
+        "Finally, keep the output at the level of counts. A funnel tells the office where the page loses people. It does not tell it who they were, and it should not be asked to. For a question that fixed steps cannot answer, such as which pages bring the most key events, [building a free-form exploration in Google Analytics](/guides/building-a-free-form-exploration-in-google-analytics-to-compare-pages-and-sources-for-a-primary-care-practice-website) lets you lay pages against sources in one table."
       ),
     ],
     faqs: [

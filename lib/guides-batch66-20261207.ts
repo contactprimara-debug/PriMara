@@ -427,7 +427,7 @@ export const guidesPartForty29: Guide[] = [
       "In Google Analytics 4, open Explore, choose the Path exploration template and set a starting point such as the contact page. The tree that appears lists the pages visitors opened next, so a counseling practice can see where people go after the contact page and where the trail ends.",
     author: "Gio LaRoche",
     publishDate: "2026-12-07T15:40:00Z",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("Beyond page totals"),
@@ -469,7 +469,7 @@ export const guidesPartForty29: Guide[] = [
       ),
       h2("Keep it private"),
       p(
-        "The exploration works on page paths and counts. It should never need names, birth dates or health details, and none should appear in page addresses. If you find any, the [data redaction guide](/guides/using-google-analytics-data-redaction-to-keep-email-addresses-and-names-out-of-page-addresses-on-a-counseling-practice-website) explains how to keep them out."
+        "The exploration works on page paths and counts. It should never need names, birth dates or health details, and none should appear in page addresses. If you find any, the [data redaction guide](/guides/using-google-analytics-data-redaction-to-keep-email-addresses-and-names-out-of-page-addresses-on-a-counseling-practice-website) explains how to keep them out. When you want a table of pages by source rather than a tree of routes, [a free-form exploration of pages and sources](/guides/building-a-free-form-exploration-in-google-analytics-to-compare-pages-and-sources-for-a-primary-care-practice-website) is the next exploration to try."
       ),
     ],
     faqs: [

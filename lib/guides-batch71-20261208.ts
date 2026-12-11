@@ -46,7 +46,7 @@ export const guidesPartForty34: Guide[] = [
       "A clear-counter routine means nothing with a patient's name on it rests face-up where a person standing at the desk can read it. Keep schedules in a folder, turn notes over, clear the counter at set moments and give every paper a home. It takes seconds and supports the reasonable safeguards the HIPAA rule asks for.",
     author: "Gio LaRoche",
     publishDate: "2026-12-08T19:10:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("What a patient can read from the other side of the counter"),
@@ -95,7 +95,7 @@ export const guidesPartForty34: Guide[] = [
       ),
       h2("When it goes wrong anyway"),
       p(
-        "Sometimes a paper is left out. Treat it as a reminder, not a scandal: put it away, tell the practice manager and note what made it easy to happen. If something sensitive was exposed, follow the practice's written procedure and ask the privacy officer what to do next."
+        "Sometimes a paper is left out. Treat it as a reminder, not a scandal: put it away, tell the practice manager and note what made it easy to happen. If something sensitive was exposed, follow the practice's written procedure and ask the privacy officer what to do next. A closing-time walk-through with a dated sign-off catches the paper left behind, as [a closing-time checklist for the front desk](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening) shows."
       ),
     ],
     faqs: [
@@ -141,7 +141,7 @@ export const guidesPartForty34: Guide[] = [
       "Angle the front-desk monitor so it faces the staff member and not the counter, add a privacy filter if the screen is still visible from the patient side, and lock the screen every time you step away. These are physical and technical safeguards in the sense the HIPAA safeguards rule describes.",
     author: "Gio LaRoche",
     publishDate: "2026-12-08T19:40:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("The screen is the biggest sheet of paper on the desk"),
@@ -193,7 +193,7 @@ export const guidesPartForty34: Guide[] = [
         "A screen that cannot be read and a counter that is clear work together. The [clear-counter routine](/guides/a-clear-counter-routine-so-printed-schedules-and-sign-in-notes-are-not-visible-to-people-in-a-primary-care-reception-area) covers the paper side. A short monthly check, with a different person looking each time, keeps both from slipping."
       ),
       p(
-        "Describe your approach honestly on the website if you mention it. State what you do, such as a screen that faces staff and locks when unattended, and avoid any promise of absolute privacy. The [guide to a no-health-details check-in note](/guides/a-privacy-note-for-the-check-in-tablet-or-kiosk-in-a-primary-care-waiting-room-that-mentions-no-health-details) shows careful wording."
+        "Describe your approach honestly on the website if you mention it. State what you do, such as a screen that faces staff and locks when unattended, and avoid any promise of absolute privacy. The [guide to a no-health-details check-in note](/guides/a-privacy-note-for-the-check-in-tablet-or-kiosk-in-a-primary-care-waiting-room-that-mentions-no-health-details) shows careful wording. At the end of the day the same habits belong on a written list, as [a closing-time walk-through checklist](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening) lays out."
       ),
     ],
     faqs: [

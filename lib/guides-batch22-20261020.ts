@@ -1433,7 +1433,7 @@ export const guidesPartTwentyFive: Guide[] = [
       "A patient feedback and complaint page should tell patients who to contact, by phone or a short form, how quickly the practice replies, and what happens next, while asking them not to include health details. It should accept concerns privately before they become public reviews, and never discourage patients from posting honest reviews.",
     author: "Gio LaRoche",
     publishDate: "2026-10-20T09:00:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("Give unhappy patients a door that is not Google"),
@@ -1475,7 +1475,7 @@ export const guidesPartTwentyFive: Guide[] = [
       ),
       h3("Where to link it"),
       p(
-        "Link the page from the contact page, the footer and the confirmation email after a visit. Do not link it from the Google profile as the only place to reach the practice, and do not hide the profile's review link. Our guide on [patient satisfaction survey invitations](/guides/patient-satisfaction-survey-invitation-for-a-medical-practice-without-collecting-health-details) covers the survey side. The message field on this page should show several lines and carry a visible label, as described in [a message box large enough to show what a patient typed](/guides/message-box-on-a-practice-contact-form-large-enough-to-show-what-a-patient-typed)."
+        "Link the page from the contact page, the footer and the confirmation email after a visit. Do not link it from the Google profile as the only place to reach the practice, and do not hide the profile's review link. Our guide on [patient satisfaction survey invitations](/guides/patient-satisfaction-survey-invitation-for-a-medical-practice-without-collecting-health-details) covers the survey side. The message field on this page should show several lines and carry a visible label, as described in [a message box large enough to show what a patient typed](/guides/message-box-on-a-practice-contact-form-large-enough-to-show-what-a-patient-typed). Where a concern is really about privacy, the page can point to a named role and number, as [naming the privacy contact by job title and phone number](/guides/naming-the-privacy-contact-by-job-title-and-phone-number-on-a-primary-care-practice-website-so-a-client-knows-whom-to-ask) describes."
       ),
     ],
     faqs: [

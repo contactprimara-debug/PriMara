@@ -368,7 +368,7 @@ export const guidesPartForty40: Guide[] = [
       "Under 45 CFR 164.524(c), if a client asks for an electronic copy of records kept electronically, the practice provides it in the form requested when readily producible, and if the client directs the copy to another person, the request must be in writing, signed and name the person and where to send it. Two short check boxes on the form capture both choices.",
     author: "Liam Costello",
     publishDate: "2026-12-10T17:30:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 7,
     sections: [
       h2("Two choices most request forms leave out"),
@@ -431,7 +431,7 @@ export const guidesPartForty40: Guide[] = [
         "A client may ask by phone whether a copy can go to a relative or to another provider. The desk can say that the office has a form for that, that it needs the client's signature and the recipient's name and address, and that staff will mail or hand over the form today."
       ),
       p(
-        "Staff do not need to explain the rule. A friendly sentence and a form in hand solve most of these calls, and the log entry gets the received date the moment the signed form comes back."
+        "Staff do not need to explain the rule. A friendly sentence and a form in hand solve most of these calls, and the log entry gets the received date the moment the signed form comes back. Before a copy goes to another office on a signed release, [a checklist for a signed release form](/guides/a-checklist-the-front-desk-uses-to-confirm-a-signed-release-form-has-every-required-part-before-records-go-to-another-office-at-a-counseling-practice) shows what the desk confirms first."
       ),
     ],
     faqs: [

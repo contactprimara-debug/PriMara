@@ -57,7 +57,7 @@ export const guidesPartForty33: Guide[] = [
       "To see which traffic sources lead to one page, open the Traffic acquisition report and either add a report filter on Page path and screen class, or add that same field as a secondary dimension and search for the page. The first option hides every other page, while the second keeps them in the table.",
     author: "Gio LaRoche",
     publishDate: "2026-12-08T16:40:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("A question the default report cannot answer"),
@@ -113,7 +113,7 @@ export const guidesPartForty33: Guide[] = [
         "Pick the one page that matters most for new inquiries, usually the contact page or the main service page. Once a month, open the report with that page filtered and write down the top two channels. After a few months the notes show whether a change, such as a new directory listing, shifted where visitors come from."
       ),
       p(
-        "If you want to see what visitors did after arriving, pair this with the [Pages and screens report guide](/guides/reading-the-google-analytics-pages-and-screens-report-to-find-the-pages-visitors-view-most-on-a-primary-care-practice-website), which shows the most viewed pages overall. And if the numbers look off, the [tag check after a site update](/guides/plain-checklist-for-confirming-the-google-analytics-tag-still-fires-after-a-website-theme-or-plugin-update-on-a-medical-practice-site) rules out a broken tag first."
+        "If you want to see what visitors did after arriving, pair this with the [Pages and screens report guide](/guides/reading-the-google-analytics-pages-and-screens-report-to-find-the-pages-visitors-view-most-on-a-primary-care-practice-website), which shows the most viewed pages overall. And if the numbers look off, the [tag check after a site update](/guides/plain-checklist-for-confirming-the-google-analytics-tag-still-fires-after-a-website-theme-or-plugin-update-on-a-medical-practice-site) rules out a broken tag first. When the channel table for one page looks different from last month with no change to the site, check the [attribution settings page described here](/guides/google-analytics-attribution-settings-and-the-reporting-attribution-model-explained-for-a-counseling-practice-website) before suspecting the page."
       ),
     ],
     faqs: [
@@ -159,7 +159,7 @@ export const guidesPartForty33: Guide[] = [
       "The Pages and screens report lists a Key events metric, but it only counts events you have marked as key events. To see phone taps by page, mark the phone tap event as a key event, then customize the report if the column is hidden. Only an Editor or Administrator can change the report.",
     author: "Gio LaRoche",
     publishDate: "2026-12-08T17:10:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("From most viewed to most useful"),
@@ -214,7 +214,7 @@ export const guidesPartForty33: Guide[] = [
       ),
       h2("Keep it private by design"),
       p(
-        "This column counts events by page. It does not need names, health details or message text, and none of that should be added to an event to make a report richer. If a vendor proposes sending form answers into analytics, decline and point them to the [data redaction guide](/guides/using-google-analytics-data-redaction-to-keep-email-addresses-and-names-out-of-page-addresses-on-a-counseling-practice-website)."
+        "This column counts events by page. It does not need names, health details or message text, and none of that should be added to an event to make a report richer. If a vendor proposes sending form answers into analytics, decline and point them to the [data redaction guide](/guides/using-google-analytics-data-redaction-to-keep-email-addresses-and-names-out-of-page-addresses-on-a-counseling-practice-website). To see the same key events beside a source for each page, [build a free-form exploration to compare pages and sources](/guides/building-a-free-form-exploration-in-google-analytics-to-compare-pages-and-sources-for-a-primary-care-practice-website) with sessions and key events as values."
       ),
     ],
     faqs: [
@@ -362,7 +362,7 @@ export const guidesPartForty33: Guide[] = [
       "Total users is everyone who triggered any event, active users is those who engaged, new users is first-time visitors, and returning users have a previous session. They do not add up neatly: new users can exceed active users, and a short unengaged visit counts only in total users.",
     author: "Gio LaRoche",
     publishDate: "2026-12-08T18:10:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-11",
     readMinutes: 7,
     sections: [
       h2("Why the visitor count has four versions"),
@@ -410,7 +410,7 @@ export const guidesPartForty33: Guide[] = [
       ),
       h2("A note for a practice that sees patients rarely"),
       p(
-        "A family doctor's website is not visited the way a shop is. Many people come once to find a number, then not again for months. A low returning count is normal there and says little about the practice, so do not set a goal for it. For a counseling practice, a client may return to confirm a time, which the [Pages and screens report](/guides/reading-the-google-analytics-pages-and-screens-report-to-find-the-pages-visitors-view-most-on-a-primary-care-practice-website) will show as repeat page views."
+        "A family doctor's website is not visited the way a shop is. Many people come once to find a number, then not again for months. A low returning count is normal there and says little about the practice, so do not set a goal for it. For a counseling practice, a client may return to confirm a time, which the [Pages and screens report](/guides/reading-the-google-analytics-pages-and-screens-report-to-find-the-pages-visitors-view-most-on-a-primary-care-practice-website) will show as repeat page views. To see whether first-time visitors return in later weeks, [a cohort exploration](/guides/reading-a-google-analytics-cohort-exploration-to-see-whether-first-time-visitors-to-a-counseling-practice-website-come-back) groups them by first visit week and counts the ones who come back."
       ),
       p(
         "Remember that staff visits can inflate any of these figures. The [guide on excluding internal traffic](/guides/excluding-staff-and-internal-traffic-from-google-analytics-4-on-a-medical-practice-website) shows how to remove them so the counts reflect patients and not the front desk."

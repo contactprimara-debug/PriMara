@@ -806,7 +806,7 @@ export const guidesPartTwentyEight: Guide[] = [
       "A patient rights and complaint page links to the rights notice the practice already gives patients, explains in plain steps how to raise a concern with the office, and names the outside agencies a patient may also contact. Keep it short, calm and free of legal advice.",
     author: "Liam Costello",
     publishDate: "2026-10-23T09:00:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-11",
     readMinutes: 6,
     sections: [
       h2("What this page does"),
@@ -814,7 +814,7 @@ export const guidesPartTwentyEight: Guide[] = [
         "Patients who are unhappy often do not know where to take the concern. If the website offers no path, they go to a public review site or an outside agency first. A page that explains patients' rights and how to raise a problem with the practice gives them a calmer first step and shows that the office takes concerns seriously."
       ),
       p(
-        "It is a different page from the feedback and contact page described in our guide to [patient feedback and complaint contact pages](/guides/patient-feedback-and-complaint-contact-page-for-a-medical-practice-without-health-details). That guide is about the form and inbox that receives comments. This one is about publishing the rights and the process behind them."
+        "It is a different page from the feedback and contact page described in our guide to [patient feedback and complaint contact pages](/guides/patient-feedback-and-complaint-contact-page-for-a-medical-practice-without-health-details). That guide is about the form and inbox that receives comments. This one is about publishing the rights and the process behind them. The contact details that page lists should name a role rather than a person, which [naming the privacy contact by job title and phone number](/guides/naming-the-privacy-contact-by-job-title-and-phone-number-on-a-primary-care-practice-website-so-a-client-knows-whom-to-ask) explains for a primary care website."
       ),
       h2("Start with the rights the practice already shares"),
       p(
