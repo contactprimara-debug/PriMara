@@ -186,6 +186,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.9,
     },
+    // Quiz step: deliberately indexable (01a5173, 2026-07-27), so it belongs in the sitemap
+    {
+      url: `${SITE_URL}/assessment/quiz`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
 
     // ── Priority 0.75 — Specialty hub ────────────────────────────────────
     {

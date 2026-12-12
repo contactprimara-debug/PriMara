@@ -8,9 +8,9 @@
   .cb-long { display: none; }
   .cb-short { display: inline; }
   .cb { padding: 4px 8px; gap: 8px; flex-wrap: nowrap; align-items: center; bottom: calc(60px + env(safe-area-inset-bottom) + 4px); }
-  .cb-t { font-size: 15px; line-height: 1.2; flex: 1 1 auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cb-t { font-size: 16px; line-height: 1.2; flex: 1 1 auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .cb-b { flex: 0 0 auto; flex-direction: row; gap: 6px; }
-  .cb-yes, .cb-no { flex: 0 0 auto; font-size: 15px; padding: 0 12px; min-height: 40px; }
+  .cb-yes, .cb-no { flex: 0 0 auto; font-size: 16px; padding: 0 12px; min-height: 40px; }
   /* after the first scroll the notice steps aside (consent stays denied; footer "Privacy choices" reopens it) */
 
   /* footer: 2 columns, cities as one swipe row */
