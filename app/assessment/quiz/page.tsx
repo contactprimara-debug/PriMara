@@ -236,9 +236,9 @@ export default function QuizPage() {
                 ))}
               </div>
 
-              <h2 style={{ fontFamily: "system-ui, sans-serif", fontSize: "clamp(1.25rem, 3vw, 1.75rem)", color: "#ffffff", fontWeight: 600, lineHeight: 1.4, marginBottom: "48px", letterSpacing: "-0.01em" }}>
+              <h1 style={{ fontFamily: "system-ui, sans-serif", fontSize: "clamp(1.25rem, 3vw, 1.75rem)", color: "#ffffff", fontWeight: 600, lineHeight: 1.4, marginBottom: "48px", letterSpacing: "-0.01em" }}>
                 {bestPractices[bpIndex]}
-              </h2>
+              </h1>
 
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 {[
@@ -293,9 +293,9 @@ export default function QuizPage() {
           {/* ── STEP: Qualifier questions ────────────────────────── */}
           {step === "qualifier" && qualStep < 4 && (
             <div>
-              <h2 style={{ fontFamily: "system-ui, sans-serif", fontSize: "clamp(1.25rem, 3vw, 1.75rem)", color: "#ffffff", fontWeight: 600, lineHeight: 1.4, marginBottom: "40px", letterSpacing: "-0.01em" }}>
+              <h1 style={{ fontFamily: "system-ui, sans-serif", fontSize: "clamp(1.25rem, 3vw, 1.75rem)", color: "#ffffff", fontWeight: 600, lineHeight: 1.4, marginBottom: "40px", letterSpacing: "-0.01em" }}>
                 {qualifierQuestions[qualStep].question}
-              </h2>
+              </h1>
 
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 {qualifierQuestions[qualStep].options.map((option) => (
@@ -342,9 +342,9 @@ export default function QuizPage() {
           {/* ── STEP: Open text ──────────────────────────────────── */}
           {step === "qualifier" && qualStep === 4 && (
             <div>
-              <h2 style={{ fontFamily: "system-ui, sans-serif", fontSize: "clamp(1.25rem, 3vw, 1.75rem)", color: "#ffffff", fontWeight: 600, lineHeight: 1.4, marginBottom: "16px", letterSpacing: "-0.01em" }}>
+              <h1 style={{ fontFamily: "system-ui, sans-serif", fontSize: "clamp(1.25rem, 3vw, 1.75rem)", color: "#ffffff", fontWeight: 600, lineHeight: 1.4, marginBottom: "16px", letterSpacing: "-0.01em" }}>
                 Is there anything else we should know about your practice?
-              </h2>
+              </h1>
               <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9375rem", color: "var(--chalk)", lineHeight: 1.75, marginBottom: "28px", opacity: 0.75 }}>
                 Optional — but often the most valuable. What&rsquo;s driving your search for help right now?
               </p>
@@ -403,9 +403,9 @@ export default function QuizPage() {
               <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "var(--ash)", marginBottom: "32px" }}>
                 Almost done
               </p>
-              <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontStyle: "italic", fontSize: "clamp(1.75rem, 4vw, 2.5rem)", color: "var(--chalk)", fontWeight: 400, lineHeight: 1.1, marginBottom: "12px" }}>
+              <h1 style={{ fontFamily: "var(--font-display), Georgia, serif", fontStyle: "italic", fontSize: "clamp(1.75rem, 4vw, 2.5rem)", color: "var(--chalk)", fontWeight: 400, lineHeight: 1.1, marginBottom: "12px" }}>
                 Your score is ready.
-              </h2>
+              </h1>
               <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9375rem", color: "var(--ash)", lineHeight: 1.75, marginBottom: "32px" }}>
                 Where should we send your personalized practice report?
               </p>
