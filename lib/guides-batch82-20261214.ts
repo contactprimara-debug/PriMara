@@ -134,7 +134,7 @@ export const guidesPartForty45: Guide[] = [
     citations: [CFR_530],
     links: [
       g("naming-the-privacy-contact-by-job-title-and-phone-number-on-a-primary-care-practice-website-so-a-client-knows-whom-to-ask", "Naming The Privacy Contact On The Website", "Public wording for the contact by job title."),
-      g("a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details", "A One-Line Privacy Complaint Log", "Recording each complaint and its result."),
+      g("a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details", "The One-Line Privacy Complaint Log", "Recording each complaint and its result."),
       g("a-one-page-privacy-training-log-for-new-front-desk-staff-at-a-primary-care-practice", "A Privacy Training Log", "Recording who was trained and when."),
       LOC,
     ],
@@ -348,7 +348,7 @@ export const guidesPartForty45: Guide[] = [
     ],
     citations: [CFR_530],
     links: [
-      g("a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details", "A One-Line Privacy Complaint Log", "Recording each complaint and its result."),
+      g("a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details", "The One-Line Privacy Complaint Log", "Recording each complaint and its result."),
       g("patient-rights-and-complaint-process-page-for-a-primary-care-practice", "A Rights And Complaint Process Page", "Public page that points clients to the right person."),
       g("a-one-page-sanctions-note-so-staff-know-what-follows-a-privacy-policy-lapse-at-a-primary-care-practice", "A Sanctions Note For Staff", "What follows a privacy policy lapse."),
       LOC,
@@ -360,7 +360,7 @@ export const guidesPartForty45: Guide[] = [
     slug: "a-one-page-index-of-office-privacy-policies-with-the-owner-and-next-review-date-at-a-primary-care-practice",
     keyword: "index of office privacy policies with owner and review date at a primary care practice",
     category: "Checklist",
-    title: "A One-Page Index Of Office Privacy Policies",
+    title: "One-Page Index Of Office Privacy Policies",
     metaTitle: "Index Of Office Privacy Policies",
     metaDescription:
       "A one-page index listing each privacy policy at a primary care practice with its owner and next review date. Free guide. Call (561) 291-2681.",
@@ -567,7 +567,7 @@ export const guidesPartForty45: Guide[] = [
     ],
     citations: [CFR_530],
     links: [
-      g("a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details", "A One-Line Privacy Complaint Log", "Recording each complaint and its result."),
+      g("a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details", "The One-Line Privacy Complaint Log", "Recording each complaint and its result."),
       g("a-dated-version-log-for-the-notice-of-privacy-practices-so-a-primary-care-practice-can-show-which-version-was-posted-and-when", "A Dated Version Log For The Privacy Notice", "Showing which version was posted and when."),
       g("practice-closing-and-records-custodian-notice-for-a-counseling-practice-without-legal-advice", "A Records Custodian Notice", "Who holds the records if a practice closes."),
       LOC,
