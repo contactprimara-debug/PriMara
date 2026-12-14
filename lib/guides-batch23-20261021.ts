@@ -677,7 +677,7 @@ export const guidesPartTwentySix: Guide[] = [
       ),
       h3("Interpreters and rights"),
       p(
-        "Practices that receive federal funds have duties around language access under Section 1557, summarized on the HHS page about [nondiscrimination and language access](https://www.hhs.gov/civil-rights/for-individuals/section-1557/index.html). Have a lawyer or compliance advisor tell you what applies to you. Do not ask a client's family member or child to interpret."
+        "Practices that receive federal funds have duties around language access under Section 1557, summarized on the HHS page about [nondiscrimination and language access](https://www.hhs.gov/civil-rights/for-individuals/section-1557/index.html). Have a lawyer or compliance advisor tell you what applies to you. Do not ask a client's family member or child to interpret. The short desk wording for the child case is in [never asking a minor child to interpret at a primary care visit](/guides/never-asking-a-minor-child-to-interpret-at-a-primary-care-visit-the-front-desk-wording-and-the-log-entry)."
       ),
       h2("Crisis information in both languages"),
       p(

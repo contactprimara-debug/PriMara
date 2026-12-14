@@ -1267,7 +1267,7 @@ export const guidesPartTwentyNine: Guide[] = [
       ),
       h3("Give staff a status script"),
       p(
-        "When patients call for an update, staff should be able to say three things: what was sent and when, what the plan has said so far and what will happen next. Keep a simple log for each request so any team member can answer. A patient who hears specifics feels cared for, even when the news is slow, and a patient who hears only that the request is pending will call back."
+        "When patients call for an update, staff should be able to say three things: what was sent and when, what the plan has said so far and what will happen next. Keep a simple log for each request so any team member can answer. A patient who hears specifics feels cared for, even when the news is slow, and a patient who hears only that the request is pending will call back. Staff who send records to the specialist can check [when a practice may share records with another provider for treatment](/guides/when-a-primary-care-practice-may-share-records-with-another-provider-for-treatment-and-what-the-front-desk-still-checks) so the call-back and the secure route are settled first."
       ),
     ],
     faqs: [

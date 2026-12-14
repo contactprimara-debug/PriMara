@@ -361,7 +361,7 @@ export const guidesPartForty31: Guide[] = [
       ),
       h2("Why review by a qualified person matters"),
       p(
-        "Federal rules on meaningful access for people with limited English proficiency, at 45 CFR 92.201, say language assistance must be free, accurate and timely, and that machine translation must be reviewed by a qualified human translator when accuracy is essential. The rule applies to covered entities, so a practice should confirm with its own advisers whether it is covered. Either way, an unreviewed machine translation of a greeting is a poor choice, because a wrong word cannot be fixed by the caller."
+        "Federal rules on meaningful access for people with limited English proficiency, at 45 CFR 92.201, say language assistance must be free, accurate and timely, and that machine translation must be reviewed by a qualified human translator when accuracy is essential. The rule applies to covered entities, so a practice should confirm with its own advisers whether it is covered. Either way, an unreviewed machine translation of a greeting is a poor choice, because a wrong word cannot be fixed by the caller. Before the greeting promises Spanish help, check the [one-page record of which staff members are qualified bilingual staff](/guides/a-one-page-record-of-which-staff-members-are-qualified-bilingual-staff-for-client-communication-at-a-primary-care-practice) so the promise matches who is designated."
       ),
       h3("What to avoid"),
       ul(

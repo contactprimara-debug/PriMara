@@ -312,7 +312,7 @@ export const guidesPartForty5A: Guide[] = [
       ),
       h2("Do not put passwords on the sheet"),
       p(
-        "The sheet lists where logins live and who can reset them. It never contains the passwords themselves. Use a password manager for those, and list on the sheet which manager holds them and who can open it."
+        "The sheet lists where logins live and who can reset them. It never contains the passwords themselves. Use a password manager for those, and list on the sheet which manager holds them and who can open it. A second page, the [vendor review list for business associate agreements](/guides/a-one-page-list-of-website-and-software-vendors-a-primary-care-practice-reviews-for-a-business-associate-agreement), records which of these vendors could touch client information and where each signed agreement is filed."
       ),
       p(
         "Google's help on [owners and managers for a Business Profile](https://support.google.com/business/answer/3403100) explains that a profile has one primary owner and that each person should use their own Google Account instead of a shared login. Note the primary owner and a backup owner on the sheet."

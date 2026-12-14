@@ -111,7 +111,7 @@ export const guidesPartForty22: Guide[] = [
         "Most counseling practices hand over the consent form on the first day, often on a tablet in the waiting room. The client is nervous, the form is long, and the person signs without reading much of it. A short page on the website, sent with the confirmation message, lets them read the main points at home and arrive with questions."
       ),
       p(
-        "The page is a summary and says so in its first line. The signed form stays the document that counts. Your attorney or professional association decides what the form must contain; this guide only covers how to explain it clearly to a visitor."
+        "The page is a summary and says so in its first line. The signed form stays the document that counts. Your attorney or professional association decides what the form must contain; this guide only covers how to explain it clearly to a visitor. Sharing records with another provider for treatment follows a separate route, described in [what the front desk still checks before records go out](/guides/when-a-primary-care-practice-may-share-records-with-another-provider-for-treatment-and-what-the-front-desk-still-checks)."
       ),
       h2("What a professional article says the conversation should cover"),
       p(
@@ -824,7 +824,7 @@ export const guidesPartForty22: Guide[] = [
         "The federal regulation on language access, 45 CFR 92.201, says a covered entity must take reasonable steps to provide meaningful access to individuals with limited English proficiency. It says language assistance must be free of charge, accurate and timely. It also says the entity must offer a qualified interpreter, use a qualified translator when translation is required, and have a human translator review machine translation in certain situations."
       ),
       p(
-        "The regulation also restricts relying on an accompanying adult or a minor child to interpret, with narrow exceptions. Whether the rule applies to your practice and how is a question for your compliance advisor. For the page, the takeaway is practical: say the interpreter is free and say how to ask. Asking at booking whether a companion also needs help is one way to avoid that, and [a short booking question for companions](/guides/asking-whether-a-companion-or-family-member-also-needs-language-help-when-booking-a-visit-at-a-primary-care-practice) shows the wording. The notice that language help and aids are free also belongs on the website in a conspicuous place, and [where the language assistance notice goes on a practice website](/guides/where-the-notice-of-availability-of-language-assistance-services-and-auxiliary-aids-goes-on-a-primary-care-practice-website) lists the places the rule names."
+        "The regulation also restricts relying on an accompanying adult or a minor child to interpret, with narrow exceptions. Whether the rule applies to your practice and how is a question for your compliance advisor. For the page, the takeaway is practical: say the interpreter is free and say how to ask. Asking at booking whether a companion also needs help is one way to avoid that, and [a short booking question for companions](/guides/asking-whether-a-companion-or-family-member-also-needs-language-help-when-booking-a-visit-at-a-primary-care-practice) shows the wording. The notice that language help and aids are free also belongs on the website in a conspicuous place, and [where the language assistance notice goes on a practice website](/guides/where-the-notice-of-availability-of-language-assistance-services-and-auxiliary-aids-goes-on-a-primary-care-practice-website) lists the places the rule names. The wording a desk can use with a family where a child has started translating is in [never asking a minor child to interpret at a primary care visit](/guides/never-asking-a-minor-child-to-interpret-at-a-primary-care-visit-the-front-desk-wording-and-the-log-entry)."
       ),
       h2("What the page should contain"),
       table(
@@ -837,7 +837,7 @@ export const guidesPartForty22: Guide[] = [
       ),
       h3("Keep the page short and honest"),
       p(
-        "Cover only what the front desk can really deliver in Haitian Creole. If interpretation is by phone service and not in person, say so. If the form is in English only, say a staff member can help fill it in. Do not claim that every staff member speaks the language."
+        "Cover only what the front desk can really deliver in Haitian Creole. If interpretation is by phone service and not in person, say so. If the form is in English only, say a staff member can help fill it in. Do not claim that every staff member speaks the language. A written record of who is designated, for which language, is described in [a one-page record of qualified bilingual staff](/guides/a-one-page-record-of-which-staff-members-are-qualified-bilingual-staff-for-client-communication-at-a-primary-care-practice)."
       ),
       h2("Technical details that make it work"),
       ul(

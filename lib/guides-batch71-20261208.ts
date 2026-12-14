@@ -251,7 +251,7 @@ export const guidesPartForty34: Guide[] = [
         "Section 92.201 of 45 CFR says a covered entity must take reasonable steps to provide meaningful access to each individual with limited English proficiency, including companions, who is eligible to be served or likely to be affected by its health programs. Language assistance must be free of charge, accurate and timely, and must protect the privacy and independent decision-making of the person."
       ),
       p(
-        "It also says that when interpretation is required, the entity must offer a qualified interpreter, and that machine translation of critical material must be reviewed by a qualified human translator. A preference question is not a legal determination, and whether the rule covers your practice is a question for counsel. It is simply the easiest way to learn what a patient would find helpful."
+        "It also says that when interpretation is required, the entity must offer a qualified interpreter, and that machine translation of critical material must be reviewed by a qualified human translator. A preference question is not a legal determination, and whether the rule covers your practice is a question for counsel. It is simply the easiest way to learn what a patient would find helpful. If a child offers to translate at the desk, the [front desk wording and log entry for never asking a minor child to interpret](/guides/never-asking-a-minor-child-to-interpret-at-a-primary-care-visit-the-front-desk-wording-and-the-log-entry) shows what to say instead."
       ),
       h2("Wording to adapt"),
       table(
@@ -282,7 +282,7 @@ export const guidesPartForty34: Guide[] = [
         "Anything critical that was machine-translated is reviewed by a qualified person before it is sent."
       ),
       p(
-        "If the practice has no approved version in a language, say so honestly and offer an interpreter at the visit. The [Haitian Creole contact and interpreter page](/guides/haitian-creole-contact-and-interpreter-information-page-for-a-florida-primary-care-practice) shows how one practice can describe the help it offers."
+        "If the practice has no approved version in a language, say so honestly and offer an interpreter at the visit. The [Haitian Creole contact and interpreter page](/guides/haitian-creole-contact-and-interpreter-information-page-for-a-florida-primary-care-practice) shows how one practice can describe the help it offers. The staff side of that honesty is a [one-page record of qualified bilingual staff](/guides/a-one-page-record-of-which-staff-members-are-qualified-bilingual-staff-for-client-communication-at-a-primary-care-practice), which names who may give spoken help in each language."
       ),
       h2("Keep the website and the form consistent"),
       p(

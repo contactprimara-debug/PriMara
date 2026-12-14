@@ -146,7 +146,7 @@ export const guidesPartForty5C: Guide[] = [
         "Staff should not simply give the number. They should ask the patient to call the office first, so someone can name what is needed, who it is for and the safest way to send it. A script could be: 'Thanks for asking. Please call the front desk so we can tell you the best way to send that and make sure it reaches the right person.'"
       ),
       p(
-        "Faxes can be misdialed, and a paper copy can sit in a tray. The practice's privacy and security rules decide what is acceptable, so the front desk should follow the practice's written policy. The overview at [HHS on the HIPAA Privacy Rule](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html) is a starting point for the owner and compliance advisor, not a script for staff."
+        "Faxes can be misdialed, and a paper copy can sit in a tray. The practice's privacy and security rules decide what is acceptable, so the front desk should follow the practice's written policy. The overview at [HHS on the HIPAA Privacy Rule](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html) is a starting point for the owner and compliance advisor, not a script for staff. If a page does land at the wrong number, the [one-page mitigation log for a misdirected message or letter](/guides/a-one-page-mitigation-log-for-a-misdirected-message-or-letter-at-a-counseling-practice-with-no-health-details) shows what to record and what to try to undo."
       ),
       h3("If you use an online fax service"),
       p(
@@ -557,7 +557,7 @@ export const guidesPartForty5C: Guide[] = [
       ),
       h2("When a vendor asks for more access"),
       p(
-        "Sometimes a vendor asks for a higher role for a specific task, such as owner access to transfer a profile or administrator access to link another account. Ask what the task is, how long it will take and whether you can do the step yourself while they watch. If a higher role is needed, grant it for the task, write the date in your change log and lower it afterward. When an owner only needs to look at one report, [a shared view link from the Search Console Share button](/guides/sharing-a-search-console-performance-report-view-with-a-practice-owner-by-link-without-giving-account-access) avoids adding a user at all."
+        "Sometimes a vendor asks for a higher role for a specific task, such as owner access to transfer a profile or administrator access to link another account. Ask what the task is, how long it will take and whether you can do the step yourself while they watch. If a higher role is needed, grant it for the task, write the date in your change log and lower it afterward. When an owner only needs to look at one report, [a shared view link from the Search Console Share button](/guides/sharing-a-search-console-performance-report-view-with-a-practice-owner-by-link-without-giving-account-access) avoids adding a user at all. Record each vendor and its access on the [one-page vendor review list for business associate agreements](/guides/a-one-page-list-of-website-and-software-vendors-a-primary-care-practice-reviews-for-a-business-associate-agreement) so the privacy lead can see who could reach what."
       ),
     ],
     faqs: [
