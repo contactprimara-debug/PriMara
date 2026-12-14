@@ -689,7 +689,7 @@ export const guidesPartForty45: Guide[] = [
     metaDescription:
       "A short setup check so picture, sound and trained staff are ready before a video interpreter session at the front desk. Free guide. Call (561) 291-2681.",
     answer:
-      "When a practice offers video remote interpreting, 45 CFR 92.201(f) asks for real-time full-motion video and audio over a high-speed connection, a sharp image large enough to show both faces, clear audible voices, and trained users. A two-minute front desk check covers each point before the client sits down.",
+      "When a practice offers video remote interpreting, 45 CFR 92.201(f) asks for real-time full-motion video and audio over a high-speed connection, a sharp image large enough to show both faces, clear audible voices, and trained users. A short front desk check covers each point before the client sits down.",
     author: AUTHOR,
     publishDate: PUB,
     dateModified: MOD,
