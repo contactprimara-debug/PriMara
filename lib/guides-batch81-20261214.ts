@@ -200,6 +200,11 @@ export const guidesPartForty44: Guide[] = [
       p(
         "The same line is what the privacy lead needs if a client later asks for an accounting of disclosures, a request our guide on [routing an accounting of disclosures request](/guides/how-the-front-desk-routes-a-client-request-for-an-accounting-of-disclosures-at-a-primary-care-practice-without-health-details) walks through."
       ),
+      h2("Two quick examples"),
+      ul(
+        "A specialist's office asks for a recent visit note for a referred client. The desk calls back on the referral list number, confirms the referral, sends by the secure route and writes one line.",
+        "A client's employer asks for a copy of a visit note. That is not a treatment request, so the desk takes the name, says the practice will call back and passes it to the privacy lead without sending anything."
+      ),
       h2("When the answer is no, or not yet"),
       p(
         "If the request is not for treatment, the next question is whether a signed release exists and whether it covers what is being asked. The desk uses the steps in [a checklist for confirming a signed release form has every required part](/guides/a-checklist-the-front-desk-uses-to-confirm-a-signed-release-form-has-every-required-part-before-records-go-to-another-office-at-a-counseling-practice) before anything goes out."
@@ -306,6 +311,16 @@ export const guidesPartForty44: Guide[] = [
       ),
       p(
         "That last row deserves care. A website tool that measures visits should be set up so it never receives names, reasons for visits or form contents. Our guide on [handing over website, Google and ads accounts when a vendor relationship ends](/guides/handing-over-website-google-and-ads-accounts-when-a-marketing-vendor-relationship-ends) covers the exit side of the same list."
+      ),
+      h2("Reading one row in practice"),
+      p(
+        "Take the form builder behind the new client request form as an example. The row names the product, says it collects whatever a visitor types, and marks client information as yes, because a visitor could type a reason for contacting the office. That single yes is enough to send the row to the privacy lead for a decision."
+      ),
+      p(
+        "Now take the analytics tool. The row names the product, says it counts visits, and marks client information as no, with a note that it is set up so form entries, names and reasons for visits never reach it. The note matters as much as the no, because settings drift when a web editor adds a new form."
+      ),
+      p(
+        "After each decision, the privacy lead writes a date and initials in the row. If the answer was yes, the next line is the filing location of the signed agreement. If the answer was unsure, the next line is the name of whoever will ask the vendor and the date they promised to do it."
       ),
       h2("Questions to ask a vendor"),
       ol(
@@ -415,6 +430,19 @@ export const guidesPartForty44: Guide[] = [
         ["Child involved", "Yes or no. If yes, what the desk did next."],
         ["Staff role", "Front desk, nurse or other role, not a name."]
       ),
+      h2("Objections the desk hears"),
+      p(
+        "Staff mean well, and families often push back politely. Short, kind answers keep the visit moving and keep the practice on the right side of the rule."
+      ),
+      ul(
+        "We always use our daughter. Thank you for telling us. Our interpreter is free and ready, and your daughter can simply be with you.",
+        "It is faster this way. The interpreter can join in a minute, and the visit will go more smoothly for everyone.",
+        "She does not mind. We appreciate that. We still provide an interpreter at no cost so she does not have to carry this.",
+        "Our interpreter is not here today. We connect by phone or video, and we will do that now."
+      ),
+      p(
+        "The same short answers belong on the card at the desk. Everyone on every shift then says the same thing, and families hear one consistent message."
+      ),
       h2("Training the team"),
       p(
         "Put the three sentences above on a card at the desk and read them aloud at the next staff meeting. Add the date to the practice's training record, using the format in our guide on [a one-page privacy training log for new front desk staff](/guides/a-one-page-privacy-training-log-for-new-front-desk-staff-at-a-primary-care-practice)."
@@ -516,6 +544,13 @@ export const guidesPartForty44: Guide[] = [
       ),
       p(
         "The last two groups have their own rules, covered in our guides on [when an adult companion may help interpret](/guides/when-an-adult-companion-may-help-interpret-and-the-private-question-a-front-desk-asks-first-at-a-primary-care-practice) and on [never asking a child to interpret](/guides/never-asking-a-minor-child-to-interpret-at-a-primary-care-visit-the-front-desk-wording-and-the-log-entry)."
+      ),
+      h2("What proof can look like"),
+      p(
+        "The definition says the person has demonstrated proficiency to the practice. It does not hand the practice a single required test, so the practice decides what it will accept and writes that choice at the top of the record. Some practices use an assessment from an outside language service. Others use a structured conversation with a qualified interpreter who rates the person."
+      ),
+      p(
+        "Whatever the method, write down who assessed, on what date and for which language. A record that says Spanish, assessed by the office manager on a date, with no method, is thinner than one that names the method. If a staff member's skill changes, update the row on the day the practice learns of it."
       ),
       h2("Using the record day to day"),
       ol(
