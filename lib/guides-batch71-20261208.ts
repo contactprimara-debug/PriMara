@@ -190,7 +190,7 @@ export const guidesPartForty34: Guide[] = [
       ),
       h2("Pair it with the counter routine"),
       p(
-        "A screen that cannot be read and a counter that is clear work together. The [clear-counter routine](/guides/a-clear-counter-routine-so-printed-schedules-and-sign-in-notes-are-not-visible-to-people-in-a-primary-care-reception-area) covers the paper side. A short monthly check, with a different person looking each time, keeps both from slipping."
+        "A screen that cannot be read and a counter that is clear work together. The [clear-counter routine](/guides/a-clear-counter-routine-so-printed-schedules-and-sign-in-notes-are-not-visible-to-people-in-a-primary-care-reception-area) covers the paper side. A short monthly check, with a different person looking each time, keeps both from slipping. Paper that comes off the printer needs the same care as the screen, and [a paper disposal and printed schedule log for a counseling practice](/guides/a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures) shows how to track it."
       ),
       p(
         "Describe your approach honestly on the website if you mention it. State what you do, such as a screen that faces staff and locks when unattended, and avoid any promise of absolute privacy. The [guide to a no-health-details check-in note](/guides/a-privacy-note-for-the-check-in-tablet-or-kiosk-in-a-primary-care-waiting-room-that-mentions-no-health-details) shows careful wording. At the end of the day the same habits belong on a written list, as [a closing-time walk-through checklist](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening) lays out."
@@ -282,7 +282,7 @@ export const guidesPartForty34: Guide[] = [
         "Anything critical that was machine-translated is reviewed by a qualified person before it is sent."
       ),
       p(
-        "If the practice has no approved version in a language, say so honestly and offer an interpreter at the visit. The [Haitian Creole contact and interpreter page](/guides/haitian-creole-contact-and-interpreter-information-page-for-a-florida-primary-care-practice) shows how one practice can describe the help it offers. The staff side of that honesty is a [one-page record of qualified bilingual staff](/guides/a-one-page-record-of-which-staff-members-are-qualified-bilingual-staff-for-client-communication-at-a-primary-care-practice), which names who may give spoken help in each language."
+        "If the practice has no approved version in a language, say so honestly and offer an interpreter at the visit. The [Haitian Creole contact and interpreter page](/guides/haitian-creole-contact-and-interpreter-information-page-for-a-florida-primary-care-practice) shows how one practice can describe the help it offers. The staff side of that honesty is a [one-page record of qualified bilingual staff](/guides/a-one-page-record-of-which-staff-members-are-qualified-bilingual-staff-for-client-communication-at-a-primary-care-practice), which names who may give spoken help in each language. If the help is a phone interpreter line, the dial card and monthly test call in [a setup check for a phone interpreter line](/guides/a-setup-check-for-a-phone-interpreter-line-at-a-counseling-practice-so-audio-is-clear-and-staff-know-how-to-dial-it) make the offer dependable."
       ),
       h2("Keep the website and the form consistent"),
       p(

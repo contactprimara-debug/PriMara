@@ -221,7 +221,7 @@ export const guidesPartForty8: Guide[] = [
       ),
       h2("Keep the list true"),
       p(
-        "A wrong number on a contact page is worse than none. Name one person who owns the list, and review it whenever a role changes or someone leaves. The [website change request form](/guides/website-change-request-form-for-staff-at-a-medical-practice-so-edits-to-hours-providers-and-notices-reach-the-right-person) gives staff a simple way to report a change before callers find it."
+        "A wrong number on a contact page is worse than none. Name one person who owns the list, and review it whenever a role changes or someone leaves. The [website change request form](/guides/website-change-request-form-for-staff-at-a-medical-practice-so-edits-to-hours-providers-and-notices-reach-the-right-person) gives staff a simple way to report a change before callers find it. Behind the list, the billing desk needs its own routine for calls from other offices, which [what the billing desk checks before sharing information for another provider's payment](/guides/what-the-billing-desk-checks-before-sharing-information-with-another-providers-office-for-payment-at-a-primary-care-practice) sets out."
       ),
     ],
     faqs: [

@@ -190,7 +190,7 @@ export const guidesPartForty6A: Guide[] = [
       ),
       h2("The one-line note afterward"),
       p(
-        "Send one line to the team the same day: what changed, the date, the page link and the answer to the most likely patient question. Keep it in a shared folder or a pinned message so a new hire can read the last few months of changes in a minute."
+        "Send one line to the team the same day: what changed, the date, the page link and the answer to the most likely patient question. Keep it in a shared folder or a pinned message so a new hire can read the last few months of changes in a minute. When the change is to a privacy routine rather than a web page, the same habit works with [a short re-training note with the date and who was told](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice)."
       ),
       ul(
         "What changed: one sentence, no technical terms.",

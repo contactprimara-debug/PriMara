@@ -200,7 +200,7 @@ export const guidesPartForty37: Guide[] = [
         "Paragraph (e) of the rule lists limits on whom a covered entity may rely on to interpret. The text says an entity must not require an individual with limited English proficiency to provide their own interpreter or to pay for one, and must not rely on a minor child to interpret except for a temporary measure in an emergency involving an imminent threat. It also restricts relying on an adult who is not qualified, with narrow exceptions, one of which requires a private request made with a qualified interpreter present and a documented agreement."
       ),
       p(
-        "That is the reason to ask in advance. If the office learns of the need at the counter, the easy fallback is to let the family member interpret, which is the very thing the text limits. A question at booking gives the office time to arrange something better."
+        "That is the reason to ask in advance. If the office learns of the need at the counter, the easy fallback is to let the family member interpret, which is the very thing the text limits. A question at booking gives the office time to arrange something better. When the answer is a phone interpreter, [a setup check for a phone interpreter line at a counseling practice](/guides/a-setup-check-for-a-phone-interpreter-line-at-a-counseling-practice-so-audio-is-clear-and-staff-know-how-to-dial-it) helps the desk dial it without delay."
       ),
       h2("Where this fits on the website"),
       p(

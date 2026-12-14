@@ -284,7 +284,7 @@ export const guidesPartForty31: Guide[] = [
       ),
       h2("Plan for a tablet that is down"),
       p(
-        "Keep a paper alternative ready, but design it so nobody can read the previous entries. A single card to fill in and hand to the desk is safer than a sign-in sheet that lists everyone who arrived before."
+        "Keep a paper alternative ready, but design it so nobody can read the previous entries. A single card to fill in and hand to the desk is safer than a sign-in sheet that lists everyone who arrived before. Whatever paper is used for that fallback should be closed out each evening, as [a paper disposal and printed schedule log](/guides/a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures) describes."
       ),
       p(
         "Agree who restarts the tablet, who checks the timeout setting after an update and where the printed note is kept. Add the tablet to the same monthly check as the front door sign and the phone greeting."
@@ -361,7 +361,7 @@ export const guidesPartForty31: Guide[] = [
       ),
       h2("Why review by a qualified person matters"),
       p(
-        "Federal rules on meaningful access for people with limited English proficiency, at 45 CFR 92.201, say language assistance must be free, accurate and timely, and that machine translation must be reviewed by a qualified human translator when accuracy is essential. The rule applies to covered entities, so a practice should confirm with its own advisers whether it is covered. Either way, an unreviewed machine translation of a greeting is a poor choice, because a wrong word cannot be fixed by the caller. Before the greeting promises Spanish help, check the [one-page record of which staff members are qualified bilingual staff](/guides/a-one-page-record-of-which-staff-members-are-qualified-bilingual-staff-for-client-communication-at-a-primary-care-practice) so the promise matches who is designated."
+        "Federal rules on meaningful access for people with limited English proficiency, at 45 CFR 92.201, say language assistance must be free, accurate and timely, and that machine translation must be reviewed by a qualified human translator when accuracy is essential. The rule applies to covered entities, so a practice should confirm with its own advisers whether it is covered. Either way, an unreviewed machine translation of a greeting is a poor choice, because a wrong word cannot be fixed by the caller. Before the greeting promises Spanish help, check the [one-page record of which staff members are qualified bilingual staff](/guides/a-one-page-record-of-which-staff-members-are-qualified-bilingual-staff-for-client-communication-at-a-primary-care-practice) so the promise matches who is designated. Offices that rely on an outside service for some languages can use [questions to ask an interpreter service before signing](/guides/questions-to-ask-an-interpreter-service-before-a-primary-care-practice-signs-based-on-what-makes-an-interpreter-qualified) to check what makes an interpreter qualified."
       ),
       h3("What to avoid"),
       ul(

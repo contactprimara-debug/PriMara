@@ -584,7 +584,7 @@ export const guidesPartForty42: Guide[] = [
       ),
       h2("Sign it off"),
       p(
-        "At the bottom of the sheet, the person who walked it writes their initials, the date and the word Done. If something was out of place, write one line saying what and where, never who it belonged to or what it contained."
+        "At the bottom of the sheet, the person who walked it writes their initials, the date and the word Done. If something was out of place, write one line saying what and where, never who it belonged to or what it contained. A longer log of printed schedules and loose paper, showing who held each sheet and how it ended, is described in [a paper disposal and printed schedule log](/guides/a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures)."
       ),
       p(
         "A weekly look by the privacy lead keeps the habit alive. Two or three items that keep recurring tell you where the process needs a better tool, such as a locking bin closer to the printer."

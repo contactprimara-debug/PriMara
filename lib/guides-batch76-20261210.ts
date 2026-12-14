@@ -328,7 +328,7 @@ export const guidesPartForty39: Guide[] = [
         "Redesigns drop footers. Add one line to your launch checklist: confirm the notice link appears on the home page, contact page and forms page, and that every translated version still loads. Do that on a phone as well as a desktop screen. The same launch checklist can include the desk script for the private question about a companion interpreting, described in [when an adult companion may help interpret](/guides/when-an-adult-companion-may-help-interpret-and-the-private-question-a-front-desk-asks-first-at-a-primary-care-practice)."
       ),
       p(
-        "This guide describes placement only and is not legal advice. The wording of the notice and the list of languages come from your counsel and the rule."
+        "This guide describes placement only and is not legal advice. The wording of the notice and the list of languages come from your counsel and the rule. When the practice contracts with an outside service for those languages, [questions to ask an interpreter service before a primary care practice signs](/guides/questions-to-ask-an-interpreter-service-before-a-primary-care-practice-signs-based-on-what-makes-an-interpreter-qualified) gives a plain list based on the federal definition."
       ),
     ],
     faqs: [
@@ -420,7 +420,7 @@ export const guidesPartForty39: Guide[] = [
         "After the visit, note whether the aid worked, so the next booking is easier."
       ),
       p(
-        "If the practice cannot provide an aid in time, call the patient early and offer another time. Do not suggest that the companion bring their own interpreter as the plan."
+        "If the practice cannot provide an aid in time, call the patient early and offer another time. Do not suggest that the companion bring their own interpreter as the plan. If the aid is a video interpreter, the station should be tested before the visit using [a setup check before a video interpreter session](/guides/a-setup-check-before-a-video-interpreter-session-at-a-primary-care-front-desk-so-picture-sound-and-trained-staff-are-ready)."
       ),
       h2("Reading paragraph (b) as a test"),
       p(
@@ -787,7 +787,7 @@ export const guidesPartForty39: Guide[] = [
         "Posting is one duty among several. First-visit delivery, a good faith effort to obtain a written acknowledgment and joint notices are separate paragraphs, and each has its own rules for your counsel to apply."
       ),
       p(
-        "Put a recurring item on the office calendar to open the live link from a phone every quarter. A broken link on this page is easy to miss. Test the privacy contact line printed beside the notice at the same time, using the routine in [naming the privacy contact by job title and phone number](/guides/naming-the-privacy-contact-by-job-title-and-phone-number-on-a-primary-care-practice-website-so-a-client-knows-whom-to-ask)."
+        "Put a recurring item on the office calendar to open the live link from a phone every quarter. A broken link on this page is easy to miss. Test the privacy contact line printed beside the notice at the same time, using the routine in [naming the privacy contact by job title and phone number](/guides/naming-the-privacy-contact-by-job-title-and-phone-number-on-a-primary-care-practice-website-so-a-client-knows-whom-to-ask). The notice itself is one of the documents that belongs on [a one-page index of office privacy policies with owners and review dates](/guides/a-one-page-index-of-office-privacy-policies-with-the-owner-and-next-review-date-at-a-primary-care-practice)."
       ),
     ],
     faqs: [
@@ -884,7 +884,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("Retraining after a change"),
       p(
-        "Paragraph (b)(2)(i)(C) ties retraining to a material change in the policies. When the practice changes a policy that affects the front desk, add a row to the log for each affected person, and give the date of the change in the same row."
+        "Paragraph (b)(2)(i)(C) ties retraining to a material change in the policies. When the practice changes a policy that affects the front desk, add a row to the log for each affected person, and give the date of the change in the same row. A short companion note that records the change and who was told is described in [a short re-training note after the office changes a privacy routine](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice)."
       ),
       h3("Who owns the log"),
       p(
@@ -1017,7 +1017,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("Train, then test"),
       p(
-        "Run the routine in a short role play at each new hire's first week, and once a year after that. Use a made-up caller and a made-up name. Record the date on the training log."
+        "Run the routine in a short role play at each new hire's first week, and once a year after that. Use a made-up caller and a made-up name. Record the date on the training log. Billing calls from other offices fit the same role play, using the five checks in [what the billing desk checks before sharing information with another provider's office](/guides/what-the-billing-desk-checks-before-sharing-information-with-another-providers-office-for-payment-at-a-primary-care-practice)."
       ),
     ],
     faqs: [
@@ -1125,7 +1125,7 @@ export const guidesPartForty39: Guide[] = [
         "A shared spreadsheet with restricted access works, as does a page in the practice management system. Whatever the tool, limit who can open it, because the dates can reveal that someone asked."
       ),
       p(
-        "Back it up like any other practice record, and decide how long to keep it with your counsel."
+        "Back it up like any other practice record, and decide how long to keep it with your counsel. The calendar in [a retention calendar for privacy documents and logs at a counseling practice](/guides/a-one-page-retention-calendar-for-privacy-documents-and-logs-at-a-counseling-practice-so-nothing-is-discarded-before-six-years) shows one way to list each log with its first discard date."
       ),
       h2("A dry run before a real request"),
       p(

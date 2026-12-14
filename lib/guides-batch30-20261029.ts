@@ -1087,7 +1087,7 @@ export const guidesPartThirtyThree: Guide[] = [
         "Link it from the insurance page, the fees page and the first-session page, since those are where the worry arises. Our guide to [insurance verification and benefits checks for a therapy practice](/guides/insurance-verification-and-benefits-check-page-for-a-therapy-practice) shows the benefits check; this page adds the privacy side. For clients who prefer to avoid insurance, the [fees page with sliding scale, out-of-network and superbill options](/guides/therapy-practice-fees-page-sliding-scale-out-of-network-and-superbills-explained) covers private payment."
       ),
       p(
-        "Because teenagers and adults on a family plan are the readers most affected, check the page against the practice's policy on minors. The explanation in our guide to [teen therapy for parents](/guides/teen-therapy-page-for-parents-consent-confidentiality-and-logistics-without-clinical-claims) describes how to speak about confidentiality and logistics carefully."
+        "Because teenagers and adults on a family plan are the readers most affected, check the page against the practice's policy on minors. The explanation in our guide to [teen therapy for parents](/guides/teen-therapy-page-for-parents-consent-confidentiality-and-logistics-without-clinical-claims) describes how to speak about confidentiality and logistics carefully. When the practice's own billing desk shares details with another office, the checks in [what the billing desk checks before sharing information with another provider's office for payment](/guides/what-the-billing-desk-checks-before-sharing-information-with-another-providers-office-for-payment-at-a-primary-care-practice) apply."
       ),
     ],
     faqs: [

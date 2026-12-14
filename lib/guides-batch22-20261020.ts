@@ -1441,7 +1441,7 @@ export const guidesPartTwentyFive: Guide[] = [
         "Most patients who are unhappy would rather be heard than post. They write a public review when they cannot find a way to reach someone. A clearly marked feedback page gives them that way, and gives the practice a chance to put things right before the story is told in public."
       ),
       p(
-        "It has to be honest about its purpose. The page invites concerns, and it never tries to keep a patient from leaving a review. Google and the Federal Trade Commission both warn against steering unhappy patients away from review sites while sending happy ones in."
+        "It has to be honest about its purpose. The page invites concerns, and it never tries to keep a patient from leaving a review. Google and the Federal Trade Commission both warn against steering unhappy patients away from review sites while sending happy ones in. The words staff use at the counter when someone says they will complain are set out in [front desk wording for a client who says they will complain](/guides/front-desk-wording-that-reminds-staff-a-client-who-says-they-will-complain-is-never-treated-worse-at-a-counseling-practice)."
       ),
       h2("What the page should include"),
       ol(

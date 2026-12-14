@@ -117,7 +117,7 @@ export const guidesPartForty41: Guide[] = [
       ),
       h3("Write the designation down"),
       p(
-        "Paragraph (a)(2) of 164.530 adds that the practice must document the personnel designations. Keep a short page in the compliance folder with the role title, the person who holds it today, the backup and the date the website line was last checked. That page is where the answer lives when someone asks who the contact is this month."
+        "Paragraph (a)(2) of 164.530 adds that the practice must document the personnel designations. Keep a short page in the compliance folder with the role title, the person who holds it today, the backup and the date the website line was last checked. That page is where the answer lives when someone asks who the contact is this month. A one-page layout for that record, with start dates and a named backup for each role, is described in [a record naming the privacy official and the complaint contact person](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice)."
       ),
       h2("How this differs from the complaint page"),
       p(
@@ -467,7 +467,7 @@ export const guidesPartForty41: Guide[] = [
         "The question should not push toward either answer. Something like You may use our interpreter at no cost, or you may ask the person with you to help. Which would you prefer? leaves the choice with the client. Any version that suggests the interpreter is a burden, a delay or an extra charge defeats the point."
       ),
       p(
-        "If the client chooses the practice's interpreter, nothing more is needed beyond a short note, and the visit goes on with the interpreter."
+        "If the client chooses the practice's interpreter, nothing more is needed beyond a short note, and the visit goes on with the interpreter. Choosing that interpreter service carefully starts with [questions to ask an interpreter service before a primary care practice signs](/guides/questions-to-ask-an-interpreter-service-before-a-primary-care-practice-signs-based-on-what-makes-an-interpreter-qualified)."
       ),
       h2("Asking the companion"),
       p(
@@ -492,7 +492,7 @@ export const guidesPartForty41: Guide[] = [
         "Role-play the moment once with the front desk team. One person plays the client, one the companion and one the staff member. The point is to practice the sentence that invites the companion to wait while staff speak with the client, so it sounds ordinary and kind."
       ),
       p(
-        "Review the language-assistance log every month for patterns. If the same language appears often, ask whether the practice has a faster way to reach a qualified interpreter in that language."
+        "Review the language-assistance log every month for patterns. If the same language appears often, ask whether the practice has a faster way to reach a qualified interpreter in that language. When the practice's own interpreter appears on video, a quick check of picture and sound beforehand, as in [a setup check before a video interpreter session at a primary care front desk](/guides/a-setup-check-before-a-video-interpreter-session-at-a-primary-care-front-desk-so-picture-sound-and-trained-staff-are-ready), keeps the offer real."
       ),
       h3("Say it at booking too"),
       p(

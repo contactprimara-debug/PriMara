@@ -811,7 +811,7 @@ export const guidesPartTwentyEight: Guide[] = [
     sections: [
       h2("What this page does"),
       p(
-        "Patients who are unhappy often do not know where to take the concern. If the website offers no path, they go to a public review site or an outside agency first. A page that explains patients' rights and how to raise a problem with the practice gives them a calmer first step and shows that the office takes concerns seriously."
+        "Patients who are unhappy often do not know where to take the concern. If the website offers no path, they go to a public review site or an outside agency first. A page that explains patients' rights and how to raise a problem with the practice gives them a calmer first step and shows that the office takes concerns seriously. Staff should also know what to say at the counter, which [front desk wording for the moment a client says they will complain](/guides/front-desk-wording-that-reminds-staff-a-client-who-says-they-will-complain-is-never-treated-worse-at-a-counseling-practice) lays out in plain words."
       ),
       p(
         "It is a different page from the feedback and contact page described in our guide to [patient feedback and complaint contact pages](/guides/patient-feedback-and-complaint-contact-page-for-a-medical-practice-without-health-details). That guide is about the form and inbox that receives comments. This one is about publishing the rights and the process behind them. The contact details that page lists should name a role rather than a person, which [naming the privacy contact by job title and phone number](/guides/naming-the-privacy-contact-by-job-title-and-phone-number-on-a-primary-care-practice-website-so-a-client-knows-whom-to-ask) explains for a primary care website."
@@ -850,7 +850,7 @@ export const guidesPartTwentyEight: Guide[] = [
       ),
       h2("Keep the page honest and current"),
       p(
-        "Review the page every year and whenever the practice changes its notices, contacts or process. Test every phone number and email address on it, and check that the outside links still open. A complaint page with a dead number is worse than none, because it tells patients that nobody is listening. A complaint about records sent to another office is easier to answer with a note on [when a practice may share records for treatment and what the front desk still checks](/guides/when-a-primary-care-practice-may-share-records-with-another-provider-for-treatment-and-what-the-front-desk-still-checks)."
+        "Review the page every year and whenever the practice changes its notices, contacts or process. Test every phone number and email address on it, and check that the outside links still open. A complaint page with a dead number is worse than none, because it tells patients that nobody is listening. A complaint about records sent to another office is easier to answer with a note on [when a practice may share records for treatment and what the front desk still checks](/guides/when-a-primary-care-practice-may-share-records-with-another-provider-for-treatment-and-what-the-front-desk-still-checks). Each of those contact routes should match the internal record described in [a one-page record of the privacy official and the complaint contact](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice), so the page never names someone who has left."
       ),
     ],
     faqs: [

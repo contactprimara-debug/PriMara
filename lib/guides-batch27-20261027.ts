@@ -480,7 +480,7 @@ export const guidesPartThirty: Guide[] = [
         "When a counseling practice closes, retires or merges, clients have three urgent questions: when can I still be seen, where will my records be, and who can help me continue. A notice that answers those three in plain words prevents most of the distress and most of the angry phone calls that follow a closing."
       ),
       p(
-        "This guide covers the web and listing side of a closing: what to publish and what to update. Rules on how long records must be kept, who may serve as a custodian and what clients must be told in writing come from your licensing board, your professional association and state law. Ask your attorney or board before you finalize the wording."
+        "This guide covers the web and listing side of a closing: what to publish and what to update. Rules on how long records must be kept, who may serve as a custodian and what clients must be told in writing come from your licensing board, your professional association and state law. Ask your attorney or board before you finalize the wording. For the privacy logs and policy copies that the practice itself must keep for six years, [a retention calendar for privacy documents and logs](/guides/a-one-page-retention-calendar-for-privacy-documents-and-logs-at-a-counseling-practice-so-nothing-is-discarded-before-six-years) shows how to date each row."
       ),
       h2("What the notice should say"),
       table(

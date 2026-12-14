@@ -200,7 +200,7 @@ export const guidesPartForty40: Guide[] = [
         "Once a year, ask the manager to print the user list and mark each line with a role from the table. Any login without a role, and any role with more areas than the table shows, goes on a short fix list with a date and an owner."
       ),
       p(
-        "Keep the list and the yearly review in the same folder as the privacy training log. Nothing on the list needs a patient name, so it can be shared with the practice's auditor without exposing anyone."
+        "Keep the list and the yearly review in the same folder as the privacy training log. Nothing on the list needs a patient name, so it can be shared with the practice's auditor without exposing anyone. The index described in [a one-page index of office privacy policies](/guides/a-one-page-index-of-office-privacy-policies-with-the-owner-and-next-review-date-at-a-primary-care-practice) is a good place to record where that list lives and when it is next reviewed."
       ),
       h2("What to tell staff when they hit a closed door"),
       p(
@@ -321,7 +321,7 @@ export const guidesPartForty40: Guide[] = [
         "The log shows that a notice was issued on a date. It does not decide whether a change is material, and it does not draft the wording of a notice. Those steps belong to the privacy lead and the practice's attorney or association, and the log only records the result."
       ),
       p(
-        "Keep one sentence at the top of the log saying who may add a row. A log that anyone can edit stops being evidence, so give edit rights to the privacy lead and one backup, and let everyone else read it."
+        "Keep one sentence at the top of the log saying who may add a row. A log that anyone can edit stops being evidence, so give edit rights to the privacy lead and one backup, and let everyone else read it. The version log can then be listed as one row in [an index of office privacy policies with the owner and next review date](/guides/a-one-page-index-of-office-privacy-policies-with-the-owner-and-next-review-date-at-a-primary-care-practice)."
       ),
     ],
     faqs: [
@@ -543,7 +543,7 @@ export const guidesPartForty40: Guide[] = [
         "Once a month, the privacy lead reads the log from top to bottom. Two complaints in the same category in a quarter is a prompt to look at the process rather than the people. Note any change in the outcome column so the log shows what the practice learned."
       ),
       p(
-        "Keep the log in the same folder as the privacy training log and the notice version log so an auditor finds all three in one place."
+        "Keep the log in the same folder as the privacy training log and the notice version log so an auditor finds all three in one place. The same folder can also hold the page showing who held the privacy official and complaint contact roles on each date, set out in [a record naming the privacy official and the complaint contact person](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice)."
       ),
       h2("When the complaint is about the website"),
       p(

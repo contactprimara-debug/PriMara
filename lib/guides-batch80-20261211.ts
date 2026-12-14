@@ -374,7 +374,7 @@ export const guidesPartForty43: Guide[] = [
         "Section 164.508(b)(5) of the privacy rule says an individual may revoke an authorization at any time, and that the revocation must be in writing. It names two exceptions: where the practice has already taken action relying on the authorization, and certain cases tied to insurance coverage. Section 164.508(b)(6) says the practice must document and keep the signed authorization under the rule's retention provisions."
       ),
       p(
-        "The retention provision, section 164.530(j), sets six years, counted from the date the document was created or last in effect, whichever is later. A revocation is part of that paper trail, so it is kept with the release it ends."
+        "The retention provision, section 164.530(j), sets six years, counted from the date the document was created or last in effect, whichever is later. A revocation is part of that paper trail, so it is kept with the release it ends. A single calendar that lists each log and document with its first discard date is laid out in [a retention calendar for privacy documents](/guides/a-one-page-retention-calendar-for-privacy-documents-and-logs-at-a-counseling-practice-so-nothing-is-discarded-before-six-years)."
       ),
       h2("The log, step by step"),
       ol(
@@ -489,7 +489,7 @@ export const guidesPartForty43: Guide[] = [
       ),
       h3("Honest reporting is protected"),
       p(
-        "A practice that wants lapses reported quickly should say that reporting promptly is looked on well. A staff member who hides a lapse creates a bigger problem than one who reports it."
+        "A practice that wants lapses reported quickly should say that reporting promptly is looked on well. A staff member who hides a lapse creates a bigger problem than one who reports it. The same calm tone applies when a client says they will complain, as [wording that reminds staff a complaining client is never treated worse](/guides/front-desk-wording-that-reminds-staff-a-client-who-says-they-will-complain-is-never-treated-worse-at-a-counseling-practice) explains."
       ),
       h2("A small table for the record"),
       table(
@@ -513,7 +513,7 @@ export const guidesPartForty43: Guide[] = [
       ),
       h2("Put it in front of staff"),
       p(
-        "Give the note to each new staff member at orientation and to current staff once a year, and ask for a signed acknowledgment kept in the personnel file. Review the wording with counsel when the privacy policy changes, and date each version."
+        "Give the note to each new staff member at orientation and to current staff once a year, and ask for a signed acknowledgment kept in the personnel file. Review the wording with counsel when the privacy policy changes, and date each version. When a routine changes, [a short re-training note after the office changes a privacy routine](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice) records who was told and when."
       ),
       p(
         "After a lapse, the useful question is what to change so it does not repeat: a clearer routine, a different desk layout or a short refresher."
