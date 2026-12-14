@@ -949,6 +949,9 @@ export const guidesPartForty45: Guide[] = [
       p(
         "A date to review the service, such as the anniversary of the contract, belongs on the policy index. Note who owns the review and what will be asked, using the same six questions."
       ),
+      p(
+        "Keep the written answers, the date of the test call and the name of the person who signed in one folder. If the service changes its staffing, its technology or its terms, ask the same questions again and file the new answers beside the old ones, so the practice can see what changed and when."
+      ),
       h2("Common slips when choosing a service"),
       ul(
         "Accepting the word certified without asking what was tested.",
@@ -980,6 +983,10 @@ export const guidesPartForty45: Guide[] = [
       {
         q: "How often should the service be reviewed?",
         a: "At least once a year, and again if there are complaints or changes in the languages clients speak.",
+      },
+      {
+        q: "What if the service cannot answer a question?",
+        a: "Note the question and the date, ask for a written reply, and weigh the missing answer before signing. A service that cannot explain how it checks its interpreters is a signal worth recording.",
       },
     ],
     citations: [CFR_92_4, CFR_92_201],
