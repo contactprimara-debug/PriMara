@@ -367,8 +367,8 @@ export const guidesPartForty46: Guide[] = [
     citations: [CFR_530],
     links: [
       g("a-one-page-privacy-training-log-for-new-front-desk-staff-at-a-primary-care-practice", "A Privacy Training Log For New Staff", "One page, dated and signed."),
-      g("a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details", "A One-Line Complaint Log", "Date and resolution, no health details."),
-      g("a-one-page-sanctions-note-so-staff-know-what-follows-a-privacy-policy-lapse-at-a-primary-care-practice", "A One-Page Sanctions Note", "What follows a policy lapse."),
+      g("a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details", "One-Line Complaint Log", "Date and resolution, no health details."),
+      g("a-one-page-sanctions-note-so-staff-know-what-follows-a-privacy-policy-lapse-at-a-primary-care-practice", "One-Page Sanctions Note", "What follows a policy lapse."),
       LOC,
     ],
   },

@@ -588,7 +588,7 @@ export const guidesPartForty47: Guide[] = [
     citations: [CFR_530, CFR_520],
     links: [
       g("patient-rights-and-complaint-process-page-for-a-primary-care-practice", "Patient Rights And Complaint Process Page", "The web version of the card."),
-      g("a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details", "A One-Line Complaint Log", "Date and resolution, no health details."),
+      g("a-one-line-log-for-every-privacy-complaint-a-counseling-practice-receives-with-the-date-and-how-it-was-resolved-and-no-health-details", "One-Line Complaint Log", "Date and resolution, no health details."),
       g("patient-feedback-and-complaint-contact-page-for-a-medical-practice-without-health-details", "Feedback And Complaint Contact Page", "A page with no health details."),
       LOC,
     ],
