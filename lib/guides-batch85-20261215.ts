@@ -35,7 +35,7 @@ export const guidesPartForty48: Guide[] = [
     slug: "a-one-page-log-for-retiring-or-selling-an-old-office-computer-phone-or-copier-so-stored-client-information-is-removed-first-at-a-primary-care-practice",
     keyword: "log for retiring an old office computer phone or copier at a primary care practice",
     category: "Checklist",
-    title: "A One-Page Log For Retiring An Old Office Computer, Phone Or Copier",
+    title: "One-Page Log For Retiring An Old Office Computer, Phone Or Copier",
     metaTitle: "Log For Retiring An Old Office Computer",
     metaDescription:
       "One-page log so stored client information is removed before an old office computer, phone or copier is sold or given away. Call (561) 291-2681.",
@@ -143,7 +143,7 @@ export const guidesPartForty48: Guide[] = [
     ],
     citations: [CFR_310],
     links: [
-      g("a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures", "A One-Page Paper Disposal Log", "The printed side of disposal."),
+      g("a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures", "One-Page Paper Disposal Log", "The printed side of disposal."),
       g("removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice", "Removing A Former Employee's Access", "Accounts when someone leaves."),
       g("a-one-page-record-of-who-holds-keys-door-codes-and-badges-at-a-counseling-practice-so-physical-safeguards-stay-current", "Who Holds Keys, Door Codes And Badges", "Physical safeguards record."),
       LOC,
@@ -155,7 +155,7 @@ export const guidesPartForty48: Guide[] = [
     slug: "a-one-page-paper-downtime-procedure-for-the-front-desk-when-the-scheduling-or-records-system-is-unavailable-at-a-primary-care-practice",
     keyword: "paper downtime procedure for the front desk when the scheduling system is unavailable at a primary care practice",
     category: "Playbook",
-    title: "A One-Page Paper Downtime Procedure For The Front Desk",
+    title: "One-Page Paper Downtime Procedure For The Front Desk",
     metaTitle: "Paper Downtime Procedure For The Front Desk",
     metaDescription:
       "A one-page paper procedure for the front desk when the scheduling or records system is unavailable at a primary care practice. Free guide. Call (561) 291-2681.",
@@ -259,7 +259,7 @@ export const guidesPartForty48: Guide[] = [
     ],
     citations: [CFR_308],
     links: [
-      g("a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures", "A One-Page Paper Disposal Log", "Where used paper goes."),
+      g("a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures", "One-Page Paper Disposal Log", "Where used paper goes."),
       g("a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening", "A Closing-Time Walk-Through Checklist", "Evening safeguards."),
       g("what-a-medical-practice-does-when-its-website-goes-down-during-office-hours", "When The Website Goes Down", "The first steps at the front desk."),
       LOC,
@@ -271,7 +271,7 @@ export const guidesPartForty48: Guide[] = [
     slug: "a-one-page-record-that-someone-read-the-system-access-and-activity-reports-on-a-set-date-at-a-primary-care-practice",
     keyword: "record that someone reviewed system access and activity reports at a primary care practice",
     category: "Checklist",
-    title: "A One-Page Record That Someone Read The System Activity Reports",
+    title: "One-Page Record That Someone Read The System Activity Reports",
     metaTitle: "Record That Activity Reports Were Reviewed",
     metaDescription:
       "A one-page record showing who read the system access and activity reports, on what date, and what followed, at a primary care practice. Call (561) 291-2681.",
@@ -379,7 +379,7 @@ export const guidesPartForty48: Guide[] = [
     links: [
       g("a-role-based-list-of-what-each-job-at-a-primary-care-front-desk-may-open-in-the-patient-record-so-access-stays-limited-to-what-the-job-needs", "A Role-Based Access List", "What each job may open."),
       g("a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice", "Naming The Privacy Official", "Whom to tell."),
-      g("a-one-page-mitigation-log-for-a-misdirected-message-or-letter-at-a-counseling-practice-with-no-health-details", "A One-Page Mitigation Log", "For a misdirected message."),
+      g("a-one-page-mitigation-log-for-a-misdirected-message-or-letter-at-a-counseling-practice-with-no-health-details", "One-Page Mitigation Log", "For a misdirected message."),
       LOC,
     ],
   },
