@@ -374,7 +374,7 @@ export const guidesPartForty6A: Guide[] = [
       ),
       h2("Wording and placement"),
       p(
-        "Place the date near the top, under the title, in plain words: 'Last reviewed: November 2026.' Use 'Last reviewed' when you checked the page and changed nothing, and 'Last updated' when text changed. Do not add a date to a page you have not looked at."
+        "Place the date near the top, under the title, in plain words: 'Last reviewed: November 2026.' Use 'Last reviewed' when you checked the page and changed nothing, and 'Last updated' when text changed. Do not add a date to a page you have not looked at. The same habit helps with privacy policy pages, and [a routine for noticing a change in the privacy rules](/guides/a-routine-for-noticing-a-change-in-the-privacy-rules-and-who-updates-the-office-policy-at-a-primary-care-practice) describes who checks them and who rewrites them when a rule changes."
       ),
       p(
         "On guides and articles, a clear author line goes well with the date, as covered in [author byline and editorial standards for a practice blog](/guides/author-byline-and-editorial-standards-page-for-a-medical-practice-blog). Together they show who stands behind the page and when."

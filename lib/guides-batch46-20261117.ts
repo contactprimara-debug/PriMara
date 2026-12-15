@@ -473,7 +473,7 @@ export const guidesPartForty9: Guide[] = [
       ),
       h2("Where the notice goes"),
       p(
-        "Place it directly above or beside the email address on the contact page, in the same type size as the surrounding text, and repeat a one-line version under the contact form. The [contact page guide](/guides/what-to-put-on-a-medical-practice-contact-page) lists what else belongs on the page, and the [confirmation email wording guide](/guides/contact-form-confirmation-email-wording-for-a-primary-care-practice-without-health-details) shows how the same message can carry into the automatic reply."
+        "Place it directly above or beside the email address on the contact page, in the same type size as the surrounding text, and repeat a one-line version under the contact form. The [contact page guide](/guides/what-to-put-on-a-medical-practice-contact-page) lists what else belongs on the page, and the [confirmation email wording guide](/guides/contact-form-confirmation-email-wording-for-a-primary-care-practice-without-health-details) shows how the same message can carry into the automatic reply. For people who prefer paper, [a printed how-to-complain card that points to the privacy contact](/guides/a-printed-how-to-complain-card-for-the-waiting-room-of-a-primary-care-practice-that-points-to-the-privacy-contact) gives the same contact in the waiting room."
       ),
       p(
         "Staff email follows the same habit. Use the template in our [email signature and footer guide](/guides/email-signature-and-confidentiality-footer-for-medical-practice-staff) so every reply points back to the phone number and avoids health details."

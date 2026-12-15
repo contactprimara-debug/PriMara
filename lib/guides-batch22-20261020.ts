@@ -1464,7 +1464,7 @@ export const guidesPartTwentyFive: Guide[] = [
       ),
       h2("Handle the reply with care"),
       p(
-        "Staff replying to a complaint must not confirm that the person is a patient in any public place, and must not discuss care by email. A good reply says thank you, offers a call from a named person and gives a number. The same discipline applies when a complaint turns up as a public review; see our guide on [responding to a negative patient review](/guides/how-to-respond-to-a-negative-patient-review)."
+        "Staff replying to a complaint must not confirm that the person is a patient in any public place, and must not discuss care by email. A good reply says thank you, offers a call from a named person and gives a number. The same discipline applies when a complaint turns up as a public review; see our guide on [responding to a negative patient review](/guides/how-to-respond-to-a-negative-patient-review). The privacy side of a complaint can also be handed out on paper, as [a printed how-to-complain card for the waiting room](/guides/a-printed-how-to-complain-card-for-the-waiting-room-of-a-primary-care-practice-that-points-to-the-privacy-contact) shows."
       ),
       p(
         "If the patient later agrees that the problem was resolved, you may kindly ask whether they would consider updating the review. Our page on [asking a patient to update or remove a review](/guides/how-to-ask-a-patient-to-update-or-remove-a-google-review-after-you-resolve-the-problem) describes how to do that without pressure."

@@ -687,7 +687,7 @@ export const guidesPartThirtyFive: Guide[] = [
     sections: [
       h2("The rule in one sentence"),
       p(
-        "Google asks that a profile name reflect the business's real-world name, as customers know it from signage, stationery and the website. Anything added to help the listing rank is outside that rule. Read Google's current guidelines before you edit, because the wording is updated from time to time, and this guide is a plain-language summary rather than a replacement for them."
+        "Google asks that a profile name reflect the business's real-world name, as customers know it from signage, stationery and the website. Anything added to help the listing rank is outside that rule. Read Google's current guidelines before you edit, because the wording is updated from time to time, and this guide is a plain-language summary rather than a replacement for them. For a group practice, the choice also includes whether each clinician has a profile, covered in [practitioner profile versus practice profile on Google](/guides/individual-practitioner-profile-versus-the-practice-profile-on-google-for-a-counseling-practice-with-several-clinicians)."
       ),
       p(
         "Medical practices feel the temptation more than most. A name like Smith Family Medicine looks short next to competitors who write Best Primary Care Doctor West Palm Beach Walk-Ins. Copying that is the fast way to a suspension, and the profile that wins the fight is usually the one that stays."
@@ -774,7 +774,7 @@ export const guidesPartThirtyFive: Guide[] = [
     sections: [
       h2("A small field with real consequences"),
       p(
-        "The website field on a Google Business Profile is one of the most-tapped buttons on the listing. Where it lands decides whether a patient finds the phone number, the hours and the next step, or has to dig through a menu on a small screen. Most practices set it once, to the home page, and never think about it again."
+        "The website field on a Google Business Profile is one of the most-tapped buttons on the listing. Where it lands decides whether a patient finds the phone number, the hours and the next step, or has to dig through a menu on a small screen. Most practices set it once, to the home page, and never think about it again. Practices with several clinicians also decide whether each one has a profile of their own, which [practitioner profile versus practice profile on Google](/guides/individual-practitioner-profile-versus-the-practice-profile-on-google-for-a-counseling-practice-with-several-clinicians) explains from Google's published guidelines."
       ),
       p(
         "That is fine for a one-office practice with a clear home page. It is a problem for a practice with two offices, where the profile for one office sends people to a page that talks about both."

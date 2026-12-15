@@ -1055,7 +1055,7 @@ export const guidesPartThirtySeven: Guide[] = [
         ["Consistency", "A local number is easy to repeat everywhere. Toll-free numbers often differ between listings."],
       ),
       p(
-        "Patients searching for a nearby doctor expect a nearby number. A local number reinforces the sense that the office is where the map says it is. A toll-free number does not hurt on its own, but it can raise a question about whether the office is a real storefront. If the number on the site is a personal cell, a [separate business phone line for a solo therapist](/guides/separate-business-phone-line-for-a-solo-therapist-instead-of-a-personal-cell-number-on-the-website-and-google-profile) is usually the better first step."
+        "Patients searching for a nearby doctor expect a nearby number. A local number reinforces the sense that the office is where the map says it is. A toll-free number does not hurt on its own, but it can raise a question about whether the office is a real storefront. If the number on the site is a personal cell, a [separate business phone line for a solo therapist](/guides/separate-business-phone-line-for-a-solo-therapist-instead-of-a-personal-cell-number-on-the-website-and-google-profile) is usually the better first step. Whichever number is chosen, the profile rules also bar numbers or links that redirect to a different business, as [redirecting numbers and landing page links on a Google profile](/guides/why-a-redirecting-phone-number-or-landing-page-link-breaks-google-profile-phone-rules-and-what-a-medical-practice-uses-for-call-tracking-instead) explains."
       ),
       h2("What to do on the Google profile"),
       p(

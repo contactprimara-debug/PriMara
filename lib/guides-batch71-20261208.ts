@@ -150,7 +150,7 @@ export const guidesPartForty34: Guide[] = [
       ),
       h2("What the rule says"),
       p(
-        "Under 45 CFR 164.530(c), a covered entity must have appropriate administrative, technical and physical safeguards to protect the privacy of protected health information, and must reasonably safeguard it from intentional or unintentional disclosures that violate the rules. Positioning a screen is a physical safeguard, and locking it is a technical one. The wording leaves the details to the practice, so agree the specifics with your privacy officer."
+        "Under 45 CFR 164.530(c), a covered entity must have appropriate administrative, technical and physical safeguards to protect the privacy of protected health information, and must reasonably safeguard it from intentional or unintentional disclosures that violate the rules. Positioning a screen is a physical safeguard, and locking it is a technical one. The wording leaves the details to the practice, so agree the specifics with your privacy officer. Physical safeguards also include who can enter the room at all, which [a one-page record of keys, door codes and badges](/guides/a-one-page-record-of-who-holds-keys-door-codes-and-badges-at-a-counseling-practice-so-physical-safeguards-stay-current) helps an office keep current."
       ),
       h2("Step one: face the screen away from the counter"),
       ul(

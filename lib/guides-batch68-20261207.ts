@@ -277,7 +277,7 @@ export const guidesPartForty31: Guide[] = [
       ),
       h2("The rule behind it"),
       p(
-        "Federal rules at 45 CFR 164.530(c) ask a covered entity to keep administrative, technical and physical safeguards for protected health information, to reasonably guard against uses or disclosures that break the rules and to reasonably limit incidental ones. A screen timeout, a facing direction and a plain note are small examples of exactly those three kinds of safeguard."
+        "Federal rules at 45 CFR 164.530(c) ask a covered entity to keep administrative, technical and physical safeguards for protected health information, to reasonably guard against uses or disclosures that break the rules and to reasonably limit incidental ones. A screen timeout, a facing direction and a plain note are small examples of exactly those three kinds of safeguard. The same reasonable-safeguards idea reaches the front door, so [a one-page record of who holds keys, door codes and badges](/guides/a-one-page-record-of-who-holds-keys-door-codes-and-badges-at-a-counseling-practice-so-physical-safeguards-stay-current) is a useful companion for the physical side."
       ),
       p(
         "Your overall check-in routine should read the same on the website and at the desk, so link the two. The [waiting room and check-in expectations page](/guides/waiting-room-and-check-in-expectations-page-for-a-primary-care-practice) and the [curbside check-in wording](/guides/curbside-or-parking-lot-check-in-by-text-or-phone-wording-page-for-a-primary-care-practice-without-health-details) cover the other doors a patient might use. Test the tablet with a staff member once a month, looking only at what an onlooker could see."

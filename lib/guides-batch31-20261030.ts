@@ -1311,7 +1311,7 @@ export const guidesPartThirtyFour: Guide[] = [
         ["Print flyers or a referral card", "A separate forwarding number can work, with the source named in your sheet."]
       ),
       p(
-        "Our guide to [fixing inconsistent name, address and phone details](/guides/nap-consistency-what-breaks-it-and-how-to-fix-it) explains why one number per place matters. If a tracking number has to appear on the profile, Google lets you add it as an additional number, not the primary one."
+        "Our guide to [fixing inconsistent name, address and phone details](/guides/nap-consistency-what-breaks-it-and-how-to-fix-it) explains why one number per place matters. If a tracking number has to appear on the profile, Google lets you add it as an additional number, not the primary one. The profile rule itself, including what Google says about redirecting numbers and links, is read line by line in [why a redirecting phone number or landing page link breaks Google profile phone rules](/guides/why-a-redirecting-phone-number-or-landing-page-link-breaks-google-profile-phone-rules-and-what-a-medical-practice-uses-for-call-tracking-instead)."
       ),
       h2("Count calls without extra numbers"),
       ul(

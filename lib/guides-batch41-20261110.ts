@@ -162,7 +162,7 @@ export const guidesPartForty4: Guide[] = [
     sections: [
       h2("The details a vendor should never change alone"),
       p(
-        "A marketing vendor with access to your website and Google profile can fix a typo in a minute. The same access can put a wrong phone number on every page in the same minute. Most vendors mean well, and most of these mistakes are copy-and-paste slips, not bad faith."
+        "A marketing vendor with access to your website and Google profile can fix a typo in a minute. The same access can put a wrong phone number on every page in the same minute. Most vendors mean well, and most of these mistakes are copy-and-paste slips, not bad faith. One slip worth blocking in writing is a tracking number or short link replacing the real one, which [why a redirecting phone number breaks Google profile phone rules](/guides/why-a-redirecting-phone-number-or-landing-page-link-breaks-google-profile-phone-rules-and-what-a-medical-practice-uses-for-call-tracking-instead) explains."
       ),
       p(
         "Five kinds of facts decide whether a patient reaches you, and each should need a yes before it changes."

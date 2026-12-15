@@ -364,7 +364,7 @@ export const guidesPartForty43: Guide[] = [
     sections: [
       h2("When a client changes their mind about a release"),
       p(
-        "A client signs a release so the practice can share information with a named person or office. Later the client decides they no longer want that. The practice needs one clear routine so the change reaches everyone who sends records, on the same day."
+        "A client signs a release so the practice can share information with a named person or office. Later the client decides they no longer want that. The practice needs one clear routine so the change reaches everyone who sends records, on the same day. Staff who hand over a record at the counter should check identity and authority first, as [what the front desk checks when a person comes in person to pick up a record](/guides/what-the-front-desk-checks-when-a-person-comes-in-person-to-pick-up-a-record-or-letter-at-a-counseling-practice) describes."
       ),
       p(
         "This guide describes a front desk log for that moment. It is general operations guidance for the people at the desk, not legal advice, and the practice's privacy lead or counsel should confirm the final wording. It contains no client details, and the log it describes should not either."
@@ -473,7 +473,7 @@ export const guidesPartForty43: Guide[] = [
       ),
       h2("What the rule requires"),
       p(
-        "Section 164.530(e)(1) says a covered entity must have and apply appropriate sanctions against members of its workforce who fail to comply with its privacy policies and procedures or with the privacy rule. Section 164.530(e)(2) says the practice must document the sanctions it applies, if any, as part of its required documentation."
+        "Section 164.530(e)(1) says a covered entity must have and apply appropriate sanctions against members of its workforce who fail to comply with its privacy policies and procedures or with the privacy rule. Section 164.530(e)(2) says the practice must document the sanctions it applies, if any, as part of its required documentation. Someone has to apply those consequences consistently, and [a plain-words job description for the privacy official](/guides/a-one-page-plain-words-job-description-for-the-privacy-official-at-a-primary-care-practice) lists that duty alongside the others the role carries."
       ),
       p(
         "Under section 164.530(j), that documentation is kept for six years from the date it was created or last in effect, whichever is later. The rule leaves the form of the sanctions to the practice, so the note is where the practice says its own approach."

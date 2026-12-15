@@ -269,7 +269,7 @@ export const guidesPartForty40: Guide[] = [
         "Paragraph (b)(1)(viii) says the notice must contain the date on which it is first in effect, and that date may not be earlier than the date the notice is printed or otherwise published. Paragraph (b)(3) says the practice must promptly revise and distribute its notice whenever there is a material change to the uses or disclosures, the individual's rights, the practice's legal duties or other privacy practices stated in the notice."
       ),
       p(
-        "The same paragraph adds that, except when required by law, a material change may not be put into practice before the effective date of the notice that reflects it. Paragraph (e) then requires the practice to retain copies of the notices it has issued, as documentation under 164.530(j)."
+        "The same paragraph adds that, except when required by law, a material change may not be put into practice before the effective date of the notice that reflects it. Paragraph (e) then requires the practice to retain copies of the notices it has issued, as documentation under 164.530(j). Someone also has to notice the change in law in the first place, and [a routine for noticing a change in the privacy rules](/guides/a-routine-for-noticing-a-change-in-the-privacy-rules-and-who-updates-the-office-policy-at-a-primary-care-practice) names who watches and who updates."
       ),
       h2("What one line of the log holds"),
       p(
@@ -373,7 +373,7 @@ export const guidesPartForty40: Guide[] = [
     sections: [
       h2("Two choices most request forms leave out"),
       p(
-        "Many practices have a records request form that asks for a name, a date of birth and a signature. It rarely asks the two questions clients most often care about: in what form do they want the copy, and does it go to them or to somebody else?"
+        "Many practices have a records request form that asks for a name, a date of birth and a signature. It rarely asks the two questions clients most often care about: in what form do they want the copy, and does it go to them or to somebody else? When the client collects the copy in person instead, [what the front desk checks at an in-person pickup](/guides/what-the-front-desk-checks-when-a-person-comes-in-person-to-pick-up-a-record-or-letter-at-a-counseling-practice) covers the counter routine."
       ),
       p(
         "Leaving those out means a follow-up call for every request, and a client who wanted a file on a phone ends up with an envelope. The access rule, 45 CFR 164.524, speaks to both choices, so the form can ask once and be done."
@@ -543,7 +543,7 @@ export const guidesPartForty40: Guide[] = [
         "Once a month, the privacy lead reads the log from top to bottom. Two complaints in the same category in a quarter is a prompt to look at the process rather than the people. Note any change in the outcome column so the log shows what the practice learned."
       ),
       p(
-        "Keep the log in the same folder as the privacy training log and the notice version log so an auditor finds all three in one place. The same folder can also hold the page showing who held the privacy official and complaint contact roles on each date, set out in [a record naming the privacy official and the complaint contact person](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice)."
+        "Keep the log in the same folder as the privacy training log and the notice version log so an auditor finds all three in one place. The same folder can also hold the page showing who held the privacy official and complaint contact roles on each date, set out in [a record naming the privacy official and the complaint contact person](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice). The person who keeps that log usually holds the privacy role, and [a plain-words job description for the privacy official](/guides/a-one-page-plain-words-job-description-for-the-privacy-official-at-a-primary-care-practice) puts the duty in writing."
       ),
       h2("When the complaint is about the website"),
       p(

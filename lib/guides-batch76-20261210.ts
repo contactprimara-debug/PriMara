@@ -314,7 +314,7 @@ export const guidesPartForty39: Guide[] = [
         "Paragraph (c)(1) asks for the notice on an annual basis to participants, beneficiaries, enrollees and applicants of the health program, and paragraph (c)(2) asks for it on request. For a practice that sees the same patients year after year, the annual step needs an owner and a date on the calendar."
       ),
       p(
-        "Paragraph (d) then describes two options that count as compliance with respect to an individual. Under the first, the practice offers the person each year a chance to opt out of receiving the notice in their primary language and through auxiliary aids. The rule says the practice may not make any aid or benefit depend on that decision. It must tell the person they can still get the notice on request, and that opting out does not waive their right to language assistance or auxiliary aids. It must also document the opt out for that year, and it may not treat silence as an opt out."
+        "Paragraph (d) then describes two options that count as compliance with respect to an individual. Under the first, the practice offers the person each year a chance to opt out of receiving the notice in their primary language and through auxiliary aids. The rule says the practice may not make any aid or benefit depend on that decision. It must tell the person they can still get the notice on request, and that opting out does not waive their right to language assistance or auxiliary aids. It must also document the opt out for that year, and it may not treat silence as an opt out. Where a client hears about those services and still says no, [one dated line recording the declined interpreter offer](/guides/recording-when-a-client-declines-the-offered-interpreter-at-a-primary-care-practice-in-one-dated-line-with-who-made-the-offer) keeps the office record clear without asking for a reason."
       ),
       p(
         "Under the second option, the practice documents the person's primary language and any appropriate auxiliary aids. It then either provides all materials and communications in that language and format, or provides the notice in that language and format in every communication on the paragraph (c)(5) list."
@@ -776,7 +776,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("When the notice changes"),
       p(
-        "When the notice is revised, paragraph (c)(2)(iv) says the revised version must be available on request and the posting updated. Keep the old version with its dates, since the practice must keep copies of notices it issued."
+        "When the notice is revised, paragraph (c)(2)(iv) says the revised version must be available on request and the posting updated. Keep the old version with its dates, since the practice must keep copies of notices it issued. When the revision comes from a change in law, [a routine for noticing a change in the privacy rules](/guides/a-routine-for-noticing-a-change-in-the-privacy-rules-and-who-updates-the-office-policy-at-a-primary-care-practice) shows who spots it and who updates the policy and the posting."
       ),
       h3("A change checklist"),
       p(
@@ -839,7 +839,7 @@ export const guidesPartForty39: Guide[] = [
     sections: [
       h2("Training that cannot be shown did not happen"),
       p(
-        "A new front desk hire spends the first week learning the schedule, the phones and the insurance cards. Privacy training often happens in the middle of that, in a hallway or over a shift, and nobody writes it down."
+        "A new front desk hire spends the first week learning the schedule, the phones and the insurance cards. Privacy training often happens in the middle of that, in a hallway or over a shift, and nobody writes it down. Many offices add a yearly session for everyone as well, and [an annual privacy refresher agenda with the date and who attended](/guides/an-annual-privacy-refresher-agenda-for-a-counseling-practice-front-desk-with-the-date-and-who-attended) shows one way to run and record it."
       ),
       p(
         "A year later, no one can say when it happened or what it covered. The rule asks for documentation, and a one-page log is the lightest way to have it."
@@ -884,7 +884,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("Retraining after a change"),
       p(
-        "Paragraph (b)(2)(i)(C) ties retraining to a material change in the policies. When the practice changes a policy that affects the front desk, add a row to the log for each affected person, and give the date of the change in the same row. A short companion note that records the change and who was told is described in [a short re-training note after the office changes a privacy routine](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice)."
+        "Paragraph (b)(2)(i)(C) ties retraining to a material change in the policies. When the practice changes a policy that affects the front desk, add a row to the log for each affected person, and give the date of the change in the same row. A short companion note that records the change and who was told is described in [a short re-training note after the office changes a privacy routine](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice). Training is one of the jobs the privacy official owns, and [a plain-words job description for the privacy official](/guides/a-one-page-plain-words-job-description-for-the-privacy-official-at-a-primary-care-practice) shows how to write that down."
       ),
       h3("Who owns the log"),
       p(
@@ -959,7 +959,7 @@ export const guidesPartForty39: Guide[] = [
     sections: [
       h2("The call that sounds right"),
       p(
-        "A counseling practice front desk gets calls from people who sound calm and certain: a parent, a spouse, an employer, an insurer. A confident voice is not verification. The practice needs a small routine that every staff member runs the same way."
+        "A counseling practice front desk gets calls from people who sound calm and certain: a parent, a spouse, an employer, an insurer. A confident voice is not verification. The practice needs a small routine that every staff member runs the same way. Staff keep that routine sharp when it is reviewed on a set date, as [an annual privacy refresher agenda with the date and who attended](/guides/an-annual-privacy-refresher-agenda-for-a-counseling-practice-front-desk-with-the-date-and-who-attended) lays out."
       ),
       p(
         "The aim is not suspicion. It is a habit that protects a client from a stranger and protects staff from guessing."
@@ -1132,7 +1132,7 @@ export const guidesPartForty39: Guide[] = [
         "Create a dummy entry with a made-up name and push it through every column. Check that each role knows its step and that the due date is easy to see from across a desk."
       ),
       p(
-        "After any staffing change, re-run the dry run once. The log fails when the person who owned it leaves and nobody picks it up. If a due date is missed, the staff note on [what follows a privacy policy lapse](/guides/a-one-page-sanctions-note-so-staff-know-what-follows-a-privacy-policy-lapse-at-a-primary-care-practice) says who decides what happens next and what gets written down."
+        "After any staffing change, re-run the dry run once. The log fails when the person who owned it leaves and nobody picks it up. If a due date is missed, the staff note on [what follows a privacy policy lapse](/guides/a-one-page-sanctions-note-so-staff-know-what-follows-a-privacy-policy-lapse-at-a-primary-care-practice) says who decides what happens next and what gets written down. A person who comes to the counter for the record in hand needs a different check, set out in [what the front desk checks at an in-person pickup](/guides/what-the-front-desk-checks-when-a-person-comes-in-person-to-pick-up-a-record-or-letter-at-a-counseling-practice)."
       ),
     ],
     faqs: [
