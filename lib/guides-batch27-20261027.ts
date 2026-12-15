@@ -1204,7 +1204,7 @@ export const guidesPartThirty: Guide[] = [
         "A sample structure is a heading for each situation followed by one or two sentences. Start with the practice's own conduct, since that is what clients worry about most: the practice does not record sessions unless the client has given written permission for a specific purpose. Then explain what clients may do."
       ),
       p(
-        "Give the reason in a sentence. Recordings can be copied, shared or stored on devices that others use, and they may change the way a session feels for the client or the clinician. If the policy forbids client recording, say it respectfully and offer an alternative such as taking notes at the end of a session or asking the clinician to summarize."
+        "Give the reason in a sentence. Recordings can be copied, shared or stored on devices that others use, and they may change the way a session feels for the client or the clinician. If the policy forbids client recording, say it respectfully and offer an alternative such as taking notes at the end of a session or asking the clinician to summarize. Any computer or phone that ever held a saved recording should be wiped before it leaves the office, and a [one-page log for retiring an old office computer, phone or copier](/guides/a-one-page-log-for-retiring-or-selling-an-old-office-computer-phone-or-copier-so-stored-client-information-is-removed-first-at-a-primary-care-practice) records who did it."
       ),
       h2("Cover video sessions"),
       ul(

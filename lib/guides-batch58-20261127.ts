@@ -124,7 +124,7 @@ export const guidesPartForty21: Guide[] = [
       ),
       h2("Where the answers go and who sees them"),
       p(
-        "State only what your office really does. If answers go to the secure patient portal, say so and link to it. If a paper copy is handed over at the desk, say who will scan it. Link to your Notice of Privacy Practices by name rather than summarizing it, because a summary can drift away from the real document."
+        "State only what your office really does. If answers go to the secure patient portal, say so and link to it. If a paper copy is handed over at the desk, say who will scan it. Link to your Notice of Privacy Practices by name rather than summarizing it, because a summary can drift away from the real document. Check that no line on the questionnaire or its consent asks the client to waive privacy rights in order to be seen, as [why an intake form never asks a client to waive privacy rights](/guides/why-an-intake-form-never-asks-a-client-to-waive-privacy-rights-as-a-condition-of-care-and-a-quick-check-for-the-wording-at-a-counseling-practice) explains."
       ),
       ul(
         "Do not ask patients to email completed forms.",

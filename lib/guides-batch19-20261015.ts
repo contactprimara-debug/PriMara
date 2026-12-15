@@ -684,7 +684,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       ),
       h3("Keep the URL clean"),
       p(
-        "The page address should be simple, such as /thank-you, with no query string that carries a name, a phone number or a reason for contact. Personal data in a URL is stored in server logs, analytics and referrer headers. Our guide to [HIPAA-safe tracking for a medical website](/guides/hipaa-safe-tracking-for-a-medical-website) explains why that matters."
+        "The page address should be simple, such as /thank-you, with no query string that carries a name, a phone number or a reason for contact. Personal data in a URL is stored in server logs, analytics and referrer headers. Our guide to [HIPAA-safe tracking for a medical website](/guides/hipaa-safe-tracking-for-a-medical-website) explains why that matters. The form behind the thank-you page also sends its data somewhere, so list that inbox or sheet on a [plain-words inventory of where client information lives in a small practice](/guides/a-plain-words-inventory-of-where-client-information-lives-in-a-small-practice-as-the-first-page-of-a-security-risk-analysis)."
       ),
       h2("Count the page, not the button"),
       p(

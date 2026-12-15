@@ -402,7 +402,7 @@ export const guidesPartForty2: Guide[] = [
         "Most practice sites grow by accident. A provider joins and gets a page. A service is added, a form is replaced, a blog goes quiet. Years later nobody can say how many pages exist, which ones still matter, or which two say the same thing in slightly different words."
       ),
       p(
-        "A page inventory fixes that with a single sheet. It does not need software, and it does not need to be perfect. It needs to be complete enough that someone new can answer: what is this page for, and who looks after it?"
+        "A page inventory fixes that with a single sheet. It does not need software, and it does not need to be perfect. It needs to be complete enough that someone new can answer: what is this page for, and who looks after it? The practice's records need a similar map, and [a plain-words inventory of where client information lives](/guides/a-plain-words-inventory-of-where-client-information-lives-in-a-small-practice-as-the-first-page-of-a-security-risk-analysis) lists the places client information is kept, not only the website pages."
       ),
       h2("Get the list of pages first"),
       p(
