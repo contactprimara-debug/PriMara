@@ -419,7 +419,7 @@ export const guidesPartForty42: Guide[] = [
     sections: [
       h2("Why check before sending"),
       p(
-        "A client signs a release so records can go to another office, such as a new doctor or a school. The form then lands on the front desk. Sending records on a form that is missing a part is the kind of mistake that is hard to undo, so a short checklist at the point of release is worth the minute it takes. For packets that go to the same office every week, [a one-page standard protocol for routine disclosures](/guides/a-one-page-standard-protocol-for-routine-disclosures-to-the-same-lab-or-specialist-a-primary-care-practice-sends-the-same-items-to-each-week) lists what is normally sent and who checks it."
+        "A client signs a release so records can go to another office, such as a new doctor or a school. The form then lands on the front desk. Sending records on a form that is missing a part is the kind of mistake that is hard to undo, so a short checklist at the point of release is worth the minute it takes. For packets that go to the same office every week, [a one-page standard protocol for routine disclosures](/guides/a-one-page-standard-protocol-for-routine-disclosures-to-the-same-lab-or-specialist-a-primary-care-practice-sends-the-same-items-to-each-week) lists what is normally sent and who checks it. Before anything is shared, the office also confirms who is signing in to its own systems, as [a one-page note on how the office confirms who is signing in](/guides/a-one-page-note-on-how-the-office-confirms-the-person-signing-in-to-a-shared-system-is-who-they-claim-to-be-at-a-primary-care-practice) describes."
       ),
       p(
         "This page restates the checklist idea from 45 CFR 164.508 in plain words. It is not legal advice. Staff who are unsure whether a form is valid should hand it to the privacy lead before anything is sent."
@@ -542,7 +542,7 @@ export const guidesPartForty42: Guide[] = [
         "Section 164.530(c) of the privacy rule says a covered practice must have in place appropriate administrative, technical and physical safeguards to protect the privacy of protected health information. It must reasonably safeguard that information from intentional or unintentional uses or disclosures that break the rule."
       ),
       p(
-        "Paragraph (c)(2)(ii) goes further. It says the practice must reasonably safeguard the information to limit incidental uses or disclosures that happen alongside an otherwise permitted one. In an office, that last sentence is mostly about what can be seen or overheard at the desk. The same safeguard thinking applies to doors, and [a one-page record of who holds keys, door codes and badges](/guides/a-one-page-record-of-who-holds-keys-door-codes-and-badges-at-a-counseling-practice-so-physical-safeguards-stay-current) shows who could have been in the office when the walk-through finds something out."
+        "Paragraph (c)(2)(ii) goes further. It says the practice must reasonably safeguard the information to limit incidental uses or disclosures that happen alongside an otherwise permitted one. In an office, that last sentence is mostly about what can be seen or overheard at the desk. The same safeguard thinking applies to doors, and [a one-page record of who holds keys, door codes and badges](/guides/a-one-page-record-of-who-holds-keys-door-codes-and-badges-at-a-counseling-practice-so-physical-safeguards-stay-current) shows who could have been in the office when the walk-through finds something out. A visitor sheet left on the counter belongs in the locked drawer too, and [a visitor sign-in sheet record](/guides/a-one-page-record-of-when-the-visitor-sign-in-sheet-was-replaced-and-where-old-sheets-are-kept-at-a-primary-care-practice) shows how to log where each old sheet went."
       ),
       h2("Why the end of the day"),
       p(
@@ -598,7 +598,7 @@ export const guidesPartForty42: Guide[] = [
       ),
       h3("Review it with the team"),
       p(
-        "Once a quarter, walk the list with the whole front desk and ask what is missing. The best additions come from the people who close the office, such as a spot where papers pile up or a door that does not latch."
+        "Once a quarter, walk the list with the whole front desk and ask what is missing. The best additions come from the people who close the office, such as a spot where papers pile up or a door that does not latch. If the walk finds a lock or door that is failing, [a one-page record of lock, door and wall repairs](/guides/a-one-page-record-of-repairs-to-locks-doors-and-walls-that-protect-client-records-at-a-counseling-practice-with-the-date-and-who-approved) keeps the date of the repair and who approved it."
       ),
       h2("Handling a found problem"),
       p(

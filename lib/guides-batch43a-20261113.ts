@@ -158,7 +158,7 @@ export const guidesPartForty6A: Guide[] = [
     sections: [
       h2("Why the front desk needs to know first"),
       p(
-        "Patients rarely read a website change notice, but they do act on what the page says. If the hours, a provider, a form or a phone number changed and the front desk learns about it from a confused patient, the first answer is usually wrong or hesitant."
+        "Patients rarely read a website change notice, but they do act on what the page says. If the hours, a provider, a form or a phone number changed and the front desk learns about it from a confused patient, the first answer is usually wrong or hesitant. The same short-note habit works for office security, as [a one-page security reminder note](/guides/a-one-page-security-reminder-note-the-privacy-official-sends-to-all-staff-with-the-date-and-who-received-it-at-a-primary-care-practice) shows."
       ),
       p(
         "A short huddle fixes that. It takes less time than one phone call, and it turns the person answering the phone into the practice's best check that the page is right."

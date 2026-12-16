@@ -166,7 +166,7 @@ export const guidesPartForty39: Guide[] = [
     sections: [
       h2("A request most front desks have never seen"),
       p(
-        "Most primary care front desks handle appointments, forms and insurance cards all day, and an accounting of disclosures request is unusual enough that the first one sits on a desk while staff wonder what it is. The cost of that confusion is a missed date."
+        "Most primary care front desks handle appointments, forms and insurance cards all day, and an accounting of disclosures request is unusual enough that the first one sits on a desk while staff wonder what it is. The cost of that confusion is a missed date. Confirming who is asking works the same way for staff signing in to a system, as [a one-page note on confirming who is signing in](/guides/a-one-page-note-on-how-the-office-confirms-the-person-signing-in-to-a-shared-system-is-who-they-claim-to-be-at-a-primary-care-practice) explains."
       ),
       p(
         "The rule, 45 CFR 164.528, says an individual may receive an accounting of disclosures the practice made during the six years before the request, or a shorter period if the individual asks for one. The accounting is a list of certain disclosures, not a copy of the chart."
@@ -839,7 +839,7 @@ export const guidesPartForty39: Guide[] = [
     sections: [
       h2("Training that cannot be shown did not happen"),
       p(
-        "A new front desk hire spends the first week learning the schedule, the phones and the insurance cards. Privacy training often happens in the middle of that, in a hallway or over a shift, and nobody writes it down. Many offices add a yearly session for everyone as well, and [an annual privacy refresher agenda with the date and who attended](/guides/an-annual-privacy-refresher-agenda-for-a-counseling-practice-front-desk-with-the-date-and-who-attended) shows one way to run and record it."
+        "A new front desk hire spends the first week learning the schedule, the phones and the insurance cards. Privacy training often happens in the middle of that, in a hallway or over a shift, and nobody writes it down. Many offices add a yearly session for everyone as well, and [an annual privacy refresher agenda with the date and who attended](/guides/an-annual-privacy-refresher-agenda-for-a-counseling-practice-front-desk-with-the-date-and-who-attended) shows one way to run and record it. Day one should also include how passwords begin and change, as described in [a staff password note](/guides/a-one-page-note-on-how-new-staff-passwords-are-created-and-changed-and-who-may-never-be-told-them-at-a-primary-care-practice)."
       ),
       p(
         "A year later, no one can say when it happened or what it covered. The rule asks for documentation, and a one-page log is the lightest way to have it."
@@ -959,7 +959,7 @@ export const guidesPartForty39: Guide[] = [
     sections: [
       h2("The call that sounds right"),
       p(
-        "A counseling practice front desk gets calls from people who sound calm and certain: a parent, a spouse, an employer, an insurer. A confident voice is not verification. The practice needs a small routine that every staff member runs the same way. Staff keep that routine sharp when it is reviewed on a set date, as [an annual privacy refresher agenda with the date and who attended](/guides/an-annual-privacy-refresher-agenda-for-a-counseling-practice-front-desk-with-the-date-and-who-attended) lays out."
+        "A counseling practice front desk gets calls from people who sound calm and certain: a parent, a spouse, an employer, an insurer. A confident voice is not verification. The practice needs a small routine that every staff member runs the same way. Staff keep that routine sharp when it is reviewed on a set date, as [an annual privacy refresher agenda with the date and who attended](/guides/an-annual-privacy-refresher-agenda-for-a-counseling-practice-front-desk-with-the-date-and-who-attended) lays out. The same instinct applies to staff signing in to a shared system, which [a note on how the office confirms who is signing in to a shared system](/guides/a-one-page-note-on-how-the-office-confirms-the-person-signing-in-to-a-shared-system-is-who-they-claim-to-be-at-a-primary-care-practice) covers."
       ),
       p(
         "The aim is not suspicion. It is a habit that protects a client from a stranger and protects staff from guessing."

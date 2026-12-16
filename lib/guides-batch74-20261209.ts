@@ -454,7 +454,7 @@ export const guidesPartForty37: Guide[] = [
     sections: [
       h2("A choice, offered before it is needed"),
       p(
-        "Many counseling clients arrive already tense. Being asked to confirm an address, an insurance detail or a reason for coming while strangers sit a few feet away can make that worse. A practice does not need a remodel to help. It needs a clearly offered option and a place to use it."
+        "Many counseling clients arrive already tense. Being asked to confirm an address, an insurance detail or a reason for coming while strangers sit a few feet away can make that worse. A practice does not need a remodel to help. It needs a clearly offered option and a place to use it. If the private room needs a new door or lock, [a record of repairs to locks, doors and walls](/guides/a-one-page-record-of-repairs-to-locks-doors-and-walls-that-protect-client-records-at-a-counseling-practice-with-the-date-and-who-approved) keeps a dated note of who approved the work."
       ),
       p(
         "This guide describes that option for a reception area. It is operational wording, not legal advice, and it works alongside the spoken routine in [a routine for how front desk staff say names and reasons aloud](/guides/a-routine-for-how-front-desk-staff-say-names-and-reasons-for-visits-aloud-in-a-primary-care-reception-area)."

@@ -453,7 +453,7 @@ export const guidesPartThirtyEight: Guide[] = [
     sections: [
       h2("Why the inbox matters more than the dashboard"),
       p(
-        "Most practices set up Search Console once and never open it again. The service then sends email when something needs attention, but only to the addresses on the property. If that address belonged to a former web developer, a staff member who left, or a shared mailbox nobody reads, the warning goes nowhere and the first sign of trouble is a drop in calls."
+        "Most practices set up Search Console once and never open it again. The service then sends email when something needs attention, but only to the addresses on the property. If that address belonged to a former web developer, a staff member who left, or a shared mailbox nobody reads, the warning goes nowhere and the first sign of trouble is a drop in calls. The same idea applies inside the office, where [a one-page record for watching failed sign-ins](/guides/a-one-page-record-of-who-watches-repeated-failed-sign-ins-on-the-records-system-and-what-they-do-at-a-counseling-practice) names who looks at repeated failed sign-ins on the records system."
       ),
       p(
         "The fix is simple and takes ten minutes: decide who should receive the emails, confirm they do, and write down what each type means and who acts on it."

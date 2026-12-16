@@ -58,7 +58,7 @@ export const guidesPartForty34: Guide[] = [
         "Paragraph (c) of 45 CFR 164.530 says a covered entity must have appropriate administrative, technical and physical safeguards to protect the privacy of protected health information. It adds that the entity must reasonably safeguard that information from any intentional or unintentional use or disclosure that violates the rules, and must limit incidental uses or disclosures made as part of an otherwise permitted use."
       ),
       p(
-        "The key word is reasonable. The text does not demand a perfect office. It asks the practice to take sensible, ordinary steps, and a tidy counter is as ordinary as steps get. Questions about what your own office needs belong with your privacy officer or counsel, and this page only offers a routine to discuss with them."
+        "The key word is reasonable. The text does not demand a perfect office. It asks the practice to take sensible, ordinary steps, and a tidy counter is as ordinary as steps get. Questions about what your own office needs belong with your privacy officer or counsel, and this page only offers a routine to discuss with them. Visitors such as delivery and repair staff sign a separate sheet rather than the counter notes, and [a record of when the visitor sign-in sheet was replaced and where old sheets are kept](/guides/a-one-page-record-of-when-the-visitor-sign-in-sheet-was-replaced-and-where-old-sheets-are-kept-at-a-primary-care-practice) shows how to track it."
       ),
       h2("The five-part routine"),
       ol(
@@ -150,7 +150,7 @@ export const guidesPartForty34: Guide[] = [
       ),
       h2("What the rule says"),
       p(
-        "Under 45 CFR 164.530(c), a covered entity must have appropriate administrative, technical and physical safeguards to protect the privacy of protected health information, and must reasonably safeguard it from intentional or unintentional disclosures that violate the rules. Positioning a screen is a physical safeguard, and locking it is a technical one. The wording leaves the details to the practice, so agree the specifics with your privacy officer. Physical safeguards also include who can enter the room at all, which [a one-page record of keys, door codes and badges](/guides/a-one-page-record-of-who-holds-keys-door-codes-and-badges-at-a-counseling-practice-so-physical-safeguards-stay-current) helps an office keep current."
+        "Under 45 CFR 164.530(c), a covered entity must have appropriate administrative, technical and physical safeguards to protect the privacy of protected health information, and must reasonably safeguard it from intentional or unintentional disclosures that violate the rules. Positioning a screen is a physical safeguard, and locking it is a technical one. The wording leaves the details to the practice, so agree the specifics with your privacy officer. Physical safeguards also include who can enter the room at all, which [a one-page record of keys, door codes and badges](/guides/a-one-page-record-of-who-holds-keys-door-codes-and-badges-at-a-counseling-practice-so-physical-safeguards-stay-current) helps an office keep current. A locked screen only helps if the password behind it stays private, and [a note on how staff passwords are created, changed and kept private](/guides/a-one-page-note-on-how-new-staff-passwords-are-created-and-changed-and-who-may-never-be-told-them-at-a-primary-care-practice) sets out who may never be told one."
       ),
       h2("Step one: face the screen away from the counter"),
       ul(

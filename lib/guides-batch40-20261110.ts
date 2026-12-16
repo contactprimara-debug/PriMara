@@ -723,7 +723,7 @@ export const guidesPartForty3: Guide[] = [
       ),
       h3("Yearly content review"),
       p(
-        "Read each main page aloud. Check the hours, providers, services and insurance against what the office does today. The counseling version of this review is in our [annual website content review checklist](/guides/annual-website-content-review-checklist-for-a-counseling-practice), and most of it applies to primary care too. Add the [annual provider name and license check](/guides/annual-check-of-provider-names-titles-and-license-details-on-a-primary-care-practice-website-against-the-state-licensing-lookup) as its own line with a named owner."
+        "Read each main page aloud. Check the hours, providers, services and insurance against what the office does today. The counseling version of this review is in our [annual website content review checklist](/guides/annual-website-content-review-checklist-for-a-counseling-practice), and most of it applies to primary care too. Add the [annual provider name and license check](/guides/annual-check-of-provider-names-titles-and-license-details-on-a-primary-care-practice-website-against-the-state-licensing-lookup) as its own line with a named owner. Add a line for [a one-page yearly look-back at office systems](/guides/a-one-page-yearly-look-back-that-records-what-changed-in-the-office-systems-and-whether-the-security-routines-still-fit-at-a-counseling-practice) so the office also reviews what changed in its systems each year."
       ),
       h2("Keep it on one page"),
       p(

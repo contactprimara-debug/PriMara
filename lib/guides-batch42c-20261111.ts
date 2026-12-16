@@ -502,7 +502,7 @@ export const guidesPartForty5C: Guide[] = [
     sections: [
       h2("The rule: lowest level that works"),
       p(
-        "When a vendor or new staff member says 'I need access,' the easy answer is the highest level. That is also the riskiest one. A person with full control can remove you, delete data or change settings you will not notice. The goal is to give each person only what the job needs, and to keep the top roles with the practice."
+        "When a vendor or new staff member says 'I need access,' the easy answer is the highest level. That is also the riskiest one. A person with full control can remove you, delete data or change settings you will not notice. The goal is to give each person only what the job needs, and to keep the top roles with the practice. Limiting access goes together with watching it, and [a one-page record of who watches failed sign-ins](/guides/a-one-page-record-of-who-watches-repeated-failed-sign-ins-on-the-records-system-and-what-they-do-at-a-counseling-practice) names the person who reviews repeated failed sign-ins."
       ),
       p(
         "Each Google tool has its own role names. They look similar and mean different things, so here they are one tool at a time."

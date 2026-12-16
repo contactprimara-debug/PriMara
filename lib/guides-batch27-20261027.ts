@@ -477,7 +477,7 @@ export const guidesPartThirty: Guide[] = [
     sections: [
       h2("The notice clients need most"),
       p(
-        "When a counseling practice closes, retires or merges, clients have three urgent questions: when can I still be seen, where will my records be, and who can help me continue. A notice that answers those three in plain words prevents most of the distress and most of the angry phone calls that follow a closing."
+        "When a counseling practice closes, retires or merges, clients have three urgent questions: when can I still be seen, where will my records be, and who can help me continue. A notice that answers those three in plain words prevents most of the distress and most of the angry phone calls that follow a closing. Where records are kept in a locked room, [a record of repairs to locks, doors and walls that protect client records](/guides/a-one-page-record-of-repairs-to-locks-doors-and-walls-that-protect-client-records-at-a-counseling-practice-with-the-date-and-who-approved) shows how to document each repair."
       ),
       p(
         "This guide covers the web and listing side of a closing: what to publish and what to update. Rules on how long records must be kept, who may serve as a custodian and what clients must be told in writing come from your licensing board, your professional association and state law. Ask your attorney or board before you finalize the wording. For the privacy logs and policy copies that the practice itself must keep for six years, [a retention calendar for privacy documents and logs](/guides/a-one-page-retention-calendar-for-privacy-documents-and-logs-at-a-counseling-practice-so-nothing-is-discarded-before-six-years) shows how to date each row."
@@ -746,7 +746,7 @@ export const guidesPartThirty: Guide[] = [
     sections: [
       h2("Why clients text, and why the practice needs a policy"),
       p(
-        "Most clients are used to texting their dentist, their hair stylist and their friends. When they join a counseling practice, many assume the same habit works there. Some send a long message after a hard day. Some send a cancellation at midnight and expect an answer. Without a stated policy, each clinician handles it differently, and clients hear mixed messages."
+        "Most clients are used to texting their dentist, their hair stylist and their friends. When they join a counseling practice, many assume the same habit works there. Some send a long message after a hard day. Some send a cancellation at midnight and expect an answer. Without a stated policy, each clinician handles it differently, and clients hear mixed messages. For the staff side, [a one-page text, email or call note for staff](/guides/a-one-page-note-on-when-staff-may-email-or-text-an-appointment-detail-and-when-they-pick-up-the-phone-instead-at-a-counseling-practice) tells the front desk when to send a message and when to pick up the phone."
       ),
       p(
         "A clear page does not make the practice cold. It makes the practice dependable, because clients learn what will be answered, when and how."

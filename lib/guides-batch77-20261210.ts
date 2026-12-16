@@ -150,7 +150,7 @@ export const guidesPartForty40: Guide[] = [
     sections: [
       h2("Why a list by job beats a list by person"),
       p(
-        "A front desk changes more often than a clinical team does. People are hired, move to billing, cover a vacation and leave. If access is set person by person, nobody can say later why a particular login could open a particular screen."
+        "A front desk changes more often than a clinical team does. People are hired, move to billing, cover a vacation and leave. If access is set person by person, nobody can say later why a particular login could open a particular screen. This list says what each job may open, and [a record of who approved each person's access](/guides/a-one-page-record-of-who-approved-each-persons-access-to-the-records-system-and-the-date-it-changed-at-a-primary-care-practice) shows who agreed to each person's access and when it changed."
       ),
       p(
         "The minimum necessary standard in 45 CFR 164.514(d) takes a different approach. It asks the practice to identify classes of workforce members who need access to protected health information to carry out their duties, and for each class, the categories of information they need and any conditions on that access."

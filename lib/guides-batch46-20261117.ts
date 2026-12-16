@@ -441,7 +441,7 @@ export const guidesPartForty9: Guide[] = [
     sections: [
       h2("Why a practice needs a short email notice"),
       p(
-        "Patients will use whatever channel is easiest. If the contact page offers an email address with no guidance, some will write about symptoms, test results or medications, and expect a clinical answer. The office then faces messages it did not plan to receive, about matters that are not safe to handle that way."
+        "Patients will use whatever channel is easiest. If the contact page offers an email address with no guidance, some will write about symptoms, test results or medications, and expect a clinical answer. The office then faces messages it did not plan to receive, about matters that are not safe to handle that way. Staff need the same line drawn inside the office, and [a one-page note on when staff may email or text an appointment detail](/guides/a-one-page-note-on-when-staff-may-email-or-text-an-appointment-detail-and-when-they-pick-up-the-phone-instead-at-a-counseling-practice) turns it into a card for the front desk."
       ),
       p(
         "A short notice sets expectations in advance. It protects the patient, because they are told where urgent things go, and it protects the front desk, because the page has already said what the inbox is for. HHS addresses email between providers and patients in its HIPAA FAQ, and the notice here is a plain-language version of the habit that guidance encourages: think about what you send and receive by email."

@@ -513,7 +513,7 @@ export const guidesPartForty43: Guide[] = [
       ),
       h2("Put it in front of staff"),
       p(
-        "Give the note to each new staff member at orientation and to current staff once a year, and ask for a signed acknowledgment kept in the personnel file. Review the wording with counsel when the privacy policy changes, and date each version. When a routine changes, [a short re-training note after the office changes a privacy routine](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice) records who was told and when."
+        "Give the note to each new staff member at orientation and to current staff once a year, and ask for a signed acknowledgment kept in the personnel file. Review the wording with counsel when the privacy policy changes, and date each version. When a routine changes, [a short re-training note after the office changes a privacy routine](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice) records who was told and when. Regular reminders also help, and [a one-page security reminder note to staff](/guides/a-one-page-security-reminder-note-the-privacy-official-sends-to-all-staff-with-the-date-and-who-received-it-at-a-primary-care-practice) shows how to record who received each one."
       ),
       p(
         "After a lapse, the useful question is what to change so it does not repeat: a clearer routine, a different desk layout or a short refresher."
