@@ -45,17 +45,6 @@ const inputStyle: React.CSSProperties = {
   outline: "none",
 };
 
-const selectStyle: React.CSSProperties = {
-  ...inputStyle,
-  cursor: "pointer",
-  appearance: "none",
-  backgroundImage:
-    "url(\"data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235c5650' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\")",
-  backgroundRepeat: "no-repeat",
-  backgroundPosition: "right 14px center",
-  paddingRight: "40px",
-};
-
 export default function ContactSection() {
   const router = useRouter();
   const [state, setState] = useState<ContactState>(initialState);
@@ -189,7 +178,7 @@ export default function ContactSection() {
 
                   {/* Field 1: Full Name */}
                   <Field>
-                    <FieldLabel htmlFor="name">Full Name *</FieldLabel>
+                    <FieldLabel htmlFor="name">Name *</FieldLabel>
                     <input
                       id="name"
                       name="name"
@@ -197,20 +186,6 @@ export default function ContactSection() {
                       required
                       autoComplete="name"
                       placeholder="Your name"
-                      style={inputStyle}
-                    />
-                  </Field>
-
-                  {/* Field 2: Practice Name — required by submitContact */}
-                  <Field>
-                    <FieldLabel htmlFor="practiceName">Practice Name *</FieldLabel>
-                    <input
-                      id="practiceName"
-                      name="practiceName"
-                      type="text"
-                      required
-                      autoComplete="organization"
-                      placeholder="Your practice name"
                       style={inputStyle}
                     />
                   </Field>
@@ -231,25 +206,8 @@ export default function ContactSection() {
                       className="text-xs"
                       style={{ color: "var(--color-text-muted)", fontFamily: "var(--font-mono)" }}
                     >
-                      We&apos;ll call to confirm your consultation.
+                      We&apos;ll call you back to book your free audit.
                     </p>
-                  </Field>
-
-                  {/* Field 4: Reason for Contact */}
-                  <Field>
-                    <FieldLabel htmlFor="reason">Reason for Contact (optional)</FieldLabel>
-                    <select
-                      id="reason"
-                      name="reason"
-                      defaultValue=""
-                      style={selectStyle}
-                    >
-                      <option value="">Select a reason…</option>
-                      <option value="Request a Free Practice Audit">Request a Free Practice Audit</option>
-                      <option value="Learn About Our Services">Learn About Our Services</option>
-                      <option value="Pricing and Packages">Pricing and Packages</option>
-                      <option value="General Inquiry">General Inquiry</option>
-                    </select>
                   </Field>
 
                   {/* Error message */}

@@ -1,3 +1,4 @@
+import HeroLeadForm from "@/components/HeroLeadForm";
 import type { Metadata } from "next";
 import React from "react";
 import Link from "next/link";
@@ -111,15 +112,13 @@ export default function HomePage() {
             <p className="rh-lead rh-up" style={{ animationDelay: "0.06s" }}>
               More patient calls and forms from Google search, AI answers and your Google Business Profile. Healthcare practices only.
             </p>
-            <div className="rh-cta-row rh-up" style={{ animationDelay: "0.1s" }}>
-              <a href="#contact-form" className="rh-btn" data-cta="home-hero-book">
-                Book a call <span aria-hidden="true">↗</span>
+            <HeroLeadForm />
+            <div className="rh-cta-row rh-up rh-cta-row-sm" style={{ animationDelay: "0.1s" }}>
+              <a href={`tel:${siteConfig.phone}`} className="rh-call" data-cta="home-hero-call">
+                <span>Or call now</span> <b className="rh-nowrap">{siteConfig.phoneDisplay.replace(/ /g, "\u00A0")}</b>
               </a>
-              <a href="#how" className="rh-link" data-cta="home-hero-explore">
+              <a href="#how" className="rh-link rh-hide-phone" data-cta="home-hero-explore">
                 See how it works <span aria-hidden="true">↓</span>
-              </a>
-              <a href={`tel:${siteConfig.phone}`} className="rh-link rh-nowrap" data-cta="home-hero-call">
-                Call {siteConfig.phoneDisplay.replace(/ /g, "\u00A0")}
               </a>
             </div>
           </div>
