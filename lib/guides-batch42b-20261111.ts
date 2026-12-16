@@ -502,7 +502,7 @@ export const guidesPartForty5B: Guide[] = [
       ),
       h2("When there is no staging copy"),
       p(
-        "Some small sites have none. In that case ask for three things: a backup first, the change made outside office hours, and a check of the phone number, form and key pages right afterward. Our guide on [backups, uptime monitoring and maintenance](/guides/website-backups-uptime-monitoring-and-maintenance-for-a-medical-practice) covers what a basic maintenance setup should include."
+        "Some small sites have none. In that case ask for three things: a backup first, the change made outside office hours, and a check of the phone number, form and key pages right afterward. Our guide on [backups, uptime monitoring and maintenance](/guides/website-backups-uptime-monitoring-and-maintenance-for-a-medical-practice) covers what a basic maintenance setup should include. The same ask applies to the records system, where [a one-page record of the date the office checked that a backup copy can be opened](/guides/a-one-page-record-of-the-date-the-office-checked-that-a-backup-copy-of-the-records-can-be-opened-at-a-primary-care-practice) shows what a real check looks like."
       ),
       h2("What a good test on staging looks like"),
       ul(

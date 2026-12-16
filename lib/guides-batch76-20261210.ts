@@ -900,7 +900,7 @@ export const guidesPartForty39: Guide[] = [
         "Policies. Paragraph (j)(1)(i) requires the policies and procedures themselves to be maintained in written or electronic form."
       ),
       p(
-        "A new front desk hire does not need those three records in hand on the first day. They do need to know who the privacy lead is, where a complaint goes, and that the practice keeps a written record of the answer. Add that as a topic label on the training log so it is covered and dated."
+        "A new front desk hire does not need those three records in hand on the first day. They do need to know who the privacy lead is, where a complaint goes, and that the practice keeps a written record of the answer. Add that as a topic label on the training log so it is covered and dated. Before the first sign-in is turned on, [the one-page check made before a new hire is given access](/guides/a-one-page-check-made-before-a-new-hire-is-given-access-to-the-records-system-and-who-signs-it-at-a-primary-care-practice) records that the introduction was done and who signed it."
       ),
       p(
         "Paragraph (g) adds that the practice may not intimidate, threaten, coerce, discriminate against or retaliate against anyone for exercising a right or filing a complaint. Tell new staff this in the first week, since the front desk is often where a complaint is first spoken. A practice can also give staff a short note on what follows a lapse, which [a one-page sanctions note for a privacy policy lapse](/guides/a-one-page-sanctions-note-so-staff-know-what-follows-a-privacy-policy-lapse-at-a-primary-care-practice) describes."

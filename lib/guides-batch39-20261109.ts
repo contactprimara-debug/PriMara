@@ -93,7 +93,7 @@ export const guidesPartForty2: Guide[] = [
         "A new office manager usually inherits the practice's online presence by accident. Someone says the login is on a sticky note, or that a former employee set it up. Three weeks later a form stops emailing the front desk, or the Google profile shows the wrong holiday hours, and nobody knows who can fix it."
       ),
       p(
-        "The fix is cheap and takes under an hour. Write a single page that says where each piece lives, who owns it and what the new manager is expected to do with it. Then add them to each tool under their own name. The map is what makes the next handoff easy too. The same page should also name a [backup person for the website, Google profile and phones](/guides/named-backup-person-for-the-website-google-profile-and-phone-system-when-the-office-manager-is-out-for-a-week) for the weeks the manager is away."
+        "The fix is cheap and takes under an hour. Write a single page that says where each piece lives, who owns it and what the new manager is expected to do with it. Then add them to each tool under their own name. The map is what makes the next handoff easy too. The same page should also name a [backup person for the website, Google profile and phones](/guides/named-backup-person-for-the-website-google-profile-and-phone-system-when-the-office-manager-is-out-for-a-week) for the weeks the manager is away. Anything the new manager finds missing while writing it can go on [a one-page list of the risks found, who fixes each and when](/guides/a-one-page-list-of-the-risks-the-office-found-who-fixes-each-and-the-date-it-was-fixed-at-a-counseling-practice), which keeps the first month's discoveries from getting lost."
       ),
       h2("The one-page map"),
       p(

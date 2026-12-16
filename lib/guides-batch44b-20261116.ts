@@ -112,7 +112,7 @@ export const guidesPartForty7B: Guide[] = [
       ),
       h2("The first week after"),
       p(
-        "Watch the calls and form requests against a normal week. A sudden drop is a signal to run the checks above again; the guide on [what to check in the first hour when calls or traffic drop](/guides/what-to-check-in-the-first-hour-when-calls-or-traffic-drop-on-a-medical-practice-website) is the next step. Only cancel the old host once everything has worked for a full week and you have a backup copy of the old site."
+        "Watch the calls and form requests against a normal week. A sudden drop is a signal to run the checks above again; the guide on [what to check in the first hour when calls or traffic drop](/guides/what-to-check-in-the-first-hour-when-calls-or-traffic-drop-on-a-medical-practice-website) is the next step. Only cancel the old host once everything has worked for a full week and you have a backup copy of the old site. Before any move, [a record that a backup copy of the records can be opened](/guides/a-one-page-record-of-the-date-the-office-checked-that-a-backup-copy-of-the-records-can-be-opened-at-a-primary-care-practice) confirms there is a copy worth having if something is lost along the way."
       ),
     ],
     faqs: [

@@ -273,7 +273,7 @@ export const guidesPartForty7A: Guide[] = [
       ),
       h3("Access that is safe to share"),
       p(
-        "Do not hand over the manager's personal login. Add the backup as a separate user with the right level, as Google explains in its help page on managing profile owners and managers, linked below. The guide on [which access level to give a vendor or staff member](/guides/which-access-level-to-give-a-vendor-or-staff-member-on-google-business-profile-search-console-and-google-analytics) covers the levels, and the NIST small business page is a good reminder to use individual accounts, not one shared password."
+        "Do not hand over the manager's personal login. Add the backup as a separate user with the right level, as Google explains in its help page on managing profile owners and managers, linked below. The guide on [which access level to give a vendor or staff member](/guides/which-access-level-to-give-a-vendor-or-staff-member-on-google-business-profile-search-console-and-google-analytics) covers the levels, and the NIST small business page is a good reminder to use individual accounts, not one shared password. The same reasoning covers the records system, where [a one-page note on how staff reach records when the usual sign-in is not working](/guides/a-one-page-note-on-how-staff-reach-records-during-an-emergency-when-the-usual-sign-in-is-not-working-at-a-primary-care-practice) names who may use an emergency route and how it is written down."
       ),
       h2("Three checks the backup runs each day"),
       ol(
