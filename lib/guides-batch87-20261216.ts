@@ -100,6 +100,10 @@ export const guidesPartForty50: Guide[] = [
         "Check the adviser's phone number answers.",
         "Check every computer has the page nearby, printed or saved where staff can find it quickly."
       ),
+      h2("What the adviser should supply"),
+      p(
+        "Before the page is final, ask the adviser for three things: the exact steps for each type of computer in the office, a direct phone number that is answered during office hours and a plain-words description of what a mistaken click can look like on the screen. Paste all three onto the page. A staff member under stress should not have to decide which steps apply to which machine."
+      ),
     ],
     faqs: [
       {
@@ -198,6 +202,10 @@ export const guidesPartForty50: Guide[] = [
       h2("A filled example"),
       p(
         "A new billing clerk starts on the first of the month. The owner approves read access to the billing screens and the schedule, and nothing in the clinical notes. The office manager sets it up the same day. Three months later the clerk covers the front desk for a week, so the owner approves the schedule edit rights for those days only, and the line shows the start and end dates. The review in the next quarter finds the edit rights were switched off on time."
+      ),
+      h2("Start with one week of work"),
+      p(
+        "If the office has never kept this page, start with the current staff. List each person, what they can open today and who is willing to say that access is right. Some lines will not match the role list, and those are the first fixes. Once the list is current, only changes need new lines, so the page stays short and stays true."
       ),
     ],
     faqs: [
@@ -301,6 +309,10 @@ export const guidesPartForty50: Guide[] = [
       ),
       p(
         "Run these three at the staff meeting and ask each person what they would do. The right answers come from the card, and gaps in the card show up quickly when people hesitate."
+      ),
+      h2("Keep the card where the work happens"),
+      p(
+        "Print it large and put it near the phone and the keyboard, not in a binder. Use the client's own words when the card refers to a preference, such as no texts in the evening, and log it where the next staff member will see it. Revisit the card when a new tool joins the office, because each new tool changes what the card should say."
       ),
     ],
     faqs: [
@@ -504,6 +516,10 @@ export const guidesPartForty50: Guide[] = [
       h2("What a finished page looks like"),
       p(
         "A finished page for a small counseling office might list three changes, two routines marked yes, one marked no with a named owner and a date, and the next sitting on the calendar. That is short on purpose. The value is the habit of looking, and a page that fits on one sheet is a page the office will actually fill in next year."
+      ),
+      h2("Ask one more question"),
+      p(
+        "Ask every person in the room what they do now that they did not do a year ago. The answers often reveal a new tool or a workaround that never reached the page, and that is exactly what the look-back exists to catch."
       ),
     ],
     faqs: [

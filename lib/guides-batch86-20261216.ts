@@ -528,6 +528,10 @@ export const guidesPartForty49: Guide[] = [
       p(
         "Six notes a year is a gentle rhythm. If the office has a bad week, an extra note can follow the same page. Keep the sheet for the year so a new privacy official can see exactly what staff were told."
       ),
+      h2("Make it easy to read at the desk"),
+      p(
+        "Keep the note to about a hundred words, in the same layout each time, so staff recognize it at a glance. Put the one action in the first sentence. If a note needs a long explanation, it is probably two notes. Read it aloud once before sending, because any sentence that trips the tongue will trip the reader. Offer a two-minute chat to anyone with a question, and write the common questions into the next note."
+      ),
     ],
     faqs: [
       {
