@@ -186,6 +186,13 @@ export const guidesPartForty51: Guide[] = [
       p(
         "Not every risk gets fixed. Some are accepted, with a reason. Write that on the line too, with the date and the name of the person who made the call. An honest page shows some lines closed, some open and a few accepted."
       ),
+      h3("What a good line sounds like"),
+      p(
+        "Compare the words fix passwords with the words give each of the two front desk staff their own sign-in on the scheduling computer, owner the office manager, done by a named Friday. The second can be checked by a stranger. If a line cannot be checked, rewrite it until it can, because the quarterly reader has to decide whether it was done."
+      ),
+      p(
+        "Keep closed lines on the page for the year instead of deleting them. Move them to a closed section at the bottom so the history stays in one place and the open section stays short."
+      ),
       h2("Link it to the pages you already keep"),
       p(
         "Finding risks starts with knowing where information lives, which is the subject of [a plain-words inventory of where client information lives in a small practice](/guides/a-plain-words-inventory-of-where-client-information-lives-in-a-small-practice-as-the-first-page-of-a-security-risk-analysis). Once a year the list can be read next to [the yearly look-back that records what changed in the office systems](/guides/a-one-page-yearly-look-back-that-records-what-changed-in-the-office-systems-and-whether-the-security-routines-still-fit-at-a-counseling-practice)."
@@ -292,6 +299,9 @@ export const guidesPartForty51: Guide[] = [
         "The rule says periodic and does not name a number. Many offices pick a calendar quarter, which is easy to remember and leaves four dated pages a year. Whatever interval you choose, write it at the top of the page and put the next date on the office calendar before you file this one."
       ),
       p(
+        "Put the next check date on the calendar of two people, so the page does not depend on one person's memory. A page dated eight months ago with no later one is the clearest sign the habit slipped, and it is easy for a reviewer to spot."
+      ),
+      p(
         "The website has the same need, and [website backups, uptime monitoring and maintenance](/guides/website-backups-uptime-monitoring-and-maintenance-for-a-medical-practice) describes a yearly recovery drill for it. When a computer is being retired, see [a log for retiring or selling an old office computer](/guides/a-one-page-log-for-retiring-or-selling-an-old-office-computer-phone-or-copier-so-stored-client-information-is-removed-first-at-a-primary-care-practice), since old backups can hide there."
       ),
     ],
@@ -382,6 +392,13 @@ export const guidesPartForty51: Guide[] = [
       ),
       p(
         "The list above is an example of the shape. The order for your office is yours, and a counseling practice may sort differently from a primary care one."
+      ),
+      h3("Test the order on paper"),
+      p(
+        "Once a year, read the order aloud and ask whether the office could work for a morning if only the first item came back. If the answer is no, sort again. Then pretend each system is down in turn and see who the page tells you to call. The exercise takes a quarter of an hour and finds missing phone numbers before a real loss does."
+      ),
+      p(
+        "Ask clinicians separately from the front desk. Their first item is often different, and the page should show both views before a final order is chosen."
       ),
       h2("Who decides, and who is told"),
       p(
@@ -483,6 +500,13 @@ export const guidesPartForty51: Guide[] = [
       ),
       p(
         "Leave client names and details out of the line. The activity record in the system shows who opened what, and the page only needs to point to the date."
+      ),
+      h3("Who should not use it"),
+      p(
+        "The route is for the person who needs a record to do the job at that moment. It is not for convenience, for a manager who forgot a password or for a vendor who asks. Say so in one line on the page, so the person approving by phone has something to point to when a colleague pushes."
+      ),
+      p(
+        "Ask the records vendor whether the system offers an emergency route and what it calls it, since the name can differ from system to system. Write the vendor's name for it on the page, so staff know the words to use when they call."
       ),
       h2("Practice it once"),
       p(
