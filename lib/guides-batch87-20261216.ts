@@ -129,7 +129,7 @@ export const guidesPartForty50: Guide[] = [
     ],
     citations: [CFR_308],
     links: [
-      g("a-one-page-mitigation-log-for-a-misdirected-message-or-letter-at-a-counseling-practice-with-no-health-details", "A One-Page Mitigation Log", "Writing down what limited harm."),
+      g("a-one-page-mitigation-log-for-a-misdirected-message-or-letter-at-a-counseling-practice-with-no-health-details", "One-Page Mitigation Log For A Misdirected Message", "Writing down what limited harm."),
       g("scam-texts-and-emails-that-impersonate-a-medical-practice-what-to-tell-patients", "Scam Texts And Emails That Impersonate A Practice", "What to tell patients."),
       g("a-one-page-privacy-training-log-for-new-front-desk-staff-at-a-primary-care-practice", "A Privacy Training Log For New Staff", "Day-one training record."),
       LOC,

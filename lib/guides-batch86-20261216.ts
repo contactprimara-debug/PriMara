@@ -440,7 +440,7 @@ export const guidesPartForty49: Guide[] = [
     citations: [CFR_308],
     links: [
       g("a-one-page-record-that-someone-read-the-system-access-and-activity-reports-on-a-set-date-at-a-primary-care-practice", "A Record That Someone Read The Activity Reports", "What people did once inside."),
-      g("a-one-page-mitigation-log-for-a-misdirected-message-or-letter-at-a-counseling-practice-with-no-health-details", "A One-Page Mitigation Log", "Writing down what limited harm."),
+      g("a-one-page-mitigation-log-for-a-misdirected-message-or-letter-at-a-counseling-practice-with-no-health-details", "One-Page Mitigation Log For A Misdirected Message", "Writing down what limited harm."),
       g("a-role-based-list-of-what-each-job-at-a-primary-care-front-desk-may-open-in-the-patient-record-so-access-stays-limited-to-what-the-job-needs", "A Role-Based Access List", "What each job may open."),
       LOC,
     ],
