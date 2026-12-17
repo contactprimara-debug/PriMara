@@ -506,4 +506,98 @@ export const guidesPartForty52: Guide[] = [
       LOC,
     ],
   },
+  // ---------------------------------------------------------------- 2626 leaving-day checklist
+  {
+    slug: "a-one-page-checklist-for-the-day-a-staff-member-leaves-that-ends-their-access-to-systems-accounts-and-the-building-at-a-primary-care-practice",
+    keyword: "checklist for the day a staff member leaves that ends access to systems and the building at a primary care practice",
+    category: "Checklist",
+    title: "One-Page Checklist For The Day A Staff Member Leaves",
+    metaTitle: "Checklist For The Day A Staff Member Leaves",
+    metaDescription:
+      "One-page checklist for the day a staff member leaves that ends access to systems, accounts and the building at a primary care practice. Call (561) 291-2681.",
+    answer:
+      "Section 164.308(a)(3)(ii)(C) asks a practice to have procedures for ending access to electronic health information when a staff member's employment or other arrangement ends. Keep one page sorted by time: what happens before the conversation, during it, at the door and in the first week, with two signatures.",
+    author: AUTHOR,
+    publishDate: PUB,
+    dateModified: MOD,
+    readMinutes: 6,
+    sections: [
+      h2("A last day has an order"),
+      p(
+        "Most offices remember the key and forget the rest. The records system sign-in stays alive, the voicemail box still takes messages, a work phone sits in a drawer at home and a laptop is returned two weeks later. A leaving-day page sorted by time stops that, because the person running the day can see what comes next and who signs when it is done."
+      ),
+      p(
+        "This guide is for the owner or practice manager of a primary care practice. It is general office guidance, not legal advice, and the practice's adviser decides how the rule applies to a particular office. It covers the whole building and the records system. The website, Google and email accounts have their own list in [removing a former employee's access to Google, website and email accounts](/guides/removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice)."
+      ),
+      h2("What the rule says"),
+      p(
+        "The workforce security standard at 45 CFR 164.308(a)(3) includes termination procedures, marked addressable. They read as procedures for terminating access to electronic protected health information when the employment of, or other arrangement with, a workforce member ends, or as required by determinations made under the clearance specification."
+      ),
+      p(
+        "The words other arrangement cover students, temps, contractors and volunteers, so the same page works for them. The rule does not set a deadline in hours or days, so the office writes its own, and the safest one is the end of the last shift."
+      ),
+      h2("Before the conversation"),
+      ol(
+        "Check who is leaving and the last day, and tell the person who will run the page.",
+        "List every system the person uses, from the role list and the access record.",
+        "Decide the order. If the departure is unfriendly, access comes off during the conversation, not after."
+      ),
+      h2("During the last shift"),
+      table(
+        ["Item", "What to do"],
+        ["Records system", "Turn off the account or set the end date. Do not delete it, so the change history stays."],
+        ["Phone and voicemail", "Forward the line, reset the voicemail code and change the greeting if it names the person."],
+        ["Shared sign-ins", "Change any password the person knew, and note the date."],
+        ["Devices", "Collect laptop, work phone, tablet and any storage drive, and write down what came back."],
+        ["Keys, codes and badges", "Collect keys and badges and change any door code the person knew."]
+      ),
+      h3("At the door"),
+      p(
+        "Ask the person to confirm nothing office-related is left on a personal phone or at home, such as a photo of a schedule or a printed list. Thank them, and have a second staff member watch the handover so one person is not alone with the checklist."
+      ),
+      h2("In the first week"),
+      ul(
+        "Check the records system change history for any sign-in after the last day.",
+        "Confirm the forwarded phone line is working and a named person reads the messages.",
+        "Update the role list, the contact sheet and the security official's page.",
+        "File the checklist with the other security papers."
+      ),
+      h2("Two signatures"),
+      p(
+        "The person who ran the checklist signs and dates it, and a second person reads it and signs. In a two-person office the second reader can be the owner. The keys part of the page should match [a record of who holds keys, door codes and badges](/guides/a-one-page-record-of-who-holds-keys-door-codes-and-badges-at-a-counseling-practice-so-physical-safeguards-stay-current), and the access part should match [a record of who approved each person's access](/guides/a-one-page-record-of-who-approved-each-persons-access-to-the-records-system-and-the-date-it-changed-at-a-primary-care-practice)."
+      ),
+      p(
+        "The same person's first day is covered in [a check made before a new hire is given access](/guides/a-one-page-check-made-before-a-new-hire-is-given-access-to-the-records-system-and-who-signs-it-at-a-primary-care-practice), so the office can show who had access from the start date to the end date."
+      ),
+    ],
+    faqs: [
+      {
+        q: "Is a leaving-day checklist required?",
+        a: "The termination procedures specification at 164.308(a)(3)(ii)(C) is addressable, which means the practice implements it, implements an equivalent, or documents why not. A one-page checklist is the simplest way to implement it.",
+      },
+      {
+        q: "Should the person's records system account be deleted?",
+        a: "Usually it is turned off or given an end date so the change history stays. The practice's adviser and the software company can say what is right for the system in use.",
+      },
+      {
+        q: "Does the page work for a student, temp or volunteer?",
+        a: "Yes. The rule refers to employment or another arrangement ending, so use the same page for anyone who had access or worked near the records.",
+      },
+      {
+        q: "What if the person leaves with no notice?",
+        a: "Run the same page the day the office learns of it, starting with the records system and the keys, and write the real dates on it.",
+      },
+      {
+        q: "Who should sign the page?",
+        a: "The person who ran it and a second reader, such as the owner or practice manager. Two signatures show someone checked.",
+      },
+    ],
+    citations: [CFR_308],
+    links: [
+      g("removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice", "Removing A Former Employee's Access", "Website, Google and email."),
+      g("a-one-page-record-of-who-approved-each-persons-access-to-the-records-system-and-the-date-it-changed-at-a-primary-care-practice", "Record Of Who Approved Each Person's Access", "The access history."),
+      g("a-one-page-record-of-who-holds-keys-door-codes-and-badges-at-a-counseling-practice-so-physical-safeguards-stay-current", "Record Of Keys, Codes And Badges", "Who holds what."),
+      LOC,
+    ],
+  },
 ];
