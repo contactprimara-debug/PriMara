@@ -917,7 +917,7 @@ export const guidesPartThirty: Guide[] = [
     sections: [
       h2("Surprises are the problem, not the students"),
       p(
-        "Many primary care practices host students, residents, shadowing volunteers or other trainees at some point. Patients are generally fine with it when they are told clearly and asked. They are not fine when a stranger walks into the room and sits down. A good notice answers three questions before the visit: who may be in the room, what rules they follow, and how a patient says no."
+        "Many primary care practices host students, residents, shadowing volunteers or other trainees at some point. Patients are generally fine with it when they are told clearly and asked. They are not fine when a stranger walks into the room and sits down. A good notice answers three questions before the visit: who may be in the room, what rules they follow, and how a patient says no. Students and volunteers who work behind the scenes and not in the exam room also need one named person responsible for them, and [a one-page note on who supervises a student, temp or volunteer near client records](/guides/a-one-page-note-on-who-supervises-a-student-temp-or-volunteer-who-works-near-client-records-at-a-counseling-practice) shows how to write that down."
       ),
       p(
         "A short page, a line on the new patient form and a verbal check from the clinician together make the process routine. The page is the part that is visible to search engines and to patients who want to know before they come."

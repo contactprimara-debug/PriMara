@@ -93,7 +93,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("When the practice accepts the change"),
       p(
-        "Paragraph (c) says that, at a minimum, the practice identifies the affected records in the designated record set and appends the amendment or links to where it is. It must also tell the individual promptly that the amendment is accepted, and make reasonable efforts to notify people the individual names as having received the information, plus others the practice knows rely on it."
+        "Paragraph (c) says that, at a minimum, the practice identifies the affected records in the designated record set and appends the amendment or links to where it is. It must also tell the individual promptly that the amendment is accepted, and make reasonable efforts to notify people the individual names as having received the information, plus others the practice knows rely on it. A change that nobody asked for is a separate matter, and [a one-page note on how the office notices and fixes an entry in the record that was changed by mistake](/guides/a-one-page-note-on-how-the-office-notices-and-fixes-an-entry-in-the-record-that-was-changed-by-mistake-at-a-primary-care-practice) sets out who looks, who fixes it and what is written down."
       ),
       p(
         "Give the form a short back section titled For office use that lists those steps so none of them depends on memory."
@@ -884,7 +884,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("Retraining after a change"),
       p(
-        "Paragraph (b)(2)(i)(C) ties retraining to a material change in the policies. When the practice changes a policy that affects the front desk, add a row to the log for each affected person, and give the date of the change in the same row. A short companion note that records the change and who was told is described in [a short re-training note after the office changes a privacy routine](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice). Training is one of the jobs the privacy official owns, and [a plain-words job description for the privacy official](/guides/a-one-page-plain-words-job-description-for-the-privacy-official-at-a-primary-care-practice) shows how to write that down."
+        "Paragraph (b)(2)(i)(C) ties retraining to a material change in the policies. When the practice changes a policy that affects the front desk, add a row to the log for each affected person, and give the date of the change in the same row. A short companion note that records the change and who was told is described in [a short re-training note after the office changes a privacy routine](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice). Training is one of the jobs the privacy official owns, and [a plain-words job description for the privacy official](/guides/a-one-page-plain-words-job-description-for-the-privacy-official-at-a-primary-care-practice) shows how to write that down. A temp, student or volunteer who covers the desk needs a row in the log too, and [a one-page note on who supervises a student, temp or volunteer near client records](/guides/a-one-page-note-on-who-supervises-a-student-temp-or-volunteer-who-works-near-client-records-at-a-counseling-practice) names the person who watches over them."
       ),
       h3("Who owns the log"),
       p(
@@ -907,7 +907,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("Keep it for six years"),
       p(
-        "Store the log where it will outlive a laptop, and keep the paper or digital file after a staff member leaves. The six years run from creation or from when it was last in effect, whichever is later. Store the closing-time walk-through sheets in the same folder, following [a closing-time checklist for screens, papers and fax trays](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening)."
+        "Store the log where it will outlive a laptop, and keep the paper or digital file after a staff member leaves. The six years run from creation or from when it was last in effect, whichever is later. Store the closing-time walk-through sheets in the same folder, following [a closing-time checklist for screens, papers and fax trays](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening). When a staff member leaves, file the sheet from [a one-page checklist for the day a staff member leaves that ends access to systems, accounts and the building](/guides/a-one-page-checklist-for-the-day-a-staff-member-leaves-that-ends-their-access-to-systems-accounts-and-the-building-at-a-primary-care-practice) in the same folder."
       ),
     ],
     faqs: [

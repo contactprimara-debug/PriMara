@@ -103,7 +103,7 @@ export const guidesPartThirtyNine: Guide[] = [
       ),
       h2("Do it on the last day, with two people"),
       p(
-        "Make removal part of the exit meeting, not a task for next week. The practice manager works down the list while a second person, such as the clinician-owner, confirms each line by looking at the user list on the screen rather than taking anyone's word. Write the date and initials beside each account. If the departure is sudden, start with the Google profile and the website, because those are public and cannot be quickly reversed."
+        "Make removal part of the exit meeting, not a task for next week. The practice manager works down the list while a second person, such as the clinician-owner, confirms each line by looking at the user list on the screen rather than taking anyone's word. Write the date and initials beside each account. If the departure is sudden, start with the Google profile and the website, because those are public and cannot be quickly reversed. The building, the phone line and the records system need attention on the same day, and [a one-page checklist for the day a staff member leaves](/guides/a-one-page-checklist-for-the-day-a-staff-member-leaves-that-ends-their-access-to-systems-accounts-and-the-building-at-a-primary-care-practice) sorts those steps by time."
       ),
       h3("What not to do"),
       ul(

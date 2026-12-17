@@ -161,11 +161,11 @@ export const guidesPartForty34: Guide[] = [
       ),
       h2("Step two: add a privacy filter where angling is not enough"),
       p(
-        "Some desks cannot be rearranged. A privacy filter, a thin sheet that narrows the viewing angle, lets the person in front see the screen while anyone to the side sees a dark panel. Try it from the patient side before buying one for every desk, since it also dims the screen slightly for the staff member."
+        "Some desks cannot be rearranged. A privacy filter, a thin sheet that narrows the viewing angle, lets the person in front see the screen while anyone to the side sees a dark panel. Try it from the patient side before buying one for every desk, since it also dims the screen slightly for the staff member. Where each computer sits and which way its screen faces can be written down once, using [a one-page record of where each office computer sits, who may use it and what keeps others away](/guides/a-one-page-record-of-where-each-office-computer-sits-who-may-use-it-and-what-keeps-others-away-at-a-counseling-practice)."
       ),
       h2("Step three: lock it every time"),
       p(
-        "A lock takes one shortcut and one second. On Windows, hold the Windows key and press L. On a Mac, hold Control and Command and press Q. Make it a reflex whenever you stand up, answer the door or walk a patient down the hall."
+        "A lock takes one shortcut and one second. On Windows, hold the Windows key and press L. On a Mac, hold Control and Command and press Q. Make it a reflex whenever you stand up, answer the door or walk a patient down the hall. A lock is one rule among several for a shared counter machine, and [a one-page note naming what each front desk computer may be used for and what it may not](/guides/a-one-page-note-naming-what-each-front-desk-computer-may-be-used-for-and-what-it-may-not-at-a-primary-care-practice) collects the rest on a single sheet."
       ),
       table(
         ["Moment", "What to do"],
@@ -176,7 +176,7 @@ export const guidesPartForty34: Guide[] = [
       ),
       h3("Add an automatic backup"),
       p(
-        "A reflex fails sometimes, so also set the computer to lock itself after a short idle time. Your IT person or the system's help pages can set the delay. Pick a time short enough to protect the screen and long enough not to interrupt work, and write the chosen setting in the office procedures."
+        "A reflex fails sometimes, so also set the computer to lock itself after a short idle time. Your IT person or the system's help pages can set the delay. Pick a time short enough to protect the screen and long enough not to interrupt work, and write the chosen setting in the office procedures. If staff are unsure who to ask about the delay setting or a lost device, [a one-page note naming the person responsible for office security](/guides/a-one-page-note-naming-the-person-responsible-for-office-security-a-backup-and-how-staff-reach-them-at-a-primary-care-practice) puts that name, a backup and a phone number on one sheet."
       ),
       h2("Teach it in one short huddle"),
       ol(

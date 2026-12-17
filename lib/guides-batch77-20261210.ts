@@ -204,7 +204,7 @@ export const guidesPartForty40: Guide[] = [
       ),
       h2("What to tell staff when they hit a closed door"),
       p(
-        "Sooner or later a person will click a screen and see that it is blocked. Tell staff in advance that a blocked screen is the list working, not a software fault, and that the right move is to ask the manager for the specific task, not to borrow a coworker's login."
+        "Sooner or later a person will click a screen and see that it is blocked. Tell staff in advance that a blocked screen is the list working, not a software fault, and that the right move is to ask the manager for the specific task, not to borrow a coworker's login. A blocked screen answers what a person may open in the record, while [a one-page note on what each front desk computer may be used for and what it may not](/guides/a-one-page-note-naming-what-each-front-desk-computer-may-be-used-for-and-what-it-may-not-at-a-primary-care-practice) answers what the computer itself may be used for."
       ),
       p(
         "Give the manager a standing rule for these requests: decide whether the task belongs to the role, grant the narrowest change that finishes it, write the date, and set a reminder to remove it. Over a year, the requests also show which parts of the list were drawn too tightly."
@@ -543,7 +543,7 @@ export const guidesPartForty40: Guide[] = [
         "Once a month, the privacy lead reads the log from top to bottom. Two complaints in the same category in a quarter is a prompt to look at the process rather than the people. Note any change in the outcome column so the log shows what the practice learned."
       ),
       p(
-        "Keep the log in the same folder as the privacy training log and the notice version log so an auditor finds all three in one place. The same folder can also hold the page showing who held the privacy official and complaint contact roles on each date, set out in [a record naming the privacy official and the complaint contact person](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice). The person who keeps that log usually holds the privacy role, and [a plain-words job description for the privacy official](/guides/a-one-page-plain-words-job-description-for-the-privacy-official-at-a-primary-care-practice) puts the duty in writing."
+        "Keep the log in the same folder as the privacy training log and the notice version log so an auditor finds all three in one place. The same folder can also hold the page showing who held the privacy official and complaint contact roles on each date, set out in [a record naming the privacy official and the complaint contact person](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice). The person who keeps that log usually holds the privacy role, and [a plain-words job description for the privacy official](/guides/a-one-page-plain-words-job-description-for-the-privacy-official-at-a-primary-care-practice) puts the duty in writing. A note on entries that were changed by mistake can live in that folder as well, following [a one-page note on how the office notices and fixes an entry in the record that was changed by mistake](/guides/a-one-page-note-on-how-the-office-notices-and-fixes-an-entry-in-the-record-that-was-changed-by-mistake-at-a-primary-care-practice)."
       ),
       h2("When the complaint is about the website"),
       p(
