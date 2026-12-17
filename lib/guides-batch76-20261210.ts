@@ -870,7 +870,7 @@ export const guidesPartForty39: Guide[] = [
       ),
       h2("Training topics worth listing for a front desk"),
       p(
-        "Use the headings of your own written policies, so each label on the log points to a real document. A front desk usually needs the sections that touch what it does all day."
+        "Use the headings of your own written policies, so each label on the log points to a real document. A front desk usually needs the sections that touch what it does all day. If staff take laptops or tablets out of the office, the sign-out routine in [a record of who takes a laptop or tablet out and when it comes back](/guides/a-one-page-record-of-who-takes-a-laptop-or-tablet-out-of-the-office-when-and-when-it-comes-back-at-a-counseling-practice) is another topic worth teaching in the first week."
       ),
       ul(
         "Checking in and verifying who is calling or visiting.",

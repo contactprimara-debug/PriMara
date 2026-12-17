@@ -69,7 +69,7 @@ export const guidesPartForty50: Guide[] = [
       ),
       h3("The blanks the adviser fills in"),
       p(
-        "Ask the adviser what to do with the computer: stay on the network, disconnect, shut down or keep running. The right answer depends on the system, so the page carries the adviser's answer rather than a guess."
+        "Ask the adviser what to do with the computer: stay on the network, disconnect, shut down or keep running. The right answer depends on the system, so the page carries the adviser's answer rather than a guess. A staff member working from a cafe or hotel has the same question in a different form, which [a note on which networks staff may use to reach the records system](/guides/a-one-page-note-on-which-networks-staff-may-use-to-reach-the-records-system-and-which-they-may-not-at-a-primary-care-practice) answers ahead of time."
       ),
       h2("The record afterward"),
       table(
@@ -267,7 +267,7 @@ export const guidesPartForty50: Guide[] = [
         "The transmission security standard at 45 CFR 164.312(e)(1) asks for technical security measures to guard against unauthorized access to electronic protected health information that is being transmitted over an electronic communications network."
       ),
       p(
-        "Two specifications follow. Integrity controls, addressable, ask for measures so that transmitted information is not improperly modified without detection. Encryption, also addressable, asks the practice to implement a mechanism to encrypt electronic protected health information whenever deemed appropriate. Which tools meet that test is a question for the adviser."
+        "Two specifications follow. Integrity controls, addressable, ask for measures so that transmitted information is not improperly modified without detection. Encryption, also addressable, asks the practice to implement a mechanism to encrypt electronic protected health information whenever deemed appropriate. Which tools meet that test is a question for the adviser. Once the adviser has answered for each tool, [a list of which office laptops and phones scramble stored information and who confirmed it](/guides/a-one-page-list-of-which-office-laptops-and-phones-are-set-up-to-scramble-stored-information-and-who-confirmed-it-at-a-counseling-practice) is the place to write the answers for devices."
       ),
       h2("The card at the front desk"),
       table(
@@ -374,7 +374,7 @@ export const guidesPartForty50: Guide[] = [
         "Person or entity authentication is its own standard at 45 CFR 164.312(d). It asks the practice to implement procedures to verify that a person or entity seeking access to electronic protected health information is the one claimed. It has no further specifications, so the standard itself is what the office writes to."
       ),
       p(
-        "The text does not say how. A password, a code sent to a phone or a badge-based sign-in are different ways to reach the same goal. The adviser can tell the office which of them its systems support."
+        "The text does not say how. A password, a code sent to a phone or a badge-based sign-in are different ways to reach the same goal. The adviser can tell the office which of them its systems support. Which network a person signs in from matters too, and [a one-page note on which networks staff may use to reach the records system](/guides/a-one-page-note-on-which-networks-staff-may-use-to-reach-the-records-system-and-which-they-may-not-at-a-primary-care-practice) lists the approved ones in plain words."
       ),
       h2("The three kinds of people who sign in"),
       h3("Staff"),
@@ -475,7 +475,7 @@ export const guidesPartForty50: Guide[] = [
         "The evaluation standard at 45 CFR 164.308(a)(8) asks a practice to perform a periodic technical and nontechnical evaluation. The first one is based on the standards in the rule, and later ones come in response to environmental or operational changes affecting the security of electronic protected health information."
       ),
       p(
-        "The evaluation establishes the extent to which the practice's security policies and procedures meet the requirements of the rule. The text does not set a date, so the practice writes its own, and a calendar reminder is enough to start."
+        "The evaluation establishes the extent to which the practice's security policies and procedures meet the requirements of the rule. The text does not set a date, so the practice writes its own, and a calendar reminder is enough to start. Between those yearly sittings, [a note on how the security pages are reviewed and who updates them after a change](/guides/a-one-page-note-on-how-often-the-written-security-pages-are-reviewed-and-who-updates-them-after-a-change-in-the-office-at-a-counseling-practice) says who keeps each page true."
       ),
       h2("Part one: what changed"),
       p(

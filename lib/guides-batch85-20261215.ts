@@ -62,7 +62,7 @@ export const guidesPartForty48: Guide[] = [
       ),
       h3("What the rule leaves to the practice"),
       p(
-        "The text does not name a wiping method, a vendor or a form. The page below is one way to record the practice's own choices, and the adviser should confirm the method that fits each type of device."
+        "The text does not name a wiping method, a vendor or a form. The page below is one way to record the practice's own choices, and the adviser should confirm the method that fits each type of device. The same plain approach works for devices that stay in use, and [a one-page list of which office laptops and phones are set up to scramble stored information](/guides/a-one-page-list-of-which-office-laptops-and-phones-are-set-up-to-scramble-stored-information-and-who-confirmed-it-at-a-counseling-practice) records who confirmed each one."
       ),
       h2("The log, one line per device"),
       table(
@@ -77,7 +77,7 @@ export const guidesPartForty48: Guide[] = [
       ),
       h2("Before the wipe"),
       p(
-        "Saving a copy comes first, because wiping cannot be undone. Confirm the files the practice still needs exist somewhere else that is retrievable, and write down where. The rule's own wording on data backup before equipment is moved is the reason this column exists."
+        "Saving a copy comes first, because wiping cannot be undone. Confirm the files the practice still needs exist somewhere else that is retrievable, and write down where. The rule's own wording on data backup before equipment is moved is the reason this column exists. A computer that will come back or be replaced needs the same copy first, and [a one-page checklist before an office computer is moved, replaced or sent for repair](/guides/a-one-page-checklist-before-an-office-computer-is-moved-replaced-or-sent-for-repair-so-a-copy-of-the-records-is-made-first-at-a-primary-care-practice) lists the steps and who signs off."
       ),
       ul(
         "List every device type, because copiers, printers and phones can store information too.",
@@ -105,7 +105,7 @@ export const guidesPartForty48: Guide[] = [
       ),
       h2("When equipment leaves in a less formal way"),
       p(
-        "Equipment sometimes leaves quietly: a monitor offered to a staff member's family, an old phone handed to a neighbor, a printer donated to a school. Each one still gets a line. The question is the same whoever receives it: was stored information removed first, and who confirmed it?"
+        "Equipment sometimes leaves quietly: a monitor offered to a staff member's family, an old phone handed to a neighbor, a printer donated to a school. Each one still gets a line. The question is the same whoever receives it: was stored information removed first, and who confirmed it? A device that is only borrowed for a day and then comes back belongs on a different sheet, and [a one-page record of who takes a laptop or tablet out of the office](/guides/a-one-page-record-of-who-takes-a-laptop-or-tablet-out-of-the-office-when-and-when-it-comes-back-at-a-counseling-practice) covers that case."
       ),
       p(
         "Decide ahead of time who may approve an exception. A single named person, such as the office manager, prevents the friendly favor that never reaches the log."
@@ -178,7 +178,7 @@ export const guidesPartForty48: Guide[] = [
         "The contingency plan standard at 45 CFR 164.308(a)(7) asks for procedures for responding to an emergency or other occurrence, such as fire, vandalism, system failure and natural disaster, that damages systems that contain electronic protected health information. Among its specifications, a data backup plan and a disaster recovery plan are required, and so is an emergency mode operation plan."
       ),
       p(
-        "The emergency mode operation plan is described as procedures that enable continuation of critical business processes for protection of the security of the information while operating in emergency mode. Testing and revision procedures and an applications and data criticality analysis are addressable. The rule does not say what the front desk's paper should look like, so that part is the practice's own design."
+        "The emergency mode operation plan is described as procedures that enable continuation of critical business processes for protection of the security of the information while operating in emergency mode. Testing and revision procedures and an applications and data criticality analysis are addressable. The rule does not say what the front desk's paper should look like, so that part is the practice's own design. A computer carried to another room or sent for repair is a smaller version of the same risk, and [a checklist before an office computer is moved or sent for repair](/guides/a-one-page-checklist-before-an-office-computer-is-moved-replaced-or-sent-for-repair-so-a-copy-of-the-records-is-made-first-at-a-primary-care-practice) asks whether a copy exists first."
       ),
       h2("The page the front desk keeps at hand"),
       table(
@@ -543,7 +543,7 @@ export const guidesPartForty48: Guide[] = [
       ),
       h2("Places that are easy to miss"),
       p(
-        "Walk through a day in the office, from the first phone call to the last backup, and write down every place information passes through or rests. Use the list below to jog memory, then add whatever is particular to your office."
+        "Walk through a day in the office, from the first phone call to the last backup, and write down every place information passes through or rests. Use the list below to jog memory, then add whatever is particular to your office. Removable storage such as flash drives, backup disks and memory cards belongs on that list, and [a note on what staff do before a flash drive or backup disk is used again](/guides/a-one-page-note-on-what-staff-do-before-a-flash-drive-or-backup-disk-is-used-again-at-a-primary-care-practice) says who clears each one first."
       ),
       ul(
         "The records and scheduling systems, and any exports saved from them.",
@@ -569,7 +569,7 @@ export const guidesPartForty48: Guide[] = [
       ),
       h2("What comes after the list"),
       p(
-        "Once the list exists, the adviser can ask the harder questions for each line: who could get to it, what could go wrong, and what the office already does about it. Those answers form the analysis itself. The inventory does not answer them, and the page should not say that it does."
+        "Once the list exists, the adviser can ask the harder questions for each line: who could get to it, what could go wrong, and what the office already does about it. Those answers form the analysis itself. The inventory does not answer them, and the page should not say that it does. One of those questions is whether stored information on each laptop and phone is scrambled, and [a one-page list of which office devices scramble stored information](/guides/a-one-page-list-of-which-office-laptops-and-phones-are-set-up-to-scramble-stored-information-and-who-confirmed-it-at-a-counseling-practice) records the answer and who confirmed it."
       ),
       p(
         "Keep the page free of anything about a client. It names places, not people. A copy kept where two people can open it will survive a vacation or a resignation."

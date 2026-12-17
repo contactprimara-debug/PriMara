@@ -509,7 +509,7 @@ export const guidesPartForty43: Guide[] = [
         "Apply the same steps to every staff member in the same situation, and write down why a step was chosen. A note applied unevenly gives staff little reason to trust it, and a pattern of uneven steps is easy to see in the record. The privacy lead should read the whole log once a year and ask whether similar lapses led to similar steps."
       ),
       p(
-        "A lapse is often a sign of a process problem, such as a desk layout that shows screens, a form that is hard to follow or a training topic that was never covered. Fixing the process is part of the response, and it belongs in the Training updated column of the record."
+        "A lapse is often a sign of a process problem, such as a desk layout that shows screens, a form that is hard to follow or a training topic that was never covered. Fixing the process is part of the response, and it belongs in the Training updated column of the record. A laptop that left the office with no line written anywhere is a process gap of exactly this kind, and [a sign-out record for laptops and tablets taken out of the office](/guides/a-one-page-record-of-who-takes-a-laptop-or-tablet-out-of-the-office-when-and-when-it-comes-back-at-a-counseling-practice) closes it with one sheet."
       ),
       h2("Put it in front of staff"),
       p(

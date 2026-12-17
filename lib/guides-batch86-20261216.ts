@@ -56,7 +56,7 @@ export const guidesPartForty49: Guide[] = [
         "Under the facility access controls standard, 45 CFR 164.310(a)(2)(iii) is titled access control and validation procedures. It asks a practice to implement procedures to control and validate a person's access to facilities based on their role or function, including visitor control, and control of access to software programs for testing and revision. The rule marks it addressable, so the practice assesses it and writes down what it decided."
       ),
       p(
-        "Nothing in the text says a paper sheet is required. A sign-in sheet is one common way a small office shows it controls visitors. The page below records how that sheet is handled so the routine is the same every week."
+        "Nothing in the text says a paper sheet is required. A sign-in sheet is one common way a small office shows it controls visitors. The page below records how that sheet is handled so the routine is the same every week. A repair person or vendor who walks past the sheet and into a computer room needs more than a signature, and [a note on how the office checks a repair person or vendor before they enter rooms with computers](/guides/a-one-page-note-on-how-the-office-checks-a-repair-person-or-vendor-before-they-enter-rooms-with-computers-at-a-primary-care-practice) says who confirms the visit and who escorts them."
       ),
       h2("Who signs and who does not"),
       ul(
@@ -94,7 +94,7 @@ export const guidesPartForty49: Guide[] = [
         "On replacement day, log the swap and have a second person look at the storage spot."
       ),
       p(
-        "The closing step pairs well with the evening checks in [a closing-time walk-through checklist](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening), where a loose sheet is one more thing to put away."
+        "The closing step pairs well with the evening checks in [a closing-time walk-through checklist](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening), where a loose sheet is one more thing to put away. What happens to the equipment and records rooms after the last person leaves is covered in [a one-page note on protecting equipment and records rooms when no one is there](/guides/a-one-page-note-on-how-the-office-protects-the-equipment-and-records-rooms-when-no-one-is-there-at-a-counseling-practice)."
       ),
     ],
     faqs: [
@@ -189,7 +189,7 @@ export const guidesPartForty49: Guide[] = [
       ),
       h2("Keep it with the other physical pages"),
       p(
-        "File the page in the same binder as the visitor and key records. Once a year, read it end to end and ask whether any repair is still open. An open line that is six months old is a finding, not a filing problem."
+        "File the page in the same binder as the visitor and key records. Once a year, read it end to end and ask whether any repair is still open. An open line that is six months old is a finding, not a filing problem. A third page, [a note on how the office protects the equipment and records rooms when no one is there](/guides/a-one-page-note-on-how-the-office-protects-the-equipment-and-records-rooms-when-no-one-is-there-at-a-counseling-practice), says what guards each room between the last client out and the first one in."
       ),
       p(
         "The evening routine in [a closing-time walk-through checklist](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening) is a natural place to notice a lock that is sticking before it fails."
@@ -258,7 +258,7 @@ export const guidesPartForty49: Guide[] = [
         "The security awareness and training standard at 45 CFR 164.308(a)(5) asks for a training program for all members of the workforce, including management. One of its implementation specifications is password management, marked addressable, which reads as procedures for creating, changing and safeguarding passwords."
       ),
       p(
-        "The text names no length, no change interval and no tool. Those choices belong to the practice and its adviser. The note below puts the choices on one page so every employee hears the same thing."
+        "The text names no length, no change interval and no tool. Those choices belong to the practice and its adviser. The note below puts the choices on one page so every employee hears the same thing. Where staff sign in from is another choice worth writing down, and [a note on which networks staff may use to reach the records system](/guides/a-one-page-note-on-which-networks-staff-may-use-to-reach-the-records-system-and-which-they-may-not-at-a-primary-care-practice) covers it for the office."
       ),
       h2("The four parts of the note"),
       h3("Creating"),
@@ -474,7 +474,7 @@ export const guidesPartForty49: Guide[] = [
         "The security awareness and training standard at 45 CFR 164.308(a)(5) asks for a program for all members of the workforce, including management. The first implementation specification, 164.308(a)(5)(ii)(A), is security reminders. The text describes them as periodic security updates and marks them addressable."
       ),
       p(
-        "Periodic is not defined. Monthly, every other month or each quarter are all choices the practice can make and write down."
+        "Periodic is not defined. Monthly, every other month or each quarter are all choices the practice can make and write down. Keeping the office computers updated is one reminder worth putting on a calendar, and [a note on who keeps the office computers updated and how the office knows it was done](/guides/a-one-page-note-on-who-keeps-the-office-computers-updated-and-how-the-office-knows-it-was-done-at-a-primary-care-practice) gives that routine a named owner and a dated record."
       ),
       h2("The note itself"),
       p(

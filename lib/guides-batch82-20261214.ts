@@ -383,7 +383,7 @@ export const guidesPartForty45: Guide[] = [
         "Paragraph (i)(1) of section 164.530 says a covered practice must implement policies and procedures about protected health information that are designed to comply with the privacy rule. Paragraph (i)(2) says the practice changes them as necessary and appropriate to follow changes in the law, and documents the revised version before it takes effect."
       ),
       p(
-        "Paragraph (j) then asks the practice to keep those policies in written or electronic form. An index is the simplest way to show which policies exist and which version is in force."
+        "Paragraph (j) then asks the practice to keep those policies in written or electronic form. An index is the simplest way to show which policies exist and which version is in force. The written security pages need the same treatment, and [a one-page note on how often the written security pages are reviewed and who updates them after a change](/guides/a-one-page-note-on-how-often-the-written-security-pages-are-reviewed-and-who-updates-them-after-a-change-in-the-office-at-a-counseling-practice) sets the schedule and the owners."
       ),
       h2("The index"),
       table(

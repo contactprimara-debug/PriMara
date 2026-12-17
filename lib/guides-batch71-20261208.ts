@@ -176,7 +176,7 @@ export const guidesPartForty34: Guide[] = [
       ),
       h3("Add an automatic backup"),
       p(
-        "A reflex fails sometimes, so also set the computer to lock itself after a short idle time. Your IT person or the system's help pages can set the delay. Pick a time short enough to protect the screen and long enough not to interrupt work, and write the chosen setting in the office procedures. If staff are unsure who to ask about the delay setting or a lost device, [a one-page note naming the person responsible for office security](/guides/a-one-page-note-naming-the-person-responsible-for-office-security-a-backup-and-how-staff-reach-them-at-a-primary-care-practice) puts that name, a backup and a phone number on one sheet."
+        "A reflex fails sometimes, so also set the computer to lock itself after a short idle time. Your IT person or the system's help pages can set the delay. Pick a time short enough to protect the screen and long enough not to interrupt work, and write the chosen setting in the office procedures. If staff are unsure who to ask about the delay setting or a lost device, [a one-page note naming the person responsible for office security](/guides/a-one-page-note-naming-the-person-responsible-for-office-security-a-backup-and-how-staff-reach-them-at-a-primary-care-practice) puts that name, a backup and a phone number on one sheet. Whoever sets the lock timer can also keep the computers updated on a set day, and [a note on keeping the computers updated and recording each check](/guides/a-one-page-note-on-who-keeps-the-office-computers-updated-and-how-the-office-knows-it-was-done-at-a-primary-care-practice) shows how the office knows it was done."
       ),
       h2("Teach it in one short huddle"),
       ol(

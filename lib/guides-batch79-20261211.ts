@@ -609,7 +609,7 @@ export const guidesPartForty42: Guide[] = [
       ),
       h3("Cover the shared spaces"),
       p(
-        "Include the back hallway and the staff room in the walk. A schedule printout is as easy to leave behind there as at the front desk."
+        "Include the back hallway and the staff room in the walk. A schedule printout is as easy to leave behind there as at the front desk. The rooms that hold computers and records deserve the same look, and [a note on protecting the equipment and records rooms when no one is there](/guides/a-one-page-note-on-how-the-office-protects-the-equipment-and-records-rooms-when-no-one-is-there-at-a-counseling-practice) lists what guards each one overnight."
       ),
       p(
         "Add the walk-through to the closing list the office already uses, so it is one routine rather than two."

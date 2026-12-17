@@ -284,7 +284,7 @@ export const guidesPartForty44: Guide[] = [
       ),
       h2("The one-page list"),
       p(
-        "Use one row per vendor. Keep the page in the practice's shared policy folder and review it twice a year and whenever a new tool is added."
+        "Use one row per vendor. Keep the page in the practice's shared policy folder and review it twice a year and whenever a new tool is added. A vendor who visits the office to work on equipment should be checked at the door as well, which [a one-page note on checking a repair person before they enter a computer room](/guides/a-one-page-note-on-how-the-office-checks-a-repair-person-or-vendor-before-they-enter-rooms-with-computers-at-a-primary-care-practice) explains."
       ),
       ul(
         "Vendor name and the product the practice uses.",

@@ -216,7 +216,7 @@ export const guidesPartForty46: Guide[] = [
       ),
       h2("Temporary access and borrowed keys"),
       p(
-        "The riskiest rows are the short ones: a cleaner covering a colleague, a repair visit, a relative of the owner dropping something off. Give each temporary arrangement its own row with an end date written when the access is granted, not later. A row with no end date is the one that outlives everyone's memory."
+        "The riskiest rows are the short ones: a cleaner covering a colleague, a repair visit, a relative of the owner dropping something off. Give each temporary arrangement its own row with an end date written when the access is granted, not later. A row with no end date is the one that outlives everyone's memory. A repair visit is the clearest example, and [checking a repair person or vendor before they enter rooms with computers](/guides/a-one-page-note-on-how-the-office-checks-a-repair-person-or-vendor-before-they-enter-rooms-with-computers-at-a-primary-care-practice) names who confirms the booking and who stays with the visitor."
       ),
       ul(
         "Ask for the key back the day the work ends and write the date.",
@@ -322,7 +322,7 @@ export const guidesPartForty46: Guide[] = [
         "The page is easier to use when each duty points to a record. Our guides on [a one-page privacy training log](/guides/a-one-page-privacy-training-log-for-new-front-desk-staff-at-a-primary-care-practice), [a one-page sanctions note](/guides/a-one-page-sanctions-note-so-staff-know-what-follows-a-privacy-policy-lapse-at-a-primary-care-practice) and [a mitigation log for a misdirected message](/guides/a-one-page-mitigation-log-for-a-misdirected-message-or-letter-at-a-counseling-practice-with-no-health-details) each describe one of those records."
       ),
       p(
-        "Read the page when the person in the role changes, and on a calendar date each year, so it stays accurate."
+        "Read the page when the person in the role changes, and on a calendar date each year, so it stays accurate. The security pages the same person looks after also need a review schedule, which [a note on how often the written security pages are reviewed](/guides/a-one-page-note-on-how-often-the-written-security-pages-are-reviewed-and-who-updates-them-after-a-change-in-the-office-at-a-counseling-practice) lays out."
       ),
       h2("What the page should not promise"),
       p(

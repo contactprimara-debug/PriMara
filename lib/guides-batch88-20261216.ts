@@ -160,7 +160,7 @@ export const guidesPartForty51: Guide[] = [
         "The security management process standard at 45 CFR 164.308(a)(1) has four required specifications. Risk analysis asks for an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity and availability of electronic protected health information. Risk management asks the practice to implement security measures sufficient to reduce those risks and vulnerabilities to a reasonable and appropriate level."
       ),
       p(
-        "The analysis finds. The management fixes. A list with owners and dates is the bridge between them, and it is the part most small offices never write down."
+        "The analysis finds. The management fixes. A list with owners and dates is the bridge between them, and it is the part most small offices never write down. An unlabeled flash drive found in a drawer is a typical entry, and [what staff do before a flash drive or backup disk is used again](/guides/a-one-page-note-on-what-staff-do-before-a-flash-drive-or-backup-disk-is-used-again-at-a-primary-care-practice) gives the office a fix to write beside it."
       ),
       h2("The list, one line per risk"),
       table(
