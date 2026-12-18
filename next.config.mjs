@@ -88,6 +88,18 @@ const nextConfig = {
         source: "/llms.txt",
         headers: [{ key: "Cache-Control", value: "public, max-age=3600, s-maxage=86400" }],
       },
+      // HTML pages: same Cache-Control Vercel already sends, plus no-transform.
+      // Cloudflare (in front of primara365.com) otherwise injects its Web
+      // Analytics beacon + email-decode scripts from a cold third-party origin,
+      // which PSI mobile charges to FCP/LCP (~+0.75s, score 99 instead of 100;
+      // measured 100 x4 on the Cloudflare-free vercel.app host, card #1187).
+      // no-transform tells Cloudflare not to rewrite the body.
+      {
+        source: "/((?!_next/|api/)[^.]*)",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=0, must-revalidate, no-transform" },
+        ],
+      },
       // All pages: security + perf headers
       {
         source: "/(.*)",
