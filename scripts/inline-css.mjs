@@ -29,6 +29,30 @@ function css(href) {
   return cache.get(href);
 }
 
+// Run the Next JS chunks AFTER first paint. They were `async` tags that hydrate
+// the page (~150ms of main-thread work) BEFORE the browser's first paint, and
+// PSI's simulated LCP charges that work to the metric on about half of runs
+// (LCP bimodal 0.96s vs 1.7s, score 100 vs 99). The HTML is fully server
+// rendered, so the content is visible first; hydration starts one frame later.
+// The tel: click tracker and GTM loader are inline scripts and are unaffected.
+// Fallback timer so a background tab (no rAF) still hydrates.
+let deferred = 0;
+function deferScripts(html) {
+  const re = /<script src="(\/_next\/static\/chunks\/[^"]+\.js[^"]*)" async=""><\/script>/g;
+  const srcs = [];
+  let first = -1;
+  const stripped = html.replace(re, (m, src, off) => {
+    srcs.push(src);
+    if (first < 0) first = off;
+    return "\u0000LOADER\u0000";
+  });
+  if (!srcs.length) return html;
+  const loader = `<script id="defer-chunks">(function(){var u=${JSON.stringify(srcs)},d=0;function go(){if(d)return;d=1;for(var i=0;i<u.length;i++){var e=document.createElement("script");e.src=u[i];e.async=true;document.body.appendChild(e)}}requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,1200)})();</script>`;
+  deferred++;
+  let used = false;
+  return stripped.replace(/\u0000LOADER\u0000/g, () => (used ? "" : ((used = true), loader)));
+}
+
 function fix(file) {
   const html = readFileSync(file, "utf8");
   const out = html.replace(
@@ -41,9 +65,10 @@ function fix(file) {
     }
   );
   pages++;
-  if (out !== html) writeFileSync(file, out);
+  const out2 = deferScripts(out);
+  if (out2 !== html) writeFileSync(file, out2);
 }
 
 if (!existsSync(root)) { console.log("inline-css: no", root); process.exit(0); }
 walk(root);
-console.log(`inline-css: ${pages} pages, ${inlined} stylesheets inlined, ${kept} left as links`);
+console.log(`inline-css: ${pages} pages, ${inlined} stylesheets inlined, ${kept} left as links, ${deferred} pages with deferred chunks`);
