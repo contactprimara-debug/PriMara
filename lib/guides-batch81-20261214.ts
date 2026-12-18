@@ -40,7 +40,7 @@ export const guidesPartForty44: Guide[] = [
       "When a message or letter goes to the wrong person, 45 CFR 164.530(f) asks a practice to mitigate any known harmful effect to the extent practicable. A one-page log records what went out, the steps taken to limit it, who did them and when, using a reference number and no health details.",
     author: "Gio LaRoche",
     publishDate: "2026-12-14T15:00:00Z",
-    dateModified: "2026-12-14",
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("The wrong envelope, the wrong email address"),
@@ -95,7 +95,7 @@ export const guidesPartForty44: Guide[] = [
         "Clear shared printer and fax trays at set times each day."
       ),
       p(
-        "The closing routine in our guide on [a closing-time walk-through checklist for a primary care front desk](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening) already covers the tray check. The log tells the practice which of those habits actually failed."
+        "The closing routine in our guide on [a closing-time walk-through checklist for a primary care front desk](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening) already covers the tray check. The log tells the practice which of those habits actually failed. The reverse problem, a file that never reaches the right office complete, is handled with [a note on how the office knows a file sent to a lab or specialist arrived unchanged](/guides/a-one-page-note-on-how-the-office-knows-a-file-sent-to-a-lab-or-specialist-arrived-unchanged-at-a-primary-care-practice)."
       ),
       h2("Keep it free of health details"),
       p(
@@ -257,7 +257,7 @@ export const guidesPartForty44: Guide[] = [
       "A practice keeps one page listing every website and software vendor, what each one does, whether it could touch client information, and where its signed agreement is filed. The list does not decide who is a business associate. The privacy lead or counsel decides, using the contract terms in 45 CFR 164.504(e).",
     author: "Gio LaRoche",
     publishDate: "2026-12-14T16:00:00Z",
-    dateModified: "2026-12-14",
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("More vendors than anyone remembers"),
@@ -330,7 +330,7 @@ export const guidesPartForty44: Guide[] = [
         "What happens to stored information when we leave?"
       ),
       p(
-        "Write the answers in the row. A vendor that will not answer is itself a useful finding for the privacy lead."
+        "Write the answers in the row. A vendor that will not answer is itself a useful finding for the privacy lead. A vendor's software also changes on office computers over time, and [a note on who may install or change software](/guides/a-one-page-note-on-who-may-install-or-change-software-on-the-office-computers-and-how-a-change-is-written-down-at-a-counseling-practice) records each addition so the vendor list and the computers match."
       ),
       h2("Keep it free of health details"),
       p(

@@ -141,7 +141,7 @@ export const guidesPartForty34: Guide[] = [
       "Angle the front-desk monitor so it faces the staff member and not the counter, add a privacy filter if the screen is still visible from the patient side, and lock the screen every time you step away. These are physical and technical safeguards in the sense the HIPAA safeguards rule describes.",
     author: "Gio LaRoche",
     publishDate: "2026-12-08T19:40:00Z",
-    dateModified: "2026-12-11",
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("The screen is the biggest sheet of paper on the desk"),
@@ -190,7 +190,7 @@ export const guidesPartForty34: Guide[] = [
       ),
       h2("Pair it with the counter routine"),
       p(
-        "A screen that cannot be read and a counter that is clear work together. The [clear-counter routine](/guides/a-clear-counter-routine-so-printed-schedules-and-sign-in-notes-are-not-visible-to-people-in-a-primary-care-reception-area) covers the paper side. A short monthly check, with a different person looking each time, keeps both from slipping. Paper that comes off the printer needs the same care as the screen, and [a paper disposal and printed schedule log for a counseling practice](/guides/a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures) shows how to track it."
+        "A screen that cannot be read and a counter that is clear work together. The [clear-counter routine](/guides/a-clear-counter-routine-so-printed-schedules-and-sign-in-notes-are-not-visible-to-people-in-a-primary-care-reception-area) covers the paper side. A short monthly check, with a different person looking each time, keeps both from slipping. Paper that comes off the printer needs the same care as the screen, and [a paper disposal and printed schedule log for a counseling practice](/guides/a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures) shows how to track it. In the three words of the rule, this routine protects confidentiality, as explained in [a plain-words meaning of confidentiality, integrity and availability for front desk staff](/guides/a-plain-words-meaning-of-confidentiality-integrity-and-availability-for-front-desk-staff-at-a-counseling-practice)."
       ),
       p(
         "Describe your approach honestly on the website if you mention it. State what you do, such as a screen that faces staff and locks when unattended, and avoid any promise of absolute privacy. The [guide to a no-health-details check-in note](/guides/a-privacy-note-for-the-check-in-tablet-or-kiosk-in-a-primary-care-waiting-room-that-mentions-no-health-details) shows careful wording. At the end of the day the same habits belong on a written list, as [a closing-time walk-through checklist](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening) lays out."

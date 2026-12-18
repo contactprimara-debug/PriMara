@@ -159,7 +159,7 @@ export const guidesPartForty46: Guide[] = [
       "Section 164.530(c) of the federal privacy rule asks a covered practice to keep appropriate administrative, technical and physical safeguards for protected health information. A one-page record of who holds each key, door code and badge, with issue and return dates, shows the physical side is managed. The rule names no format, so the practice chooses its own.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("The quiet gap in a small office"),
@@ -208,7 +208,7 @@ export const guidesPartForty46: Guide[] = [
         "Keys and codes are one part of the physical picture. The evening routine in our guide on [a closing-time walk-through checklist](/guides/a-closing-time-walk-through-checklist-for-a-primary-care-front-desk-so-screens-papers-and-fax-trays-are-safeguarded-each-evening) covers screens, papers and trays, and the page above covers who could have been there to leave them out."
       ),
       p(
-        "Name the person who owns the page, with a backup, using the approach in our guide on [a one-page record naming the privacy official](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice). Staff who find a door unlocked or a key missing should know whom to tell, so the same page should list that contact."
+        "Name the person who owns the page, with a backup, using the approach in our guide on [a one-page record naming the privacy official](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice). Staff who find a door unlocked or a key missing should know whom to tell, so the same page should list that contact. The same page should show who may use those keys after an emergency, which [a note on who may enter the building and the records room to restore records](/guides/a-one-page-note-on-who-may-enter-the-building-and-the-records-room-after-an-emergency-to-restore-records-and-how-it-is-written-down-at-a-primary-care-practice) sets out."
       ),
       h2("A short review habit"),
       p(
@@ -272,7 +272,7 @@ export const guidesPartForty46: Guide[] = [
       "Section 164.530(a)(1)(i) says a covered practice must designate a privacy official responsible for developing and implementing its privacy policies and procedures. The rule gives that one sentence and no task list. A one-page job description turns it into plain duties the person can read, so the role does not live only in someone's memory.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("A title without a job"),
@@ -339,7 +339,7 @@ export const guidesPartForty46: Guide[] = [
         "Record the date the person accepted the written description."
       ),
       p(
-        "Reading the page together, once, is better than handing it over. The new official can ask what a line means and the owner can answer on the spot."
+        "Reading the page together, once, is better than handing it over. The new official can ask what a line means and the owner can answer on the spot. When the official is also the owner, the same person should have a dated line on [the page listing what the owner and office manager are trained on](/guides/a-one-page-note-listing-what-the-owner-and-office-manager-are-trained-on-and-when-at-a-primary-care-practice), so the role is not learned only by doing."
       ),
     ],
     faqs: [
@@ -497,7 +497,7 @@ export const guidesPartForty46: Guide[] = [
       "Section 164.514(d)(3)(i) says that for any routine and recurring disclosure, a covered practice implements policies and procedures, which may be standard protocols, limiting the information to what is reasonably necessary. A one-page protocol lists the recipient, the usual items and who checks the packet. Disclosures to a provider for treatment are carved out.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 8,
     sections: [
       h2("The packet that goes out the same way every week"),
@@ -561,7 +561,7 @@ export const guidesPartForty46: Guide[] = [
         "Keep client names out of the spot check record."
       ),
       p(
-        "Because the rule leaves the form of the protocol to the practice, these small checks are what show the page is a working tool and not a file in a drawer."
+        "Because the rule leaves the form of the protocol to the practice, these small checks are what show the page is a working tool and not a file in a drawer. For electronic sends, add a line asking the receiver to confirm the same items arrived, as described in [a note on how the office knows a sent file arrived unchanged](/guides/a-one-page-note-on-how-the-office-knows-a-file-sent-to-a-lab-or-specialist-arrived-unchanged-at-a-primary-care-practice)."
       ),
     ],
     faqs: [

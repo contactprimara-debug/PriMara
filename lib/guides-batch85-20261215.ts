@@ -43,7 +43,7 @@ export const guidesPartForty48: Guide[] = [
       "Section 164.310(d)(2) says a covered practice needs procedures for the final disposition of electronic health information and for removing it from media before the media are reused. Keep one log line per retired device: what it was, who wiped it, how that was confirmed and where it went.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("The device leaves, the information must not"),
@@ -94,7 +94,7 @@ export const guidesPartForty48: Guide[] = [
       ),
       h2("Keep the log where two people can find it"),
       p(
-        "File the page with the other privacy and security records, in a folder the owner and one backup person can open. Keep the log even after the device is gone. A dated line is the only proof that the question was asked."
+        "File the page with the other privacy and security records, in a folder the owner and one backup person can open. Keep the log even after the device is gone. A dated line is the only proof that the question was asked. The same folder can hold [a record of who may install or change software and each change made](/guides/a-one-page-note-on-who-may-install-or-change-software-on-the-office-computers-and-how-a-change-is-written-down-at-a-counseling-practice), so a device's history from first install to final wipe can be read in one place."
       ),
       p(
         "Name the person responsible for starting a new line whenever anyone mentions replacing equipment. The best prompt is the purchase itself: when new equipment is ordered, the old device gets its line the same day."
@@ -163,7 +163,7 @@ export const guidesPartForty48: Guide[] = [
       "Section 164.308(a)(7)(ii)(C) asks a covered practice for emergency mode operation procedures that keep critical business processes running while the information stays protected. At the front desk that means one page: who declares downtime, what paper to use, where the paper is kept and how it is entered afterward.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("When the screen goes dark, the line still rings"),
@@ -232,7 +232,7 @@ export const guidesPartForty48: Guide[] = [
         "If a sheet goes missing, tell the privacy official the same day. The privacy official decides what comes next with counsel, and the note belongs in the same place as other incident records."
       ),
       p(
-        "Review the page each time the practice changes its scheduling or records system, since the paper should mirror the screens it replaces."
+        "Review the page each time the practice changes its scheduling or records system, since the paper should mirror the screens it replaces. Availability is the goal this page serves, and [a plain-words meaning of confidentiality, integrity and availability for front desk staff](/guides/a-plain-words-meaning-of-confidentiality-integrity-and-availability-for-front-desk-staff-at-a-counseling-practice) shows staff why the paper steps matter."
       ),
     ],
     faqs: [
@@ -515,7 +515,7 @@ export const guidesPartForty48: Guide[] = [
       "Section 164.308(a)(1)(ii)(A) requires an accurate and thorough assessment of potential risks to electronic health information. You cannot assess what you have not listed. A one-page inventory of every place client information lives is the usual first page, and it does not replace the analysis.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 8,
     sections: [
       h2("You cannot protect a place you forgot about"),
@@ -572,7 +572,7 @@ export const guidesPartForty48: Guide[] = [
         "Once the list exists, the adviser can ask the harder questions for each line: who could get to it, what could go wrong, and what the office already does about it. Those answers form the analysis itself. The inventory does not answer them, and the page should not say that it does. One of those questions is whether stored information on each laptop and phone is scrambled, and [a one-page list of which office devices scramble stored information](/guides/a-one-page-list-of-which-office-laptops-and-phones-are-set-up-to-scramble-stored-information-and-who-confirmed-it-at-a-counseling-practice) records the answer and who confirmed it."
       ),
       p(
-        "Keep the page free of anything about a client. It names places, not people. A copy kept where two people can open it will survive a vacation or a resignation."
+        "Keep the page free of anything about a client. It names places, not people. A copy kept where two people can open it will survive a vacation or a resignation. The inventory feeds the technical setup factor in [a note on the four factors a small practice weighs when choosing security steps](/guides/a-one-page-note-on-the-four-factors-the-rule-says-a-small-practice-weighs-when-it-chooses-its-security-steps-written-for-a-counseling-practice-owner), so keep it current."
       ),
       h2("Start small and finish the page"),
       p(

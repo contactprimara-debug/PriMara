@@ -368,7 +368,7 @@ export const guidesPartForty45: Guide[] = [
       "Section 164.530(i) of the federal privacy rule asks a covered practice to implement privacy policies and procedures and to change them when the law changes. A one-page index lists every policy by name, with its owner, the date it took effect, the next review date and where the current copy is kept.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("Where is the current version"),
@@ -419,7 +419,7 @@ export const guidesPartForty45: Guide[] = [
       ),
       h2("Keeping the index itself"),
       p(
-        "Store the index with the policies and treat it as one of them. Our guide on [a retention calendar for privacy documents](/guides/a-one-page-retention-calendar-for-privacy-documents-and-logs-at-a-counseling-practice-so-nothing-is-discarded-before-six-years) explains why older rows and versions are kept after they are replaced."
+        "Store the index with the policies and treat it as one of them. Our guide on [a retention calendar for privacy documents](/guides/a-one-page-retention-calendar-for-privacy-documents-and-logs-at-a-counseling-practice-so-nothing-is-discarded-before-six-years) explains why older rows and versions are kept after they are replaced. The index says what each page is and who owns it, and [a note on where the written security pages are kept and who can open them](/guides/a-one-page-note-on-where-the-written-security-pages-are-kept-and-which-staff-can-open-them-at-a-counseling-practice) says where to find it."
       ),
       h2("Common slips with the index"),
       ul(
@@ -476,7 +476,7 @@ export const guidesPartForty45: Guide[] = [
       "Under 45 CFR 164.530(j)(2), a covered practice keeps required privacy documentation for six years from the date it was created or the date it last was in effect, whichever is later. A one-page calendar lists each document type with its start date and the first date it may be discarded.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("Cleaning out the cabinet too early"),
@@ -530,7 +530,7 @@ export const guidesPartForty45: Guide[] = [
         "Record the destruction itself, with the date and method, using no client names."
       ),
       p(
-        "The people who approve and carry out the clean-out should be the ones named in [a one-page record of the privacy official and the complaint contact](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice). The destruction itself follows the habits described in [a paper disposal log](/guides/a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures)."
+        "The people who approve and carry out the clean-out should be the ones named in [a one-page record of the privacy official and the complaint contact](/guides/a-one-page-record-naming-the-privacy-official-and-the-complaint-contact-person-with-dates-and-a-backup-at-a-primary-care-practice). The destruction itself follows the habits described in [a paper disposal log](/guides/a-one-page-paper-disposal-and-printed-schedule-log-so-a-counseling-practice-limits-incidental-disclosures). Before any clean-out, check [where the written security pages are kept and which staff can open them](/guides/a-one-page-note-on-where-the-written-security-pages-are-kept-and-which-staff-can-open-them-at-a-counseling-practice), since a page filed in two places can be discarded from only one."
       ),
       h2("Common slips with the calendar"),
       ul(
@@ -1011,7 +1011,7 @@ export const guidesPartForty45: Guide[] = [
       "Section 164.530(b)(2) asks a covered practice to retrain staff whose duties are affected by a material change in its privacy policies, within a reasonable time after the change takes effect. A short note records the change, the effective date, who was told, how and when, and who has not yet been reached.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("Changing the routine is the easy part"),
@@ -1072,7 +1072,7 @@ export const guidesPartForty45: Guide[] = [
         "Describing the change in words that mention a client."
       ),
       p(
-        "A note started on the day the change is decided and closed when the last person has been told avoids all four."
+        "A note started on the day the change is decided and closed when the last person has been told avoids all four. The note is easier to write when the change itself was approved and dated, as described in [how a change to a written security page is approved and dated before staff follow it](/guides/a-one-page-note-on-how-a-change-to-a-written-security-page-is-approved-and-dated-before-staff-follow-it-at-a-counseling-practice)."
       ),
     ],
     faqs: [

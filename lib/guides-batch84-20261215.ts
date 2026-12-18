@@ -48,7 +48,7 @@ export const guidesPartForty47: Guide[] = [
       "Section 164.530(i)(2)(i) says a covered practice must change its privacy policies and procedures as necessary to comply with changes in the law, and paragraph (i)(3) says it must promptly document and implement the revised policy. The rule does not say how an office learns of a change, so the practice needs a named person and a standing routine.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("The duty that depends on someone noticing"),
@@ -96,7 +96,7 @@ export const guidesPartForty47: Guide[] = [
         "A revised notice needs its own dated record. Our guide on [a dated version log for the notice of privacy practices](/guides/a-dated-version-log-for-the-notice-of-privacy-practices-so-a-primary-care-practice-can-show-which-version-was-posted-and-when) describes it. Where the website shows the notice, the guide on [where the notice of privacy practices is posted](/guides/where-the-notice-of-privacy-practices-is-posted-on-a-primary-care-practice-website-so-clients-can-find-it) helps you confirm the new version replaced the old one."
       ),
       p(
-        "Staff who must change a routine can be told with the note described in our guide on [a short re-training note](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice), so the date and the names are on file."
+        "Staff who must change a routine can be told with the note described in our guide on [a short re-training note](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice), so the date and the names are on file. Before staff follow a revised page, a change slip as in [a note on how a change to a written security page is approved and dated](/guides/a-one-page-note-on-how-a-change-to-a-written-security-page-is-approved-and-dated-before-staff-follow-it-at-a-counseling-practice) shows who approved it and when."
       ),
       h2("A calendar habit"),
       p(

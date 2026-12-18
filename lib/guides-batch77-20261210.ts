@@ -145,7 +145,7 @@ export const guidesPartForty40: Guide[] = [
       "Under 45 CFR 164.514(d)(2), a practice must identify the people or classes of people in its workforce who need access to patient information, the categories of information each needs, and any conditions, and then make reasonable efforts to limit access to match. A one-page role list is the simplest record of that decision.",
     author: "Liam Costello",
     publishDate: "2026-12-10T16:30:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("Why a list by job beats a list by person"),
@@ -193,7 +193,7 @@ export const guidesPartForty40: Guide[] = [
       ),
       h3("Ask the software what it can do"),
       p(
-        "Before writing the list, ask your record vendor which access levels exist and whether they can be set by role. Write down the answer with the date. If the software cannot split a function the way the list wants, record that gap and the workaround the office will use."
+        "Before writing the list, ask your record vendor which access levels exist and whether they can be set by role. Write down the answer with the date. If the software cannot split a function the way the list wants, record that gap and the workaround the office will use. A role list also assumes one sign-in per person, so any shared front desk name belongs on [the shared sign-in list with a replacement date](/guides/a-one-page-list-of-shared-sign-ins-at-a-primary-care-front-desk-and-the-date-each-one-is-replaced-with-one-sign-in-per-person) until it is retired."
       ),
       h2("What to review each year"),
       p(
@@ -254,7 +254,7 @@ export const guidesPartForty40: Guide[] = [
       "A notice of privacy practices must carry its effective date, must be revised and distributed promptly after a material change, and copies of each notice issued must be kept as documentation. A dated version log, one line per version, lets a practice show which notice was in force on any given day.",
     author: "Gio LaRoche",
     publishDate: "2026-12-10T17:00:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("The question the log answers"),
@@ -310,7 +310,7 @@ export const guidesPartForty40: Guide[] = [
         "If the practice has more than one location, add a column for the site and give each site its own row for each version. A notice that is current on the website but still old in a second waiting room is the gap this column catches."
       ),
       p(
-        "Staff turnover is the other reason for the log. When the privacy lead changes, the new person can read the log from the first row and see what was issued, when, and why, without relying on anyone's memory."
+        "Staff turnover is the other reason for the log. When the privacy lead changes, the new person can read the log from the first row and see what was issued, when, and why, without relying on anyone's memory. The log works best when everyone knows where it is filed, which [a one-page note on where written security pages are kept and who can open them](/guides/a-one-page-note-on-where-the-written-security-pages-are-kept-and-which-staff-can-open-them-at-a-counseling-practice) writes down."
       ),
       h2("A five-minute check each quarter"),
       p(

@@ -236,7 +236,7 @@ export const guidesPartForty52: Guide[] = [
       "Section 164.310(b) asks a practice to specify the proper functions performed on a workstation, the manner in which they are performed and the physical surroundings of workstations that can reach electronic health information. Keep one page per kind of computer listing what it is for and what it is not for.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("One computer, five jobs, no list"),
@@ -275,7 +275,7 @@ export const guidesPartForty52: Guide[] = [
       ),
       h3("How staff do the allowed jobs"),
       p(
-        "Add two lines on manner. Sign in with your own account, not a shared one, and lock the screen when you step away, as set out in [a front desk monitor position and screen lock routine](/guides/a-front-desk-monitor-position-and-screen-lock-routine-so-a-patient-at-the-counter-cannot-read-the-schedule-at-a-primary-care-practice). If a task needs something the page does not allow, ask the security official first."
+        "Add two lines on manner. Sign in with your own account, not a shared one, and lock the screen when you step away, as set out in [a front desk monitor position and screen lock routine](/guides/a-front-desk-monitor-position-and-screen-lock-routine-so-a-patient-at-the-counter-cannot-read-the-schedule-at-a-primary-care-practice). If a task needs something the page does not allow, ask the security official first. A computer's allowed jobs also include who may add programs to it, which the office can settle with [a one-page note on who may install or change software and how each change is written down](/guides/a-one-page-note-on-who-may-install-or-change-software-on-the-office-computers-and-how-a-change-is-written-down-at-a-counseling-practice)."
       ),
       h2("Part three: the surroundings"),
       table(
@@ -336,7 +336,7 @@ export const guidesPartForty52: Guide[] = [
       "Section 164.312(c)(1) asks a practice to protect electronic health information from improper alteration or destruction. Keep one page that says who checks for wrong or missing entries, how a change is traced to a user and date, and who fixes it. The page names people and steps, not clinical details.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("The entry that is not what it was yesterday"),
@@ -381,7 +381,7 @@ export const guidesPartForty52: Guide[] = [
         "A client who asks for an entry to be changed is making a request, handled through [a one-page request form for amending an entry in a client record](/guides/a-one-page-request-form-for-amending-an-entry-in-a-client-record-at-a-counseling-practice-written-in-plain-words). The page in this guide is different, because it covers a change nobody asked for."
       ),
       p(
-        "Shared sign-ins make a change history useless, because the history shows one name for three people, so each person signs in with their own account as described in [a note on confirming the person signing in to a shared system is who they claim to be](/guides/a-one-page-note-on-how-the-office-confirms-the-person-signing-in-to-a-shared-system-is-who-they-claim-to-be-at-a-primary-care-practice). If the problem turns out to be lost data and not a wrong entry, [a check that a backup copy of the records can be opened](/guides/a-one-page-record-of-the-date-the-office-checked-that-a-backup-copy-of-the-records-can-be-opened-at-a-primary-care-practice) shows the office whether it can restore."
+        "Shared sign-ins make a change history useless, because the history shows one name for three people, so each person signs in with their own account as described in [a note on confirming the person signing in to a shared system is who they claim to be](/guides/a-one-page-note-on-how-the-office-confirms-the-person-signing-in-to-a-shared-system-is-who-they-claim-to-be-at-a-primary-care-practice). If the problem turns out to be lost data and not a wrong entry, [a check that a backup copy of the records can be opened](/guides/a-one-page-record-of-the-date-the-office-checked-that-a-backup-copy-of-the-records-can-be-opened-at-a-primary-care-practice) shows the office whether it can restore. The integrity goal behind this note is one of three words front desk staff hear in training, each explained in [a plain-words meaning of confidentiality, integrity and availability](/guides/a-plain-words-meaning-of-confidentiality-integrity-and-availability-for-front-desk-staff-at-a-counseling-practice)."
       ),
     ],
     faqs: [

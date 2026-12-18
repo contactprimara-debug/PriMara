@@ -243,7 +243,7 @@ export const guidesPartForty49: Guide[] = [
       "Section 164.308(a)(5)(ii)(D) asks a covered practice for procedures for creating, changing and safeguarding passwords. Keep one page that says who sets a first sign-in, when staff choose their own password, when it changes and the short list of people who may never be told it, including the owner.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("The first day of a new hire"),
@@ -292,7 +292,7 @@ export const guidesPartForty49: Guide[] = [
       ),
       h2("Say it on day one and again later"),
       p(
-        "Read the page aloud during the first day and ask the new hire to initial it. A password rule that is read once and never seen again fades fast. The reminder routine in [a security reminder note sent to all staff](/guides/a-one-page-security-reminder-note-the-privacy-official-sends-to-all-staff-with-the-date-and-who-received-it-at-a-primary-care-practice) is a good place to repeat it every few months."
+        "Read the page aloud during the first day and ask the new hire to initial it. A password rule that is read once and never seen again fades fast. The reminder routine in [a security reminder note sent to all staff](/guides/a-one-page-security-reminder-note-the-privacy-official-sends-to-all-staff-with-the-date-and-who-received-it-at-a-primary-care-practice) is a good place to repeat it every few months. A new hire should also get a sign-in of their own on day one, since [a list of shared sign-ins and the date each is replaced](/guides/a-one-page-list-of-shared-sign-ins-at-a-primary-care-front-desk-and-the-date-each-one-is-replaced-with-one-sign-in-per-person) shows why a name used by several people cannot say who did what."
       ),
       p(
         "When someone leaves, their sign-ins end the same day. The steps in [removing a former employee's access to Google, website and email accounts](/guides/removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice) cover the accounts people forget."
@@ -459,7 +459,7 @@ export const guidesPartForty49: Guide[] = [
       "Section 164.308(a)(5)(ii)(A) lists security reminders, which it describes as periodic security updates, among the parts of a security awareness program. Keep one page: a short note with a single topic, the date it went out, who sent it and a signed line from each person who received it.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("Small and often beats long and rare"),
@@ -506,7 +506,7 @@ export const guidesPartForty49: Guide[] = [
         ["Missed by", "Anyone absent, and the date they caught up."]
       ),
       p(
-        "A signed line from each person takes seconds and gives the office proof the reminder reached everyone. For anyone on leave, add a line when they return so the gap is closed."
+        "A signed line from each person takes seconds and gives the office proof the reminder reached everyone. For anyone on leave, add a line when they return so the gap is closed. The owner and office manager should receive the same reminders, and [a note of what management is trained on and when](/guides/a-one-page-note-listing-what-the-owner-and-office-manager-are-trained-on-and-when-at-a-primary-care-practice) records their own sessions."
       ),
       h2("How this differs from the yearly training"),
       p(

@@ -252,7 +252,7 @@ export const guidesPartForty50: Guide[] = [
       "Section 164.312(e) asks a covered practice to guard against unauthorized access to health information sent over an electronic network, and lists encryption as an addressable measure to use whenever deemed appropriate. Keep one page that tells staff which details may go by text or email and which need a call.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("Thirty seconds to decide"),
@@ -299,7 +299,7 @@ export const guidesPartForty50: Guide[] = [
         "It happens. A number is typed with a digit wrong, or a name auto-fills. The routine is the same as for any misdirected message: tell the privacy official the same day and write down what was done, as shown in [a one-page mitigation log](/guides/a-one-page-mitigation-log-for-a-misdirected-message-or-letter-at-a-counseling-practice-with-no-health-details)."
       ),
       p(
-        "Review the card once a year with the adviser, in case the tools or the rules changed. Add the date of the review at the bottom."
+        "Review the card once a year with the adviser, in case the tools or the rules changed. Add the date of the review at the bottom. When a staff member sends a file instead of a message, [a one-page note on confirming a sent file arrived unchanged](/guides/a-one-page-note-on-how-the-office-knows-a-file-sent-to-a-lab-or-specialist-arrived-unchanged-at-a-primary-care-practice) gives the same kind of step for attachments."
       ),
       h2("Practice with three examples"),
       ul(
@@ -359,7 +359,7 @@ export const guidesPartForty50: Guide[] = [
       "Section 164.312(d) asks a covered practice to implement procedures to verify that a person or entity seeking access to electronic health information is the one claimed. Keep one page that says each person has their own sign-in, how the office confirms it is really them and what happens when it cannot.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("Is it really you?"),
@@ -379,7 +379,7 @@ export const guidesPartForty50: Guide[] = [
       h2("The three kinds of people who sign in"),
       h3("Staff"),
       p(
-        "Each person has a personal account. Nobody signs in as someone else, and shared sign-ins are retired. The page names how the system confirms the person: a password, a second step or both."
+        "Each person has a personal account. Nobody signs in as someone else, and shared sign-ins are retired. The page names how the system confirms the person: a password, a second step or both. Where an old shared front desk name is still in use, [a one-page list of shared sign-ins and the date each is replaced](/guides/a-one-page-list-of-shared-sign-ins-at-a-primary-care-front-desk-and-the-date-each-one-is-replaced-with-one-sign-in-per-person) gives the office a way to retire it."
       ),
       h3("Vendors and advisers"),
       p(
@@ -460,7 +460,7 @@ export const guidesPartForty50: Guide[] = [
       "Section 164.308(a)(8) asks a covered practice to perform a periodic evaluation, and again in response to environmental or operational changes that affect security. Keep one page a year that lists what changed in the office systems, whether each security routine still fits and who looked on what date.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 7,
     sections: [
       h2("The office you have now is not last year's"),
@@ -519,7 +519,7 @@ export const guidesPartForty50: Guide[] = [
       ),
       h2("Ask one more question"),
       p(
-        "Ask every person in the room what they do now that they did not do a year ago. The answers often reveal a new tool or a workaround that never reached the page, and that is exactly what the look-back exists to catch."
+        "Ask every person in the room what they do now that they did not do a year ago. The answers often reveal a new tool or a workaround that never reached the page, and that is exactly what the look-back exists to catch. At the same sitting, reread the reasons behind the main choices using [the four factors a small practice weighs when it chooses its security steps](/guides/a-one-page-note-on-the-four-factors-the-rule-says-a-small-practice-weighs-when-it-chooses-its-security-steps-written-for-a-counseling-practice-owner)."
       ),
     ],
     faqs: [

@@ -834,7 +834,7 @@ export const guidesPartForty39: Guide[] = [
       "45 CFR 164.530(b) requires training of workforce members on privacy policies and procedures, for new hires within a reasonable period after they join, and requires that the training be documented. Paragraph (j) sets retention at six years. A one-page log meets both with a few columns.",
     author: "Liam Costello",
     publishDate: "2026-12-10T13:15:00Z",
-    dateModified: "2026-12-11",
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("Training that cannot be shown did not happen"),
@@ -842,7 +842,7 @@ export const guidesPartForty39: Guide[] = [
         "A new front desk hire spends the first week learning the schedule, the phones and the insurance cards. Privacy training often happens in the middle of that, in a hallway or over a shift, and nobody writes it down. Many offices add a yearly session for everyone as well, and [an annual privacy refresher agenda with the date and who attended](/guides/an-annual-privacy-refresher-agenda-for-a-counseling-practice-front-desk-with-the-date-and-who-attended) shows one way to run and record it. Day one should also include how passwords begin and change, as described in [a staff password note](/guides/a-one-page-note-on-how-new-staff-passwords-are-created-and-changed-and-who-may-never-be-told-them-at-a-primary-care-practice)."
       ),
       p(
-        "A year later, no one can say when it happened or what it covered. The rule asks for documentation, and a one-page log is the lightest way to have it."
+        "A year later, no one can say when it happened or what it covered. The rule asks for documentation, and a one-page log is the lightest way to have it. Management is covered by the same training standard, and [a separate one-page note of what the owner and office manager are trained on and when](/guides/a-one-page-note-listing-what-the-owner-and-office-manager-are-trained-on-and-when-at-a-primary-care-practice) keeps those sessions from being forgotten."
       ),
       h2("What the rule asks for"),
       table(

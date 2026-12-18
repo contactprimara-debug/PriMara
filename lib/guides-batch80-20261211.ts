@@ -461,7 +461,7 @@ export const guidesPartForty43: Guide[] = [
       "Section 164.530(e) of the privacy rule says a covered practice must have and apply sanctions against staff who do not follow its privacy policies, and must record any sanction applied. A one-page note tells staff in plain words what steps follow a lapse, who decides, and what is written down.",
     author: "Liam Costello",
     publishDate: "2026-12-11T17:40:00Z",
-    dateModified: "2026-12-11",
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("Staff should know what follows before it happens"),
@@ -516,7 +516,7 @@ export const guidesPartForty43: Guide[] = [
         "Give the note to each new staff member at orientation and to current staff once a year, and ask for a signed acknowledgment kept in the personnel file. Review the wording with counsel when the privacy policy changes, and date each version. When a routine changes, [a short re-training note after the office changes a privacy routine](/guides/a-short-re-training-note-after-the-office-changes-a-privacy-routine-with-the-date-and-who-was-told-at-a-primary-care-practice) records who was told and when. Regular reminders also help, and [a one-page security reminder note to staff](/guides/a-one-page-security-reminder-note-the-privacy-official-sends-to-all-staff-with-the-date-and-who-received-it-at-a-primary-care-practice) shows how to record who received each one."
       ),
       p(
-        "After a lapse, the useful question is what to change so it does not repeat: a clearer routine, a different desk layout or a short refresher."
+        "After a lapse, the useful question is what to change so it does not repeat: a clearer routine, a different desk layout or a short refresher. When the answer is a changed routine, record the approval and date with [a one-page change slip for a written security page](/guides/a-one-page-note-on-how-a-change-to-a-written-security-page-is-approved-and-dated-before-staff-follow-it-at-a-counseling-practice) so staff follow the new version."
       ),
     ],
     faqs: [

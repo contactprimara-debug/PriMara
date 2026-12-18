@@ -145,7 +145,7 @@ export const guidesPartForty51: Guide[] = [
       "Section 164.308(a)(1)(ii)(A) and (B) require a risk analysis and risk management: find the risks to electronic health information, then put in measures that reduce them to a reasonable level. Keep one page with a line per risk: what it is, who fixes it, the date it was fixed and the date someone checked.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("Finding a problem is half the job"),
@@ -202,7 +202,7 @@ export const guidesPartForty51: Guide[] = [
       ),
       h2("Review it on a set date"),
       p(
-        "Read the list once a quarter with the adviser. Ask three questions. What is overdue? What new risk has appeared? What was closed and never checked? The answers become the next quarter's work, and the page shows the office kept doing it."
+        "Read the list once a quarter with the adviser. Ask three questions. What is overdue? What new risk has appeared? What was closed and never checked? The answers become the next quarter's work, and the page shows the office kept doing it. Each line's priority can come from the four factors in the rule, written out in [a note on the four factors a small practice weighs when choosing its security steps](/guides/a-one-page-note-on-the-four-factors-the-rule-says-a-small-practice-weighs-when-it-chooses-its-security-steps-written-for-a-counseling-practice-owner)."
       ),
     ],
     faqs: [
@@ -249,7 +249,7 @@ export const guidesPartForty51: Guide[] = [
       "Section 164.308(a)(7)(ii)(A) requires procedures to create and maintain retrievable exact copies of electronic health information, and (D) asks for periodic testing of contingency plans. Keep one page with the date someone opened a backup copy, what they opened, how long it took and who checked.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("A backup nobody has opened is a guess"),
@@ -299,7 +299,7 @@ export const guidesPartForty51: Guide[] = [
         "The rule says periodic and does not name a number. Many offices pick a calendar quarter, which is easy to remember and leaves four dated pages a year. Whatever interval you choose, write it at the top of the page and put the next date on the office calendar before you file this one."
       ),
       p(
-        "Put the next check date on the calendar of two people, so the page does not depend on one person's memory. A page dated eight months ago with no later one is the clearest sign the habit slipped, and it is easy for a reviewer to spot."
+        "Put the next check date on the calendar of two people, so the page does not depend on one person's memory. A page dated eight months ago with no later one is the clearest sign the habit slipped, and it is easy for a reviewer to spot. The same two people can also practice the paper steps once a year and write the date on [a record of the practice run of the paper downtime steps](/guides/a-one-page-record-of-the-date-the-office-practiced-its-paper-downtime-steps-and-what-it-changed-afterward-at-a-counseling-practice)."
       ),
       p(
         "The website has the same need, and [website backups, uptime monitoring and maintenance](/guides/website-backups-uptime-monitoring-and-maintenance-for-a-medical-practice) describes a yearly recovery drill for it. When a computer is being retired, see [a log for retiring or selling an old office computer](/guides/a-one-page-log-for-retiring-or-selling-an-old-office-computer-phone-or-copier-so-stored-client-information-is-removed-first-at-a-primary-care-practice), since old backups can hide there."
@@ -349,7 +349,7 @@ export const guidesPartForty51: Guide[] = [
       "Section 164.308(a)(7)(ii)(B) requires procedures to restore any loss of data, and (E) asks the practice to assess how critical each application and data set is. Keep one page that lists what comes back first, second and third, who decides when the order changes and who is told.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("When everything is down, something comes first"),
@@ -398,7 +398,7 @@ export const guidesPartForty51: Guide[] = [
         "Once a year, read the order aloud and ask whether the office could work for a morning if only the first item came back. If the answer is no, sort again. Then pretend each system is down in turn and see who the page tells you to call. The exercise takes a quarter of an hour and finds missing phone numbers before a real loss does."
       ),
       p(
-        "Ask clinicians separately from the front desk. Their first item is often different, and the page should show both views before a final order is chosen."
+        "Ask clinicians separately from the front desk. Their first item is often different, and the page should show both views before a final order is chosen. Add a practice of the paper steps, recorded on [a one-page record of the date the office practiced its paper downtime steps](/guides/a-one-page-record-of-the-date-the-office-practiced-its-paper-downtime-steps-and-what-it-changed-afterward-at-a-counseling-practice), to the same yearly session."
       ),
       h2("Who decides, and who is told"),
       p(
@@ -412,7 +412,7 @@ export const guidesPartForty51: Guide[] = [
         "The order assumes there is a copy to restore, which is why [a record that a backup copy can be opened](/guides/a-one-page-record-of-the-date-the-office-checked-that-a-backup-copy-of-the-records-can-be-opened-at-a-primary-care-practice) sits beside it. While restoring takes place, staff can work from [a paper downtime procedure for the front desk](/guides/a-one-page-paper-downtime-procedure-for-the-front-desk-when-the-scheduling-or-records-system-is-unavailable-at-a-primary-care-practice), and the website side has its own steps in [what a practice does when its website goes down during office hours](/guides/what-a-medical-practice-does-when-its-website-goes-down-during-office-hours)."
       ),
       p(
-        "Read the page aloud once a year with everyone who has a name on it, correct what has changed, and write the new date at the bottom."
+        "Read the page aloud once a year with everyone who has a name on it, correct what has changed, and write the new date at the bottom. Add a line naming who may enter the building to start the restore, using [a note on who may enter the building and the records room after an emergency](/guides/a-one-page-note-on-who-may-enter-the-building-and-the-records-room-after-an-emergency-to-restore-records-and-how-it-is-written-down-at-a-primary-care-practice)."
       ),
     ],
     faqs: [
@@ -459,7 +459,7 @@ export const guidesPartForty51: Guide[] = [
       "Section 164.312(a)(2)(ii) requires an emergency access procedure: procedures for obtaining necessary electronic health information during an emergency. Keep one page that says who may use it, how it is approved, what it opens, how long it lasts and how each use is written down afterward.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-18",
     readMinutes: 6,
     sections: [
       h2("The sign-in is down and a visit is under way"),
@@ -513,11 +513,11 @@ export const guidesPartForty51: Guide[] = [
         "Choose a quiet time, with the adviser on the line, and try the route on a test account. Time how long it takes and note what the page forgot. If the route needs a phone number or a code stored somewhere, check that the place can be opened at six in the morning."
       ),
       p(
-        "Write the date of the practice at the bottom of the page. Do not write any password, code or key on it."
+        "Write the date of the practice at the bottom of the page. Do not write any password, code or key on it. The paper side of the same practice is recorded on [a one-page record of the day the office practiced its paper downtime steps and what it changed](/guides/a-one-page-record-of-the-date-the-office-practiced-its-paper-downtime-steps-and-what-it-changed-afterward-at-a-counseling-practice)."
       ),
       h2("What it sits beside"),
       p(
-        "When the problem is a longer outage, the front desk follows [a paper downtime procedure for when the scheduling or records system is unavailable](/guides/a-one-page-paper-downtime-procedure-for-the-front-desk-when-the-scheduling-or-records-system-is-unavailable-at-a-primary-care-practice). Afterward, the person who reads the activity record can use [a record of who watches repeated failed sign-ins](/guides/a-one-page-record-of-who-watches-repeated-failed-sign-ins-on-the-records-system-and-what-they-do-at-a-counseling-practice) to see whether the failed sign-ins that day were routine or not."
+        "When the problem is a longer outage, the front desk follows [a paper downtime procedure for when the scheduling or records system is unavailable](/guides/a-one-page-paper-downtime-procedure-for-the-front-desk-when-the-scheduling-or-records-system-is-unavailable-at-a-primary-care-practice). Afterward, the person who reads the activity record can use [a record of who watches repeated failed sign-ins](/guides/a-one-page-record-of-who-watches-repeated-failed-sign-ins-on-the-records-system-and-what-they-do-at-a-counseling-practice) to see whether the failed sign-ins that day were routine or not. If the building itself cannot be entered, [a note on who may enter the building and the records room after an emergency](/guides/a-one-page-note-on-who-may-enter-the-building-and-the-records-room-after-an-emergency-to-restore-records-and-how-it-is-written-down-at-a-primary-care-practice) names the people allowed in first."
       ),
       p(
         "The emergency route should also appear on [a list of what each front desk job may open](/guides/a-role-based-list-of-what-each-job-at-a-primary-care-front-desk-may-open-in-the-patient-record-so-access-stays-limited-to-what-the-job-needs), so staff see that the route is an exception to the list and is written down."
