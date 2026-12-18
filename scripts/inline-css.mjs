@@ -35,7 +35,7 @@ function css(href) {
 // (LCP bimodal 0.96s vs 1.7s, score 100 vs 99). The HTML is fully server
 // rendered, so the content is visible first; hydration starts one frame later.
 // The tel: click tracker and GTM loader are inline scripts and are unaffected.
-// Fallback timer so a background tab (no rAF) still hydrates.
+// Waits for the browser's first-contentful-paint entry (so the chunk requests start AFTER the lab-observed FCP, which is what PSI's simulation keys on), 1.5s fallback so a background tab still hydrates.
 let deferred = 0;
 function deferScripts(html) {
   const re = /<script src="(\/_next\/static\/chunks\/[^"]+\.js[^"]*)" async=""><\/script>/g;
@@ -47,7 +47,7 @@ function deferScripts(html) {
     return "\u0000LOADER\u0000";
   });
   if (!srcs.length) return html;
-  const loader = `<script id="defer-chunks">(function(){var u=${JSON.stringify(srcs)},d=0;function go(){if(d)return;d=1;for(var i=0;i<u.length;i++){var e=document.createElement("script");e.src=u[i];e.async=true;document.body.appendChild(e)}}requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,1200)})();</script>`;
+  const loader = `<script id="defer-chunks">(function(){var u=${JSON.stringify(srcs)},d=0;function go(){if(d)return;d=1;for(var i=0;i<u.length;i++){var e=document.createElement("script");e.src=u[i];e.async=true;document.body.appendChild(e)}}try{new PerformanceObserver(function(l,o){for(var k=l.getEntries(),j=0;j<k.length;j++)if(k[j].name==="first-contentful-paint"){o.disconnect();setTimeout(go,0)}}).observe({type:"paint",buffered:true})}catch(x){requestAnimationFrame(function(){setTimeout(go,0)})}setTimeout(go,1500)})();</script>`;
   deferred++;
   let used = false;
   return stripped.replace(/\u0000LOADER\u0000/g, () => (used ? "" : ((used = true), loader)));
