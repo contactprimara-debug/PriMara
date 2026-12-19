@@ -30,12 +30,13 @@ export default function GuideCta({ variant, formHref = "#contact-form" }: { vari
         data-cta="guide-top"
         style={{ display: "flex", alignItems: "center", gap: "14px 20px", flexWrap: "wrap", marginTop: "1.25rem" }}
       >
-        <a href={formHref} style={btn}>
-          Get my free audit
+        <a href="/book-a-call" style={btn} data-cta="guide-top-book">
+          Book a free strategy call
         </a>
         <span style={{ fontFamily: "var(--font-mono)", fontSize: "0.85rem", color: "var(--smoke)" }}>
           or call <a href={`tel:${siteConfig.phone}`} style={call}>{phone}</a>
         </span>
+        <a href="/the-audit" style={{ ...call, fontFamily: "var(--font-mono)", fontSize: "0.85rem", textDecoration: "underline" }} data-cta="guide-top-audit">Free practice audit</a>
       </div>
     );
   }
@@ -53,15 +54,16 @@ export default function GuideCta({ variant, formHref = "#contact-form" }: { vari
       }}
     >
       <p style={{ color: "var(--chalk)", fontWeight: 700, fontSize: "1.1rem", lineHeight: 1.4, margin: "0 0 0.4rem" }}>
-        Want this handled for your practice?
+        Get more patient calls from Google. Book a free 30 minute call.
       </p>
       <p style={{ color: "var(--color-text-muted)", lineHeight: 1.65, margin: "0 0 1rem" }}>
-        We look at your Google profile, your site and your competitors, then send you a written plan. Free, no obligation.
+        We review your Google profile and website before we talk, then show you the first fixes. Founders only, free, a yes or a no is fine.
       </p>
       <div style={{ display: "flex", alignItems: "center", gap: "12px 20px", flexWrap: "wrap" }}>
-        <a href="#contact-form" style={btn}>
-          Send me my free audit
+        <a href="/book-a-call" style={btn} data-cta="guide-mid-book">
+          Book a free strategy call
         </a>
+        <a href="/the-audit" style={call} data-cta="guide-mid-audit">Or get the free audit</a>
         <a href={`tel:${siteConfig.phone}`} style={call}>Call {phone}</a>
       </div>
     </aside>

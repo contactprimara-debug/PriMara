@@ -110,15 +110,15 @@ export default function HomePage() {
               <span className="rh-w" style={{ animationDelay: "0.14s" }}><em>Map.</em></span>
             </h1>
             <p className="rh-lead rh-up" style={{ animationDelay: "0.06s" }}>
-              More patient calls and forms from Google search, AI answers and your Google Business Profile. Healthcare practices only.
+              More new-patient calls and forms from Google search, AI answers and your Google Business Profile. Tracked to the call. Primary care and mental health practices only.
             </p>
             <HeroLeadForm />
             <div className="rh-cta-row rh-up rh-cta-row-sm" style={{ animationDelay: "0.1s" }}>
               <a href={`tel:${siteConfig.phone}`} className="rh-call" data-cta="home-hero-call">
                 <span>Or call now</span> <b className="rh-nowrap">{siteConfig.phoneDisplay.replace(/ /g, "\u00A0")}</b>
               </a>
-              <a href="#how" className="rh-link rh-hide-phone" data-cta="home-hero-explore">
-                See how it works <span aria-hidden="true">↓</span>
+              <a href="#book" className="rh-link" data-cta="home-hero-book">
+                Or book a free strategy call <span aria-hidden="true">↓</span>
               </a>
             </div>
           </div>

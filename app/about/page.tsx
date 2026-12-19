@@ -133,11 +133,12 @@ export default function AboutPage() {
             Call (561) 291-2681
           </a>
           <Link prefetch={false}
-            href="/the-audit"
+            href="/book-a-call"
+            data-cta="about-book"
             className="inline-flex items-center gap-2 rounded-lg border-2 px-6 font-bold"
             style={{ borderColor: "var(--chalk)", color: "var(--chalk)", height: "48px", fontSize: "1rem" }}
           >
-            Get My Free Audit
+            Book a Free Strategy Call
           </Link>
         </div>
       </section>

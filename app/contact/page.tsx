@@ -67,6 +67,17 @@ export default function ContactPage() {
         </p>
       </div>
 
+      <div className="mx-auto max-w-content px-6 lg:px-8 pb-6">
+        <a
+          href="/book-a-call"
+          data-cta="contact-book"
+          className="inline-flex items-center gap-2 rounded-lg px-6 font-bold text-white"
+          style={{ backgroundColor: "var(--ember-btn)", height: "52px", fontSize: "1rem" }}
+        >
+          Book a free 30 minute strategy call
+        </a>
+      </div>
+
       <BookingFunnelInfo />
 
       {/* Reuse the homepage contact section (CTA banner + form) */}

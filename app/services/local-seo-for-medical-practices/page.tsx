@@ -126,11 +126,12 @@ export default function LocalSEOPage() {
             Call (561) 291-2681
           </a>
           <Link prefetch={false}
-            href="/the-audit"
+            href="/book-a-call"
+            data-cta="localseo-top-book"
             className="inline-flex items-center gap-2 rounded-lg border-2 px-6 font-bold"
             style={{ borderColor: "var(--ember)", color: "var(--ember)", height: "48px", fontSize: "1rem" }}
           >
-            Request a Free Audit
+            Book a Free Strategy Call
           </Link>
         </div>
       </section>
@@ -280,11 +281,12 @@ export default function LocalSEOPage() {
               Call (561) 291-2681
             </a>
             <Link prefetch={false}
-              href="/contact"
+              href="/book-a-call"
+              data-cta="localseo-bottom-book"
               className="inline-flex items-center gap-2 rounded-lg border-2 border-white px-6 font-bold text-white"
               style={{ height: "52px", fontSize: "1rem" }}
             >
-              Request Your Free Audit
+              Book a Free Strategy Call
             </Link>
           </div>
           <p className="mt-6 text-sm" style={{ color: "rgba(255,255,255,0.6)" }}>
