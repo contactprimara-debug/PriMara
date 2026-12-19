@@ -110,7 +110,7 @@ export default function HomePage() {
               <span className="rh-w" style={{ animationDelay: "0.14s" }}><em>Map.</em></span>
             </h1>
             <p className="rh-lead rh-up" style={{ animationDelay: "0.06s" }}>
-              More new-patient calls and forms from Google search, AI answers and your Google Business Profile. Tracked to the call. Primary care and mental health practices only.
+              More patient calls and forms from Google search, AI answers and your Google Business Profile. Primary care and mental health only.
             </p>
             <HeroLeadForm />
             <div className="rh-cta-row rh-up rh-cta-row-sm" style={{ animationDelay: "0.1s" }}>

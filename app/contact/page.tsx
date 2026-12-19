@@ -67,7 +67,7 @@ export default function ContactPage() {
         </p>
       </div>
 
-      <div className="mx-auto max-w-content px-6 lg:px-8 pb-6">
+      <div className="mx-auto max-w-content px-6 lg:px-8 pb-10">
         <a
           href="/book-a-call"
           data-cta="contact-book"
