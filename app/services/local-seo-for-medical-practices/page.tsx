@@ -260,6 +260,9 @@ export default function LocalSEOPage() {
           { href: "/services/google-business-profile", label: "Google Business Profile", description: "Category selection, service menus, and posting cadence — the highest-leverage lever for local visibility." },
           { href: "/services/digital-marketing-for-independent-medical-practices", label: "Digital Marketing for Independent Practices", description: "How local SEO fits with the website, ads, and reviews work an independent practice needs." },
           { href: "/therapist-seo", label: "SEO for Therapists", description: "How local SEO applies to a private therapy practice, where the search terms differ from medical." },
+          { href: "/seo-for-private-practices", label: "SEO for Private Practices", description: "What SEO covers for an independent practice, in plain language." },
+          { href: "/seo-for-doctors", label: "SEO for Doctors", description: "Local SEO for physician practices, including crowded city markets." },
+          { href: "/seo-for-primary-care-practices", label: "SEO for Primary Care Practices", description: "How primary care patients search, and what a practice needs to be found." },
           { href: "/blog/how-long-does-local-seo-take-for-medical-practices", label: "How Long Does Local SEO Take?", description: "A realistic timeline for local SEO results — no inflated promises." },
         ]}
       />

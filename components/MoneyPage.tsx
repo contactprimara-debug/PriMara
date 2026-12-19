@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import FaqSection, { type Faq } from "@/components/FaqSection";
 import { toJsonLd } from "@/lib/schema";
@@ -11,6 +12,8 @@ export type MoneyPageProps = {
   eyebrow: string;
   h1: string;
   lead: string;
+  /* Optional answer-depth prose placed right after the hero (added 2026-12-19 for the 4 query pages). */
+  sections?: { heading: string; paragraphs: ReactNode[] }[];
   searches: { heading: string; terms: string[] }[];
   problems: { heading: string; body: string }[];
   steps: { heading: string; body: string }[];
@@ -83,6 +86,17 @@ export default function MoneyPage(p: MoneyPageProps) {
           <p style={{ ...body, fontSize: "13px", color: "var(--smoke)", margin: "16px 0 0" }}>Free. Founders only. A yes or a no is fine.</p>
         </div>
       </section>
+
+      {p.sections && p.sections.map((sec, i) => (
+        <section key={sec.heading} aria-labelledby={`mp-sec-${i}`} style={{ padding: pad, borderTop: "1px solid var(--wire)" }}>
+          <div style={{ maxWidth: "760px" }}>
+            <h2 id={`mp-sec-${i}`} style={{ ...h2s, maxWidth: "26ch" }}>{sec.heading}</h2>
+            <div style={{ display: "grid", gap: "18px" }}>
+              {sec.paragraphs.map((para, j) => (<p key={j} style={body}>{para}</p>))}
+            </div>
+          </div>
+        </section>
+      ))}
 
       <section aria-labelledby="mp-search" style={{ padding: pad, borderTop: "1px solid var(--wire)", backgroundColor: "var(--surface)" }}>
         <p style={label}>What people search</p>

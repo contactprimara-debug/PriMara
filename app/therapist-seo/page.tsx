@@ -798,6 +798,8 @@ export default function TherapistSEOPage() {
         <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
           {[
             { href: "/mental-health", label: "Mental Health Marketing" },
+            { href: "/seo-for-private-practices", label: "SEO for Private Practices" },
+            { href: "/google-ads-vs-seo-for-medical-practices", label: "Google Ads vs. SEO" },
             { href: "/locations/miami-therapist-marketing", label: "Miami Therapist Marketing" },
             { href: "/locations/fort-lauderdale-therapist-marketing", label: "Fort Lauderdale Therapist Marketing" },
             { href: "/blog/psychology-today-vs-google-seo-for-therapists", label: "Psychology Today vs. Google SEO" },

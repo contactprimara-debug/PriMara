@@ -552,6 +552,10 @@ export default function SEOServicePage() {
         heading="Related Services & Resources"
         items={[
           { href: "/services/local-seo-for-medical-practices", label: "Local SEO for Medical Practices", description: "The core service behind ranking for '[specialty] [city]' searches on Google." },
+          { href: "/seo-for-doctors", label: "SEO for Doctors", description: "Local SEO for physician practices, including crowded city markets." },
+          { href: "/seo-for-private-practices", label: "SEO for Private Practices", description: "What SEO covers for an independent practice, in plain language." },
+          { href: "/seo-for-primary-care-practices", label: "SEO for Primary Care Practices", description: "How primary care patients search, and what a practice needs to be found." },
+          { href: "/google-ads-vs-seo-for-medical-practices", label: "Google Ads vs SEO", description: "How each brings in patients and how to decide where to start." },
           { href: "/services/ai-seo", label: "AI SEO / GEO", description: "Making sure ChatGPT, Gemini, and AI Overviews recommend your practice, not just Google's blue links." },
           { href: "/blog/what-is-local-seo-for-doctors", label: "What Is Local SEO for Doctors?", description: "A plain-English guide to what local SEO actually means for a medical practice." },
           { href: "/locations/medical-seo-west-palm-beach", label: "Medical SEO in West Palm Beach", description: "Our home market — the full SEO stack for West Palm Beach practices." },

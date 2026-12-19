@@ -570,6 +570,7 @@ export default function GoogleAdsPage() {
         items={[
           { href: "/services/patient-acquisition-ads", label: "Patient Acquisition Ads", description: "Paid search and Maps ads for practices that want patients faster than organic SEO alone." },
           { href: "/services/seo", label: "SEO", description: "The full SEO service — technical, on-page, and content — behind every specialty page like this one." },
+          { href: "/google-ads-vs-seo-for-medical-practices", label: "Google Ads vs SEO", description: "How each brings in patients and how to decide where to start." },
           { href: "/specialties/family-medicine", label: "Family Medicine", description: "Marketing built specifically for independent family medicine practices competing with hospital-owned clinics." },
           { href: "/locations/google-ads-management-west-palm-beach", label: "Google Ads Management in West Palm Beach", description: "Google Ads management for practices in our home market." },
           { href: "/locations/google-ads-management-florida", label: "Google Ads Management in Florida", description: "Statewide Google Ads management for Florida practices, Miami to Jacksonville." },

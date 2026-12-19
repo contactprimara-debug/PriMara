@@ -355,6 +355,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/psychiatrist-marketing`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${SITE_URL}/new-medical-practice-marketing`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${SITE_URL}/group-practice-marketing`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
+    { url: `${SITE_URL}/seo-for-private-practices`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
+    { url: `${SITE_URL}/seo-for-doctors`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
+    { url: `${SITE_URL}/seo-for-primary-care-practices`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
+    { url: `${SITE_URL}/google-ads-vs-seo-for-medical-practices`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
 
     // ── Priority 0.3 — Trust/legal pages ─────────────────────────────────
     { url: `${SITE_URL}/hipaa`, lastModified, changeFrequency: "yearly" as const, priority: 0.3 },

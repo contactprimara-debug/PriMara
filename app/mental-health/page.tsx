@@ -858,6 +858,8 @@ export default function MentalHealthPage() {
           { href: "/therapist-seo", label: "SEO for Therapists", description: "The search terms private-practice therapists actually get found on, and what moves them." },
           { href: "/services/google-business-profile", label: "Google Business Profile", description: "Category selection, service menus, and posting cadence for therapy practices." },
           { href: "/services/local-seo-for-medical-practices", label: "Local SEO", description: "Ranking for '[specialty] therapist [city]' searches on Google." },
+          { href: "/seo-for-private-practices", label: "SEO for Private Practices", description: "What SEO covers for an independent practice, in plain language." },
+          { href: "/google-ads-vs-seo-for-medical-practices", label: "Google Ads vs SEO", description: "How each brings in patients and how to decide where to start." },
           { href: "/services/online-reputation-management", label: "Online Reputation Management", description: "Review generation and HIPAA-compliant response systems." },
           { href: "/blog/google-business-profile-for-mental-health-therapists", label: "GBP for Mental Health Therapists", description: "The complete Google Business Profile setup guide for therapists." },
           { href: "/blog/psychology-today-vs-google-seo-for-therapists", label: "Psychology Today vs. Google SEO", description: "Which actually grows a private practice: a directory listing or owned Google visibility." },

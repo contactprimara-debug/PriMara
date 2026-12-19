@@ -938,6 +938,8 @@ export default function PrimaryCarePage() {
           { href: "/specialties/pediatrics", label: "Pediatrics", description: "A different search pattern than adult primary care — built for that." },
           { href: "/specialties/direct-primary-care", label: "Direct Primary Care", description: "The membership-model playbook — different economics, different marketing." },
           { href: "/specialties/concierge-medicine", label: "Concierge Medicine", description: "Marketing for boutique practices targeting a smaller, higher-value patient base." },
+          { href: "/seo-for-primary-care-practices", label: "SEO for Primary Care Practices", description: "How primary care patients search, and what a practice needs to be found." },
+          { href: "/seo-for-doctors", label: "SEO for Doctors", description: "Local SEO for physician practices, including crowded city markets." },
           { href: "/blog/gbp-categories-for-primary-care-doctors", label: "GBP Categories for Primary Care Doctors", description: "The exact Google Business Profile categories that get primary care practices found." },
           { href: "/blog/what-is-local-seo-for-doctors", label: "What Is Local SEO for Doctors?", description: "A plain-English guide to what local SEO actually means for a medical practice." },
         ]}
