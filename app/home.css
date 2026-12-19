@@ -475,6 +475,7 @@
 .rh-hform-err{color:#ff9d8a;font-size:14px;margin:10px 0 0}
 .rh-hform-fine{font-family:system-ui,sans-serif;font-size:12px;line-height:1.45;color:#b9b3a8;margin:10px 0 0}
 .rh-hform-fine a{color:var(--gold);text-decoration:underline}
+@media(max-width:899px){.rh-hform-fine{font-size:14px}.rh-hform-fine a{font-size:16px}}
 .rh-cta-row-sm{margin-top:14px}
 .rh-call{display:inline-flex;align-items:center;gap:10px;color:var(--chalk);font-family:var(--font-ui),system-ui,sans-serif;font-size:16px;text-decoration:none;min-height:48px}
 .rh-call b{color:var(--gold);font-weight:600;border-bottom:1px solid var(--gold)}
