@@ -108,9 +108,10 @@ export default function MobileCTABar() {
         Call {siteConfig.phoneDisplay}
       </a>
 
-      {/* RIGHT 40% — straight to the form */}
+      {/* RIGHT 40% — book a call (calendar on /book-a-call, #book on home) */}
       <a
-        href={pathname === "/" || pathname?.startsWith("/guides/") ? "#contact-form" : "/contact#contact-form"}
+        href={pathname === "/" ? "#book" : pathname === "/book-a-call" ? "#book" : "/book-a-call"}
+        data-cta="mobilebar-book"
         className="flex items-center justify-center"
         style={{
           width: "40%",
@@ -125,7 +126,7 @@ export default function MobileCTABar() {
         }}
         tabIndex={visible ? undefined : -1}
       >
-        Free Audit
+        Book a Call
       </a>
     </div>
   );
