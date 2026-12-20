@@ -143,6 +143,25 @@ export default function LocalSEOPage() {
             className="font-serif font-bold mb-4"
             style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
           >
+            How does local SEO get a medical practice found?
+          </h2>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+            Google says local results are ranked mainly on three things: relevance, distance and prominence. For a
+            medical practice that means a complete Google Business Profile with the right categories and services,
+            a website with a page for each service and location you offer, and consistent practice details and
+            reviews across the web. Distance is set by where the patient is searching, so the work is relevance and
+            prominence.
+          </p>
+          <ul className="mb-12 space-y-2 list-disc pl-6" style={{ color: "var(--color-text-muted)" }}>
+            <li><strong>Relevance:</strong> categories, services and page content that match what patients type.</li>
+            <li><strong>Distance:</strong> how close the practice is to the searcher; you cannot change this, so every location needs its own profile and page.</li>
+            <li><strong>Prominence:</strong> reviews, citations and links that show the practice is well known.</li>
+          </ul>
+
+          <h2
+            className="font-serif font-bold mb-4"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+          >
             What is Local SEO for Medical Practices?
           </h2>
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
