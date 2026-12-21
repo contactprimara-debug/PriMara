@@ -1635,7 +1635,7 @@ export const guidesPartSixteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "The website pages and review routine that sit behind a home-office profile are described on [SEO for therapists in private practice](/therapist-seo)."
+        "text": "The website pages and review routine that sit behind a home-office profile are described on [SEO for therapists in private practice](/therapist-seo), and [how a therapy practice shows up for therapist near me searches](/guides/therapist-near-me-searches-and-how-a-practice-shows-up) covers the three factors Google uses to rank profiles."
       }
     ],
     "faqs": [
