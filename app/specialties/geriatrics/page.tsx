@@ -155,7 +155,7 @@ export default function GeriatricsPage() {
             The same approach, with different search patterns, is described for <Link prefetch={false} href="/specialties/internal-medicine" style={{ color: "var(--gold)" }}>internal medicine practices</Link>, which share many adult patients with a geriatric office.
           </p>
           <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9375rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "700px", margin: 0 }}>
-            The limits are plain. We do not write clinical claims or outcome promises, we do not use patient stories, and we cannot guarantee a ranking or a number of new patients. Reviews come only from people who choose to write them, and the practice decides who is asked.
+            The limits are plain. We do not write clinical claims or outcome promises, we do not use patient stories, and we cannot guarantee a ranking or a number of new patients. Reviews come only from people who choose to write them, and every patient is asked the same way, whatever their experience was.
           </p>
         </div>
       </section>
