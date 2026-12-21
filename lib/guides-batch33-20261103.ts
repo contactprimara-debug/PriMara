@@ -821,6 +821,9 @@ export const guidesPartThirtySix: Guide[] = [
       p(
         "Last, ask whether the person who finds you can book. A strong listing that leads to a slow phone line or a form that is never answered wastes the work. Match the effort in search with the effort at the front desk."
       ),
+      p(
+        "A counseling practice faces the same three factors with different searches and a different location setup, described in [how a therapy practice shows up for therapist near me searches](/guides/therapist-near-me-searches-and-how-a-practice-shows-up)."
+      ),
     ],
     faqs: [
       {

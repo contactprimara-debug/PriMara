@@ -72,6 +72,8 @@ const faqs = [
   { q: "Do you build HIPAA-compliant contact and intake forms?", a: "Yes. Forms are built to avoid collecting or transmitting protected health information through non-compliant channels, and analytics/ad tracking is configured to record that a lead occurred without capturing clinical details in Google or Meta’s systems — a compliance mistake in ad tracking is one of the more common, avoidable risks an independent practice takes on unknowingly." },
   { q: "Can we update the website ourselves after it launches?", a: "Yes — every site is built on a content management system your team can use directly for basic updates like hours, staff bios, or announcements, without needing to contact us for every small change. Larger structural changes or new pages remain part of ongoing service." },
   { q: "What happens to our current domain and email during the switch?", a: "Nothing changes that you don’t approve first. We migrate the new site to your existing domain with a planned cutover to avoid downtime, and email — if hosted separately from the website — is untouched by the migration entirely, since email and website hosting are handled as two completely separate systems in almost every practice's setup." },
+  { q: "What does the practice need to give us before the build starts?", a: "Provider names and bios, photos you have the right to use, the services you want listed, the insurance plans you accept and your hours, all confirmed in writing. Anything missing is marked during the content inventory so nothing is guessed." },
+  { q: "Do you design sites for therapy and counseling practices too?", a: "Yes. We work with independent primary care and mental health practices. The page plan differs: a counseling site leads with approach, availability and whether video visits are offered, while a primary care site leads with insurance and same-week appointments." },
 ];
 
 
@@ -137,6 +139,10 @@ export default function WebsiteDesignPage() {
       {/* Content */}
       <section className="mx-auto max-w-content px-6 lg:px-8 pb-16">
         <div className="max-w-prose">
+          <p className="leading-relaxed mb-8" style={{ color: "var(--color-text)", fontSize: "1.0625rem" }}>
+            Medical practice website design is building a site whose one job is to get a new patient to call or request an appointment. We build it for independent primary care and mental health practices: phone-first pages, your confirmed hours, providers and insurance, forms that never ask about symptoms, and call and form tracking that counts leads without recording anything clinical. A typical build runs four to six weeks once your content is in.
+          </p>
+
           <h2
             className="font-serif font-bold mb-4"
             style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
@@ -144,12 +150,10 @@ export default function WebsiteDesignPage() {
             What is Medical Practice Website Design?
           </h2>
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
-            A medical practice website serves a fundamentally different purpose than a general business site. For a
-            physician — whether your practice is near Good Samaritan Medical Center on Palm Beach
-            Lakes Boulevard, in an office park off Southern Boulevard, or in a neighborhood clinic in the Northwood
-            or SoSo district — your site must load quickly on a mobile connection, present your credentials and
-            accepted insurance clearly, and make it easy for a prospective patient to call your front desk or submit
-            a new patient inquiry.
+            A medical practice website serves a different purpose than a general business site. Whether you run a
+            one-physician primary care office or a small counseling group, the site has to load quickly on a mobile
+            connection, present your providers and accepted insurance clearly, and make it easy for a prospective
+            patient to call your front desk or send a new patient inquiry.
           </p>
           <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
             Medical practice websites also carry compliance considerations that general business sites do not. Contact
@@ -211,6 +215,49 @@ export default function WebsiteDesignPage() {
             worth discussing. The same applies if your site was last updated more than three years ago and predates
             Google&rsquo;s Core Web Vitals standards. Primara works with independent practices, focused on primary
             care and mental health.
+          </p>
+        </div>
+      </section>
+
+      {/* What you get + limits */}
+      <section className="mx-auto max-w-content px-6 lg:px-8 pb-16">
+        <div className="max-w-prose">
+          <h2
+            className="font-serif font-bold mb-4"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+          >
+            What the Practice Owner Gets at Launch
+          </h2>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+            When the site goes live you have more than a set of pages. These are the items we hand over, and each one can be checked by someone in your office.
+          </p>
+          <ul className="mb-6 space-y-2 list-disc pl-6" style={{ color: "var(--color-text-muted)" }}>
+            <li>A site on a content system your front desk can edit, so hours, bios and notices change the same day.</li>
+            <li>One page for each service and each provider, each with its own title, description and canonical address.</li>
+            <li>A tap-to-call button and a request-an-appointment button on the first screen of every phone page.</li>
+            <li>Forms that ask for a name, a phone number and a short reason, and nothing clinical.</li>
+            <li>A redirect from every old address to its new page, so existing links and listings keep working.</li>
+            <li>Call and form tracking that was tested before launch, so you can see how many inquiries the site produced.</li>
+            <li>A short written note after the first month on what Search Console and the lead counts showed.</li>
+          </ul>
+
+          <h2
+            className="font-serif font-bold mb-4"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+          >
+            What a New Website Will Not Do
+          </h2>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+            A new site is a strong base, and it is only one part of how patients find you. Three limits are worth knowing before you start.
+          </p>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+            First, it does not rank by itself. Google has to crawl and index each new page, and nobody can promise a position or a number of calls. Ranking work continues under <Link prefetch={false} href="/services/seo" style={{ color: "var(--color-gold)" }}>SEO for medical practices</Link>.
+          </p>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+            Second, it cannot fix a Business Profile that shows a different phone number or hours than the site. We match them, and the profile itself is covered under <Link prefetch={false} href="/services/google-business-profile" style={{ color: "var(--color-gold)" }}>Google Business Profile optimization</Link>.
+          </p>
+          <p className="leading-relaxed" style={{ color: "var(--color-text-muted)" }}>
+            Third, a site depends on content only your office can confirm. If provider bios, photos or insurance lists are not ready, those pages wait rather than going live with guesses.
           </p>
         </div>
       </section>

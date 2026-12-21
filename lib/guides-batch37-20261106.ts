@@ -445,6 +445,9 @@ export const guidesPartForty: Guide[] = [
       p(
         "A rebrand, a merger or a new partner changes the sheet. Update the legal records first, then every directory, then Google and the website, in that order, and keep the old name on file as a secondary name where a directory allows it so returning clients can still find you. For mistakes by others, such as a nearby office with a similar name, read [when another practice has a similar name](/guides/when-another-practice-has-a-similar-name-keeping-patients-from-calling-the-wrong-office-for-a-medical-practice)."
       ),
+      p(
+        "A name that drifts from one directory to another can also be confused with a different business, as [another business using your practice name on Google](/guides/another-business-using-your-practice-name-on-google) describes."
+      ),
     ],
     faqs: [
       {

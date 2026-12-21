@@ -616,6 +616,10 @@ export const guidesPartFourteen: Guide[] = [
           "Vanity totals. Total sessions can rise because of bot traffic or a one-off referral without bringing any more patients.",
           "Demographic and device detail, unless you are making a specific design or advertising decision."
         ]
+      },
+      {
+        "type": "p",
+        "text": "The analytics figures are one part of a vendor report, and [what a monthly SEO report should show a practice owner](/guides/what-a-monthly-seo-report-should-show-a-practice-owner) lists the other parts to expect."
       }
     ],
     "faqs": [

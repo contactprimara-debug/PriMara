@@ -484,6 +484,10 @@ export const guidesPartTen: Guide[] = [
         type: "p",
         text: "Start by pulling the Quality Score column into your keyword view inside Google Ads and sorting low to high. For any keyword below 5, check first whether it's sitting in an ad group with unrelated keywords — if so, split it into its own tightly themed group with new ad copy before touching anything else. Then check whether its landing page actually matches the search intent word-for-word, not just topically. Bid and budget changes are the last lever to pull, not the first; they don't fix a structural relevance problem, they just make it more expensive to ignore. That is also why a small ad on your own name is usually cheap, as discussed in [what to do when a competitor bids on your practice name](/guides/competitor-bidding-on-your-practice-name-in-google-ads-what-a-medical-practice-can-do).",
       },
+      {
+        "type": "p",
+        "text": "The way we structure ad groups for primary care searches and Local Service Ads is covered on [Google Ads for primary care practices](/services/google-ads)."
+      }
     ],
     faqs: [
       {

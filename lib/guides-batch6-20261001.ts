@@ -175,6 +175,10 @@ export const guidesPartNine: Guide[] = [
         type: "p",
         text: "In almost every case, keep the listing with the most reviews and the longest history — that is where your reputation and ranking signal already live. The duplicate to remove is the newer or emptier one, even if it happens to have the more current address. If the current-address listing is the empty one, update the correct listing's address first, then remove the duplicate — never the reverse, or you risk losing the reviews.",
       },
+      {
+        "type": "p",
+        "text": "If the second listing turns out to belong to a different business, [another business using your practice name on Google](/guides/another-business-using-your-practice-name-on-google) explains what to do next."
+      }
     ],
     faqs: [
       {
@@ -337,6 +341,10 @@ export const guidesPartNine: Guide[] = [
         type: "p",
         text: "It's also worth separating a stalled Google Business Profile from a stalled website. A GBP listing with good reviews and complete information can show real Maps movement even while the website's organic rankings are still catching up — they run on different clocks, and conflating the two can make a practice think nothing is working when half the picture is actually fine. The blog version, [how long local SEO takes for medical practices](/blog/how-long-does-local-seo-take-for-medical-practices), covers the same question. For a week-by-week view of what you should be shown in the first month, before any ranking has moved, see [what a practice owner should see in the first 30 days of local SEO work](/guides/what-a-practice-owner-should-see-in-the-first-30-days-of-local-seo-work).",
       },
+      {
+        type: "p",
+        text: "At month three, the fairest check is to compare that period with the same weeks last year in Search Console and read calls and form requests beside it, as set out in [what a monthly SEO report should show a practice owner](/guides/what-a-monthly-seo-report-should-show-a-practice-owner). If clicks fell instead, [what a practice owner checks first when Google search traffic drops](/guides/google-search-traffic-dropped-what-a-practice-owner-checks) gives the order to follow.",
+      },
     ],
     faqs: [
       {
@@ -454,6 +462,10 @@ export const guidesPartNine: Guide[] = [
         type: "p",
         text: "Chasing a perfect 100 PageSpeed score is not the goal and can cost more than it's worth — stripping out a genuinely useful booking widget or lazy-loading content a patient needs immediately in the name of a few tenths of a second is a bad trade. The goal is passing Google's \"good\" threshold on all three metrics, consistently, across your real page types — not a leaderboard score. After speed, confirm Google can crawl the site at all; see [XML sitemaps and robots.txt for a practice website](/guides/xml-sitemaps-and-robots-txt-for-a-medical-practice-website). Extra scripts from banners and widgets slow a page and can cover buttons, so check the list in [pop-ups, banners and chat widgets on the mobile page of a medical practice website](/guides/pop-ups-banners-and-chat-widgets-on-the-mobile-page-of-a-medical-practice-website). Text that runs off the edge of the screen when a patient enlarges it is a separate layout problem from speed, and [zoomed text and phone reflow](/guides/zoomed-text-and-phone-reflow-so-a-primary-care-practice-page-does-not-scroll-sideways) explains how to check it at 200 and 400 percent. A viewport setting that blocks pinch zoom defeats the same goal, so check it too using our guide to [pinch zoom blocked on a practice phone page](/guides/pinch-zoom-blocked-on-a-medical-practice-website-phone-page-and-why-lighthouse-flags-it). For a plain-language reading of the three scores and the thresholds Google calls good, see [this guide to what LCP, INP and CLS mean for a counseling practice website](/guides/reading-the-core-web-vitals-numbers-for-a-counseling-practice-website-what-lcp-inp-and-cls-mean-and-which-to-fix-first).",
       },
+      {
+        "type": "p",
+        "text": "Speed work is part of every build, and the pre-launch tests are described under [medical practice website design](/services/medical-practice-website-design) and for practices across the state under [medical website design in Florida](/locations/medical-website-design-florida)."
+      }
     ],
     faqs: [
       {
@@ -681,6 +693,10 @@ export const guidesPartNine: Guide[] = [
         type: "p",
         text: "This split also makes auditing easier. When a new campaign launches, you can see at a glance which negatives came from the shared baseline and which were added specifically for that campaign's own search terms report — useful six months later when deciding whether an exclusion still makes sense or was tied to a promotion that already ended. Brand terms need their own care, and [what to do when a competitor bids on your practice name](/guides/competitor-bidding-on-your-practice-name-in-google-ads-what-a-medical-practice-can-do) explains when a small brand campaign is worth running.",
       },
+      {
+        "type": "p",
+        "text": "How we apply negative keywords when building a primary care account is described on [Google Ads for medical practices](/services/google-ads)."
+      }
     ],
     faqs: [
       {

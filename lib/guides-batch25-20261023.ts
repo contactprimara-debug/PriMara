@@ -297,6 +297,9 @@ export const guidesPartTwentyEight: Guide[] = [
       p(
         "Open the site on an ordinary phone in bright light, with your arm extended, and try to find the phone number, the hours and the portal in under ten seconds each. If you struggle, an older patient will too. Then ask an older relative to do the same and watch where they hesitate, without helping. Some older patients rely on a keyboard or a switch device, so try the [five-minute keyboard-only test](/guides/five-minute-keyboard-only-test-of-a-medical-practice-website-that-a-practice-owner-can-run-without-technical-skills) on your home and contact pages. Listening to the page with a built-in screen reader for a few minutes is another useful check, and the [five-minute screen reader test](/guides/five-minute-screen-reader-test-of-the-contact-and-booking-pages-that-a-practice-owner-can-run-without-technical-skills) explains how. Try pinching the page larger as well, because a viewport setting can block zoom for the very patients this layout is meant to help, as our guide to [pinch zoom blocked on a practice phone page](/guides/pinch-zoom-blocked-on-a-medical-practice-website-phone-page-and-why-lighthouse-flags-it) explains. A short card that shows a caregiver or an older patient how to save the portal sign-in page to a phone home screen also helps, and our guide to a [portal home screen instruction card](/guides/saving-the-patient-portal-sign-in-page-to-a-phone-home-screen-with-a-short-instruction-card-for-a-medical-practice) lists the steps for iPhone and Android."
       ),
+      p(
+        "The searches that bring families to a senior-focused office, and how we market to them, are covered on [marketing for geriatric practices](/specialties/geriatrics)."
+      ),
     ],
     faqs: [
       {

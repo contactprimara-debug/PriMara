@@ -4,9 +4,9 @@ import FaqSection from "@/components/FaqSection";
 import { therapistSeoFaqs } from "@/lib/page-faqs";
 
 export const metadata: Metadata = {
-  title: "SEO for Therapists — What Actually Works | Primara",
+  title: "SEO for Therapists in Private Practice: What Works | Primara",
   description:
-    "Therapist SEO for private practice: why Psychology Today underperforms, what search terms to target, how Google Maps beats directories for private-pay client acquisition.",
+    "Therapist SEO for private practice: what to set up on Google Maps and your website, which searches to target, and how it compares with Psychology Today.",
   alternates: { canonical: "https://primara365.com/therapist-seo" },
   robots: { index: true, follow: true },
   openGraph: {
@@ -127,20 +127,20 @@ const milestones = [
     heading: "First Data Arrives",
     items: [
       "GBP impression counts show a visible trend — the volume of searches in which your profile appeared, tracked week over week.",
-      "First 3–8 new Google reviews typically arrive as the NFC tap card and QR system activates client behavior.",
-      "First rank movement visible on specialty keywords (modality-specific, population-specific) where competition is lower.",
+      "New Google reviews begin to arrive as the NFC tap card and QR system gives clients an easy way to leave one. The number depends on how many clients choose to.",
+      "Specialty keywords (modality-specific, population-specific) are checked first, because competition is usually lower there. Movement is not guaranteed.",
       "Local Falcon 60-day comparison: green cells show rank improvement; red cells show where work remains.",
     ],
   },
   {
     period: "Days 60–90",
-    heading: "Measurable Momentum",
+    heading: "First Full Report",
     items: [
       "First full monthly report: Local Falcon comparison, review velocity vs. named local competitor, GBP impression trend.",
       "Secondary keyword rank movement documented — specialty searches, neighborhood-specific searches.",
-      "Review count gap closing: therapists starting below 15 reviews typically reach 20–25 by the 90-day mark.",
+      "Review count tracked against a named local competitor, so you can see whether the gap is closing.",
       "GBP call tracking data begins showing whether ranking improvements are driving actual client inquiries.",
-      "Primary keyword movement (\"therapist [city]\") begins in low-to-moderate competition markets.",
+      "Primary keyword (\"therapist [city]\") tracked month to month. Movement on it varies by market and is not guaranteed.",
     ],
   },
 ];
@@ -240,7 +240,7 @@ export default function TherapistSEOPage() {
               margin: "0 0 clamp(36px, 5vw, 52px)",
             }}
           >
-            Most therapist marketing advice treats therapy like any other service business. It isn&rsquo;t. Here&rsquo;s what actually drives private-pay client acquisition for independent therapists — and why the directory approach is costing you clients you don&rsquo;t know about.
+            Therapist SEO makes a private practice easy to find when someone searches for a therapist: a complete Google Business Profile, a website with a page for each approach and population you serve, and a steady flow of reviews. Directories such as Psychology Today rank for broad searches, so private practices usually do better on Google Maps and on specific, local searches.
           </p>
           <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
             <Link prefetch={false}
@@ -663,7 +663,7 @@ export default function TherapistSEOPage() {
               color: "var(--ash)",
             }}
           >
-            The gap between the average therapy GBP and a fully optimized one is large enough that even in moderately competitive markets, a properly configured profile can move from outside the local pack to inside it within 90 days. That is the fastest client acquisition win available to most private practice therapists.
+            The gap between the average therapy GBP and a fully optimized one is large, which is why the profile is the first thing we fix. How far a profile moves depends on the market, the competitors and the reviews, and no one can promise a local pack position or a date.
           </p>
         </div>
       </section>
@@ -781,6 +781,44 @@ export default function TherapistSEOPage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* How it works, what you get, limits */}
+      <section
+        aria-labelledby="tseo-process"
+        style={{ padding: sectionPad, borderTop: "1px solid var(--wire)" }}
+      >
+        <div style={{ maxWidth: "880px" }}>
+          <h2
+            id="tseo-process"
+            style={{
+              fontFamily: "var(--font-display), Georgia, serif",
+              fontSize: "clamp(28px, 4vw, 48px)",
+              lineHeight: 1.05,
+              letterSpacing: "-0.02em",
+              color: "var(--chalk)",
+              fontWeight: 400,
+              margin: "0 0 clamp(28px, 4vw, 44px)",
+            }}
+          >
+            What we do for a therapy practice, step by step.
+          </h2>
+          <ol style={{ fontFamily: "system-ui, sans-serif", fontSize: "15px", lineHeight: 1.75, color: "var(--ash)", margin: "0 0 28px", paddingLeft: "1.2rem", display: "grid", gap: "10px" }}>
+            <li>We record where the practice stands today: the Google Business Profile as Google shows it, the website, the reviews and a ranking scan for the searches clients use.</li>
+            <li>We set up the Business Profile: categories that match how you practice, a services list in the words clients type, and the same phone number and address as the website.</li>
+            <li>We build or fix website pages for the approaches and populations you actually serve, one page for each, with no clinical claims and no client stories.</li>
+            <li>We set up call and form tracking that counts inquiries without recording anything clinical.</li>
+            <li>Each month you get the ranking changes, the Search Console numbers, the calls and form requests, and a plain list of what we did. If nothing moved, the report says so.</li>
+          </ol>
+          <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "24px", fontWeight: 400, color: "var(--chalk)", margin: "0 0 14px" }}>What the practice owner gets</h3>
+          <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "15px", lineHeight: 1.75, color: "var(--ash)", margin: "0 0 28px" }}>
+            You keep a complete Business Profile, a website your office can edit, and a monthly report with the counts that matter: calls, form requests and where each came from. The general approach for any private practice is described in <Link prefetch={false} href="/seo-for-private-practices" style={{ color: "var(--gold)" }}>SEO for private practices</Link>, and the mental health side of the business is covered on our <Link prefetch={false} href="/mental-health" style={{ color: "var(--gold)" }}>mental health practice marketing</Link> page.
+          </p>
+          <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "24px", fontWeight: 400, color: "var(--chalk)", margin: "0 0 14px" }}>What therapist SEO cannot do</h3>
+          <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "15px", lineHeight: 1.75, color: "var(--ash)", margin: 0 }}>
+            It cannot promise a ranking, a number of new clients or a date. It does not replace a directory listing if that listing already sends you inquiries, and it does not choose your clients for you. Reviews come only from clients who decide to write them, and we never ask about a person&rsquo;s treatment. If you are weighing paid ads against organic work, <Link prefetch={false} href="/google-ads-vs-seo-for-medical-practices" style={{ color: "var(--gold)" }}>Google Ads versus SEO</Link> lays out the difference.
+          </p>
         </div>
       </section>
 

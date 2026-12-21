@@ -348,6 +348,10 @@ export const guidesPartSeven: Guide[] = [
           "Where new patients say they found the practice — asked at intake, not assumed from analytics alone, since word-of-mouth referrals rarely show up in a tracking dashboard.",
         ],
       },
+      {
+        "type": "p",
+        "text": "Once the channels are running, the figures can be tied to patients using [how to work out the cost per new patient](/guides/cost-per-new-patient-for-a-primary-care-practice), and a quiet phone can be traced with [website visitors but no calls at a primary care practice](/guides/website-visitors-but-no-calls-at-a-primary-care-practice); the wider service picture is under [digital marketing for independent medical practices](/services/digital-marketing-for-independent-medical-practices)."
+      }
     ],
     faqs: [
       { q: "What's the fastest way to grow a primary care patient panel?", a: "A complete, actively maintained Google Business Profile with accurate insurance and new-patient status is the fastest lever, because it captures the local, insurance-driven searches primary care patients actually run. Paid ads can add volume on top of that foundation but rarely outperform it alone." },

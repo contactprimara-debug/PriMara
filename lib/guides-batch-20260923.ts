@@ -99,6 +99,10 @@ export const guidesPartFour: Guide[] = [
         type: "p",
         text: "Ads produce calls within days; SEO takes months but does not stop the moment you stop paying. For a new practice or a location launch, Ads carries the first two to three quarters of demand while organic and the Google Business Profile mature underneath it. For an established practice with a strong map pack presence already, Ads is usually best used narrowly — a specific new service line, or filling appointment gaps in a slow week — rather than as the primary channel. A counseling practice with a small budget should fix the free foundations first, as laid out in [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice).",
       },
+      {
+        "type": "p",
+        "text": "To put an ad budget next to results, divide the spend by first visits as shown in [how to work out the cost per new patient](/guides/cost-per-new-patient-for-a-primary-care-practice), and see [Google Ads for medical practices](/services/google-ads) for how we set up a primary care campaign."
+      }
     ],
     faqs: [
       {

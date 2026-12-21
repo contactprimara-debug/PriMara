@@ -1172,6 +1172,9 @@ export const guidesPartTwentyNine: Guide[] = [
       p(
         "Medicare rules and plan details change each year, so review the page every autumn when open enrollment begins. Confirm that the plans listed still apply, that the booking steps still work and that the links lead to current pages on Medicare.gov. Update the date at the bottom, and tell the front desk what changed so callers hear the same answer. A page that is accurate each season earns more trust than one that was written once and forgotten. Patients new to Medicare also ask whether the practice can talk with them about nutrition and weight, and a [nutrition and weight visit page](/guides/nutrition-and-weight-visit-page-for-a-primary-care-practice-that-describes-the-conversation-without-outcome-claims) lets you answer without making any promise about results."
       ),
+      p(
+        "Families often search for this kind of visit when looking for a doctor for a parent, which is the audience described on [digital marketing for geriatric medicine practices](/specialties/geriatrics)."
+      ),
     ],
     faqs: [
       {

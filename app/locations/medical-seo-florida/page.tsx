@@ -83,6 +83,7 @@ const faqs = [
     link: { href: "/therapist-seo", label: "SEO for therapists" },
   },
   { q: "How soon does work start after we sign?", a: "The audit and baseline come first, usually within the first couple of weeks. Changes to the Business Profile and the site follow in the order described above, and you can see each change in the monthly report." },
+  { q: "Is medical SEO the same as healthcare SEO?", a: "In practice, yes. Both mean getting a practice found in search. We use medical SEO for physician offices and healthcare SEO for the wider set that includes counseling and therapy practices. The setup and the monthly report are the same for both." },
   { q: "Do you replace our website or work with what we have?", a: "We work with what you have wherever it is sound. If the site's structure is the problem, we say so in the audit and give you the choice, rather than rebuilding it by default." },
 ];
 
@@ -206,6 +207,31 @@ export default function MedicalSeoFloridaPage() {
               a complete Google Business Profile, pages that match real patient searches, and a
               technically healthy website — can outrank much larger organizations in its own
               neighborhood. That is the entire premise of our work.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* What Florida medical and healthcare SEO services include */}
+      <section style={{ backgroundColor: "var(--void)", padding: "clamp(48px, 7vw, 80px) 0", borderBottom: "1px solid var(--wire)" }}>
+        <div className="mx-auto max-w-content px-6 lg:px-8">
+          <div style={{ maxWidth: "760px" }}>
+            <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 400, color: "var(--chalk)", lineHeight: 1.2, marginBottom: "24px" }}>
+              What medical and healthcare SEO services in Florida include
+            </h2>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Medical SEO and healthcare SEO are the same work with two names. In plain terms, it is getting a practice found when a Florida patient searches for a doctor, a therapist or a service near them. For a primary care office that means searches such as family doctor, internist or same-week appointments. For a counseling practice it means therapist searches by approach, availability and whether video visits are offered.
+            </p>
+            <ul style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: "0 0 20px", paddingLeft: "1.2rem" }}>
+              <li>Google Business Profile: the right categories, a services list, hours and a phone number that matches the website.</li>
+              <li>Local rankings: a scan of the searches patients use in your service area, repeated each month.</li>
+              <li>Service pages: one page for each service, specialty and provider, written from facts your front desk confirms.</li>
+              <li>Technical health: speed on a phone, broken links, duplicate pages and a sitemap Google can read.</li>
+              <li>Tracking: calls and form requests counted without recording anything clinical.</li>
+              <li>Reviews: a request routine and replies that never mention a patient&rsquo;s care.</li>
+            </ul>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8 }}>
+              The limits are worth stating. SEO does not buy a position, and no agency can promise one or say how long a search will take to move. Florida searches also change with the season, so a month-to-month change can reflect the calendar as much as the work, and the report says which is likelier. Practices that want faster placement can add <Link prefetch={false} href="/locations/google-ads-management-florida" style={{ color: "var(--gold)" }}>Google Ads management in Florida</Link> alongside the organic work.
             </p>
           </div>
         </div>

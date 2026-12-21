@@ -559,6 +559,9 @@ export const guidesPartForty5C: Guide[] = [
       p(
         "Sometimes a vendor asks for a higher role for a specific task, such as owner access to transfer a profile or administrator access to link another account. Ask what the task is, how long it will take and whether you can do the step yourself while they watch. If a higher role is needed, grant it for the task, write the date in your change log and lower it afterward. When an owner only needs to look at one report, [a shared view link from the Search Console Share button](/guides/sharing-a-search-console-performance-report-view-with-a-practice-owner-by-link-without-giving-account-access) avoids adding a user at all. Record each vendor and its access on the [one-page vendor review list for business associate agreements](/guides/a-one-page-list-of-website-and-software-vendors-a-primary-care-practice-reviews-for-a-business-associate-agreement) so the privacy lead can see who could reach what."
       ),
+      p(
+        "If an agency is being hired, the first access question is who holds the owner role on the profile, which is explained step by step in [who owns the Google Business Profile when a practice hires an agency](/guides/who-owns-the-google-business-profile-when-you-hire-an-agency)."
+      ),
     ],
     faqs: [
       {

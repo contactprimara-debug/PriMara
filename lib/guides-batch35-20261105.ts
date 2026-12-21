@@ -733,6 +733,9 @@ export const guidesPartThirtyEight: Guide[] = [
       p(
         "Do not bid on the competitor's name in return. It starts a cost race that helps neither office, and it can attract the same complaint. Do not mention the competitor on your site. Instead, strengthen what only you can show: real hours, clinicians, services and a clear way to call. How a paid ad fits beside organic results is covered in [local pack, organic results and Google Ads](/guides/local-pack-vs-organic-results-vs-google-ads-for-a-medical-practice). Before deciding how much a name-bidding fight matters, find out how many searches already name the practice, because [separating branded from non-branded queries in the Search Console Performance report](/guides/separating-branded-from-non-branded-queries-in-the-search-console-performance-report-for-a-primary-care-practice) shows how much traffic comes from your own name and how much from people searching for care."
       ),
+      p(
+        "For how a practice sets up its own campaigns, and what Google says about Local Service Ads for healthcare, see [Google Ads for medical practices](/services/google-ads)."
+      ),
     ],
     faqs: [
       {

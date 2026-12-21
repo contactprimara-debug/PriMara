@@ -6,7 +6,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Google Ads for Medical Practices — New Patients Fast | Primara",
   description:
-    "Primara manages Google Ads for independent primary care and mental health practices. HIPAA-aware setup, LSA verification, and search campaigns built around new-patient intent. No long-term contracts.",
+    "Google Ads for primary care and mental health practices: search campaigns, Local Service Ads where eligible, and call tracking that avoids PHI.",
   alternates: { canonical: "https://primara365.com/services/google-ads" },
   robots: { index: true, follow: true },
   openGraph: {
@@ -55,9 +55,9 @@ const adTypes = [
   {
     label: "Google Local Service Ads",
     tag: "Highest Intent",
-    body: "LSAs appear above all other Google results — even organic search — with a \"Google Screened\" badge that signals verified credentials to prospective patients. For practices in primary care and mental health, this placement is the closest thing to a qualified referral at scale.",
+    body: "Local Service Ads appear at the top of the results for eligible categories, with a badge that signals Google has verified the business. Google lists primary care physician among the categories it supports; we confirm eligibility for each practice, including mental health practices, before promising anything.",
     items: [
-      "Healthcare vertical verification: license, malpractice insurance, and background check",
+      "Verification as Google requires it for the category, and the Business Associate Agreement Google asks health advertisers to sign",
       "Profile setup: services, hours, service area, and photo upload",
       "Budget and bid management: pay per verified lead, not per click",
       "Dispute resolution workflow for leads that don't meet qualification criteria",
@@ -98,11 +98,11 @@ const faqs = [
   },
   {
     q: "What's the difference between Google Ads and Local Service Ads?",
-    a: "Standard Google Search Ads are text ads that appear when someone searches for keywords you bid on — you pay per click. Local Service Ads appear above Search Ads, show a Google Screened badge, and charge per verified lead (a phone call or message from a prospective patient). LSAs require credential verification but typically deliver higher-quality inquiries.",
+    a: "Standard Google Search Ads are text ads that appear when someone searches for keywords you bid on — you pay per click. Local Service Ads appear above Search Ads, show a Google verification badge, and charge per verified lead (a phone call or message from a prospective patient). LSAs require credential verification but typically deliver higher-quality inquiries.",
   },
   {
     q: "Do Google Ads work for mental health practices?",
-    a: "Yes — mental health is one of the highest-converting categories in healthcare search advertising because intent is clear: someone searching \"therapist near me accepting new patients\" is ready to book. Google has additional policy requirements for mental health advertising that we build around from the start.",
+    a: "Often. Intent in mental health search is clear: someone searching \"therapist near me accepting new patients\" may be ready to book. Google has additional policy requirements for mental health advertising that we build around from the start.",
   },
   {
     q: "Should I run ads before my SEO is established?",
@@ -112,6 +112,7 @@ const faqs = [
     q: "Is HIPAA compliance an issue with Google Ads?",
     a: "It can be. Standard conversion tracking implementations can inadvertently capture search queries or URL parameters that contain health-related information, which may constitute PHI under HIPAA. Primara configures all tracking to count conversion events without capturing the content of those events.",
   },
+  { q: "Are Local Service Ads available to primary care practices?", a: "Google lists primary care physician among the categories that can use them, and says healthcare advertisers receive calls and messages, not booked appointments. A practice subject to HIPAA must sign a Business Associate Agreement with Google first. We check eligibility for your practice before suggesting them." },
   { q: "Is there a long-term contract?", a: "No long-term contracts. Month-to-month after initial campaign setup. Setup typically takes 7–10 days from signed agreement to first live ad." },
 ];
 
@@ -200,8 +201,8 @@ export default function GoogleAdsPage() {
               marginBottom: "40px",
             }}
           >
-            Organic SEO takes months. Google Ads puts your practice at the top of search results
-            immediately — while your long-term visibility is being built. Primara manages the
+            Organic SEO takes time to build. Google Ads can place your practice at the top of search results
+            while your long-term visibility is being built. Primara manages the
             full paid search stack: Local Service Ads, search campaigns, and HIPAA-aware
             conversion tracking.
           </p>
@@ -286,7 +287,7 @@ export default function GoogleAdsPage() {
             <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
               Healthcare advertising is categorically different from retail or service business ads. The compliance
               requirements are stricter, the keyword intent patterns are more specific, and the cost-per-lead math
-              works differently when a new patient has a lifetime value of $3,000–$15,000 to your practice. Most general
+              works differently because one new patient stays with a practice for years. Most general
               ad agencies have never navigated Google&rsquo;s healthcare and medicines policy, the LSA verification
               process for the healthcare vertical, or HIPAA-aware conversion tracking requirements.
             </p>
@@ -318,9 +319,9 @@ export default function GoogleAdsPage() {
             }}
           >
             {[
-              { stat: "~$400–$700", label: "Typical cost per new patient\nacquired via paid search" },
-              { stat: "$3,000–$15,000", label: "Average lifetime value of a\nnew primary care patient" },
-              { stat: "3–5 new patients", label: "Required to break even on a\n$1,500/month ad spend" },
+              { stat: "By market", label: "Cost per new patient depends on\nspecialty and competition" },
+              { stat: "Per lead", label: "Local Service Ads charge per\nverified lead, not per click" },
+              { stat: "Foundation first", label: "We start ads once the profile\nand website are ready" },
               { stat: "7–10 days", label: "From signed agreement to\nfirst live ad" },
             ].map(({ stat, label }) => (
               <div
@@ -356,6 +357,28 @@ export default function GoogleAdsPage() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Primary care campaigns and LSAs for healthcare */}
+      <section style={{ backgroundColor: "var(--surface)", padding: "clamp(48px, 7vw, 80px) 0", borderBottom: "1px solid var(--wire)" }}>
+        <div className="mx-auto max-w-content px-6 lg:px-8">
+          <div style={{ maxWidth: "760px" }}>
+            <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 400, color: "var(--chalk)", lineHeight: 1.2, marginBottom: "24px" }}>
+              Google Ads for primary care, and Local Service Ads for healthcare
+            </h2>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              A primary care Google Ads account is built around a short list of searches: family doctor, doctor accepting new patients, same-week appointment and the insurance plans your office takes. We write one ad group for each, send each to the page that answers it, and add the searches that waste money, such as job and school queries, as negative keywords. The campaign can be paused or capped at any time.
+            </p>
+            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>What Google says about Local Service Ads for healthcare</h3>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              We read Google&rsquo;s own help pages for this. Local Service Ads are open only to certain categories, and primary care physician is on Google&rsquo;s list. Health advertisers get calls and messages, not booked appointments, and a practice subject to HIPAA must sign a Business Associate Agreement with Google before it can run them. The practice decides whether HIPAA applies to it. Both rules are in Google&rsquo;s <a href="https://support.google.com/localservices/answer/6224841" rel="noopener noreferrer" style={{ color: "var(--gold)" }}>Local Services Ads overview</a> and its <a href="https://support.google.com/localservices/answer/12947817" rel="noopener noreferrer" style={{ color: "var(--gold)" }}>HIPAA and Business Associate Agreement page</a>.
+            </p>
+            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>What ads will not do</h3>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: 0 }}>
+              Ads do not guarantee a number of calls or patients, and a click costs money whether or not the caller books. They also cannot repair a Business Profile with the wrong hours or a site that is hard to use on a phone. That is why we check those first, and why a practice that is already found on Google Maps may need less ad spend than it expects.
+            </p>
           </div>
         </div>
       </section>

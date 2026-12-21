@@ -853,6 +853,9 @@ export const guidesPartForty22: Guide[] = [
       p(
         "Have a second qualified reader check the finished text, ideally someone from the community you serve. Test the page on a phone, test the tappable number, and note the review date on your internal checklist. If you also serve Spanish speakers, see our [Florida bilingual SEO guide](/guides/bilingual-spanish-english-seo-for-a-florida-medical-practice) for the pattern to reuse. Remember that the desk also needs a plain routine for a companion who offers to interpret, which [the private question a front desk asks first](/guides/when-an-adult-companion-may-help-interpret-and-the-private-question-a-front-desk-asks-first-at-a-primary-care-practice) covers in everyday words. Where interpretation is by phone, the line should be tested each month, as [a setup check for a phone interpreter line at a counseling practice](/guides/a-setup-check-for-a-phone-interpreter-line-at-a-counseling-practice-so-audio-is-clear-and-staff-know-how-to-dial-it) describes."
       ),
+      p(
+        "The same page-by-page approach applies statewide, and what a Florida engagement includes is described on [medical SEO services in Florida](/locations/medical-seo-florida)."
+      ),
     ],
     faqs: [
       {
@@ -940,6 +943,9 @@ export const guidesPartForty22: Guide[] = [
       h2("Where to link it from"),
       p(
         "Link the page from your new patient page, your contact page and the [new to the area page](/guides/new-to-the-area-page-for-a-primary-care-practice-for-relocating-families-students-and-seasonal-residents). Add the practice's patient portal link, using the guidance in the [portal login page guide](/guides/patient-portal-login-page-for-a-medical-practice-how-to-make-it-findable-and-safe), so returning patients find it in the fall without calling."
+      ),
+      p(
+        "Seasonal swings in search are one reason a Florida practice compares month with month, as explained on [healthcare SEO in Florida](/locations/medical-seo-florida)."
       ),
     ],
     faqs: [

@@ -1632,6 +1632,10 @@ export const guidesPartSixteen: Guide[] = [
       {
         "type": "callout",
         "text": "If you ever find your home address published on a listing you did not create, report it through the profile or Maps support right away, and consider whether you need to hide the address on your own profile."
+      },
+      {
+        "type": "p",
+        "text": "The website pages and review routine that sit behind a home-office profile are described on [SEO for therapists in private practice](/therapist-seo)."
       }
     ],
     "faqs": [

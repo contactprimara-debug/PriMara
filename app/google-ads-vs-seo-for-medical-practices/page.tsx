@@ -46,6 +46,7 @@ export default function Page() {
           paragraphs: [
             "Ads fit best when you have open appointments to fill soon, a website and phone number that already turn visitors into calls, and a service patients search for directly. SEO fits best when you want steady calls that do not depend on a budget, and when your profile and site have gaps that cost you calls today.",
             <>For therapy practices, many searchers compare several local providers, so a strong profile and good reviews carry weight; see <Link prefetch={false} href="/blog/psychology-today-vs-google-seo-for-therapists" style={a}>Psychology Today vs Google SEO for therapists</Link>. For medical practices, insurance and location questions decide a lot, which is why <Link prefetch={false} href="/seo-for-doctors" style={a}>SEO for doctors</Link> puts those answers high on the page.</>,
+            <>Whichever channel you pick, count what it produces: <Link prefetch={false} href="/guides/cost-per-new-patient-for-a-primary-care-practice" style={a}>how to work out the cost per new patient</Link> shows how to compare ad spend and SEO fees against first visits, and a therapy practice can read <Link prefetch={false} href="/guides/seo-vs-google-ads-for-a-therapy-practice" style={a}>SEO versus Google Ads for a therapy practice</Link> for the counseling version of this comparison.</>,
           ],
         },
         {

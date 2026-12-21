@@ -533,6 +533,9 @@ export const guidesPartForty3: Guide[] = [
       p(
         "Never send a vendor a list of patient names to reconcile. Counts and dates are enough."
       ),
+      p(
+        "To know what a single report ought to contain in the first place, read [what a monthly SEO report should show a practice owner](/guides/what-a-monthly-seo-report-should-show-a-practice-owner)."
+      ),
     ],
     faqs: [
       {
@@ -631,6 +634,9 @@ export const guidesPartForty3: Guide[] = [
         "Do not rewrite a page with many key events just because its engagement time is short. A fast, successful visit can look like a short one.",
         "Do not add clinical claims to raise engagement. Describe services and next steps plainly.",
         "Do not read individual people into the numbers. The report is a count, not a list of visitors."
+      ),
+      p(
+        "When many visitors enter on a page but few reach out, [website visitors but no calls at a primary care practice](/guides/website-visitors-but-no-calls-at-a-primary-care-practice) gives the order of checks to try."
       ),
     ],
     faqs: [

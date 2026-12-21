@@ -695,6 +695,10 @@ export const guidesPartOne: Guide[] = [
         type: "callout",
         text: "One rule that saves more money than any other: own the domain, the hosting account, the analytics property, and the source files. If a vendor will not hand those over, the price is not what they quoted.",
       },
+      {
+        "type": "p",
+        "text": "Cost depends on what the site must do, and the stages and deliverables of a build are listed under [medical practice website design](/services/medical-practice-website-design)."
+      }
     ],
     faqs: [
       {

@@ -510,6 +510,10 @@ export const guidesPartEleven: Guide[] = [
       {
         "type": "p",
         "text": "Rankings often fluctuate for a few weeks as Google reprocesses the move, and larger sites can take longer. Check Search Console daily at first for crawl errors and coverage, then weekly. Compare clicks and impressions for your top twenty pages against the pre-move baseline. If a page drops sharply and stays down, check its redirect first, because a wrong or missing redirect is the most common cause. Before and after a move, confirm both the old and new domains are registered to the practice with auto-renew on, using the checklist in [domain name renewal and expiration protection for a medical practice website](/guides/domain-name-renewal-and-expiration-protection-for-a-medical-practice-website) so redirects keep working. Before hiring anyone to carry out the move, send them the [questions to ask a web designer before redesigning a practice website](/guides/questions-to-ask-a-web-designer-before-redesigning-a-medical-practice-website-so-rankings-are-not-lost) and ask for written answers about redirects, tracking and testing."
+      },
+      {
+        "type": "p",
+        "text": "A move to a new site on the same domain follows the redirect and launch steps listed under [medical practice website design](/services/medical-practice-website-design), and [medical website design in Florida](/locations/medical-website-design-florida) describes the Florida version."
       }
     ],
     faqs: [

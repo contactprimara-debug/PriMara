@@ -834,6 +834,9 @@ export const guidesPartTwentyTwo: Guide[] = [
       p(
         "Search for your own name now and then to see which profiles appear first, and ask any directory to correct inaccurate information that you did not provide. A hospital or health system directory is another listing worth having, so follow [getting listed in a hospital or health system provider directory](/guides/getting-listed-in-a-hospital-or-health-system-provider-directory). A free [Google Alert on the practice and provider names](/guides/setting-up-a-free-google-alert-for-the-practice-name-and-provider-names-to-catch-wrong-listings-and-impersonation) will email you when a new page or directory listing appears, so you do not have to remember to search. Once a profile is live, [the guide on finding which sources lead to one page in Google Analytics](/guides/adding-page-path-as-a-secondary-dimension-in-the-google-analytics-traffic-acquisition-report-to-see-which-sources-lead-to-one-counseling-practice-page) shows whether visitors from the directory actually reach your contact page."
       ),
+      p(
+        "A new practice weighing directories against its own site can use [the first 90 days of marketing for a new therapy practice](/guides/first-90-days-of-marketing-for-a-new-therapy-practice), and the full approach to Google Maps and the website is on [therapist SEO for private practices](/therapist-seo)."
+      ),
     ],
     faqs: [
       {

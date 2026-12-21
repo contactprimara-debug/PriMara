@@ -1434,6 +1434,9 @@ export const guidesPartThirtySeven: Guide[] = [
       p(
         "Put the split on one page: what is spent on each channel, who owns it, and what number tells you it is working. Share it with the owner and the person answering the phone. When everyone can see the plan, it is easier to resist a salesperson who promises fast results, and easier to notice when a channel has stopped earning its place. If the caseload fills up, see [what to pause in marketing when a counseling practice is full](/guides/what-to-pause-in-marketing-when-a-counseling-practice-has-a-full-caseload-and-a-waitlist) before you move money from one line to another."
       ),
+      p(
+        "After a few months, a practice can check what each new client cost using the method in [how to work out the cost per new patient](/guides/cost-per-new-patient-for-a-primary-care-practice), and a new practice can follow [the first 90 days of marketing for a new therapy practice](/guides/first-90-days-of-marketing-for-a-new-therapy-practice)."
+      ),
     ],
     faqs: [
       {

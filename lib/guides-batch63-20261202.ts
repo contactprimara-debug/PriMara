@@ -627,6 +627,9 @@ export const guidesPartForty26: Guide[] = [
       p(
         "Finally, keep the output at the level of counts. A funnel tells the office where the page loses people. It does not tell it who they were, and it should not be asked to. For a question that fixed steps cannot answer, such as which pages bring the most key events, [building a free-form exploration in Google Analytics](/guides/building-a-free-form-exploration-in-google-analytics-to-compare-pages-and-sources-for-a-primary-care-practice-website) lets you lay pages against sources in one table."
       ),
+      p(
+        "If the funnel shows visitors but few requests, [website visitors but no calls at a primary care practice](/guides/website-visitors-but-no-calls-at-a-primary-care-practice) walks through what to check around it."
+      ),
     ],
     faqs: [
       {

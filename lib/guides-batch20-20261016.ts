@@ -392,6 +392,9 @@ export const guidesPartTwentyThree: Guide[] = [
       p(
         "A short staff script helps too. When a patient asks whether the office takes their plan, the front desk can say which programs the practice participates in, offer to check the specific plan and point the caller to the insurer for a final answer. Using one script on the phone, in messages and on the page keeps every answer identical."
       ),
+      p(
+        "For a senior-focused office, this wording is one part of reaching adult children who search for a parent, as described on [digital marketing for geriatric medicine practices](/specialties/geriatrics)."
+      ),
     ],
     faqs: [
       {

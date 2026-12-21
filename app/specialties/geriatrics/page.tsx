@@ -6,7 +6,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Digital Marketing for Geriatric Medicine Practices | Primara",
   description:
-    "Primara helps independent geriatric medicine practices reach senior patients and their families online. Florida's 65+ population is the largest in the nation — and the competition online is minimal. Free audit. Call (561) 291-2681.",
+    "Marketing for independent geriatric and senior care practices: Google Business Profile, local SEO and reviews built for families. Call (561) 291-2681.",
   alternates: { canonical: "https://primara365.com/specialties/geriatrics" },
   robots: { index: true, follow: true },
   openGraph: {
@@ -26,7 +26,7 @@ const challenges = [
   },
   {
     title: "A geriatrician shortage means low online competition",
-    body: "The US was projected short ~27,000 geriatricians by 2025. Florida's ratio of geriatricians to seniors is among the worst in the country. Any independent geriatric practice with strong local SEO faces minimal online competition for a large, underserved population.",
+    body: "The US was projected short ~27,000 geriatricians by 2025. Florida's ratio of geriatricians to seniors is among the worst in the country. An independent geriatric practice with strong local SEO often faces less online competition than other specialties, though it varies by city and we check your market before saying so.",
   },
   {
     title: "Trust signals matter more than volume",
@@ -46,9 +46,10 @@ const services = [
 const faqs = [
   { q: "If the patient is elderly, why optimize for their adult children?", a: "Because adult children are usually the ones searching, comparing options, and making the first call — even when the patient makes the final decision. We write page copy and review prompts with that dual audience in mind: reassuring for a patient, informative for a caregiver doing the research." },
   { q: "Why doesn’t Google have a clean category for geriatrics?", a: "Google’s business categories weren’t built with geriatric medicine in mind, so we combine the closest available categories — Geriatrician, Internist, Family Practice Physician — with a fully built-out services list naming geriatric-specific care directly, since the category alone won’t carry the specificity a caregiver is searching for." },
-  { q: "Is there less competition for geriatric-specific searches?", a: "Often, yes. A documented shortage of geriatricians in many Florida markets means fewer practices are actively competing for terms like ‘geriatric doctor near me’ or ‘memory care physician [city],’ which makes it realistic to rank well without the ad spend a saturated specialty would require." },
+  { q: "Is there less competition for geriatric-specific searches?", a: "Often, yes. A documented shortage of geriatricians in many Florida markets means fewer practices are actively competing for terms like ‘geriatric doctor near me’ or ‘memory care physician [city],’ which can make ranking more realistic without the ad spend a saturated specialty would require. We check your own city before saying so." },
   { q: "What matters most to a caregiver choosing a geriatric practice?", a: "Trust signals outweigh volume. A caregiver researching care for a parent reads reviews closely, checks how long the practice has operated, and looks for language about coordination with specialists and families. We build that trust into your Google Business Profile and website copy directly, not just your review count." },
   { q: "Do you help with review generation for elderly patients who may not use smartphones?", a: "Yes — our review request system supports both QR/NFC prompts and options that route through a caregiver or family member, since many geriatric patients don’t manage their own phone. The goal is a review request that reaches whoever is actually able to leave one." },
+  { q: "What do families search for when they look for a geriatric doctor?", a: "Searches such as doctor for elderly parent, senior care doctor near me and Medicare primary care physician. The wording is often the caregiver's, not the patient's, so the profile and pages use plain family language rather than clinical terms." },
 ];
 
 
@@ -74,10 +75,10 @@ export default function GeriatricsPage() {
           Digital Marketing for Geriatric Medicine Practices
         </h1>
         <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.8, maxWidth: "660px", marginBottom: "32px" }}>
-          Florida has the highest percentage of residents over 65 of any large state, a severe geriatrician
-          shortage, and an online competitive landscape that is largely uncontested. Independent geriatric
-          medicine practices that invest in local SEO now will own their market for years.
-          Primara builds that presence.
+          Marketing a geriatric practice means reaching the adult son or daughter who searches for a parent&rsquo;s doctor,
+          and showing them a complete Google Business Profile, a clear website and reviews that read like real families.
+          Florida has a large older population and the searches are often less crowded than in other specialties.
+          Primara builds that presence, and cannot promise a position or a patient count.
         </p>
         <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
           <a href="tel:+15612912681" style={{ display: "inline-flex", alignItems: "center", background: "var(--ember-btn)", color: "#fff", fontFamily: "system-ui, sans-serif", fontWeight: 700, fontSize: "13px", letterSpacing: "0.08em", textTransform: "uppercase", padding: "14px 28px", borderRadius: "3px", textDecoration: "none" }}>
@@ -129,12 +130,33 @@ export default function GeriatricsPage() {
             <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9rem", color: "var(--ash)", lineHeight: 1.75, margin: "0 0 12px" }}>
               <strong style={{ color: "var(--chalk)" }}>Over 20% of Florida residents are 65+</strong> — the highest share of any large state.
               The geriatrician shortage is severe. A well-optimized independent geriatric practice
-              faces minimal online competition and enormous demand.
+              often finds less online competition than other specialties.
             </p>
             <cite style={{ fontFamily: "var(--font-mono, 'Courier New', monospace)", fontSize: "9px", letterSpacing: "0.06em", color: "var(--smoke)", lineHeight: 1.4, fontStyle: "normal", display: "block" }}>
               — U.S. Census Bureau, 2022 American Community Survey
             </cite>
           </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="geri-steps" style={{ borderTop: "1px solid var(--wire)", background: "var(--surface)" }}>
+        <div className="mx-auto max-w-content px-6 lg:px-8 py-16">
+          <h2 id="geri-steps" style={{ fontFamily: "var(--font-display), Georgia, serif", fontStyle: "italic", fontSize: "clamp(1.75rem, 3vw, 2.5rem)", color: "var(--chalk)", fontWeight: 400, marginBottom: "24px" }}>
+            What we do, what you get, and what we cannot do
+          </h2>
+          <ol style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9375rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "700px", margin: "0 0 28px", paddingLeft: "1.2rem", display: "grid", gap: "10px" }}>
+            <li>We record where the practice shows today for searches a family would type, and what the Business Profile says about hours, address and services.</li>
+            <li>We set the Business Profile categories and services list, then match the website to it.</li>
+            <li>We write website pages for what families ask: how to find a doctor for a parent, what a Medicare wellness visit is, and how the office works with specialists and caregivers.</li>
+            <li>We set up a review request that can go to the patient or to a family member, and a reply routine for the reviews that come in.</li>
+            <li>Each month the owner receives the ranking changes, Search Console numbers and the calls and form requests, with a plain list of the work.</li>
+          </ol>
+          <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9375rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "700px", margin: "0 0 16px" }}>
+            The same approach, with different search patterns, is described for <Link prefetch={false} href="/specialties/internal-medicine" style={{ color: "var(--gold)" }}>internal medicine practices</Link>, which share many adult patients with a geriatric office.
+          </p>
+          <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9375rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "700px", margin: 0 }}>
+            The limits are plain. We do not write clinical claims or outcome promises, we do not use patient stories, and we cannot guarantee a ranking or a number of new patients. Reviews come only from people who choose to write them, and the practice decides who is asked.
+          </p>
         </div>
       </section>
 

@@ -62,11 +62,12 @@ const serviceSchema = {
 };
 
 const faqs = [
-  { q: "Where should an independent practice start if it’s doing no digital marketing at all?", a: "Google Business Profile, every time. It’s free, it’s the highest-leverage asset for local search, and a fully optimized profile alone often produces measurable calls and direction requests within the first two to three months — before a website rebuild or ad campaign is even necessary." },
+  { q: "Where should an independent practice start if it’s doing no digital marketing at all?", a: "Google Business Profile, every time. It’s free, it’s the highest-leverage asset for local search, and a complete, accurate profile is the first thing a patient sees on Google Maps, and it can start producing calls and direction requests before a website rebuild or ad campaign is even necessary. Results vary by market and we do not promise a number." },
   { q: "Do we need a new website before starting SEO or ads?", a: "Not always. We can optimize an existing site and run ads to it while a rebuild is planned, if needed at all. We’ll tell you honestly whether your current site is holding you back or whether the budget is better spent on GBP and local SEO first." },
   { q: "How do you decide the right mix of SEO, ads, and reputation work for our practice?", a: "It starts with a free audit of your current Google Business Profile, website, and review profile, benchmarked against your named local competitor. The gaps we find there — not a generic package — determine whether SEO, paid ads, or reputation work gets prioritized first." },
   { q: "We’re a small practice with one provider — is full digital marketing overkill?", a: "No — a single-provider practice often benefits most, since even a small increase in new patient volume has an outsized effect on schedule and revenue relative to a large multi-provider group. We scale the engagement to your size and budget rather than applying one package to every practice." },
   { q: "How is Primara different from a generic marketing agency?", a: "We work exclusively with independent primary care and mental health practices — no hospital systems, no unrelated industries. That focus means the strategy, keyword research, and compliance awareness (HIPAA-safe tracking, no outcome promises) are built specifically for how medical practices actually get found and chosen." },
+  { q: "What does a practice owner need to do each month?", a: "Confirm any change in hours, providers or accepted insurance, and read the report. The rest of the routine, from profile updates to page fixes, is ours. Reports name what changed so you can check it against your own office." },
 ];
 
 
@@ -417,6 +418,48 @@ export default function DigitalMarketingPage() {
               geographic service area, and growth timeline.
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* ── Section 3b: Order of work, what the owner gets, limits ───────── */}
+      <section
+        aria-labelledby="dm-order"
+        style={{ padding: "clamp(72px, 10vw, 120px) clamp(24px, 8vw, 120px)", borderTop: "1px solid var(--wire)" }}
+      >
+        <div style={{ maxWidth: "680px" }}>
+          <h2
+            id="dm-order"
+            className="split-reveal"
+            style={{
+              fontFamily: "var(--font-display), Georgia, serif",
+              fontSize: "clamp(28px, 4vw, 48px)",
+              lineHeight: 1.05,
+              letterSpacing: "-0.02em",
+              color: "var(--chalk)",
+              fontWeight: 400,
+              marginBottom: "clamp(28px, 4vw, 44px)",
+            }}
+          >
+            What we do first, and in what order.
+          </h2>
+          <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "15px", lineHeight: 1.8, color: "var(--ash)", marginBottom: "20px" }}>
+            Digital marketing for a practice is not one service. It is five or six pieces that depend on each other, so the order matters more than the length of the list. This is the order we use for a primary care or counseling practice.
+          </p>
+          <ol style={{ fontFamily: "system-ui, sans-serif", fontSize: "15px", lineHeight: 1.8, color: "var(--ash)", marginBottom: "20px", paddingLeft: "1.2rem" }}>
+            <li>Measure: the Business Profile as Google shows it, the website, the reviews, and where the practice appears for the searches patients use.</li>
+            <li>Fix the Business Profile: categories, services, hours and the same phone number everywhere. See <Link prefetch={false} href="/services/google-business-profile" style={{ color: "var(--gold)" }}>Google Business Profile management</Link>.</li>
+            <li>Build or repair the website pages patients land on, covered under <Link prefetch={false} href="/services/seo" style={{ color: "var(--gold)" }}>medical practice SEO</Link>.</li>
+            <li>Make sure calls and form requests are counted, without recording anything clinical.</li>
+            <li>Add reviews and, only when the numbers support it, paid search through <Link prefetch={false} href="/services/google-ads" style={{ color: "var(--gold)" }}>Google Ads</Link>.</li>
+          </ol>
+          <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "24px", fontWeight: 400, color: "var(--chalk)", margin: "0 0 14px" }}>What the practice owner gets</h3>
+          <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "15px", lineHeight: 1.8, color: "var(--ash)", marginBottom: "20px" }}>
+            A written baseline at the start, then a monthly report with the ranking changes, the Search Console numbers, the calls and form requests, and a plain list of what we did. If a month brings no movement, the report says so.
+          </p>
+          <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "24px", fontWeight: 400, color: "var(--chalk)", margin: "0 0 14px" }}>What digital marketing will not do</h3>
+          <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "15px", lineHeight: 1.8, color: "var(--ash)", marginBottom: "0" }}>
+            It will not promise a ranking, a date or a number of new patients, and it will not fix a schedule problem that comes from scheduling. It also cannot work from facts we do not have: hours, providers and accepted insurance come from your front desk in writing.
+          </p>
         </div>
       </section>
 

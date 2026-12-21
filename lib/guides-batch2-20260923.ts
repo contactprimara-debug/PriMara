@@ -170,6 +170,10 @@ export const guidesPartFive: Guide[] = [
         type: "callout",
         text: "A common, fixable pattern: strong Google Business Profile ranking, weak conversion. If your map pack position is good but calls aren't matching it, the website is usually the leak, not the profile.  A Florida practice can see how the same steps are planned market by market on our page about [medical SEO in Florida](/locations/medical-seo-florida).",
       },
+      {
+        "type": "p",
+        "text": "How both fit into one plan for an independent practice is described under [digital marketing for independent medical practices](/services/digital-marketing-for-independent-medical-practices)."
+      }
     ],
     faqs: [
       { q: "Do I need a website if my Google Business Profile is already ranking well?", a: "Yes. A profile alone can't show insurance details, provider credentials, or a full service list, and it can't rank in traditional organic search results outside the map pack — you'll lose higher-consideration patients who want to verify before calling. We're happy to go deeper on this for your specific market during a free audit." },

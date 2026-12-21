@@ -265,6 +265,9 @@ export const guidesPartThirtyOne: Guide[] = [
       p(
         "Ten minutes each quarter is enough. A telehealth profile with no office is easier for an outsider to damage by suggesting a wrong address, so a regular look protects it."
       ),
+      p(
+        "For a wider look at how a therapy practice gets found, including the website pages behind the profile, read [therapist SEO for private practices](/therapist-seo) and [how a therapy practice shows up for therapist near me searches](/guides/therapist-near-me-searches-and-how-a-practice-shows-up)."
+      ),
     ],
     faqs: [
       {

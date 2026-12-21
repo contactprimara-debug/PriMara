@@ -1808,6 +1808,10 @@ export const guidesPartThirteen: Guide[] = [
       {
         "type": "p",
         "text": "On your Google profile, the business description can include a sentence in Spanish. Some categories offer a languages-spoken attribute, which you should select only if it is true. See our guide to [profile attributes](/guides/google-business-profile-attributes-for-a-medical-practice). Keep one profile per location. Do not create a second Spanish profile, which would be a duplicate listing. Each Spanish page should also declare its language in the page code, and a Spanish phrase inside an English page needs its own marker, as [declaring the language of a counseling practice page and of a Spanish phrase inside it](/guides/declaring-the-language-of-a-counseling-practice-page-and-of-a-spanish-phrase-inside-an-english-page) explains."
+      },
+      {
+        "type": "p",
+        "text": "The statewide approach, from the profile to the monthly report, is described on [medical SEO in Florida](/locations/medical-seo-florida)."
       }
     ],
     "faqs": [

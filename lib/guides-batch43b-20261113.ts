@@ -415,6 +415,9 @@ export const guidesPartForty6B: Guide[] = [
       p(
         "If the line is still unexplained after two months, raise it at your next scheduled meeting rather than in a passing email. Decide then whether to keep the item, change it or remove it. Keep the decision in writing, and do not store patient information anywhere in this record."
       ),
+      p(
+        "The report is the other half of this check, and [what a monthly SEO report should show a practice owner](/guides/what-a-monthly-seo-report-should-show-a-practice-owner) explains what it should contain each month."
+      ),
     ],
     faqs: [
       {

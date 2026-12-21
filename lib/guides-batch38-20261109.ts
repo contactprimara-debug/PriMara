@@ -169,6 +169,9 @@ export const guidesPartForty1: Guide[] = [
       p(
         "Then decide who acts. If something is broken, send the note to whoever owns that piece with the exact symptom and ask for a fix and a time. If nothing is broken and the drop is small, put a reminder to look again in a week and keep the Monday habit from [the weekly 15-minute marketing check](/guides/a-weekly-15-minute-marketing-check-for-a-medical-practice-manager) going. A real drop that persists is worth a longer look; a dip that comes back on its own is not. If the drop is in phone taps or form requests, confirm the events still fire by following [the Realtime test for a phone-tap or form event](/guides/testing-a-new-phone-tap-or-form-event-with-the-google-analytics-realtime-report-before-relying-on-it-at-a-counseling-practice) before you blame the website."
       ),
+      p(
+        "Once the phones and form are confirmed working, the next step is to read the search side of the drop, which is covered in [Google search traffic dropped: what a practice owner checks first](/guides/google-search-traffic-dropped-what-a-practice-owner-checks)."
+      ),
     ],
     faqs: [
       {
@@ -255,6 +258,9 @@ export const guidesPartForty1: Guide[] = [
       ),
       p(
         "Ask for the answers by email so they can be found later. Google suggests changing only one big thing at a time when moving a site, so if the designer also wants a new domain, a new platform and a new layout in the same weekend, ask why those cannot be staged. Our guide on [redirects when removing a service or provider page](/guides/redirects-when-removing-a-service-or-provider-page-on-a-medical-practice-website) covers the smaller case of a single page that goes away. For a smaller job than a redesign, our list of [questions to ask a freelancer before a small website fix](/guides/questions-to-ask-a-freelance-web-developer-before-a-small-fix-on-a-medical-practice-website) covers access, backups and testing in a few lines."
+      ),
+      p(
+        "Our own answers to these questions are set out under [medical practice website design](/services/medical-practice-website-design), and [medical website design for Florida practices](/locations/medical-website-design-florida) covers the statewide work."
       ),
     ],
     faqs: [
@@ -830,6 +836,9 @@ export const guidesPartForty1: Guide[] = [
       h2("Step four: watch the first month"),
       p(
         "After the vendor is out, check calls, forms and visits weekly for a month. A tracking number that stopped forwarding, an ad that kept running on the old card or a plugin that quietly expired can each cause a quiet drop. If something falls, use the [first-hour checklist](/guides/what-to-check-in-the-first-hour-when-calls-or-traffic-drop-on-a-medical-practice-website). When you hire the next company, ask for everything in your name from day one. While the vendor is still working with you, the [access level to give a vendor on Google tools](/guides/which-access-level-to-give-a-vendor-or-staff-member-on-google-business-profile-search-console-and-google-analytics) keeps the practice in the owner role so a handover is simple. Until the handover is complete, the practice can still see how the site is doing through [a shared Search Console view link that grants no account access](/guides/sharing-a-search-console-performance-report-view-with-a-practice-owner-by-link-without-giving-account-access)."
+      ),
+      p(
+        "The profile is the account most often left under a vendor, and [who owns the Google Business Profile when a practice hires an agency](/guides/who-owns-the-google-business-profile-when-you-hire-an-agency) shows how to check this before any work begins."
       ),
     ],
     faqs: [

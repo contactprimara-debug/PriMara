@@ -607,6 +607,9 @@ export const guidesPartThirty: Guide[] = [
       p(
         "Record each report, the date, the contact and the reply. Takedowns can take days, and a log lets you follow up without starting over and gives your attorney a clean record. Fake messages that arrive by text or email are a related problem, and our guide on [scam texts and emails that impersonate a practice](/guides/scam-texts-and-emails-that-impersonate-a-medical-practice-what-to-tell-patients) gives staff the words to tell patients."
       ),
+      p(
+        "If the problem is a listing on Google that uses your name, [another business using your practice name on Google](/guides/another-business-using-your-practice-name-on-google) covers the three kinds and how to report each."
+      ),
     ],
     faqs: [
       {
