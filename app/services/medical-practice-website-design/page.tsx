@@ -216,6 +216,9 @@ export default function WebsiteDesignPage() {
             Google&rsquo;s Core Web Vitals standards. Primara works with independent practices, focused on primary
             care and mental health.
           </p>
+          <p className="leading-relaxed mt-4" style={{ color: "var(--color-text-muted)" }}>
+            Not every problem needs a new site. Our guide on whether to <Link prefetch={false} href="/guides/rebuild-or-fix-a-medical-practice-website" style={{ color: "var(--color-gold)" }}>rebuild or fix the website you have</Link> sets out which failures are a repair and which are a reason to start again.
+          </p>
         </div>
       </section>
 
@@ -298,35 +301,6 @@ export default function WebsiteDesignPage() {
             Ongoing ranking work then continues under <Link prefetch={false} href="/services/seo" style={{ color: "var(--color-gold)" }}>medical practice SEO</Link>, and the site feeds your <Link prefetch={false} href="/services/google-business-profile" style={{ color: "var(--color-gold)" }}>Google Business Profile</Link>. Market by market, the website work is described on our pages for <Link prefetch={false} href="/locations/medical-website-design-west-palm-beach" style={{ color: "var(--color-gold)" }}>medical website design in West Palm Beach</Link> and <Link prefetch={false} href="/locations/medical-website-design-florida" style={{ color: "var(--color-gold)" }}>medical website design across Florida</Link>.
           </p>
         </div>
-      </section>
-
-      {/* Industry stat */}
-      <section className="mx-auto max-w-content px-6 lg:px-8 pb-16">
-        <blockquote
-          className="p-8 rounded-xl max-w-prose"
-          style={{
-            backgroundColor: "var(--color-card)",
-            boxShadow: "0 2px 12px rgba(0,0,0,0.07)",
-            borderLeft: "4px solid var(--color-gold)",
-          }}
-        >
-          <p className="leading-relaxed" style={{ fontSize: "1.05rem", color: "var(--color-text)", fontStyle: "italic" }}>
-            &ldquo;75% of users never scroll past the first page of Google results. If your practice
-            website isn&rsquo;t ranking on page one for your primary search terms, it may as well not
-            exist — from a new-patient discovery standpoint.&rdquo;
-          </p>
-          <cite
-            className="block mt-4"
-            style={{
-              fontSize: "0.85rem",
-              color: "var(--color-text-muted)",
-              fontStyle: "normal",
-              fontFamily: "var(--font-mono)",
-            }}
-          >
-            — Backlinko, Google Organic CTR Research, 2023
-          </cite>
-        </blockquote>
       </section>
 
       {/* Related links (contextual internal linking) */}

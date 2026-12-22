@@ -351,6 +351,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // ── Priority 0.8 — High-intent keyword pages ─────────────────────────
     { url: `${SITE_URL}/pricing`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${SITE_URL}/therapist-seo`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
+    { url: `${SITE_URL}/medical-marketing-agency-florida`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${SITE_URL}/book-a-call`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${SITE_URL}/psychiatrist-marketing`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${SITE_URL}/new-medical-practice-marketing`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 },

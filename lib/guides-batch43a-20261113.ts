@@ -106,7 +106,7 @@ export const guidesPartForty6A: Guide[] = [
       ),
       h2("When an audit arrives in your inbox uninvited"),
       p(
-        "Some free audits are sent as a sales opener. The score is usually low on purpose. Treat it like any list of findings: confirm the high-impact items yourself, and ask the sender what exactly they would change and how you would see the result. A vendor who promises a ranking or a score is guessing, and our guide on [spotting guaranteed ranking promises in a proposal](/guides/how-to-read-a-marketing-proposal-for-a-medical-practice-and-spot-guaranteed-ranking-promises) explains why."
+        "Some free audits are sent as a sales opener. The score is usually low on purpose. Treat it like any list of findings: confirm the high-impact items yourself, and ask the sender what exactly they would change and how you would see the result. A vendor who promises a ranking or a score is guessing, and our guide on [spotting guaranteed ranking promises in a proposal](/guides/how-to-read-a-marketing-proposal-for-a-medical-practice-and-spot-guaranteed-ranking-promises) explains why." + " A low score alone does not settle whether to [rebuild a practice website or fix it](/guides/rebuild-or-fix-a-medical-practice-website)." + " If the audit points at the site itself, compare it with what a [medical practice website design build](/services/medical-practice-website-design) includes."
       ),
     ],
     faqs: [
@@ -288,7 +288,7 @@ export const guidesPartForty6A: Guide[] = [
         "Re-record it whenever hours change, including holiday and seasonal changes."
       ),
       p(
-        "Test it once a month by calling at an off-hours time from a personal phone and listening as a patient would. The same call can be added to your [monthly profile maintenance checklist](/guides/monthly-google-business-profile-maintenance-checklist)."
+        "Test it once a month by calling at an off-hours time from a personal phone and listening as a patient would. The same call can be added to your [monthly profile maintenance checklist](/guides/monthly-google-business-profile-maintenance-checklist)." + " When the two places already disagree, start with how to [find and fix website hours that differ from Google](/guides/website-hours-differ-from-google-profile-hours)."
       ),
     ],
     faqs: [

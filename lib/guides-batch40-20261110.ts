@@ -534,7 +534,7 @@ export const guidesPartForty3: Guide[] = [
         "Never send a vendor a list of patient names to reconcile. Counts and dates are enough."
       ),
       p(
-        "To know what a single report ought to contain in the first place, read [what a monthly SEO report should show a practice owner](/guides/what-a-monthly-seo-report-should-show-a-practice-owner)."
+        "To know what a single report ought to contain in the first place, read [what a monthly SEO report should show a practice owner](/guides/what-a-monthly-seo-report-should-show-a-practice-owner)." + " If one vendor has stopped replying while you compare, secure your accounts first using the [steps for an unresponsive agency](/guides/marketing-agency-stopped-answering-practice-owner-steps)."
       ),
     ],
     faqs: [

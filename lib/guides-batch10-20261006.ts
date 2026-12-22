@@ -2458,7 +2458,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "If you chose wrong, edit the profile rather than creating another one, since duplicates cause trouble. After any change, confirm the address, hours and service areas on the live profile, and make sure your website and directories match. Look at the profile in a private browser window, since that is what a patient sees, and screenshot it for your records. Verification may be needed again, as our guide on [verifying a profile](/guides/how-to-verify-a-google-business-profile-for-a-medical-practice) explains. The type also shapes your [category choices](/guides/choosing-google-business-profile-categories-for-a-medical-practice)."
+        "text": "If you chose wrong, edit the profile rather than creating another one, since duplicates cause trouble. After any change, confirm the address, hours and service areas on the live profile, and make sure your website and directories match. Look at the profile in a private browser window, since that is what a patient sees, and screenshot it for your records. Verification may be needed again, as our guide on [verifying a profile](/guides/how-to-verify-a-google-business-profile-for-a-medical-practice) explains. The type also shapes your [category choices](/guides/choosing-google-business-profile-categories-for-a-medical-practice)." + " Adding a second site later brings its own choice, explained in our guide to [profiles for a practice with two offices](/guides/second-office-one-google-profile-or-two)."
       }
     ],
     "faqs": [

@@ -452,6 +452,9 @@ export default function DigitalMarketingPage() {
             <li>Make sure calls and form requests are counted, without recording anything clinical.</li>
             <li>Add reviews and, only when the numbers support it, paid search through <Link prefetch={false} href="/services/google-ads" style={{ color: "var(--gold)" }}>Google Ads</Link>.</li>
           </ol>
+          <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "15px", lineHeight: 1.8, color: "var(--ash)", marginBottom: "20px" }}>
+            Practices in this state that want one team for every step can read about our <Link prefetch={false} href="/medical-marketing-agency-florida" style={{ color: "var(--gold)" }}>medical marketing agency work in Florida</Link>. Before a first call, it helps to gather <Link prefetch={false} href="/guides/what-to-send-a-marketing-agency-before-the-first-call" style={{ color: "var(--gold)" }}>a short summary of your practice for the agency</Link>.
+          </p>
           <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "24px", fontWeight: 400, color: "var(--chalk)", margin: "0 0 14px" }}>What the practice owner gets</h3>
           <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "15px", lineHeight: 1.8, color: "var(--ash)", marginBottom: "20px" }}>
             A written baseline at the start, then a monthly report with the ranking changes, the Search Console numbers, the calls and form requests, and a plain list of what we did. If a month brings no movement, the report says so.
@@ -617,9 +620,9 @@ export default function DigitalMarketingPage() {
               marginBottom: "clamp(16px, 2vw, 24px)",
             }}
           >
-            Schedule Digital Marketing
+            Talk through your
             <br />
-           .
+            practice marketing.
           </h2>
 
           <p

@@ -318,7 +318,7 @@ export const guidesPartForty8: Guide[] = [
       ),
       h2("Keep it private"),
       p(
-        "Share the report only with people who need it. A count by hour or source contains no health information, but a log of who called and why can. If your vendor offers caller names or audio, ask what is stored and for how long before turning either on, and keep any such data out of email."
+        "Share the report only with people who need it. A count by hour or source contains no health information, but a log of who called and why can. If your vendor offers caller names or audio, ask what is stored and for how long before turning either on, and keep any such data out of email." + " If the totals look too good, there is a short method to [verify an agency’s lead count](/guides/check-marketing-agency-lead-numbers-are-real) using dates and sources only."
       ),
     ],
     faqs: [

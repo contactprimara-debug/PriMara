@@ -426,7 +426,7 @@ export const guidesPartForty5A: Guide[] = [
         "Print it and bring it to the meeting. When a term comes up, circle it and ask the question. If an answer is a longer word, ask for a shorter one. Our guide on [reading a marketing proposal](/guides/how-to-read-a-marketing-proposal-for-a-medical-practice-and-spot-guaranteed-ranking-promises) shows what to watch for in the written version."
       ),
       p(
-        "Google's own [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) is also readable by a non-technical owner and is a fair check on whether a vendor's explanation matches what Google publishes."
+        "Google's own [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) is also readable by a non-technical owner and is a fair check on whether a vendor's explanation matches what Google publishes." + " With the terms in hand, prepare [what to send a marketing agency before the first call](/guides/what-to-send-a-marketing-agency-before-the-first-call)." + " Many of these words describe pieces of [digital marketing for a medical practice](/services/digital-marketing-for-independent-medical-practices), which is easier to follow once you see the order."
       ),
     ],
     faqs: [

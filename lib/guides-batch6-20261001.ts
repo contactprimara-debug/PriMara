@@ -177,7 +177,7 @@ export const guidesPartNine: Guide[] = [
       },
       {
         "type": "p",
-        "text": "If the second listing turns out to belong to a different business, [another business using your practice name on Google](/guides/another-business-using-your-practice-name-on-google) explains what to do next."
+        "text": "If the second listing turns out to belong to a different business, [another business using your practice name on Google](/guides/another-business-using-your-practice-name-on-google) explains what to do next." + " Before adding a listing for a new address, decide [whether that second office qualifies for its own profile](/guides/second-office-one-google-profile-or-two)."
       }
     ],
     faqs: [

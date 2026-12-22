@@ -212,6 +212,15 @@ export default function ServicesPage() {
             Liam or Gio will research your practice and walk you through the findings personally. No obligation.
           </p>
 
+          <p
+            className="max-w-2xl mt-4 md:hidden"
+            style={{ fontFamily: "system-ui, sans-serif", fontSize: "1.0625rem", color: "var(--color-text-muted)", lineHeight: 1.85 }}
+          >
+            Want one team for all of it in this state? See what our{" "}
+            <Link prefetch={false} href="/medical-marketing-agency-florida" style={{ color: "var(--gold)", textDecoration: "underline" }}>medical marketing agency for Florida practices</Link>{" "}
+            does from first search to counted call.
+          </p>
+
           <div className="mt-10 flex gap-4 flex-wrap">
             <Link prefetch={false}
               href="/the-audit"

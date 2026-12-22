@@ -1071,7 +1071,7 @@ export const guidesPartTwentyFour: Guide[] = [
       ),
       h3("A quick monthly audit"),
       p(
-        "On the first of each month, look up the practice on Google from a phone, read the hours aloud and compare them to the website and the schedule at the front desk. Then call the main number outside business hours and listen to the greeting. It takes five minutes and catches most errors before a patient does, including hours changed by a public edit or a holiday that was never cleared."
+        "On the first of each month, look up the practice on Google from a phone, read the hours aloud and compare them to the website and the schedule at the front desk. Then call the main number outside business hours and listen to the greeting. It takes five minutes and catches most errors before a patient does, including hours changed by a public edit or a holiday that was never cleared." + " After adding an evening, check for [hours that no longer match between your website and Google](/guides/website-hours-differ-from-google-profile-hours)."
       ),
     ],
     faqs: [

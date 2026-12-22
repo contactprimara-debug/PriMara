@@ -224,7 +224,7 @@ export const guidesPartForty1: Guide[] = [
         "A new design is the one moment when a practice website can lose years of Google standing in a single afternoon. The new site goes live looking better, the old page addresses stop working, and the pages that brought in patients vanish from search. Nobody notices for weeks because the home page still looks fine. Before the first meeting, hand the designer a [one-page brief covering services, insurance, hours, tone and what the site must never say](/guides/one-page-brief-to-give-a-new-web-designer-at-a-counseling-practice-services-insurance-hours-tone-and-what-not-to-say), so every answer you get is measured against the same facts."
       ),
       p(
-        "You do not need to understand the technology to prevent this. You need to ask the right questions before signing, and to get the answers in writing. This page is that list. If you are changing your name or address as well, read the [rebrand checklist](/guides/medical-practice-rebrand-seo-checklist) alongside it, and if the address of the whole site is changing, read about [moving a site to a new domain](/guides/how-to-migrate-a-medical-practice-website-to-a-new-domain)."
+        "You do not need to understand the technology to prevent this. You need to ask the right questions before signing, and to get the answers in writing. This page is that list. If you are changing your name or address as well, read the [rebrand checklist](/guides/medical-practice-rebrand-seo-checklist) alongside it, and if the address of the whole site is changing, read about [moving a site to a new domain](/guides/how-to-migrate-a-medical-practice-website-to-a-new-domain)." + " You can also read how our [website design service for medical practices](/services/medical-practice-website-design) handles old page addresses and forms."
       ),
       h2("Questions about what already works"),
       ol(
@@ -260,7 +260,7 @@ export const guidesPartForty1: Guide[] = [
         "Ask for the answers by email so they can be found later. Google suggests changing only one big thing at a time when moving a site, so if the designer also wants a new domain, a new platform and a new layout in the same weekend, ask why those cannot be staged. Our guide on [redirects when removing a service or provider page](/guides/redirects-when-removing-a-service-or-provider-page-on-a-medical-practice-website) covers the smaller case of a single page that goes away. For a smaller job than a redesign, our list of [questions to ask a freelancer before a small website fix](/guides/questions-to-ask-a-freelance-web-developer-before-a-small-fix-on-a-medical-practice-website) covers access, backups and testing in a few lines."
       ),
       p(
-        "Our own answers to these questions are set out under [medical practice website design](/services/medical-practice-website-design), and [medical website design for Florida practices](/locations/medical-website-design-florida) covers the statewide work."
+        "Our own answers to these questions are set out under [medical practice website design](/services/medical-practice-website-design), and [medical website design for Florida practices](/locations/medical-website-design-florida) covers the statewide work." + " If you have not yet decided on a redesign at all, weigh whether to [rebuild or fix the current practice website](/guides/rebuild-or-fix-a-medical-practice-website) first."
       ),
     ],
     faqs: [
@@ -345,7 +345,7 @@ export const guidesPartForty1: Guide[] = [
       ),
       h2("Read the fine print on ownership and exit"),
       p(
-        "This is the part most owners skip and most regret. Look for who owns the website, the domain, the Google Business Profile, Analytics and any ad account. Everything should be in your name, with the vendor added as a user. Look for the minimum term, the notice period, auto-renewal language and any fee to leave. Look for what happens to the content they wrote for you when the contract ends. Our guide on [who should own your Google accounts and domain](/guides/who-should-own-a-medical-practices-google-accounts-and-domain) goes into the reasons. Add one clause here as well: a [written approval step before the vendor changes the phone number, hours or provider list](/guides/written-sign-off-before-a-marketing-vendor-changes-a-medical-practice-phone-number-hours-or-provider-list) on any page or profile."
+        "This is the part most owners skip and most regret. Look for who owns the website, the domain, the Google Business Profile, Analytics and any ad account. Everything should be in your name, with the vendor added as a user. Look for the minimum term, the notice period, auto-renewal language and any fee to leave. Look for what happens to the content they wrote for you when the contract ends. Our guide on [who should own your Google accounts and domain](/guides/who-should-own-a-medical-practices-google-accounts-and-domain) goes into the reasons. Add one clause here as well: a [written approval step before the vendor changes the phone number, hours or provider list](/guides/written-sign-off-before-a-marketing-vendor-changes-a-medical-practice-phone-number-hours-or-provider-list) on any page or profile." + " Proposals that include a new site can be checked against our list of what [medical practice website design](/services/medical-practice-website-design) hands over at launch."
       ),
       p(
         "Also check how the proposal handles patient information. A vendor should not need to see patient messages or records to do marketing work, and a proposal that asks for access to your patient system or the contents of forms is a reason to ask your attorney or privacy officer before signing."
@@ -359,7 +359,7 @@ export const guidesPartForty1: Guide[] = [
         "Can I speak with a practice similar to mine that has worked with you for more than a year?"
       ),
       p(
-        "A company that welcomes these questions is usually one worth hiring. If the answers come back vague, defensive or late, that is the information you were looking for. For the second pass, fill in a table for each promised item using the [line-by-line deliverables review](/guides/reviewing-a-marketing-proposals-promised-deliverables-line-by-line-before-signing-for-a-counseling-practice-owner)."
+        "A company that welcomes these questions is usually one worth hiring. If the answers come back vague, defensive or late, that is the information you were looking for. For the second pass, fill in a table for each promised item using the [line-by-line deliverables review](/guides/reviewing-a-marketing-proposals-promised-deliverables-line-by-line-before-signing-for-a-counseling-practice-owner)." + " A useful comparison point is the plain service list on our [medical marketing agency in Florida](/medical-marketing-agency-florida) page, which makes no ranking promise."
       ),
     ],
     faqs: [
@@ -441,7 +441,7 @@ export const guidesPartForty1: Guide[] = [
         "Expect real changes now, and expect to be told what they were. That could be corrected profile details, a fixed phone link, a rewritten service page, a page that answers a question patients ask, or a cleaned-up set of listings. Each change should be named, dated and visible to you, so you can open the page or profile and see it."
       ),
       p(
-        "Keep your own note of what changed and when. A [marketing change log](/guides/marketing-change-log-for-a-medical-practice-so-a-drop-can-be-traced-to-a-change) makes it easy to see later which change lined up with which result."
+        "Keep your own note of what changed and when. A [marketing change log](/guides/marketing-change-log-for-a-medical-practice-so-a-drop-can-be-traced-to-a-change) makes it easy to see later which change lined up with which result." + " By the end of that month you should also know [what each monthly SEO report will show you](/guides/what-a-monthly-seo-report-should-show-a-practice-owner)."
       ),
       h2("Week four: a first report and a plan"),
       p(
@@ -455,7 +455,7 @@ export const guidesPartForty1: Guide[] = [
       ),
       h2("Signs the first month went well"),
       p(
-        "You can name what was done. You can open the things that changed. You know your baseline for calls, forms and visits. You have a plan for month two with specific items. And nobody asked you to give up ownership of anything, or promised a result they cannot control. If that is not what you have after 30 days, ask for it in writing, and read [how to read a marketing proposal](/guides/how-to-read-a-marketing-proposal-for-a-medical-practice-and-spot-guaranteed-ranking-promises) again with the contract beside it. One number worth asking for early is the split between searches that name the practice and searches for care, which [the branded versus non-branded queries view in Search Console](/guides/separating-branded-from-non-branded-queries-in-the-search-console-performance-report-for-a-primary-care-practice) provides once the filter is available."
+        "You can name what was done. You can open the things that changed. You know your baseline for calls, forms and visits. You have a plan for month two with specific items. And nobody asked you to give up ownership of anything, or promised a result they cannot control. If that is not what you have after 30 days, ask for it in writing, and read [how to read a marketing proposal](/guides/how-to-read-a-marketing-proposal-for-a-medical-practice-and-spot-guaranteed-ranking-promises) again with the contract beside it. One number worth asking for early is the split between searches that name the practice and searches for care, which [the branded versus non-branded queries view in Search Console](/guides/separating-branded-from-non-branded-queries-in-the-search-console-performance-report-for-a-primary-care-practice) provides once the filter is available." + " Those first weeks go faster when you have already gathered [the facts to send before the first agency call](/guides/what-to-send-a-marketing-agency-before-the-first-call)."
       ),
     ],
     faqs: [
@@ -824,7 +824,7 @@ export const guidesPartForty1: Guide[] = [
       ),
       h2("Step three: test everything, then remove their access"),
       p(
-        "Do not remove the vendor's access first. Log in as yourself to each item and confirm you can do the things that matter, like editing the profile, publishing a page, reading Analytics and pausing an ad. Make the website changes in a copy if possible. Then remove the vendor's access, one account at a time, and write each removal in your [change log](/guides/marketing-change-log-for-a-medical-practice-so-a-drop-can-be-traced-to-a-change)."
+        "Do not remove the vendor's access first. Log in as yourself to each item and confirm you can do the things that matter, like editing the profile, publishing a page, reading Analytics and pausing an ad. Make the website changes in a copy if possible. Then remove the vendor's access, one account at a time, and write each removal in your [change log](/guides/marketing-change-log-for-a-medical-practice-so-a-drop-can-be-traced-to-a-change)." + " It also helps to be clear on [who owns the Google Business Profile when an agency is hired](/guides/who-owns-the-google-business-profile-when-you-hire-an-agency) from the start."
       ),
       ul(
         "Remove the vendor from the Google Business Profile, Analytics, Search Console and the ad account.",
@@ -838,7 +838,7 @@ export const guidesPartForty1: Guide[] = [
         "After the vendor is out, check calls, forms and visits weekly for a month. A tracking number that stopped forwarding, an ad that kept running on the old card or a plugin that quietly expired can each cause a quiet drop. If something falls, use the [first-hour checklist](/guides/what-to-check-in-the-first-hour-when-calls-or-traffic-drop-on-a-medical-practice-website). When you hire the next company, ask for everything in your name from day one. While the vendor is still working with you, the [access level to give a vendor on Google tools](/guides/which-access-level-to-give-a-vendor-or-staff-member-on-google-business-profile-search-console-and-google-analytics) keeps the practice in the owner role so a handover is simple. Until the handover is complete, the practice can still see how the site is doing through [a shared Search Console view link that grants no account access](/guides/sharing-a-search-console-performance-report-view-with-a-practice-owner-by-link-without-giving-account-access)."
       ),
       p(
-        "The profile is the account most often left under a vendor, and [who owns the Google Business Profile when a practice hires an agency](/guides/who-owns-the-google-business-profile-when-you-hire-an-agency) shows how to check this before any work begins."
+        "The profile is the account most often left under a vendor, and [who owns the Google Business Profile when a practice hires an agency](/guides/who-owns-the-google-business-profile-when-you-hire-an-agency) shows how to check this before any work begins." + " If the vendor has already gone quiet, follow the steps for when a [marketing agency stops answering](/guides/marketing-agency-stopped-answering-practice-owner-steps) instead of this planned exit." + " A new site may follow a handover, so know what [a website built for a medical practice](/services/medical-practice-website-design) should leave in your hands."
       ),
     ],
     faqs: [
