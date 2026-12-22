@@ -1127,7 +1127,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Google's help page on performance explains the available metrics and notes that they reflect interactions on Search and Maps. Those definitions can change, so read the current help page before comparing months across a long period. For visitors who reach the website from Google Search rather than the profile, the [Search Console device report guide](/guides/reading-the-search-console-performance-report-by-device-to-compare-phone-and-desktop-clicks-for-a-medical-practice-website) shows how to compare phone and desktop clicks for the practice website."
+      "text": "Google's help page on performance explains the available metrics and notes that they reflect interactions on Search and Maps. Those definitions can change, so read the current help page before comparing months across a long period. These profile numbers are one part of [local SEO for medical practices](/services/local-seo-for-medical-practices). For visitors who reach the website from Google Search rather than the profile, the [Search Console device report guide](/guides/reading-the-search-console-performance-report-by-device-to-compare-phone-and-desktop-clicks-for-a-medical-practice-website) shows how to compare phone and desktop clicks for the practice website."
     },
     {
       "type": "h2",

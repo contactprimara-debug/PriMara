@@ -7,13 +7,13 @@ import LocationDepth from "@/components/LocationDepth";
 const PAGE_URL = `${SITE_URL}/locations/medical-seo-florida`;
 
 export const metadata: Metadata = {
-  title: "Healthcare SEO in Florida for Independent Practices",
+  title: "Florida SEO for Medical Practices | Healthcare SEO",
   description:
-    "Healthcare SEO in Florida for primary care and mental health practices: Google Business Profile, local rankings and content. (561) 291-2681",
+    "Florida SEO for medical practices: Google Business Profile, local rankings, service pages and call tracking. Based in West Palm Beach. (561) 291-2681",
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Healthcare SEO in Florida for Independent Practices",
+    title: "Florida SEO for Medical Practices | Healthcare SEO",
     description:
       "Florida medical SEO from a Florida-based agency — local SEO, GBP, and content strategy for independent practices statewide.",
     type: "website",
@@ -162,23 +162,25 @@ export default function MedicalSeoFloridaPage() {
               maxWidth: "800px", marginBottom: "24px",
             }}
           >
-            Florida Medical SEO Services for Independent Practices
+            Florida SEO for Medical Practices
           </h1>
-          <p style={{ fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "640px", marginBottom: "40px" }}>
-            Primara provides medical SEO in Florida for independent primary care and mental
-            health practices, from Miami to Jacksonville. We are a Florida-based medical marketing
-            agency, and we run the full SEO stack: Google
-            Business Profile, local rankings, on-page optimization, technical health, and
-            content strategy, market by market.
-          </p>
           <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
             <a href="tel:+15612912681" style={{ display: "inline-flex", alignItems: "center", backgroundColor: "var(--ember-btn)", color: "#fff", fontWeight: 700, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
               Call (561) 291-2681
             </a>
+            <Link prefetch={false} href="/book-a-call" data-cta="flseo-top-book" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--gold)", color: "var(--gold)", fontWeight: 700, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
+              Book a Free Strategy Call
+            </Link>
             <Link prefetch={false} href="/the-audit" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--wire)", color: "var(--chalk)", fontWeight: 600, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
               Get a Free Audit
             </Link>
           </div>
+
+          <p style={{ fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "640px", marginTop: "28px" }}>
+            Medical practice SEO in Florida means getting your practice found when nearby patients
+            search Google: a complete Business Profile, a page for each service and location,
+            matching details across the web and tracked calls. We are based in West Palm Beach.
+          </p>
           <p style={{ marginTop: "20px", fontSize: "0.8125rem", color: "var(--smoke)" }}>
             Liam Costello &amp; Gio LaRoche, Co-Founders · Based in West Palm Beach · No long-term contracts
           </p>
@@ -232,6 +234,25 @@ export default function MedicalSeoFloridaPage() {
             </ul>
             <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8 }}>
               The limits are worth stating. SEO does not buy a position, and no agency can promise one or say how long a search will take to move. Florida searches also change with the season, so a month-to-month change can reflect the calendar as much as the work, and the report says which is likelier. Practices that want faster placement can add <Link prefetch={false} href="/locations/google-ads-management-florida" style={{ color: "var(--gold)" }}>Google Ads management in Florida</Link> alongside the organic work.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section style={{ backgroundColor: "var(--surface)", padding: "clamp(48px, 7vw, 80px) 0", borderBottom: "1px solid var(--wire)" }}>
+        <div className="mx-auto max-w-content px-6 lg:px-8">
+          <div style={{ maxWidth: "760px" }}>
+            <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 400, color: "var(--chalk)", lineHeight: 1.2, marginBottom: "24px" }}>
+              What a Florida practice should check before hiring anyone
+            </h2>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Three checks take a few minutes and tell you where you stand. First, search your own practice name and confirm that the name, address and phone number on your Google profile match your website and the sign on your door. Second, search your main service plus your town on a phone and see whether your practice appears in the map results. Third, count how many calls and form requests your website sent you last month. If nobody can answer the third, tracking comes first.
+            </p>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Florida also has an advertising rule that reaches your website. Under <a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0456/Sections/0456.062.html" style={{ color: "var(--gold)" }} rel="noopener" target="_blank">section 456.062 of the Florida Statutes</a>, an advertisement by a covered health care practitioner for a free, discounted or reduced-fee service, examination or treatment must carry a required statement in capital letters. If a page, post or ad of yours offers one, check the wording against the statute before it goes live. This is general information, not legal advice.
+            </p>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              For the map side of the work, see <Link prefetch={false} href="/services/local-seo-for-medical-practices" style={{ color: "var(--gold)" }}>local SEO for medical practices</Link>. For the national service and what each part includes, see <Link prefetch={false} href="/services/seo" style={{ color: "var(--gold)" }}>medical practice SEO</Link>.
             </p>
           </div>
         </div>

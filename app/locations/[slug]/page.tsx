@@ -634,6 +634,14 @@ export default function LocationPage({
             ))}
           </div>
 
+          <p style={{ color: "var(--ash)", fontSize: "1rem", lineHeight: 1.75, maxWidth: "760px", marginTop: "1.25rem" }}>
+            Work in {loc.city} is one part of our{" "}
+            <Link prefetch={false} href="/locations/medical-seo-florida" style={{ color: "var(--gold)", textDecoration: "underline" }}>
+              Florida SEO for medical practices
+            </Link>
+            , which sets out how we approach each market in the state.
+          </p>
+
           {/* Service links */}
           <div
             style={{

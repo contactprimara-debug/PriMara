@@ -234,7 +234,7 @@ export default function MedicalWebsiteDesignFloridaPage() {
             </p>
             <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>What a new website cannot do alone</h3>
             <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: 0 }}>
-              A new site does not promise a ranking or a number of calls, because Google decides how and when to show it. It also cannot replace the Business Profile, which many Florida patients see first. If you only want to find out what is wrong with your current site, the free audit says so and tells you when keeping it is the better choice.
+              A new site does not promise a ranking or a number of calls, because Google decides how and when to show it. It also cannot replace the Business Profile, which many Florida patients see first. If you only want to find out what is wrong with your current site, the free audit says so and tells you when keeping it is the better choice. A site is the base for the search work, which we describe in <Link prefetch={false} href="/locations/medical-seo-florida" style={{ color: "var(--gold)" }}>Florida SEO for medical practices</Link>.
             </p>
           </div>
         </div>

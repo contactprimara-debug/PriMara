@@ -348,7 +348,7 @@ export const guidesPartForty32: Guide[] = [
     sections: [
       h2("Three numbers that sit at the top of every report"),
       p(
-        "Open the Performance report and you meet the same four figures every time: clicks, impressions, click-through rate and average position. Practice owners tend to read them as plain counts, and then wonder why the report says the page sits at position 5 when they search and find it at position 8. Google's explanation is specific, and it is worth knowing."
+        "Open the Performance report and you meet the same four figures every time: clicks, impressions, click-through rate and average position. Practice owners tend to read them as plain counts, and then wonder why the report says the page sits at position 5 when they search and find it at position 8. Google's explanation is specific, and it is worth knowing. The same report is where [medical practice SEO](/services/seo) work shows up over the months."
       ),
       h2("What counts as an impression"),
       p(

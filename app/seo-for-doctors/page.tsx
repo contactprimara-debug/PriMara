@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import MoneyPage from "@/components/MoneyPage";
 
-const T = "SEO for Doctors: Local SEO That Brings In New Patients | Primara";
-const D = "Local SEO for doctors: Google Business Profile, a page for each service and tracked calls so more local patients find your practice. Free strategy call.";
+const T = "SEO for Doctors: How New Patients Find You | Primara";
+const D = "SEO for doctors: a complete Google profile, a page for each service and tracked calls, so patients searching for a physician can find you. Free call.";
 const path = "/seo-for-doctors";
 export const metadata: Metadata = {
   title: T,
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 const a = { color: "var(--gold)" } as const;
 
 const faqs = [
-  { q: "What is local SEO for doctors?", a: "It is the work that helps your practice appear when people in your area search for a doctor. It centers on your Google Business Profile, a page on your website for each service and each town you serve, accurate details wherever your practice is listed, and genuine reviews." },
+  { q: "What does SEO for doctors involve?", a: "It is the work that helps your practice appear when people in your area search for a doctor. It centers on your Google Business Profile, a page on your website for each service and each town you serve, accurate details wherever your practice is listed, and genuine reviews." },
   { q: "Can you help a doctor in Miami, Tampa or another large city?", a: "Yes. We work with independent practices across Florida and outside the state. In a big market, competition is stronger, so the work is more specific: separate pages for the neighborhoods and services you want, a fully built profile and steady reviews. Our Florida page shows how a statewide approach is set up market by market.", link: { href: "/locations/medical-seo-florida", label: "Medical SEO in Florida" } },
   { q: "Does SEO work for doctors who are not taking new patients from every insurance?", a: "Yes. The pages and the profile can say plainly which plans you accept and which visits you offer, so the people who call are the ones you can see. Clear answers up front also cut calls you cannot use." },
   { q: "Will you make medical claims on my site?", a: "No. We write about what your practice offers and how to book. We make no clinical or outcome claims, we never use patient stories or details, and you review anything written about your practice before it goes live." },
@@ -32,13 +32,13 @@ export default function Page() {
       breadcrumb="SEO for Doctors"
       eyebrow="Physician practices"
       h1="SEO for doctors who want more local new-patient calls."
-      lead="SEO for doctors is local SEO: a complete Google Business Profile, a page on your website for each service and town you serve, and tracked calls and forms. Together they help people nearby find your practice when they search for a doctor, and show you which searches turn into calls."
+      lead="SEO for doctors comes down to a few things: a complete Google Business Profile, a page on your website for each service and town you serve, and tracked calls and forms. Together they help people nearby find your practice when they search for a doctor, and show you which searches turn into calls."
       sections={[
         {
           heading: "How local SEO works for a doctor",
           paragraphs: [
             "When someone searches for a doctor, Google usually shows a map with three practices first, then the regular results. Both draw on your Google Business Profile and your website. A profile with the right primary category, a full list of services and current hours gives Google what it needs to match you to the search. A website with a separate page for each service, written for patients, gives it a page worth showing.",
-            <>We start with those two pieces and with call tracking, then build outward. Our <Link prefetch={false} href="/services/local-seo-for-medical-practices" style={a}>local SEO service</Link> page lists the full scope, and <Link prefetch={false} href="/services/google-business-profile" style={a}>Google Business Profile management</Link> covers the profile side in detail.</>,
+            <>We start with those two pieces and with call tracking, then build outward. Our <Link prefetch={false} href="/services/local-seo-for-medical-practices" style={a}>local SEO for medical practices and doctors</Link> page lists the full scope, and <Link prefetch={false} href="/services/google-business-profile" style={a}>Google Business Profile management</Link> covers the profile side in detail.</>,
           ],
         },
         {

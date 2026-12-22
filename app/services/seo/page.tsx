@@ -4,13 +4,13 @@ import { toJsonLd } from "@/lib/schema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Medical Practice SEO: Local, Technical and Content",
+  title: "Medical Practice SEO Services for Independent Practices",
   description:
-    "SEO for independent primary care and mental health practices, nationwide: local SEO, on-page, technical and content. No long-term contracts. (561) 291-2681",
+    "Medical practice SEO services: technical fixes, service pages, content and Google profile work for independent practices. Call (561) 291-2681.",
   alternates: { canonical: "https://primara365.com/services/seo" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Medical Practice SEO: Local, Technical and Content",
+    title: "Medical Practice SEO Services for Independent Practices",
     description:
       "Primara provides end-to-end SEO for independent primary care and mental health practices. Local SEO, on-page optimization, and content strategy.",
     type: "website",
@@ -101,7 +101,7 @@ const pillars = [
 const faqs = [
   {
     q: "How long does SEO take to show results?",
-    a: "For local SEO — Google Business Profile ranking and Maps visibility — most independent practices see measurable movement within 60–90 days. Organic website ranking for competitive keywords typically takes 4–6 months. Markets with lower competition (smaller cities, specific specialties) move faster.",
+    a: "For local SEO — Google Business Profile ranking and Maps visibility — profile and tracking fixes tend to show first, and new website pages take longer to build visibility. How long depends on your market, your specialty and the state of your site today, so we give you our honest read after the baseline and report what moved each month.",
   },
   {
     q: "Do you guarantee first-page rankings?",
@@ -186,24 +186,8 @@ export default function SEOServicePage() {
               marginBottom: "24px",
             }}
           >
-            SEO for Independent Medical Practices in Florida
+            Medical Practice SEO for Independent Practices
           </h1>
-
-          <p
-            style={{
-              fontSize: "1.0625rem",
-              color: "var(--ash)",
-              lineHeight: 1.75,
-              maxWidth: "640px",
-              marginBottom: "40px",
-            }}
-          >
-            Most independent practices are invisible on Google — not because they don&rsquo;t
-            deserve patients, but because nobody has ever done the work. Primara handles the
-            full SEO stack: Google Business Profile, local rankings, on-page optimization,
-            technical health, and content strategy. Our home market is Florida, and the
-            page on <Link prefetch={false} href="/locations/medical-seo-florida" style={{ color: "var(--gold)" }}>medical SEO in Florida</Link> shows how the same work is set up market by market.
-          </p>
 
           <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
             <a
@@ -224,6 +208,13 @@ export default function SEOServicePage() {
               Call (561) 291-2681
             </a>
             <Link prefetch={false}
+              href="/book-a-call"
+              data-cta="seo-top-book"
+              style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--gold)", color: "var(--gold)", fontWeight: 700, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}
+            >
+              Book a Free Strategy Call
+            </Link>
+            <Link prefetch={false}
               href="/the-audit"
               style={{
                 display: "inline-flex",
@@ -241,6 +232,20 @@ export default function SEOServicePage() {
               Get a Free Audit
             </Link>
           </div>
+
+          <p
+            style={{
+              fontSize: "1.0625rem",
+              color: "var(--ash)",
+              lineHeight: 1.75,
+              maxWidth: "640px",
+              marginTop: "28px",
+            }}
+          >
+            Medical practice SEO is the work that makes your website and Google profile show up
+            when patients search for your care: fixing the site, writing a page for each service,
+            keeping practice details consistent and counting the calls and forms that follow.
+          </p>
 
           <p
             style={{
@@ -296,6 +301,25 @@ export default function SEOServicePage() {
             <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginTop: "20px" }}>
               Our newer AI search work is also written up for local markets, with separate pages for <Link prefetch={false} href="/locations/ai-seo-florida" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>AI search visibility for Florida practices</Link> and <Link prefetch={false} href="/locations/ai-seo-west-palm-beach" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>AI search visibility in West Palm Beach</Link>. The website itself matters too, which is why we also cover <Link prefetch={false} href="/services/medical-practice-website-design" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>medical practice website design</Link>. Medical SEO is also written up market by market, including a page for practices in <Link prefetch={false} href="/locations/medical-seo-lakeland" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>Lakeland and Polk County</Link> and one for our home market of <Link prefetch={false} href="/locations/medical-seo-west-palm-beach" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>West Palm Beach</Link>.
           </p>
+          </div>
+        </div>
+      </section>
+
+      <section style={{ backgroundColor: "var(--void)", padding: "clamp(48px, 7vw, 80px) 0", borderBottom: "1px solid var(--wire)" }}>
+        <div className="mx-auto max-w-content px-6 lg:px-8">
+          <div style={{ maxWidth: "760px" }}>
+            <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 400, color: "var(--chalk)", lineHeight: 1.2, marginBottom: "24px" }}>
+              Which kind of medical practice SEO do you need?
+            </h2>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Start from the problem you have. If patients nearby cannot find you in Google Maps, that is <Link prefetch={false} href="/services/local-seo-for-medical-practices" style={{ color: "var(--gold)" }}>local SEO for medical practices</Link>. If your practice is in Florida, <Link prefetch={false} href="/locations/medical-seo-florida" style={{ color: "var(--gold)" }}>Florida SEO for medical practices</Link> covers how the work is set up market by market.
+            </p>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              By practice type, read <Link prefetch={false} href="/seo-for-doctors" style={{ color: "var(--gold)" }}>SEO for doctors</Link>, <Link prefetch={false} href="/seo-for-private-practices" style={{ color: "var(--gold)" }}>SEO for private practices</Link>, <Link prefetch={false} href="/seo-for-primary-care-practices" style={{ color: "var(--gold)" }}>SEO for primary care practices</Link> or <Link prefetch={false} href="/therapist-seo" style={{ color: "var(--gold)" }}>SEO for therapists</Link>.
+            </p>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Whichever it is, ask for the same three things before any work starts: a written baseline of where the practice ranks today, a list of what will change on the site and the profile, and tracking that counts calls and forms, so a later month can be compared with the first one.
+            </p>
           </div>
         </div>
       </section>

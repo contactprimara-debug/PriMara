@@ -5,15 +5,15 @@ import { toJsonLd } from "@/lib/schema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Local SEO for Medical Practices: Google Maps & Reviews",
+  title: "Local SEO for Medical Practices and Doctors",
   description:
-    "Local SEO for independent medical practices and private practices: Google Maps ranking, Business Profile, citations and reviews. Free audit. (561) 291-2681",
+    "Local SEO for medical practices and doctors: Google Business Profile, Maps ranking, citations and reviews. Book a free call or dial (561) 291-2681.",
   alternates: { canonical: "https://primara365.com/services/local-seo-for-medical-practices" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Local SEO for Medical Practices: Google Maps & Reviews",
+    title: "Local SEO for Medical Practices and Doctors",
     description:
-      "Primara provides local SEO for independent medical practices. Call (561) 291-2681.",
+      "Primara provides local SEO for medical practices and doctors. Call (561) 291-2681.",
     type: "website",
     url: "https://primara365.com/services/local-seo-for-medical-practices",
     images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
@@ -61,7 +61,7 @@ const bullets = [
   "On-page optimization: title tags, meta descriptions, H1/H2 structure, and internal linking",
   "Schema markup for LocalBusiness, Physician, and MedicalClinic",
   "Technical SEO audit: page speed, mobile usability, Core Web Vitals, and crawlability",
-  "Monthly Local Falcon grid reports to track ranking movement across Florida ZIP codes",
+  "Monthly Local Falcon grid reports to track ranking movement across your service area",
   "Neighborhood and service-area content strategy (built only where search volume justifies it)",
 ];
 
@@ -109,7 +109,7 @@ export default function LocalSEOPage() {
           className="font-serif font-bold text-balance"
           style={{ fontFamily: "var(--font-fraunces)", fontSize: "clamp(2rem, 5vw, 3.5rem)", color: "var(--color-text)" }}
         >
-          Local SEO for Medical Practices
+          Local SEO for Medical Practices and Doctors
         </h1>
         <p
           className="mt-4"
@@ -134,6 +134,11 @@ export default function LocalSEOPage() {
             Book a Free Strategy Call
           </Link>
         </div>
+        <p className="mt-6 leading-relaxed max-w-prose" style={{ color: "var(--color-text)" }}>
+          Local SEO for medical practices is the work of showing up in Google Maps and local results when patients
+          nearby search for a doctor or a service. It covers your Google Business Profile, a page for each service
+          and location, matching practice details across directories, reviews, and tracked calls and forms.
+        </p>
       </section>
 
       {/* Content */}
@@ -162,18 +167,55 @@ export default function LocalSEOPage() {
             className="font-serif font-bold mb-4"
             style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
           >
+            What should a medical practice local SEO company do?
+          </h2>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+            Ask any company you are comparing, including us, to show these in writing. They are the parts of medical
+            practice local SEO services that you can check for yourself.
+          </p>
+          <ul className="mb-4 space-y-2 list-disc pl-6" style={{ color: "var(--color-text-muted)" }}>
+            <li><strong>You own the profile:</strong> your practice is the primary owner of the Google Business Profile and the website accounts, and the company is added as a manager.</li>
+            <li><strong>Categories and services:</strong> a written list of what will change on the profile, using only care you actually provide.</li>
+            <li><strong>Pages:</strong> which service and location pages will be written, and who at your practice approves them.</li>
+            <li><strong>Directories:</strong> the list of places your name, address and phone number were checked and corrected.</li>
+            <li><strong>Calls and forms:</strong> a count tied to the page or listing each one came from, with nothing clinical recorded.</li>
+            <li><strong>Reviews:</strong> every patient asked the same way, and replies that never confirm someone is a patient.</li>
+          </ul>
+          <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+            Google describes how it ranks local results in its own <a href="https://support.google.com/business/answer/7091" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }} rel="noopener" target="_blank">guide to improving local ranking</a>,
+            and it says there is no way to pay for a better local position.
+          </p>
+
+          <h2
+            className="font-serif font-bold mb-4"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+          >
+            Local SEO for doctors, primary care and private practices
+          </h2>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+            Local SEO for doctors starts with the specialty and the town: a patient searching for an internist or a
+            pediatrician needs to see that exact service on your profile and on its own page. If you want the wider
+            picture, read <Link prefetch={false} href="/seo-for-doctors" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>SEO for doctors</Link>, <Link prefetch={false} href="/seo-for-private-practices" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>SEO for private practices</Link> or <Link prefetch={false} href="/seo-for-primary-care-practices" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>SEO for primary care practices</Link>.
+          </p>
+          <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+            Membership models search differently, so we cover <Link prefetch={false} href="/specialties/concierge-medicine" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>concierge medicine marketing</Link> and <Link prefetch={false} href="/specialties/direct-primary-care" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>direct primary care marketing</Link> on their own pages.
+            Practices in our home state can see how we approach <Link prefetch={false} href="/locations/medical-seo-florida" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>Florida SEO for medical practices</Link> market by market.
+          </p>
+
+          <h2
+            className="font-serif font-bold mb-4"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+          >
             What is Local SEO for Medical Practices?
           </h2>
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
             Local SEO (Search Engine Optimization) is the process of improving a medical practice&rsquo;s visibility in
             geographically relevant search results. When a patient types "primary care doctor near
-            me," "internist Florida," or "physician accepting new patients Coral Gables," Google returns a
+            me," "internist near me," or "physician accepting new patients" with a town name, Google returns a
             combination of map pack results and organic website listings — and local SEO directly influences both.
           </p>
           <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
-            For an independent primary care clinic — whether your practice is in the Northwood
-            neighborhood, near Belvedere Road, along Congress Avenue, or in a medical office building closer to
-            Wellington — local SEO determines whether a prospective patient finds your name above or below practices
+            For an independent practice, local SEO determines whether a prospective patient finds your name above or below practices
             operated by larger health systems and urgent care chains that typically invest heavily in digital marketing.
           </p>
 
@@ -186,7 +228,7 @@ export default function LocalSEOPage() {
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
             Our approach includes on-page optimization — ensuring each page of your website has a clear title tag, meta
             description, properly structured headings, and body copy that accurately reflects the services you provide
-            and the Florida neighborhoods you serve. We work with clients to identify the search terms most
+            and the areas you serve. We work with clients to identify the search terms most
             likely to bring qualified new patients to their specific practice — not generic national healthcare keywords,
             but the phrases patients are actually using when they need a primary care physician.
           </p>
@@ -228,9 +270,8 @@ export default function LocalSEOPage() {
           <p className="leading-relaxed" style={{ color: "var(--color-text-muted)" }}>
             If patients within a few miles of your clinic are consistently finding and booking at competing practices
             rather than yours, local SEO may help address that visibility gap. This is especially relevant for
-            independent physician-owned clinics competing against larger health system brands that carry significant
-            domain authority from corporate parent websites. Primara works exclusively with independent, physician-owned
-            primary care clinics — not hospital systems, urgent care franchises, or dental chains. No long-term
+            independent practices competing against larger health system brands that carry significant
+            domain authority from corporate parent websites. Primara works with independent practices, not hospital systems, urgent care franchises, or dental chains. No long-term
             contract required.
           </p>
           <p className="leading-relaxed mt-4" style={{ color: "var(--color-text-muted)" }}>
@@ -316,7 +357,7 @@ export default function LocalSEOPage() {
             <Link prefetch={false} href="/services" className="underline hover:opacity-80 text-white">
               digital marketing services
             </Link>{" "}
-            for independent primary care practices.
+            for independent practices.
           </p>
         </div>
       </section>
