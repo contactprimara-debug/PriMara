@@ -7,13 +7,13 @@ import LocationDepth from "@/components/LocationDepth";
 const PAGE_URL = `${SITE_URL}/locations/medical-website-design-florida`;
 
 export const metadata: Metadata = {
-  title: "Medical Website Design for Florida Practices | Primara",
+  title: "Medical Website Design in Florida for Practices | Primara",
   description:
-    "Florida medical website design: fast, HIPAA-aware, mobile-first practice websites built to convert new patients across the state. Call (561) 291-2681.",
+    "Medical website design in Florida: fast, HIPAA-aware, mobile-first websites for physicians and counselors, with careful redesigns. Call (561) 291-2681.",
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Medical Website Design for Florida Practices | Primara",
+    title: "Medical Website Design in Florida for Practices | Primara",
     description:
       "Florida medical website design — fast, HIPAA-aware, mobile-first practice websites built to convert new patients statewide.",
     type: "website",
@@ -60,6 +60,8 @@ const faqs = [
   { q: "Do you build websites for practices outside West Palm Beach?", a: "Yes — we're based in West Palm Beach and build for independent practices across Florida. Website work doesn't require us to be down the street; the build, compliance review, and launch process is the same statewide." },
   { q: "What does a Primara practice website include?", a: "Mobile-first, performance-optimized development targeting Core Web Vitals; clear new-patient conversion paths (click-to-call, forms, optional Zocdoc); HIPAA-aware form configuration; Physician and MedicalClinic schema markup; WCAG 2.1 AA accessibility; and a real photography strategy instead of stock medical imagery." },
   { q: "Why does HIPAA matter for a marketing website?", a: "Because contact forms, intake tools, and even analytics pixels can capture protected health information if configured carelessly. A medical site must route those channels in a HIPAA-aware manner — something general business site builders rarely account for." },
+  { q: "Can you redesign our current site without losing our Google rankings?", a: "Nobody can promise that. We list every existing address, redirect each one permanently to its closest new page, keep the content patients already find, and watch Search Console after launch. Google says to expect some temporary movement while it recrawls a site whose addresses changed." },
+  { q: "Can the website connect to our online scheduler or patient portal?", a: "Usually, yes, by linking to the booking tool or portal your vendor provides. Patient information stays in that system, not in the website form, and we keep tracking tools off portal and intake pages." },
   {
     "q": "When is a redesign actually worth it?",
     "a": "When your site fails Google's Mobile-Friendly test, loads in over three seconds on mobile, lacks HTTPS, has no clear new-patient action path, or was last updated more than three years ago — before Google's Core Web Vitals standards. If none of those apply, we'll tell you to keep what you have."
@@ -124,7 +126,7 @@ export default function MedicalWebsiteDesignFloridaPage() {
       </nav>
 
       {/* Hero */}
-      <section style={{ backgroundColor: "var(--void)", padding: "clamp(56px, 8vw, 96px) 0 clamp(40px, 6vw, 72px)", borderBottom: "1px solid var(--wire)" }}>
+      <section style={{ backgroundColor: "var(--void)", padding: "clamp(24px, 8vw, 96px) 0 clamp(40px, 6vw, 72px)", borderBottom: "1px solid var(--wire)" }}>
         <div className="mx-auto max-w-content px-6 lg:px-8">
           <div
             style={{
@@ -145,7 +147,7 @@ export default function MedicalWebsiteDesignFloridaPage() {
               maxWidth: "800px", marginBottom: "24px",
             }}
           >
-            Medical Website Design for Florida Practices
+            Medical website design in Florida for practices
           </h1>
           <p style={{ fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "640px", marginBottom: "40px" }}>
             Primara builds websites for independent medical practices across Florida from our home base in West Palm Beach — fast, HIPAA-aware, mobile-first sites with clear new-patient conversion paths, backed by an SEO foundation that works from day one.
@@ -154,6 +156,9 @@ export default function MedicalWebsiteDesignFloridaPage() {
             <a href="tel:+15612912681" style={{ display: "inline-flex", alignItems: "center", backgroundColor: "var(--ember-btn)", color: "#fff", fontWeight: 700, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
               Call (561) 291-2681
             </a>
+            <Link prefetch={false} href="/book-a-call" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--wire)", color: "var(--chalk)", fontWeight: 600, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
+              Book a Strategy Call
+            </Link>
             <Link prefetch={false} href="/the-audit" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--wire)", color: "var(--chalk)", fontWeight: 600, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
               Get a Free Audit
             </Link>
@@ -161,6 +166,48 @@ export default function MedicalWebsiteDesignFloridaPage() {
           <p style={{ marginTop: "20px", fontSize: "0.8125rem", color: "var(--smoke)" }}>
             Liam Costello &amp; Gio LaRoche, Co-Founders · Based in West Palm Beach · No long-term contracts
           </p>
+        </div>
+      </section>
+
+      {/* Direct answer, steps, deliverables, limits */}
+      <section style={{ backgroundColor: "var(--void)", padding: "clamp(48px, 7vw, 80px) 0", borderBottom: "1px solid var(--wire)" }}>
+        <div className="mx-auto max-w-content px-6 lg:px-8">
+          <div style={{ maxWidth: "760px" }}>
+            <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 400, color: "var(--chalk)", lineHeight: 1.2, marginBottom: "24px" }}>
+              What medical website design means for a Florida practice
+            </h2>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Medical website design in Florida means building or rebuilding a practice website so that a patient on a phone can see who you are, where you are and how to reach the front desk on the first screen, with forms and tracking that collect nothing clinical.
+            </p>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              The build is the same in Miami as in Jacksonville, and the pages are written for the city you serve.
+            </p>
+            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>How a Florida build runs</h3>
+            <ol style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: "0 0 20px", paddingLeft: "1.2rem" }}>
+              <li>We take inventory of the providers, services, photos, hours and insurance plans the practice confirms in writing.</li>
+              <li>We plan one page for each service and provider, with the phone number and appointment request on the first screen.</li>
+              <li>We build on a system the front desk can edit, then test every page on a phone and send a test inquiry to confirm it reaches the right inbox.</li>
+              <li>We launch on the existing domain with a redirect for every old address, then watch Search Console for errors.</li>
+            </ol>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              The practice owner ends up with a site that the office can edit, call and form counts to read, and a short written note after the first month. The full service, with all five stages, is on <Link prefetch={false} href="/services/medical-practice-website-design" style={{ color: "var(--gold)" }}>medical practice website design</Link>.
+            </p>
+            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>What the practice gets</h3>
+            <ul style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: "0 0 20px", paddingLeft: "1.2rem", listStyle: "disc" }}>
+              <li>A page for each service and each provider, with a short bio the provider has approved.</li>
+              <li>Phone tap, appointment request, hours, address and a map link that are easy to find on a phone.</li>
+              <li>A link to the online scheduler or patient portal your office already uses.</li>
+              <li>Accessibility work to WCAG 2.1 AA, structured data and a sitemap.</li>
+            </ul>
+            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>Redesigning without losing search traffic</h3>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Before a redesign goes live, every old address is matched to its new one with a permanent redirect. Google says <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" rel="noopener noreferrer" style={{ color: "var(--gold)" }}>permanent redirects do not lose PageRank</a>, and also to expect temporary ranking movement while it recrawls a site whose addresses changed.
+            </p>
+            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>What a new website cannot do alone</h3>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: 0 }}>
+              A new site does not promise a ranking or a number of calls, because Google decides how and when to show it. It also cannot replace the Business Profile, which many Florida patients see first. If you only want to find out what is wrong with your current site, the free audit says so and tells you when keeping it is the better choice. A site is the base for the search work, which we describe in <Link prefetch={false} href="/locations/medical-seo-florida" style={{ color: "var(--gold)" }}>Florida SEO for medical practices</Link>.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -211,34 +258,6 @@ export default function MedicalWebsiteDesignFloridaPage() {
         heading="A website is one of several places a patient checks before calling."
         blocks={[{"type": "p", "text": "Before calling, a patient usually looks at more than the website: the Business Profile, the reviews and sometimes a directory listing. The site should agree with all of them, with the same hours, the same phone number and the same list of services, so that nothing makes a patient hesitate."}, {"type": "h3", "text": "What we keep consistent"}, {"type": "ul", "items": ["Hours, including holidays and storm closures.", "The phone number and address, written the same way everywhere.", "Whether the practice is accepting new patients, and for which providers.", "The services listed, in the words patients actually search."]}, {"type": "pl", "parts": ["For a single-market example, see how we approach ", {"href": "/locations/medical-website-design-west-palm-beach", "text": "medical website design in West Palm Beach"}, ", where the agency and the practice are in the same market, and how the site connects to ", {"href": "/locations/gbp-optimization-florida", "text": "Google Business Profile optimization across Florida"}, "."]}]}
       />
-
-      {/* Direct answer, steps, deliverables, limits */}
-      <section style={{ backgroundColor: "var(--void)", padding: "clamp(48px, 7vw, 80px) 0", borderBottom: "1px solid var(--wire)" }}>
-        <div className="mx-auto max-w-content px-6 lg:px-8">
-          <div style={{ maxWidth: "760px" }}>
-            <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 400, color: "var(--chalk)", lineHeight: 1.2, marginBottom: "24px" }}>
-              What medical website design means for a Florida practice
-            </h2>
-            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
-              Medical website design in Florida is building or rebuilding a practice website so that a patient searching from a phone can see who you are, where you are and how to reach the front desk within one screen. For physicians and counselors it also means forms and tracking set up so that they do not collect or send anything clinical. The build is the same in Miami as in Jacksonville, and the pages are written for the city you serve.
-            </p>
-            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>How a Florida build runs</h3>
-            <ol style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: "0 0 20px", paddingLeft: "1.2rem" }}>
-              <li>We take inventory of the providers, services, photos, hours and insurance plans the practice confirms in writing.</li>
-              <li>We plan one page for each service and provider, with the phone number and appointment request on the first screen.</li>
-              <li>We build on a system the front desk can edit, then test every page on a phone and send a test inquiry to confirm it reaches the right inbox.</li>
-              <li>We launch on the existing domain with a redirect for every old address, then watch Search Console for errors.</li>
-            </ol>
-            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
-              The practice owner ends up with a site that the office can edit, call and form counts to read, and a short written note after the first month. The full service, with all five stages, is on <Link prefetch={false} href="/services/medical-practice-website-design" style={{ color: "var(--gold)" }}>medical practice website design</Link>.
-            </p>
-            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>What a new website cannot do alone</h3>
-            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: 0 }}>
-              A new site does not promise a ranking or a number of calls, because Google decides how and when to show it. It also cannot replace the Business Profile, which many Florida patients see first. If you only want to find out what is wrong with your current site, the free audit says so and tells you when keeping it is the better choice. A site is the base for the search work, which we describe in <Link prefetch={false} href="/locations/medical-seo-florida" style={{ color: "var(--gold)" }}>Florida SEO for medical practices</Link>.
-            </p>
-          </div>
-        </div>
-      </section>
 
       {/* FAQ */}
       <section style={{ backgroundColor: "var(--surface)", borderTop: "1px solid var(--wire)", padding: "clamp(48px, 7vw, 80px) 0", borderBottom: "1px solid var(--wire)" }}>

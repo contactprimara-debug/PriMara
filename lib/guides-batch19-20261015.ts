@@ -567,7 +567,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "Thank the reviewer in general terms, do not confirm that they were a patient, do not mention the visit, the provider's treatment or any health detail, and invite them to call the office for anything personal. A reply is public, and even a warm one can disclose protected information if it confirms who was seen.",
     author: "Gio LaRoche",
     publishDate: "2026-10-15T10:40:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-24",
     readMinutes: 6,
     sections: [
       h2("A happy review is still a privacy risk"),
@@ -614,7 +614,7 @@ export const guidesPartTwentyTwo: Guide[] = [
         "Keep a short list of approved replies in a shared document, and assign one person to post them. For anything outside the list, such as a review that mentions a complaint, a name or a family member, pause and ask the practice manager before writing. Set a service level, such as replying within two business days, and track it in a simple log. To make sure every reply is read and sent on time, set up a [weekly review monitoring routine for a counseling practice Google profile](/guides/weekly-review-monitoring-routine-for-a-counseling-practice-google-profile) with a named owner and a backup. When a review names a nurse, provider or front desk employee, [a few extra steps apply to the reply](/guides/replying-to-a-google-review-that-names-a-staff-member-without-confirming-anyone-is-a-patient) so that thanking the team does not confirm anyone was a patient."
       ),
       p(
-        "Consistent, privacy-conscious replies matter more than fast ones. A pause of an hour is cheap compared with a disclosure that cannot be taken back."
+        "Consistent, privacy-conscious replies matter more than fast ones. A pause of an hour is cheap compared with a disclosure that cannot be taken back. When the front desk cannot keep up with replies, [medical reputation management](/services/online-reputation-management) hands the drafting to a team that follows these privacy rules."
       ),
     ],
     faqs: [

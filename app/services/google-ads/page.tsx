@@ -4,13 +4,13 @@ import { toJsonLd } from "@/lib/schema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Google Ads for Medical Practices — New Patients Fast | Primara",
+  title: "Medical Google Ads for Primary Care Practices | Primara",
   description:
-    "Google Ads for primary care and mental health practices: search campaigns, Local Service Ads where eligible, and call tracking that avoids PHI.",
+    "Medical Google Ads for primary care and independent practices: search campaigns, Local Service Ads and call tracking that avoids PHI. (561) 291-2681.",
   alternates: { canonical: "https://primara365.com/services/google-ads" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Google Ads for Medical Practices — New Patients Fast | Primara",
+    title: "Medical Google Ads for Primary Care Practices | Primara",
     description:
       "HIPAA-aware Google Ads for independent primary care and mental health practices. LSA setup, search campaigns, and privacy-compliant call tracking.",
     type: "website",
@@ -113,6 +113,9 @@ const faqs = [
     a: "It can be. Standard conversion tracking implementations can inadvertently capture search queries or URL parameters that contain health-related information, which may constitute PHI under HIPAA. Primara configures all tracking to count conversion events without capturing the content of those events.",
   },
   { q: "Are Local Service Ads available to primary care practices?", a: "Google lists primary care physician among the categories that can use them, and says healthcare advertisers receive calls and messages, not booked appointments. A practice subject to HIPAA must sign a Business Associate Agreement with Google first. We check eligibility for your practice before suggesting them." },
+  { q: "Can the ads be limited to patients near my office?", a: "Yes. Campaigns can be set by radius, ZIP code or city, and separate offices can have separate campaigns. Location targeting is not exact, so we review where clicks come from and tighten the area when it spills over." },
+  { q: "Can we show ads again to people who visited our website?", a: "Generally no for health services. Google’s personalized advertising policy does not let health advertisers use their own audience lists, including website remarketing, Customer Match and lookalikes. We rely on search keywords and location instead." },
+  { q: "How quickly can Google Ads bring calls?", a: "Ads can show once Google approves them and tracking is tested. How many calls follow depends on your market, budget, competition and the page the ad opens, so we do not promise a number." },
   { q: "Is there a long-term contract?", a: "No long-term contracts. Month-to-month after initial campaign setup. Setup typically takes 7–10 days from signed agreement to first live ad." },
 ];
 
@@ -152,7 +155,7 @@ export default function GoogleAdsPage() {
       <section
         style={{
           backgroundColor: "var(--void)",
-          padding: "clamp(56px, 8vw, 96px) 0 clamp(40px, 6vw, 72px)",
+          padding: "clamp(24px, 8vw, 96px) 0 clamp(40px, 6vw, 72px)",
           borderBottom: "1px solid var(--wire)",
         }}
       >
@@ -166,7 +169,7 @@ export default function GoogleAdsPage() {
               border: "1px solid rgba(197,165,114,0.3)",
               borderRadius: "3px",
               padding: "5px 14px",
-              marginBottom: "32px",
+              marginBottom: "20px",
               fontFamily: "system-ui, sans-serif",
               fontSize: "11px",
               letterSpacing: "0.14em",
@@ -189,7 +192,7 @@ export default function GoogleAdsPage() {
               marginBottom: "24px",
             }}
           >
-            Google Ads for Independent Medical Practices
+            Medical Google Ads for primary care and independent practices
           </h1>
 
           <p
@@ -201,10 +204,7 @@ export default function GoogleAdsPage() {
               marginBottom: "40px",
             }}
           >
-            Organic SEO takes time to build. Google Ads can place your practice at the top of search results
-            while your long-term visibility is being built. Primara manages the
-            full paid search stack: Local Service Ads, search campaigns, and HIPAA-aware
-            conversion tracking.
+            Medical Google Ads are paid search results that show your practice when someone nearby searches for a doctor or therapist. You pay per click, or per lead with Local Service Ads. Primara sets up keywords, location limits, ad copy and privacy-aware call tracking, and you own the account.
           </p>
 
           <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
@@ -225,6 +225,23 @@ export default function GoogleAdsPage() {
             >
               Call (561) 291-2681
             </a>
+            <Link prefetch={false}
+              href="/book-a-call"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                border: "2px solid var(--wire)",
+                color: "var(--chalk)",
+                fontWeight: 600,
+                padding: "0 1.5rem",
+                height: "52px",
+                borderRadius: "6px",
+                textDecoration: "none",
+                fontSize: "1rem",
+              }}
+            >
+              Book a Strategy Call
+            </Link>
             <Link prefetch={false}
               href="/the-audit"
               style={{
@@ -371,6 +388,21 @@ export default function GoogleAdsPage() {
             <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
               A primary care Google Ads account is built around a short list of searches: family doctor, doctor accepting new patients, same-week appointment and the insurance plans your office takes. We write one ad group for each, send each to the page that answers it, and add the searches that waste money, such as job and school queries, as negative keywords. The campaign can be paused or capped at any time.
             </p>
+            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>How a campaign is set up</h3>
+            <ol style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: "0 0 20px", paddingLeft: "1.2rem", listStyle: "decimal" }}>
+              <li>We check the Business Profile and website, then look at what people in your area search.</li>
+              <li>We build the account in your name, with keywords, negative keywords and the area you serve.</li>
+              <li>We point each ad group at a page that answers that search.</li>
+              <li>We set up call and form counting and test it before money is spent.</li>
+              <li>We read the actual search terms and adjust, then report monthly.</li>
+            </ol>
+            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>What the practice gets</h3>
+            <ul style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: "0 0 20px", paddingLeft: "1.2rem", listStyle: "disc" }}>
+              <li>Ownership of the Google Ads account and its history.</li>
+              <li>A list of the searches the ads run on and the ones we block.</li>
+              <li>A monthly report of spend, calls and form inquiries, and cost per lead.</li>
+              <li>The ability to pause or cap spending whenever you choose.</li>
+            </ul>
             <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>What Google says about Local Service Ads for healthcare</h3>
             <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
               We read Google&rsquo;s own help pages for this. Local Service Ads are open only to certain categories, and primary care physician is on Google&rsquo;s list. Health advertisers get calls and messages, not booked appointments, and a practice subject to HIPAA must sign a Business Associate Agreement with Google before it can run them. The practice decides whether HIPAA applies to it. Both rules are in Google&rsquo;s <a href="https://support.google.com/localservices/answer/6224841" rel="noopener noreferrer" style={{ color: "var(--gold)" }}>Local Services Ads overview</a> and its <a href="https://support.google.com/localservices/answer/12947817" rel="noopener noreferrer" style={{ color: "var(--gold)" }}>HIPAA and Business Associate Agreement page</a>.

@@ -111,7 +111,7 @@ export const guidesPartThirtyEight: Guide[] = [
       "When reviews seem to vanish from a practice profile, check the filter and sort settings first, then whether you are looking at the right profile, then whether a reviewer or Google removed a review, then whether the profile was edited or merged. Record the count and dates, and never ask a patient to repost.",
     author: "Liam Costello",
     publishDate: "2026-11-05T09:00:00Z",
-    dateModified: "2026-11-09",
+    dateModified: "2026-12-24",
     readMinutes: 5,
     sections: [
       h2("Why the number on your profile can change"),
@@ -153,7 +153,7 @@ export const guidesPartThirtyEight: Guide[] = [
       ),
       h2("When to ask Google for help"),
       p(
-        "If the count dropped sharply, the profile shows a warning, or a review you believe is genuine was removed, contact Business Profile support through the Help Center with the profile name, the dates and your monthly record. Support cannot promise a restore, but a clear timeline helps them find what changed. Keep the request free of patient information. If the fall is in calls or website visits and not only in reviews, run through the [first-hour checklist for a sudden drop in calls or traffic](/guides/what-to-check-in-the-first-hour-when-calls-or-traffic-drop-on-a-medical-practice-website) before you change anything on the profile."
+        "If the count dropped sharply, the profile shows a warning, or a review you believe is genuine was removed, contact Business Profile support through the Help Center with the profile name, the dates and your monthly record. Support cannot promise a restore, but a clear timeline helps them find what changed. Keep the request free of patient information. If the fall is in calls or website visits and not only in reviews, run through the [first-hour checklist for a sudden drop in calls or traffic](/guides/what-to-check-in-the-first-hour-when-calls-or-traffic-drop-on-a-medical-practice-website) before you change anything on the profile. A monthly record of rating and review count, which our [review management for physicians and practices](/services/online-reputation-management) includes, makes a sudden drop easy to spot."
       ),
     ],
     faqs: [

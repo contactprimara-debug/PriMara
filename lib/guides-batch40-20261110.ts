@@ -186,7 +186,7 @@ export const guidesPartForty3: Guide[] = [
       "Thank the reviewer in general terms, pass the kind words to the named person, and do not confirm that the reviewer was a patient or mention any visit. If the review has a complaint about a named staff member, invite the reviewer to call the office instead of discussing it in public.",
     author: "Liam Costello",
     publishDate: "2026-11-10T14:10:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-24",
     readMinutes: 5,
     sections: [
       h2("Why a named staff member changes the reply"),
@@ -230,7 +230,7 @@ export const guidesPartForty3: Guide[] = [
       ),
       h2("When the named person has left"),
       p(
-        "A review may name a provider who no longer works at the office. The reply can stay general and point to the front desk. Our guide on [reviews that mention a provider who has left](/guides/google-reviews-that-mention-a-provider-who-has-left-a-medical-practice) has wording for that case."
+        "A review may name a provider who no longer works at the office. The reply can stay general and point to the front desk. Our guide on [reviews that mention a provider who has left](/guides/google-reviews-that-mention-a-provider-who-has-left-a-medical-practice) has wording for that case. Offices that would rather not write these replies themselves can read how [physician review management](/services/online-reputation-management) handles them."
       ),
       h2("A short checklist before you press Reply"),
       ul(

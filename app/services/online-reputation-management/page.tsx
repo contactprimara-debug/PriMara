@@ -5,13 +5,13 @@ import { toJsonLd } from "@/lib/schema";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Physician Reputation Management for Medical Practices",
+  title: "Physician Reputation Management for Doctors and Practices",
   description:
-    "Physician reputation and review management for independent medical practices: asking for reviews the right way and answering them. Call (561) 291-2681.",
+    "Physician reputation management for doctors: fair review requests, replies that protect patient privacy and listing cleanup. Call (561) 291-2681.",
   alternates: { canonical: "https://primara365.com/services/online-reputation-management" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Physician Reputation Management for Medical Practices",
+    title: "Physician Reputation Management for Doctors and Practices",
     description:
       "Primara manages online reviews and reputation for independent medical practices. Call (561) 291-2681.",
     type: "website",
@@ -67,11 +67,12 @@ const bullets = [
 ];
 
 const faqs = [
-  { q: "How do you generate more reviews without violating Google’s policies?", a: "Through NFC tap cards and QR codes given to every patient at checkout, requesting a review with no incentive, no gating by star rating, and no selective filtering of who gets asked — all of which Google explicitly prohibits. Every patient gets the same request." },
-  { q: "Do you respond to reviews on our behalf?", a: "Yes, to every review — positive and negative — within a few business days, using a response voice that matches your practice. Negative reviews get a measured, professional response; we never argue with a patient publicly or disclose any protected health information in a reply." },
-  { q: "What do you do about a negative or unfair review?", a: "We respond professionally and, where the review violates Google’s policies (fake, posted by a non-patient, or contains someone else’s private information), we file a formal removal request. We never offer to pay for review removal or engage in a public dispute with the reviewer." },
-  { q: "How fast can we improve a low star rating?", a: "It depends on your current review volume and rating, but a consistent request system typically shifts the average within 60–90 days as new, mostly positive reviews dilute older negative ones. We track rating and volume monthly so the trend is visible, not just assumed." },
-  { q: "Does reputation management help with more than just Google?", a: "Primarily, yes, since Google reviews carry the most weight for local search ranking and patient trust. We can extend review requests to Healthgrades and other directories relevant to healthcare specifically, but Google remains the priority because it’s what most patients actually check first." },
+  { q: "What is physician reputation management?", a: "It is the ongoing work of keeping what patients read about a doctor accurate and answered: reviews, the Google Business Profile, directory listings and the bio. It includes asking for reviews fairly, replying without breaching privacy and fixing wrong details. It does not include writing reviews or hiding honest criticism." },
+  { q: "How do you ask for more reviews without breaking Google’s rules?", a: "Every patient gets the same request at checkout, by NFC tap card or QR code. There is no reward, no screening question, and nobody is skipped because they seem unhappy. Google’s review policy bars incentives and bars asking only for positive reviews." },
+  { q: "Do you respond to reviews on our behalf?", a: "Yes, to positive and negative reviews, usually within a few business days, in a voice that matches your practice. Replies never say whether someone was a patient and never mention a visit, a condition or a treatment. Anything personal moves to a phone call with the office." },
+  { q: "Can a bad or fake review be removed?", a: "Sometimes. We can report a review that breaks Google’s policies, such as spam, a conflict of interest or someone’s private information. Google decides, and says evaluation typically takes several days. An honest review you disagree with usually stays, so we answer it instead. We never pay for removal." },
+  { q: "How fast can a low star rating improve?", a: "No rating or timeline can be promised, because it depends on how many reviews you already have and what patients write. A steady, fair request process adds recent reviews, and each month you see the rating and the new review count so you can judge the change yourself." },
+  { q: "Is practice reputation management different from doctor reputation management?", a: "They overlap. The office usually has the Google Business Profile, while each physician may also have profiles on Healthgrades, Zocdoc or WebMD. We check both, so a provider who joined or left, or an old address, does not send patients the wrong way." },
 ];
 
 
@@ -96,7 +97,7 @@ export default function ReputationPage() {
       </nav>
 
       {/* Hero */}
-      <section className="mx-auto max-w-content px-6 lg:px-8 pt-8 pb-12" aria-labelledby="rep-h1">
+      <section className="mx-auto max-w-content px-6 lg:px-8 pt-4 sm:pt-8 pb-12" aria-labelledby="rep-h1">
         <div
           className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-white mb-6"
           style={{ backgroundColor: "var(--color-success)", fontFamily: "var(--font-mono)", fontSize: "0.8rem" }}
@@ -108,14 +109,8 @@ export default function ReputationPage() {
           className="font-serif font-bold text-balance"
           style={{ fontFamily: "var(--font-fraunces)", fontSize: "clamp(2rem, 5vw, 3.5rem)", color: "var(--color-text)" }}
         >
-          Online Reputation Management for Medical Practices — Primara
+          Physician reputation management for doctors and medical practices
         </h1>
-        <p
-          className="mt-4"
-          style={{ color: "var(--color-text-muted)", fontFamily: "var(--font-mono)", fontSize: "0.875rem" }}
-        >
-          Liam Costello &amp; Gio LaRoche, Co-Founders · Primara
-        </p>
         <div className="mt-6 flex gap-4 flex-wrap">
           <a
             href="tel:+15612912681"
@@ -125,6 +120,13 @@ export default function ReputationPage() {
             Call (561) 291-2681
           </a>
           <Link prefetch={false}
+            href="/book-a-call"
+            className="inline-flex items-center gap-2 rounded-lg border-2 px-6 font-bold"
+            style={{ borderColor: "var(--ember)", color: "var(--ember)", height: "48px", fontSize: "1rem" }}
+          >
+            Book a Strategy Call
+          </Link>
+          <Link prefetch={false}
             href="/the-audit"
             className="inline-flex items-center gap-2 rounded-lg border-2 px-6 font-bold"
             style={{ borderColor: "var(--ember)", color: "var(--ember)", height: "48px", fontSize: "1rem" }}
@@ -132,6 +134,12 @@ export default function ReputationPage() {
             Request a Free Audit
           </Link>
         </div>
+        <p
+          className="mt-6"
+          style={{ color: "var(--color-text-muted)", fontFamily: "var(--font-mono)", fontSize: "0.875rem" }}
+        >
+          Liam Costello &amp; Gio LaRoche, Co-Founders · Primara
+        </p>
       </section>
 
       {/* Content */}
@@ -141,34 +149,49 @@ export default function ReputationPage() {
             className="font-serif font-bold mb-4"
             style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
           >
-            What is Online Reputation Management?
+            What is physician reputation management?
           </h2>
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
-            For a primary care physician, your review profile across Google, Healthgrades, Zocdoc,
-            and Yelp shapes patient decisions before any personal contact is made. Patients searching for a new
-            primary care doctor regularly consult online reviews as part of their selection
-            process — and practices with fewer, older, or unresponded reviews may lose prospective patients to
-            competitors with more active profiles, even when clinical quality is comparable.
+            Physician reputation management is the ongoing work of keeping a doctor&rsquo;s public record accurate and answered: reviews, Google Business Profile, directory listings and bio. It means asking every patient for a review the same way, replying without revealing who was a patient, and correcting wrong details before patients see them.
           </p>
           <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
-            Online reputation management for medical practices involves monitoring these platforms, developing a
-            strategy for responding to all reviews in a professional and HIPAA-compliant manner, and building a
-            systematic approach to collecting authentic, unsolicited patient feedback that accurately reflects the
-            care your practice provides.
+            Patients searching for a new doctor often read reviews before they call, and a practice with few, old or unanswered reviews may lose them to an office with a more current profile, even when the care is comparable.
           </p>
-
           <h2
             className="font-serif font-bold mb-4"
             style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
           >
-            How Primara Approaches Reputation Management
+            What patients see before they call
+          </h2>
+          <ul className="list-disc pl-5 space-y-2 leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+            <li>The Google Business Profile: hours, phone number, rating, recent reviews and the practice&rsquo;s replies.</li>
+            <li>Directory pages for each provider, such as Healthgrades, Zocdoc, WebMD and Yelp.</li>
+            <li>The practice website and provider bios, which should agree with every listing.</li>
+          </ul>
+          <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+            Google says that <a href="https://support.google.com/business/answer/7091" rel="noopener noreferrer" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>more reviews and positive ratings can help local ranking</a>, and also that there is no way to request or pay for a better one.
+          </p>
+          <h2
+            className="font-serif font-bold mb-4"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+          >
+            How physician reputation management works
+          </h2>
+          <ol className="list-decimal pl-5 space-y-2 leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+            <li>We search each provider and the practice name and record ratings, review counts, unanswered reviews and wrong details.</li>
+            <li>We claim or correct the listings and flag duplicates.</li>
+            <li>We set up one review request that every patient receives, with cards or a QR code for the front desk.</li>
+            <li>We reply to reviews using wording that protects patient privacy, and pass real complaints to the person in your office who can act on them.</li>
+            <li>We report on new reviews, rating and listing problems each month.</li>
+          </ol>
+          <h2
+            className="font-serif font-bold mb-4"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+          >
+            What your practice gets
           </h2>
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
-            Our approach begins with a full review audit — inventorying your current rating and review volume across
-            every active platform, and identifying any duplicate or unverified listings that may be diluting your
-            profile or displaying incorrect information. We then develop professional response templates for positive
-            reviews and a HIPAA-compliant response framework for critical feedback that protects your practice while
-            demonstrating care and professionalism to prospective patients reading the exchange.
+            A written audit of every profile, review request materials for the front desk, replies to reviews, a record of any review reported to Google and its outcome, and a monthly summary. The work includes:
           </p>
           <ul className="mb-6 space-y-3" style={{ color: "var(--color-text-muted)" }}>
             {bullets.map((item) => (
@@ -194,59 +217,30 @@ export default function ReputationPage() {
             ))}
           </ul>
           <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
-            We work with practices to build review velocity over time through ethical outreach — not by gaming the
-            system. The goal is a review profile that accurately reflects the quality of care your practice provides,
-            and that gives prospective patients the confidence to call.
+            The goal is a review profile that accurately reflects the care your practice provides, and that gives prospective patients the confidence to call.
           </p>
-
           <h2
             className="font-serif font-bold mb-4"
             style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
           >
-            When to Consider Reputation Management?
+            What we will not do
           </h2>
-          <p className="leading-relaxed" style={{ color: "var(--color-text-muted)" }}>
-            If your practice&rsquo;s average rating is below 4.0 stars on Google, your review volume is significantly
-            lower than competing practices, or you have critical reviews that have gone without a
-            professional response, reputation management may help stabilize your online presence. This is particularly
-            relevant for practices competing in high-density corridors like Palm Beach Lakes Boulevard or the medical
-            office cluster near Palm Beach International Airport, where prospective patients have many visible
-            alternatives within a short drive. Primara works exclusively with independent, physician-owned primary
-            care practices.
+          <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+            We do not screen out unhappy patients, offer anything for a review, write reviews or promise to remove one. <a href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener noreferrer" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>Google&rsquo;s review policy</a> bars incentives and selectively asking for positive reviews, and reviews gathered that way can be removed.
+          </p>
+          <h2
+            className="font-serif font-bold mb-4"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+          >
+            When to consider reputation management
+          </h2>
+          <p className="leading-relaxed " style={{ color: "var(--color-text-muted)" }}>
+            It is worth doing when your reviews are old, few or unanswered, when a listing shows the wrong hours or phone number, when a provider who left is still listed, or when competing practices have a much fuller profile than yours.
           </p>
           <p className="leading-relaxed mt-4" style={{ color: "var(--color-text-muted)" }}>
             Review work looks different by practice type, so the same approach is written up for <Link prefetch={false} href="/primary-care" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>primary care practices</Link> and <Link prefetch={false} href="/mental-health" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>mental health practices</Link>, alongside our <Link prefetch={false} href="/locations/review-generation-florida" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>review generation guide for Florida practices</Link>. The same review process, run in the market where our team is based, is described on our page for <Link prefetch={false} href="/locations/review-generation-west-palm-beach" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>review generation in West Palm Beach</Link>.
           </p>
         </div>
-      </section>
-
-      {/* Industry stat */}
-      <section className="mx-auto max-w-content px-6 lg:px-8 pb-16">
-        <blockquote
-          className="p-8 rounded-xl max-w-prose"
-          style={{
-            backgroundColor: "var(--color-card)",
-            boxShadow: "0 2px 12px rgba(0,0,0,0.07)",
-            borderLeft: "4px solid var(--color-gold)",
-          }}
-        >
-          <p className="leading-relaxed" style={{ fontSize: "1.05rem", color: "var(--color-text)", fontStyle: "italic" }}>
-            &ldquo;88% of consumers trust online reviews as much as a personal recommendation. For a
-            primary care practice, a review profile with fewer than 10 reviews — or unanswered negative
-            reviews — is a visible liability to every prospective patient who finds you on Google.&rdquo;
-          </p>
-          <cite
-            className="block mt-4"
-            style={{
-              fontSize: "0.85rem",
-              color: "var(--color-text-muted)",
-              fontStyle: "normal",
-              fontFamily: "var(--font-mono)",
-            }}
-          >
-            — BrightLocal Consumer Review Survey, 2023
-          </cite>
-        </blockquote>
       </section>
 
       {/* Related links (contextual internal linking) */}
@@ -270,7 +264,7 @@ export default function ReputationPage() {
             className="font-serif font-bold text-white mb-6"
             style={{ fontFamily: "var(--font-fraunces)", fontSize: "clamp(1.5rem, 3vw, 2.25rem)" }}
           >
-            Schedule — Call (561) 291-2681
+            Talk with us about your reviews
           </h2>
           <div className="flex justify-center gap-4 flex-wrap">
             <a
@@ -293,7 +287,7 @@ export default function ReputationPage() {
             <Link prefetch={false} href="/services" className="underline hover:opacity-80 text-white">
               digital marketing services
             </Link>{" "}
-            for independent primary care practices.
+            for independent medical practices.
           </p>
         </div>
       </section>
