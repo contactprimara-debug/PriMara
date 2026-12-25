@@ -153,7 +153,7 @@ export const guidesPartFiftyEight: Guide[] = [
       { q: "Should a telehealth counselor target the whole state?", a: "Only if the clinician is licensed to treat people there and the office can handle the calls. Start with the areas where you already have clients, state the licensing limit on the landing page, and widen the target after you can see that calls from new areas turn into appointments." },
       { q: "How often should I change the targeted area?", a: "Review it monthly in the first quarter, then each season. Change one thing at a time and write it down, because several edits at once make it impossible to tell which one moved the results. Revisit immediately if you move offices or add a location." },
     ],
-    citations: [ads("1722043", "Target ads to geographic locations"), ads("1722038", "About advanced location options"), pol("143465", "Personalized advertising")],
+    citations: [ads("1722043", "Target ads to geographic locations"), ads("1722038", "About advanced location options")],
     links: [
       g("google-ads-negative-keywords-checklist-for-a-medical-practice", "Negative Keyword Checklist", "Cut searches that never become patients."),
       g("local-pack-vs-organic-results-vs-google-ads-for-a-medical-practice", "Map Pack, Organic Or Ads", "Where ads fit among the three."),
