@@ -365,7 +365,7 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
     faqs: [
       {
         q: "Does Primara work with primary care practices in Boynton Beach?",
-        a: "Primara actively works with independent practices in Boynton Beach. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Boynton Beach practice is actually competing against in local search, which here means Bethesda Hospital East (Baptist Health) and HCA Florida JFK Hospital.",
+        a: "Yes. Primara takes on independent practices in Boynton Beach. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Boynton Beach practice is actually competing against in local search, which here means Bethesda Hospital East (Baptist Health) and HCA Florida JFK Hospital.",
       },
       {
         q: "Who are independent Boynton Beach practices competing against in local search?",
@@ -416,7 +416,7 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
     faqs: [
       {
         q: "Does Primara work with primary care practices in Pompano Beach?",
-        a: "Primara actively works with independent practices in Pompano Beach. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Pompano Beach practice is actually competing against in local search, which here means Broward Health North and North Broward Medical Center (Broward Health).",
+        a: "Yes. Primara takes on independent practices in Pompano Beach. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Pompano Beach practice is actually competing against in local search, which here means Broward Health North and North Broward Medical Center (Broward Health).",
       },
       {
         q: "Who are independent Pompano Beach practices competing against in local search?",
@@ -824,7 +824,7 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
     faqs: [
       {
         q: "Does Primara work with primary care practices in Hollywood?",
-        a: "Primara actively works with independent practices in Hollywood. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Hollywood practice is actually competing against in local search, which here means Memorial Regional Hospital (Memorial Healthcare System) and Joe DiMaggio Children's Hospital.",
+        a: "Yes. Primara takes on independent practices in Hollywood. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Hollywood practice is actually competing against in local search, which here means Memorial Regional Hospital (Memorial Healthcare System) and Joe DiMaggio Children's Hospital.",
       },
       {
         q: "Who are independent Hollywood practices competing against in local search?",
@@ -875,7 +875,7 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
     faqs: [
       {
         q: "Does Primara work with primary care practices in Port St. Lucie?",
-        a: "Primara actively works with independent practices in Port St. Lucie. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Port St. Lucie practice is actually competing against in local search, which here means Cleveland Clinic Tradition Medical Center and St. Lucie Medical Center (HCA).",
+        a: "Yes. Primara takes on independent practices in Port St. Lucie. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Port St. Lucie practice is actually competing against in local search, which here means Cleveland Clinic Tradition Medical Center and St. Lucie Medical Center (HCA).",
       },
       {
         q: "Who are independent Port St. Lucie practices competing against in local search?",
@@ -976,7 +976,7 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
     faqs: [
       {
         q: "Does Primara work with primary care practices in Tampa?",
-        a: "Primara actively works with independent practices in Tampa. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Tampa practice is actually competing against in local search, which here means BayCare Health System and AdventHealth Tampa.",
+        a: "Yes. Primara takes on independent practices in Tampa. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Tampa practice is actually competing against in local search, which here means BayCare Health System and AdventHealth Tampa.",
       },
       {
         q: "Who are independent Tampa practices competing against in local search?",
@@ -1406,7 +1406,7 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
   faqs: [
     {
       q: "Does Primara work with primary care practices in Sanford?",
-      a: "Primara actively works with independent practices in Sanford. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Sanford practice is actually competing against in local search, which here means HCA Florida Lake Monroe Hospital and AdventHealth (Sanford Freestanding ER).",
+      a: "Yes. Primara takes on independent practices in Sanford. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Sanford practice is actually competing against in local search, which here means HCA Florida Lake Monroe Hospital and AdventHealth (Sanford Freestanding ER).",
     },
     {
       q: "Who are independent Sanford practices competing against in local search?",
@@ -1493,7 +1493,7 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
   faqs: [
     {
       q: "Does Primara work with primary care practices in Jacksonville Beach?",
-      a: "Primara actively works with independent practices in Jacksonville Beach. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Jacksonville Beach practice is actually competing against in local search, which here means Baptist Health (Baptist Medical Center Beaches) and UF Health Jacksonville.",
+      a: "Yes. Primara takes on independent practices in Jacksonville Beach. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Jacksonville Beach practice is actually competing against in local search, which here means Baptist Health (Baptist Medical Center Beaches) and UF Health Jacksonville.",
     },
     {
       q: "Who are independent Jacksonville Beach practices competing against in local search?",
@@ -1582,7 +1582,7 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
   faqs: [
     {
       q: "Does Primara work with primary care practices in Orange Park?",
-      a: "Primara actively works with independent practices in Orange Park. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who an Orange Park practice is actually competing against in local search, which here means HCA Florida Orange Park Hospital and Baptist Medical Center Clay (Baptist Health).",
+      a: "Yes. Primara takes on independent practices in Orange Park. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who an Orange Park practice is actually competing against in local search, which here means HCA Florida Orange Park Hospital and Baptist Medical Center Clay (Baptist Health).",
     },
     {
       q: "Who are independent Orange Park practices competing against in local search?",
@@ -1631,7 +1631,7 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
   faqs: [
     {
       q: "Does Primara work with primary care practices in Fernandina Beach?",
-      a: "Primara actively works with independent practices in Fernandina Beach. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Fernandina Beach practice is actually competing against in local search, which here means Baptist Health / Baptist Medical Center Nassau and UF Health Jacksonville.",
+      a: "Yes. Primara takes on independent practices in Fernandina Beach. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Fernandina Beach practice is actually competing against in local search, which here means Baptist Health / Baptist Medical Center Nassau and UF Health Jacksonville.",
     },
     {
       q: "Who are independent Fernandina Beach practices competing against in local search?",

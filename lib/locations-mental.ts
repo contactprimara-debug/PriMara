@@ -291,7 +291,7 @@ export const mentalHealthLocations: MentalHealthLocation[] = [
     faqs: [
       {
         q: "Does Primara work with therapists in Miami Beach?",
-        a: "Primara actively works with independent therapists in Miami Beach. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how Miami Beach patients search, particularly around South Beach and Flamingo Park.",
+        a: "Yes. Primara takes on independent therapists in Miami Beach. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how Miami Beach patients search, particularly around South Beach and Flamingo Park.",
       },
       {
         q: "What's the biggest challenge for a private-pay therapist in Miami Beach?",
@@ -459,7 +459,7 @@ export const mentalHealthLocations: MentalHealthLocation[] = [
     faqs: [
       {
         q: "Does Primara work with therapists in Hollywood?",
-        a: "Primara actively works with independent therapists in Hollywood. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how Hollywood patients search, particularly around Young Circle Arts District and Hollywood Beach boardwalk.",
+        a: "Yes. Primara takes on independent therapists in Hollywood. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how Hollywood patients search, particularly around Young Circle Arts District and Hollywood Beach boardwalk.",
       },
       {
         q: "What's the biggest challenge for a private-pay therapist in Hollywood?",
@@ -663,7 +663,7 @@ export const mentalHealthLocations: MentalHealthLocation[] = [
     faqs: [
       {
         q: "Does Primara work with therapists in Brandon?",
-        a: "Primara actively works with independent therapists in Brandon. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how Brandon patients search, particularly around Valrico and Riverview.",
+        a: "Yes. Primara takes on independent therapists in Brandon. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how Brandon patients search, particularly around Valrico and Riverview.",
       },
       {
         q: "What's the biggest challenge for a private-pay therapist in Brandon?",
@@ -789,7 +789,7 @@ export const mentalHealthLocations: MentalHealthLocation[] = [
   faqs: [
     {
       q: "Does Primara work with therapists in Kissimmee?",
-      a: "Primara actively works with independent therapists in Kissimmee. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how Kissimmee patients search, particularly around Celebration and Poinciana.",
+      a: "Yes. Primara takes on independent therapists in Kissimmee. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how Kissimmee patients search, particularly around Celebration and Poinciana.",
     },
     {
       q: "What's the biggest challenge for a private-pay therapist in Kissimmee?",
@@ -956,7 +956,7 @@ export const mentalHealthLocations: MentalHealthLocation[] = [
   faqs: [
     {
       q: "Does Primara work with therapists in Jacksonville?",
-      a: "Primara actively works with independent therapists in Jacksonville. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how Jacksonville patients search, particularly around Riverside/Avondale and San Marco.",
+      a: "Yes. Primara takes on independent therapists in Jacksonville. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how Jacksonville patients search, particularly around Riverside/Avondale and San Marco.",
     },
     {
       q: "What's the biggest challenge for a private-pay therapist in Jacksonville?",
@@ -1040,7 +1040,7 @@ export const mentalHealthLocations: MentalHealthLocation[] = [
   faqs: [
     {
       q: "Does Primara work with therapists in St. Augustine?",
-      a: "Primara actively works with independent therapists in St. Augustine. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how St. Augustine patients search, particularly around Vilano Beach and World Golf Village.",
+      a: "Yes. Primara takes on independent therapists in St. Augustine. The engagement is standard across every market \u2014 GBP work, local SEO, monthly reports, delivered remotely \u2014 but the content strategy accounts for how St. Augustine patients search, particularly around Vilano Beach and World Golf Village.",
     },
     {
       q: "What's the biggest challenge for a private-pay therapist in St. Augustine?",
