@@ -127,7 +127,7 @@ export default function MedicalWebsiteDesignFloridaPage() {
 
       {/* Hero */}
       <section style={{ backgroundColor: "var(--void)", padding: "clamp(24px, 8vw, 96px) 0 clamp(40px, 6vw, 72px)", borderBottom: "1px solid var(--wire)" }}>
-        <div className="mx-auto max-w-content px-6 lg:px-8">
+        <div className="mx-auto max-w-content px-6 lg:px-8 flex flex-col items-start">
           <div
             style={{
               display: "inline-flex", alignItems: "center", gap: "8px",
@@ -149,21 +149,21 @@ export default function MedicalWebsiteDesignFloridaPage() {
           >
             Medical website design in Florida for practices
           </h1>
-          <p style={{ fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "640px", marginBottom: "40px" }}>
+          <p className="order-2 sm:order-1" style={{ fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "640px", marginBottom: "40px" }}>
             Primara builds websites for independent medical practices across Florida from our home base in West Palm Beach — fast, HIPAA-aware, mobile-first sites with clear new-patient conversion paths, backed by an SEO foundation that works from day one.
           </p>
-          <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
-            <a href="tel:+15612912681" style={{ display: "inline-flex", alignItems: "center", backgroundColor: "var(--ember-btn)", color: "#fff", fontWeight: 700, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
+          <div className="order-1 sm:order-2 mb-6 sm:mb-0" style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
+            <a href="tel:+15612912681" style={{ display: "inline-flex", alignItems: "center", backgroundColor: "var(--ember-btn)", color: "#fff", fontWeight: 700, padding: "0 clamp(0.7rem, 3vw, 1.5rem)", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "clamp(0.875rem, 3.8vw, 1rem)" }}>
               Call (561) 291-2681
             </a>
-            <Link prefetch={false} href="/book-a-call" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--wire)", color: "var(--chalk)", fontWeight: 600, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
-              Book a Strategy Call
+            <Link prefetch={false} href="/book-a-call" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--wire)", color: "var(--chalk)", fontWeight: 600, padding: "0 clamp(0.7rem, 3vw, 1.5rem)", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "clamp(0.875rem, 3.8vw, 1rem)" }}>
+              Book a Call
             </Link>
-            <Link prefetch={false} href="/the-audit" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--wire)", color: "var(--chalk)", fontWeight: 600, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
+            <Link prefetch={false} href="/the-audit" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--wire)", color: "var(--chalk)", fontWeight: 600, padding: "0 clamp(0.7rem, 3vw, 1.5rem)", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "clamp(0.875rem, 3.8vw, 1rem)" }}>
               Get a Free Audit
             </Link>
           </div>
-          <p style={{ marginTop: "20px", fontSize: "0.8125rem", color: "var(--smoke)" }}>
+          <p className="order-3" style={{ marginTop: "20px", fontSize: "0.8125rem", color: "var(--smoke)" }}>
             Liam Costello &amp; Gio LaRoche, Co-Founders · Based in West Palm Beach · No long-term contracts
           </p>
         </div>
@@ -183,7 +183,7 @@ export default function MedicalWebsiteDesignFloridaPage() {
               The build is the same in Miami as in Jacksonville, and the pages are written for the city you serve.
             </p>
             <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>How a Florida build runs</h3>
-            <ol style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: "0 0 20px", paddingLeft: "1.2rem" }}>
+            <ol style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: "0 0 20px", paddingLeft: "1.2rem", listStyle: "decimal" }}>
               <li>We take inventory of the providers, services, photos, hours and insurance plans the practice confirms in writing.</li>
               <li>We plan one page for each service and provider, with the phone number and appointment request on the first screen.</li>
               <li>We build on a system the front desk can edit, then test every page on a phone and send a test inquiry to confirm it reaches the right inbox.</li>

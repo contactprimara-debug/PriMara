@@ -159,7 +159,7 @@ export default function GoogleAdsPage() {
           borderBottom: "1px solid var(--wire)",
         }}
       >
-        <div className="mx-auto max-w-content px-6 lg:px-8">
+        <div className="mx-auto max-w-content px-6 lg:px-8 flex flex-col items-start">
           <div
             style={{
               display: "inline-flex",
@@ -195,7 +195,7 @@ export default function GoogleAdsPage() {
             Medical Google Ads for primary care and independent practices
           </h1>
 
-          <p
+          <p className="order-2 sm:order-1"
             style={{
               fontSize: "1.0625rem",
               color: "var(--ash)",
@@ -207,7 +207,7 @@ export default function GoogleAdsPage() {
             Medical Google Ads are paid search results that show your practice when someone nearby searches for a doctor or therapist. You pay per click, or per lead with Local Service Ads. Primara sets up keywords, location limits, ad copy and privacy-aware call tracking, and you own the account.
           </p>
 
-          <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
+          <div className="order-1 sm:order-2 mb-6 sm:mb-0" style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
             <a
               href="tel:+15612912681"
               style={{
@@ -216,11 +216,11 @@ export default function GoogleAdsPage() {
                 backgroundColor: "var(--ember-btn)",
                 color: "#fff",
                 fontWeight: 700,
-                padding: "0 1.5rem",
+                padding: "0 clamp(0.7rem, 3vw, 1.5rem)",
                 height: "52px",
                 borderRadius: "6px",
                 textDecoration: "none",
-                fontSize: "1rem",
+                fontSize: "clamp(0.875rem, 3.8vw, 1rem)",
               }}
             >
               Call (561) 291-2681
@@ -233,14 +233,14 @@ export default function GoogleAdsPage() {
                 border: "2px solid var(--wire)",
                 color: "var(--chalk)",
                 fontWeight: 600,
-                padding: "0 1.5rem",
+                padding: "0 clamp(0.7rem, 3vw, 1.5rem)",
                 height: "52px",
                 borderRadius: "6px",
                 textDecoration: "none",
-                fontSize: "1rem",
+                fontSize: "clamp(0.875rem, 3.8vw, 1rem)",
               }}
             >
-              Book a Strategy Call
+              Book a Call
             </Link>
             <Link prefetch={false}
               href="/the-audit"
@@ -250,18 +250,18 @@ export default function GoogleAdsPage() {
                 border: "2px solid var(--wire)",
                 color: "var(--chalk)",
                 fontWeight: 600,
-                padding: "0 1.5rem",
+                padding: "0 clamp(0.7rem, 3vw, 1.5rem)",
                 height: "52px",
                 borderRadius: "6px",
                 textDecoration: "none",
-                fontSize: "1rem",
+                fontSize: "clamp(0.875rem, 3.8vw, 1rem)",
               }}
             >
               Get a Free Audit
             </Link>
           </div>
 
-          <p
+          <p className="order-3"
             style={{
               marginTop: "20px",
               fontSize: "0.8125rem",
