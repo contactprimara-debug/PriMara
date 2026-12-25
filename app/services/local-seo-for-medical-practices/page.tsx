@@ -67,11 +67,12 @@ const bullets = [
 
 const faqs = [
   { q: "What’s the difference between local SEO and regular SEO?", a: "Local SEO is specifically about ranking in Google Maps and the local pack for searches with location intent — ‘doctor near me,’ ‘[specialty] [city]’ — and is driven primarily by your Google Business Profile, citations, and reviews. Regular organic SEO is about ranking your website itself, which matters too but moves on a longer timeline." },
-  { q: "How much does Google Business Profile completeness actually matter?", a: "It matters more than almost anything else in local SEO. Profiles with complete categories, a full service list, regular posts, and photos consistently outrank thinner, incomplete profiles even when the underlying practice is smaller — Google rewards activity and completeness directly in Maps ranking." },
-  { q: "Do citations (NAP consistency) still matter for local ranking?", a: "Yes. Inconsistent name, address, or phone number across directories like Healthgrades, Yelp, and insurance databases confuses Google’s confidence in your business data and can suppress ranking. We audit and correct citations as a standard part of local SEO setup, fixing every mismatch we find rather than only the handful most agencies bother to check." },
+  { q: "How much does Google Business Profile completeness actually matter?", a: "It matters a great deal. Google says businesses with complete and accurate information are more likely to show up in local results, so categories, services, hours, photos and a correct phone number are worth finishing first. Completeness alone does not decide the order, because distance and popularity count too." },
+  { q: "Do citations (NAP consistency) still matter for local ranking?", a: "Yes. Inconsistent name, address, or phone number across directories like Healthgrades, Yelp, and insurance databases confuses Google’s confidence in your business data and can suppress ranking. We audit and correct citations as a standard part of local SEO setup and give you the list of places we checked." },
   { q: "How many locations can you optimize local SEO for?", a: "As many as your practice has — each location gets its own Google Business Profile, its own local landing page, and its own review generation flow, since Google ranks each location independently based on its own proximity, completeness, and activity, not a shared brand-level score." },
-  { q: "Will local SEO work if we’re in a competitive market with big hospital systems?", a: "Yes, though it takes more consistent execution. Hospital systems often under-invest in Google Business Profile detail relative to their ad spend, which is exactly where an independent practice can out-rank a much bigger competitor with focused, ongoing local SEO work." },
+  { q: "Will local SEO work if we’re in a competitive market with big hospital systems?", a: "It can help, though no one can promise a position. Google orders local results by relevance, distance and popularity, so an independent practice works on the parts it controls: accurate categories and services, specific pages, honest reviews and links from local organizations." },
   { q: "Do you do local SEO for practices in St. Petersburg and Tampa Bay?", a: "Yes. We work with independent practices statewide in Florida, including St. Petersburg, Tampa and the rest of Tampa Bay, and with practices outside the state. Each location gets its own Google Business Profile work and its own local landing page. Our Florida medical SEO page covers how the statewide approach is set up market by market.", link: { href: "/locations/medical-seo-florida", label: "Medical SEO in Florida" } },
+  { q: "How do I choose a medical practice local SEO company?", a: "Ask each one for the same things in writing: who owns the Business Profile and website accounts, which pages will be written, which directories will be checked, how calls and forms are counted and how you cancel. Be wary of anyone who promises a map position, since Google says you cannot pay for one." },
   { q: "What is the local pack for a medical practice?", a: "The local pack is the short list of three businesses with a map that Google shows above the regular results for searches with local intent, such as a doctor or therapist near me. For a medical practice, appearing there depends mostly on the Google Business Profile, the match between the profile and the website, consistent name, address and phone details across directories, and reviews." },
 ];
 
@@ -201,6 +202,24 @@ export default function LocalSEOPage() {
             Membership models search differently, so we cover <Link prefetch={false} href="/specialties/concierge-medicine" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>concierge medicine marketing</Link> and <Link prefetch={false} href="/specialties/direct-primary-care" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>direct primary care marketing</Link> on their own pages.
             Practices in our home state can see how we approach <Link prefetch={false} href="/locations/medical-seo-florida" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>Florida SEO for medical practices</Link> market by market.
           </p>
+
+          <h2
+            className="font-serif font-bold mb-4"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+          >
+            Where does local SEO for a medical practice start?
+          </h2>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+            Start with the things a patient sees first, in this order, so later work is not built on wrong details.
+          </p>
+          <ol className="mb-12 space-y-2 list-decimal pl-6" style={{ color: "var(--color-text-muted)" }}>
+            <li>Confirm the practice owns a verified Business Profile with the real name, address, phone and hours.</li>
+            <li>Choose the primary category that describes the main business, then add only the services you provide.</li>
+            <li>Give each main service and each office its own page that loads well on a phone.</li>
+            <li>Make the same name, address and phone appear on the website and the directories patients use.</li>
+            <li>Ask every patient for a review the same way, with no reward, and reply without confirming anyone was seen.</li>
+            <li>Count calls and forms by source from the first week, so you can tell what the work produced.</li>
+          </ol>
 
           <h2
             className="font-serif font-bold mb-4"

@@ -302,7 +302,7 @@ export const guidesPartSixteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "You cannot improve what you do not count. Set up [call tracking for your medical website](/guides/tracking-phone-calls-from-a-medical-website) so missed and after-hours calls show up in a report, without recording or storing patient conversations. Look at the weekly count of calls outside business hours and the share that went unanswered. When the office is closed for a holiday, the greeting should carry the exact dates, as laid out in our [holiday and closure notices guide](/guides/holiday-and-closure-notices-for-a-medical-practice-website-google-profile-and-phone-greeting) for a medical practice."
+        "text": "You cannot improve what you do not count. Set up [call tracking for your medical website](/guides/tracking-phone-calls-from-a-medical-website) so missed and after-hours calls show up in a report, without recording or storing patient conversations. Look at the weekly count of calls outside business hours and the share that went unanswered. When the office is closed for a holiday, the greeting should carry the exact dates, as laid out in our [holiday and closure notices guide](/guides/holiday-and-closure-notices-for-a-medical-practice-website-google-profile-and-phone-greeting) for a medical practice. If you run ads, [set the Google Ads hours to when your office answers](/guides/google-ads-ad-schedule-for-a-medical-office) so the paid calls arrive while someone can pick up."
       },
       {
         "type": "p",

@@ -256,7 +256,7 @@ export const blogPosts: BlogPost[] = [
         text: "\"How many Google reviews do I need?\" is the wrong question. The more useful questions are how your total compares with the practices shown beside you on Maps, how recent their reviews are, and whether your own keep arriving.",
       },
       {"type": "h2", "text": "The Short Answer for a Primary Care Practice"},
-      {"type": "p", "text": "Google publishes no minimum number of reviews for ranking or for trust. It says local results come mainly from relevance, distance and popularity, and that more reviews and positive ratings can help. So your target is relative to the practices that show up for your searches, not a fixed figure."},
+      {"type": "p", "text": "Google publishes no minimum number of reviews for ranking or for trust. It says local results come mainly from relevance, distance and popularity, and that more reviews and positive ratings can help. So your target is relative to the practices that show up for your searches, not a fixed figure. If one of them advertises a reward for reviews, [report the gift card offer to Google](/guides/report-a-competitor-offering-rewards-for-reviews) instead of matching it."},
       {"type": "ul", "items": ["Search your main phrase from where patients live and write down the three profiles in the map results.", "Note each one's total, rating and how recent the last few reviews are.", "Compare your own pace over the last three months with theirs.", "Set a pace your front desk can keep, asking every patient the same way with no reward."]},
       {
         type: "h2",

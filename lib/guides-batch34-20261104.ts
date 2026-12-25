@@ -1411,7 +1411,7 @@ export const guidesPartThirtySeven: Guide[] = [
       ),
       h2("Why paid ads come last"),
       p(
-        "Ads send people to your site. If the site is slow, vague or hard to use on a phone, the money is wasted. If the front desk cannot answer within a day, the inquiry goes elsewhere. Google also has special rules for health-related ads, described in its [healthcare and medicines policy](https://support.google.com/adspolicy/answer/176031), and an unprepared account can be limited or refused. Our guide to [what Google Ads costs a medical practice](/guides/google-ads-cost-for-a-medical-practice) explains the cost side."
+        "Ads send people to your site. If the site is slow, vague or hard to use on a phone, the money is wasted. If the front desk cannot answer within a day, the inquiry goes elsewhere. Google also has special rules for health-related ads, described in its [healthcare and medicines policy](https://support.google.com/adspolicy/answer/176031), and an unprepared account can be limited or refused. Our guide to [what Google Ads costs a medical practice](/guides/google-ads-cost-for-a-medical-practice) explains the cost side. Plan for uneven days too, since [ad spend can run above the daily budget](/guides/google-ads-spent-more-than-your-daily-budget) while the month stays capped."
       ),
       ul(
         "Do not start ads before the website has a working phone link and a form that sends to a monitored inbox.",

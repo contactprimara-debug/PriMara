@@ -824,7 +824,7 @@ export const guidesPartForty1: Guide[] = [
       ),
       h2("Step three: test everything, then remove their access"),
       p(
-        "Do not remove the vendor's access first. Log in as yourself to each item and confirm you can do the things that matter, like editing the profile, publishing a page, reading Analytics and pausing an ad. Make the website changes in a copy if possible. Then remove the vendor's access, one account at a time, and write each removal in your [change log](/guides/marketing-change-log-for-a-medical-practice-so-a-drop-can-be-traced-to-a-change)." + " It also helps to be clear on [who owns the Google Business Profile when an agency is hired](/guides/who-owns-the-google-business-profile-when-you-hire-an-agency) from the start."
+        "Do not remove the vendor's access first. Log in as yourself to each item and confirm you can do the things that matter, like editing the profile, publishing a page, reading Analytics and pausing an ad. Make the website changes in a copy if possible. Then remove the vendor's access, one account at a time, and write each removal in your [change log](/guides/marketing-change-log-for-a-medical-practice-so-a-drop-can-be-traced-to-a-change)." + " It also helps to be clear on [who owns the Google Business Profile when an agency is hired](/guides/who-owns-the-google-business-profile-when-you-hire-an-agency) from the start. For the advertising side, [who owns the Ads account when an agency runs it](/guides/who-owns-the-google-ads-account-when-an-agency-runs-it) sets out the access levels to check."
       ),
       ul(
         "Remove the vendor from the Google Business Profile, Analytics, Search Console and the ad account.",

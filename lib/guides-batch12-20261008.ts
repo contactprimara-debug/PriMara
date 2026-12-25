@@ -1114,7 +1114,7 @@ export const guidesPartFifteen: Guide[] = [
   "answer": "Open the Performance section of your Business Profile, set the date range to the full previous month, and record the same few numbers every month: views, calls, directions, website clicks and bookings. Compare with the prior month and last year, and treat sudden changes as a reason to look closer, not a verdict.",
   "author": "Liam Costello",
   "publishDate": "2026-10-08T09:00:00Z",
-  "dateModified": "2026-11-09",
+  "dateModified": "2026-12-25",
   "readMinutes": 6,
   "sections": [
     {
@@ -1209,8 +1209,13 @@ export const guidesPartFifteen: Guide[] = [
     {
       "type": "callout",
       "text": "Report the same measures every month, in the same order, with the same date range logic. Switching metrics each month makes any trend impossible to see."
-    }
-  ],
+    },
+      {"type": "h2", "text": "Where is the Google My Business performance report now?"},
+      {"type": "p", "text": "Google My Business is the older name for what Google now calls Business Profile, so the report people still search for under that name is the Performance view on the profile itself. You do not need a separate login or product. Sign in to the Google account that manages the listing and open it from Search or Maps."},
+      {"type": "ol", "items": ["On a computer, open your Business Profile in Google Search and click Performance.", "In the Google Maps app, tap Business, then See more next to Performance.", "Choose the time period and apply it.", "For a spreadsheet, go to Business Profile Manager, tick the profiles, open Actions, then Insights, pick the timeframe and download the report."]},
+      {"type": "h3", "text": "Read each number for what it counts"},
+      {"type": "ul", "items": ["Views count unique visitors to the profile, with one person counted once a day.", "Calls are clicks on the call button, not completed conversations.", "Search terms update at the start of each month and can take up to five days to appear.", "Some figures include Google Ads as well as ordinary results, so note whether ads were running."]},
+    ],
   "faqs": [
     {
       "q": "Where do I find Business Profile performance?",
@@ -1231,8 +1236,9 @@ export const guidesPartFifteen: Guide[] = [
     {
       "q": "Do the reports include patient information?",
       "a": "The performance reports show aggregate counts of interactions, not identities or health details. Do not try to connect them to individual patients, and keep marketing numbers separate from clinical records."
-    }
-  ],
+    },
+      {"q": "Can I still get the report if I manage more than one office?", "a": "Yes. Google says owners and managers can check performance for one profile or several, and Business Profile Manager can download data for multiple profiles at once in a spreadsheet. Keep one row per office, so a busy location does not hide a quiet one, and only verified profiles have performance data."},
+    ],
   "citations": [
     {
       "publisher": "Google Business Profile Help",
@@ -1509,7 +1515,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Search Console lets you add owners and users with different permission levels, and Google's help pages explain how verified owners and delegated users work. Analytics has its own roles for users and user groups. Give the practice the administrator or owner role and give vendors only what they need, such as Editor or Viewer. Our guides on [setting up Google Analytics 4](/guides/how-to-set-up-google-analytics-4-for-a-medical-practice) and [reading Google Search Console](/guides/how-to-read-google-search-console-for-a-medical-practice-website) cover the accounts themselves. Ownership is only half of it, since each vendor or staff member should also receive the lowest [access level on Google Business Profile, Search Console and Analytics](/guides/which-access-level-to-give-a-vendor-or-staff-member-on-google-business-profile-search-console-and-google-analytics) that does the job."
+      "text": "Search Console lets you add owners and users with different permission levels, and Google's help pages explain how verified owners and delegated users work. Analytics has its own roles for users and user groups. Give the practice the administrator or owner role and give vendors only what they need, such as Editor or Viewer. Our guides on [setting up Google Analytics 4](/guides/how-to-set-up-google-analytics-4-for-a-medical-practice) and [reading Google Search Console](/guides/how-to-read-google-search-console-for-a-medical-practice-website) cover the accounts themselves. Ownership is only half of it, since each vendor or staff member should also receive the lowest [access level on Google Business Profile, Search Console and Analytics](/guides/which-access-level-to-give-a-vendor-or-staff-member-on-google-business-profile-search-console-and-google-analytics) that does the job. Ad accounts deserve their own check, so read [who should own the Google Ads account](/guides/who-owns-the-google-ads-account-when-an-agency-runs-it) when an agency runs it."
     },
     {
       "type": "h2",
@@ -1532,7 +1538,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Before you hire, ask what accounts they will create and who will own them. A good provider adds itself to your accounts instead of creating its own. When you leave, remove their access and confirm the practice still has administrator rights everywhere. Our guide on [picking a healthcare marketing agency](/guides/how-to-pick-a-healthcare-marketing-agency) lists questions to ask about access and reporting. Whoever holds the account also decides where warnings go, so set up [the Search Console email alerts and who should receive them](/guides/search-console-email-alerts-and-who-should-receive-them-at-a-medical-practice) at the same time you settle ownership. Ownership only protects the practice if access is removed when people leave, so pair this advice with the same-day steps in [removing a former employee's access to Google, website and email accounts](/guides/removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice) and keep the account list current. When a relationship does end, the [handover checklist for website, Google and ads accounts when a marketing vendor leaves](/guides/handing-over-website-google-and-ads-accounts-when-a-marketing-vendor-relationship-ends) turns the ownership list into the steps to take before the last payment. Once ownership is settled, write down each service and who to call in a [one-page vendor contact sheet](/guides/one-page-vendor-contact-sheet-for-a-medical-practice-website-host-domain-phone-carrier-and-google-profile) that two people can find."
+      "text": "Before you hire, ask what accounts they will create and who will own them. A good provider adds itself to your accounts instead of creating its own. When you leave, remove their access and confirm the practice still has administrator rights everywhere. Our guide on [picking a healthcare marketing agency](/guides/how-to-pick-a-healthcare-marketing-agency) lists questions to ask about access and reporting. Whoever holds the account also decides where warnings go, so set up [the Search Console email alerts and who should receive them](/guides/search-console-email-alerts-and-who-should-receive-them-at-a-medical-practice) at the same time you settle ownership. Ownership only protects the practice if access is removed when people leave, so pair this advice with the same-day steps in [removing a former employee's access to Google, website and email accounts](/guides/removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice) and keep the account list current. When a relationship does end, the [handover checklist for website, Google and ads accounts when a marketing vendor leaves](/guides/handing-over-website-google-and-ads-accounts-when-a-marketing-vendor-relationship-ends) turns the ownership list into the steps to take before the last payment. Once ownership is settled, write down each service and who to call in a [one-page vendor contact sheet](/guides/one-page-vendor-contact-sheet-for-a-medical-practice-website-host-domain-phone-carrier-and-google-profile) that two people can find. A practice that was bought should also [claim or request its existing Google listing](/guides/claim-an-unverified-google-listing-after-buying-a-practice) before anyone builds a new one."
     },
     {
       "type": "callout",
@@ -2067,7 +2073,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Choose two or three gaps you can close in the next month. Our guides on [running a local SEO audit](/guides/how-to-run-a-local-seo-audit-for-a-medical-practice) and [keyword research](/guides/keyword-research-for-a-medical-practice-seo-campaign) give you the next steps for the work itself. When a rival profile name carries extra search words, check [how to respond to a competitor keyword-stuffing its name](/guides/competitor-adds-keywords-to-google-business-name) first."
+      "text": "Choose two or three gaps you can close in the next month. Our guides on [running a local SEO audit](/guides/how-to-run-a-local-seo-audit-for-a-medical-practice) and [keyword research](/guides/keyword-research-for-a-medical-practice-seo-campaign) give you the next steps for the work itself. When a rival profile name carries extra search words, check [how to respond to a competitor keyword-stuffing its name](/guides/competitor-adds-keywords-to-google-business-name) first. A sudden burst of new reviews with a posted reward is a different issue, covered in [reporting gift card offers for reviews](/guides/report-a-competitor-offering-rewards-for-reviews)."
     },
     {
       "type": "h2",

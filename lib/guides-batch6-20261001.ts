@@ -691,11 +691,11 @@ export const guidesPartNine: Guide[] = [
       },
       {
         type: "p",
-        text: "This split also makes auditing easier. When a new campaign launches, you can see at a glance which negatives came from the shared baseline and which were added specifically for that campaign's own search terms report — useful six months later when deciding whether an exclusion still makes sense or was tied to a promotion that already ended. Brand terms need their own care, and [what to do when a competitor bids on your practice name](/guides/competitor-bidding-on-your-practice-name-in-google-ads-what-a-medical-practice-can-do) explains when a small brand campaign is worth running.",
+        text: "This split also makes auditing easier. When a new campaign launches, you can see at a glance which negatives came from the shared baseline and which were added specifically for that campaign's own search terms report — useful six months later when deciding whether an exclusion still makes sense or was tied to a promotion that already ended. Brand terms need their own care, and [what to do when a competitor bids on your practice name](/guides/competitor-bidding-on-your-practice-name-in-google-ads-what-a-medical-practice-can-do) explains when a small brand campaign is worth running. Blocked searches are separate from a blocked ad, which is covered in [the steps after Google disapproves a practice ad](/guides/google-ad-disapproved-healthcare-what-a-practice-does).",
       },
       {
         "type": "p",
-        "text": "How we apply negative keywords when building a primary care account is described on [Google Ads for medical practices](/services/google-ads)."
+        "text": "How we apply negative keywords when building a primary care account is described on [Google Ads for medical practices](/services/google-ads). Keywords are one filter and geography is another, so also check [which towns should see your practice ad](/guides/google-ads-location-targeting-for-a-medical-practice) before raising the budget."
       }
     ],
     faqs: [

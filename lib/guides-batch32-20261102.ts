@@ -723,7 +723,7 @@ export const guidesPartThirtyFive: Guide[] = [
         "Take a screenshot of the profile before you change anything, so you can show what it looked like."
       ),
       p(
-        "If the names match, you are done. If they do not, fix the profile, and make a note of who made the original edit so it does not happen again."
+        "If the names match, you are done. If they do not, fix the profile, and make a note of who made the original edit so it does not happen again. A corrected name is reviewed like any other change, so [check the edit status if it stays pending](/guides/google-business-profile-edit-pending-or-not-approved) before resubmitting."
       ),
     ],
     faqs: [

@@ -571,7 +571,7 @@ export const guidesPartThirtyThree: Guide[] = [
       ),
       h2("When it may be more than coincidence"),
       p(
-        "A near-identical name with a copied logo or site text is a different problem. If someone appears to be impersonating the practice, read our page on [copycat websites and fake social profiles](/guides/copycat-website-or-fake-social-profile-impersonating-a-medical-practice-what-to-do) and talk to an attorney before sending any notice. A true name twin with a different address is a naming coincidence, and the fix is clarity on your side."
+        "A near-identical name with a copied logo or site text is a different problem. If someone appears to be impersonating the practice, read our page on [copycat websites and fake social profiles](/guides/copycat-website-or-fake-social-profile-impersonating-a-medical-practice-what-to-do) and talk to an attorney before sending any notice. A true name twin with a different address is a naming coincidence, and the fix is clarity on your side. If one of the two listings belonged to an office you took over, see [how to claim the old practice listing](/guides/claim-an-unverified-google-listing-after-buying-a-practice) before editing it."
       ),
     ],
     faqs: [
@@ -737,7 +737,7 @@ export const guidesPartThirtyThree: Guide[] = [
         "Let a person, not software, reply to anything that mentions symptoms or urgency."
       ),
       p(
-        "This page is not legal advice. Texting rules and consent standards change, and healthcare adds privacy obligations, so have an attorney review the final wording and the vendor agreement before turning it on."
+        "This page is not legal advice. Texting rules and consent standards change, and healthcare adds privacy obligations, so have an attorney review the final wording and the vendor agreement before turning it on. Ad calls that land when nobody is at the desk can be prevented earlier, by [matching the ad schedule to staffed office hours](/guides/google-ads-ad-schedule-for-a-medical-office) in Google Ads."
       ),
       h2("Measure whether it earns its keep"),
       p(
@@ -990,7 +990,7 @@ export const guidesPartThirtyThree: Guide[] = [
       ),
       h2("Setting the opening date on Google"),
       p(
-        "Google lets a business enter an opening date in the profile information, and the profile still has to be verified through Google's usual process before it shows publicly. Follow Google's guidelines for eligible businesses: a staffed address or a defined service area, and no virtual office pretending to be a storefront. Our page on [shared or virtual office addresses for a therapy practice](/guides/shared-or-virtual-office-address-for-a-therapy-practice-on-google-business-profile) shows where the lines are."
+        "Google lets a business enter an opening date in the profile information, and the profile still has to be verified through Google's usual process before it shows publicly. Follow Google's guidelines for eligible businesses: a staffed address or a defined service area, and no virtual office pretending to be a storefront. Our page on [shared or virtual office addresses for a therapy practice](/guides/shared-or-virtual-office-address-for-a-therapy-practice-on-google-business-profile) shows where the lines are. A new office that films its verification clip and gets turned down can follow [the steps after a rejected video](/guides/google-video-verification-rejected-medical-office) for a practice."
       ),
       ol(
         "Create the profile with the exact name that will appear on your signage and license paperwork.",

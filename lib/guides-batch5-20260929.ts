@@ -22,7 +22,7 @@ export const guidesPartEight: Guide[] = [
       "A group therapy practice markets differently than a solo therapist: instead of one personal brand, it needs a practice-level Google Business Profile plus individual clinician visibility, a website that routes each inquiry to the right specialty and availability, and a review and referral system that doesn't pit therapists against each other for the same leads. Getting the routing wrong is the most common reason group practices grow slower than their solo-therapist competitors.",
     author: "Liam Costello",
     publishDate: "2026-09-29T09:00:00Z",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-25",
     readMinutes: 8,
     sections: [
       { type: "h2", text: "Group practices have a structural marketing problem solo therapists don't" },
@@ -55,6 +55,11 @@ export const guidesPartEight: Guide[] = [
         type: "callout",
         text: "A therapist who leaves the practice should not take the practice's search visibility with them. Keep reviews, the Google Business Profile, and the domain owned by the practice entity, not by any individual clinician — this is a structural decision to make before the practice grows, not after someone departs. The same ownership point applies to the profile, as covered in [Google Business Profile for mental health therapists](/blog/google-business-profile-for-mental-health-therapists).",
       },
+      {"type": "h2", "text": "How do you market a group therapy practice, in order?"},
+      {"type": "ol", "items": ["List each clinician with specialties, age groups, insurance and current openings.", "Make one practice profile on Google with the services the team really offers.", "Build a page for each service line, linked to the clinicians who take new clients.", "Give the front desk one short set of questions that routes each inquiry to a person.", "Count inquiries and first sessions by service and clinician every month.", "Move attention toward the clinicians with open time."]},
+      {"type": "h3", "text": "Marketing a therapy group is a different job"},
+      {"type": "p", "text": "If you mean the groups themselves, such as a weekly anxiety or grief group, each one needs its own page that states who it is for in plain terms, when and where it meets, how to join and what happens first. Avoid promising results. A referral note to local primary care offices and a short notice to current clients, without pressure, are sensible places to start."},
+      {"type": "ul", "items": ["Name the start date and whether people can join late.", "Say how screening works before someone attends.", "Explain privacy expectations among members in ordinary words.", "Take the page down or mark it full when the group closes to new members."]},
     ],
     faqs: [
       { q: "Should each therapist in a group practice have their own Google Business Profile?", a: "No, not at the same address. Google's guidelines treat one physical location as one listing; separate profiles for each therapist at the same address violate that and risk suspension of all of them. Give the practice one strong profile and give each clinician a bio page on the website instead." },
@@ -62,6 +67,7 @@ export const guidesPartEight: Guide[] = [
       { q: "Do we need a separate website for each service line, like couples counseling versus individual therapy?", a: "No — separate pages on one site, not separate sites. Splitting a small practice's authority across multiple domains dilutes rankings that would otherwise compound on one site. One domain, one page per specialty, internally linked, performs better than fragments competing with each other." },
       { q: "How should reviews work when clients see a specific therapist, not \"the practice\"?", a: "Ask for the review after the intake or a positive session, and route it to the practice's single Google Business Profile rather than a personal page — most clients are comfortable saying which specialty or general experience they had without naming the clinician if privacy is a concern. We never gate which reviews get asked for based on expected sentiment; every eligible client gets the same request." },
       { q: "What's the biggest mistake group practices make marketing themselves?", a: "Building one generic \"meet our therapists\" page and stopping there. It forces every prospective client to read six or ten bios to guess who fits, and most give up and call a competitor with a clearer specialty page instead. Splitting that into real specialty pages is usually the single highest-leverage fix we make." },
+      {"q": "How many people does a new therapy group need before we advertise it?", "a": "Set the minimum with your clinicians before promoting it, and say on the page what happens if it is not reached, such as a later start date. Running ads for a group with no confirmed start can leave people waiting, so collect interest first and publish a date once the clinician agrees."},
     ],
     citations: [
       { publisher: "Google Business Profile Help", label: "Guidelines for representing your business", href: "https://support.google.com/business/answer/3038177" },
@@ -507,7 +513,7 @@ export const guidesPartEight: Guide[] = [
       },
       {
         type: "p",
-        text: "It's also worth knowing that not every suggested edit is a mistake — plenty are genuine corrections from patients noticing something the practice hadn't updated yet, like a phone number that changed or a new suite number after a move. The goal isn't to distrust every suggested edit, it's to have a real process for checking that whatever changed is actually accurate before it sits live for weeks unnoticed. Wrong details that spread to AI assistants usually trace back to listings like these; see [fixing wrong practice information in an AI chatbot answer](/guides/fix-wrong-information-about-your-practice-in-an-ai-chatbot-answer). If an old manager is still listed on the profile and could approve or make edits, remove them using the steps in [removing a former employee's access to Google, website and email accounts](/guides/removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice) so only current staff can change the listing.",
+        text: "It's also worth knowing that not every suggested edit is a mistake — plenty are genuine corrections from patients noticing something the practice hadn't updated yet, like a phone number that changed or a new suite number after a move. The goal isn't to distrust every suggested edit, it's to have a real process for checking that whatever changed is actually accurate before it sits live for weeks unnoticed. Wrong details that spread to AI assistants usually trace back to listings like these; see [fixing wrong practice information in an AI chatbot answer](/guides/fix-wrong-information-about-your-practice-in-an-ai-chatbot-answer). If an old manager is still listed on the profile and could approve or make edits, remove them using the steps in [removing a former employee's access to Google, website and email accounts](/guides/removing-a-former-employees-access-to-google-website-and-email-accounts-at-a-medical-practice) so only current staff can change the listing. Your own changes can stall too, and [a profile edit that is pending or not approved](/guides/google-business-profile-edit-pending-or-not-approved) needs a different response.",
       },
     ],
     faqs: [

@@ -941,7 +941,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Plan the recording before you press start. Show the exterior and signage, the entrance, and the area where you serve patients, then show proof that you manage the business, in the way Google's screen asks. The key privacy rule for a medical practice is that no patient, patient name, chart, schedule or screen may appear in the video. Film outside hours or a cleared space, close any records first, and check the file before you upload it. A multi-tenant medical building is common, so show the suite number and signage that ties the practice to that address."
+        "text": "Plan the recording before you press start. Show the exterior and signage, the entrance, and the area where you serve patients, then show proof that you manage the business, in the way Google's screen asks. The key privacy rule for a medical practice is that no patient, patient name, chart, schedule or screen may appear in the video. Film outside hours or a cleared space, close any records first, and check the file before you upload it. A multi-tenant medical building is common, so show the suite number and signage that ties the practice to that address. If Google turns the recording down, [what to do when video verification is rejected](/guides/google-video-verification-rejected-medical-office) lists the fixes."
       },
       {
         "type": "h2",
@@ -958,7 +958,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "After verification, fill in the profile fully and set up a routine, using our [monthly maintenance checklist](/guides/monthly-google-business-profile-maintenance-checklist)."
+        "text": "After verification, fill in the profile fully and set up a routine, using our [monthly maintenance checklist](/guides/monthly-google-business-profile-maintenance-checklist). Buying or taking over a practice raises a different question, answered in [claiming a listing that already exists](/guides/claim-an-unverified-google-listing-after-buying-a-practice) under another name."
       }
     ],
     "faqs": [

@@ -482,11 +482,11 @@ export const guidesPartTen: Guide[] = [
       { type: "h2", text: "A realistic fix sequence" },
       {
         type: "p",
-        text: "Start by pulling the Quality Score column into your keyword view inside Google Ads and sorting low to high. For any keyword below 5, check first whether it's sitting in an ad group with unrelated keywords — if so, split it into its own tightly themed group with new ad copy before touching anything else. Then check whether its landing page actually matches the search intent word-for-word, not just topically. Bid and budget changes are the last lever to pull, not the first; they don't fix a structural relevance problem, they just make it more expensive to ignore. That is also why a small ad on your own name is usually cheap, as discussed in [what to do when a competitor bids on your practice name](/guides/competitor-bidding-on-your-practice-name-in-google-ads-what-a-medical-practice-can-do).",
+        text: "Start by pulling the Quality Score column into your keyword view inside Google Ads and sorting low to high. For any keyword below 5, check first whether it's sitting in an ad group with unrelated keywords — if so, split it into its own tightly themed group with new ad copy before touching anything else. Then check whether its landing page actually matches the search intent word-for-word, not just topically. Bid and budget changes are the last lever to pull, not the first; they don't fix a structural relevance problem, they just make it more expensive to ignore. That is also why a small ad on your own name is usually cheap, as discussed in [what to do when a competitor bids on your practice name](/guides/competitor-bidding-on-your-practice-name-in-google-ads-what-a-medical-practice-can-do). A score only matters once the ad is allowed to run, so see [fixing a disapproved healthcare ad](/guides/google-ad-disapproved-healthcare-what-a-practice-does) if yours was stopped.",
       },
       {
         "type": "p",
-        "text": "The way we structure ad groups for primary care searches and Local Service Ads is covered on [Google Ads for primary care practices](/services/google-ads)."
+        "text": "The way we structure ad groups for primary care searches and Local Service Ads is covered on [Google Ads for primary care practices](/services/google-ads). For practices that want phone calls from the ad itself, the guide to [Google Ads call assets for a medical practice](/guides/google-ads-call-assets-for-a-medical-practice) covers the setup."
       }
     ],
     faqs: [

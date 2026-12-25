@@ -410,7 +410,7 @@ export const guidesPartForty6B: Guide[] = [
       ),
       h2("If a line is still unclear after you ask"),
       p(
-        "Write down what the vendor said and the date. Then ask for that line to be itemized on next month's invoice, with the task names and the pages or profiles it touched. Compare the answer with the agreement or proposal you signed, since the agreement is what both sides are held to." + " The invoice is easier to check when you know [what a monthly SEO report should show](/guides/what-a-monthly-seo-report-should-show-a-practice-owner) for the same period."
+        "Write down what the vendor said and the date. Then ask for that line to be itemized on next month's invoice, with the task names and the pages or profiles it touched. Compare the answer with the agreement or proposal you signed, since the agreement is what both sides are held to." + " The invoice is easier to check when you know [what a monthly SEO report should show](/guides/what-a-monthly-seo-report-should-show-a-practice-owner) for the same period. If ads are on the invoice, confirm [whose Google Ads account they run in](/guides/who-owns-the-google-ads-account-when-an-agency-runs-it) so you can read the real spend yourself."
       ),
       p(
         "If the line is still unexplained after two months, raise it at your next scheduled meeting rather than in a passing email. Decide then whether to keep the item, change it or remove it. Keep the decision in writing, and do not store patient information anywhere in this record."
