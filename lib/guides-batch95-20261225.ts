@@ -188,6 +188,7 @@ export const guidesPartFiftyEight: Guide[] = [
       p("Google says review can take up to five business days, and it suggests trying another verification method if problems continue. Write down the date and reason of each attempt before contacting support, and do not create a second profile to get around it."),
       h3("A home office counselor has another question"),
       p("A counselor who works from home and sees clients there, or only by video, should decide what the profile should say before filming. Google tells a business that does not serve people at its address not to show that address, and it has separate video requirements for that case. Showing a private home on camera when clients never visit solves the wrong problem."),
+      p("Keep a copy of the accepted clip's shot list, so whoever verifies the next office can follow the same route."),
     ],
     faqs: [
       { q: "Can a patient appear in the background if they agree?", a: "Leave them out. Google says the video must not include other people's faces, and a medical office has a second reason to keep patients out, since their presence alone can reveal they are being seen there. Film when the waiting room is empty." },
@@ -278,6 +279,7 @@ export const guidesPartFiftyEight: Guide[] = [
       h3("Check the details on the first day"),
       p("Once you have access, open the listing on a phone and read it as a new patient would. Tap the call button, open the website link and check the map pin. A listing carried over from the old owner often holds a retired number, a former clinician's name or hours nobody follows."),
       ul("Remove users you do not recognize after confirming who they are.", "Replace photos that show the old signage or former staff.", "Add the date of the handover to your records, with a screenshot of how the listing looked."),
+      p("Tell the front desk the date the listing changes hands, too. Callers may still quote old hours or ask for a clinician who has left, and a short shared note on how to answer saves confusion during the first few weeks."),
     ],
     faqs: [
       { q: "Do the old reviews stay after ownership changes?", a: "Reviews are tied to the listing, so changing who manages it does not by itself remove them. A large change to the name or address can be treated as a different business, so ask for advice before renaming a listing with a long history and keep screenshots either way." },
@@ -320,6 +322,7 @@ export const guidesPartFiftyEight: Guide[] = [
       h3("Unverified profiles are a different case"),
       p("Google says an unverified profile can still have some details edited, such as the name, category, address, hours, phone and website, but editing everything requires verification. If your changes keep failing and you have not verified the listing, finish verification first and then make the edit. Trying to fix a listing you do not control yet usually wastes a month."),
       p("Keep a note of which account made each change, because two people signed in with different accounts can undo each other without noticing."),
+      p("Seasonal changes deserve the same care. Set holiday hours through the special hours setting instead of rewriting your regular week, and check the listing on a phone after each holiday so a temporary entry does not linger and send patients to a closed door."),
     ],
     faqs: [
       { q: "How long is too long for a pending edit?", a: "Google says review usually takes about ten minutes and sometimes up to thirty days. If nothing has moved after a month, record the date and screenshot, confirm the change follows the guidelines and contact support through the profile's help path instead of creating a second listing." },
@@ -363,6 +366,7 @@ export const guidesPartFiftyEight: Guide[] = [
       h3("Watch the change history"),
       p("If the number on the invoice surprises you, open the account's change history for the month and look for edits to budgets, bidding or targeting. A vendor raising a daily figure in the second week changes the monthly limit, and the report will not look wrong on its own."),
       ul("Ask that budget changes be agreed in writing before they are made.", "Set a monthly review date and bring the billed cost report to it.", "Note the reason beside every change, so next month's question takes a minute."),
+      p("Keep one page in the office that lists each campaign, its daily figure and who may change it. When a new person takes over the account, that page prevents a second campaign from running unnoticed beside the first."),
     ],
     faqs: [
       { q: "Can I force Google to never exceed my daily amount?", a: "Not through the average daily budget, since overdelivery is part of how it works. You can lower the daily entry so the busiest possible day, about double, stays within what you can accept, and the monthly limit will fall with it. Pausing a campaign also stops new spending." },
@@ -407,6 +411,7 @@ export const guidesPartFiftyEight: Guide[] = [
       p("Ask for administrator access for the practice now, while the relationship is good. If the account was built in the agency's own name, ask for the campaign structure, keywords and reports in writing, and plan a fresh account owned by the practice. Moving history between accounts is not something to assume."),
       h3("Billing and receipts"),
       p("When the practice pays Google directly, the receipts show what was spent on advertising, separate from the agency's fee. If the agency pays Google and bills you one total, ask for Google's own cost report each month so the two can be compared. Neither arrangement is wrong on its own, but you should be able to see the split."),
+      p("Put the answers in the written agreement rather than in an email thread, and reread them once a year. People change on both sides, and a new account manager will follow what is written down long after the original conversation has been forgotten. Note the date you last checked the user list beside it."),
     ],
     faqs: [
       { q: "Is it wrong for an agency to use a manager account?", a: "No. A manager account is how agencies work on many clients, and it is a normal setup. The point to check is who is administrator of your own account and who is listed as administrative owner. A good agency can explain both without hesitation." },
