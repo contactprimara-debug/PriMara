@@ -9,7 +9,7 @@ const PAGE_URL = `${SITE_URL}/locations/medical-seo-west-palm-beach`;
 export const metadata: Metadata = {
   title: "Medical SEO in West Palm Beach, FL | Primara",
   description:
-    "Medical SEO for West Palm Beach practices from an agency based in town: Google Business Profile, local rankings and site fixes. Call (561) 291-2681.",
+    "Medical SEO in West Palm Beach from an agency based in town: Google Business Profile, local rankings and site fixes. Book a call: (561) 291-2681.",
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
@@ -70,7 +70,7 @@ const faqs = [
     q: "How is this different from hiring a national SEO agency?",
     a: "We take only independent primary care and mental health practices, never hospital systems or chains, and the two founders handle the work themselves. There is no account manager in between, and the agreement runs month to month.",
   },
-  { q: "How long until a West Palm Beach practice sees SEO results?", a: "Local visibility (Google Maps and Business Profile) usually moves within 60–90 days. Competitive organic keywords take longer — typically 4–6 months. We show progress monthly through rank grids and Google Search Console, so movement is always visible." },
+  { q: "How long until a West Palm Beach practice sees SEO results?", a: "There is no date anyone can honestly promise. It depends on your competition and starting point. We show rank grids and Google Search Console each month, so you can see whether the work is moving." },
   { q: "Can we meet in person?", a: "Yes. Because we are based in West Palm Beach, an in-person meeting is possible if you prefer it, and the audit call can also be done by phone or video." },
   { q: "Do you only work with practices in West Palm Beach?", a: "No. We serve independent practices across Florida and beyond, but this page covers the work as it applies to this market." },
 ];
@@ -149,13 +149,16 @@ export default function MedicalSeoWestPalmBeachPage() {
             Medical SEO in West Palm Beach
           </h1>
           <p style={{ fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.75, maxWidth: "640px", marginBottom: "40px" }}>
-            Primara is a West Palm Beach medical marketing agency built for independent
-            practices. We handle the full SEO stack — Google Business Profile, local
-            rankings, on-page optimization, technical health, and content — so patients
-            searching in this market find your practice instead of the hospital system.
+            Medical SEO in West Palm Beach is the work that gets an independent practice
+            found when local patients search Google: a complete Business Profile, a sound
+            website, pages for the services you offer and tracking of calls and forms.
+            Primara does that work from an office in town.
           </p>
           <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
-            <a href="tel:+15612912681" style={{ display: "inline-flex", alignItems: "center", backgroundColor: "var(--ember-btn)", color: "#fff", fontWeight: 700, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
+            <Link prefetch={false} href="/book-a-call" data-cta="wpb-hero-book" style={{ display: "inline-flex", alignItems: "center", backgroundColor: "var(--ember-btn)", color: "#fff", fontWeight: 700, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
+              Book a Free Call
+            </Link>
+            <a href="tel:+15612912681" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--wire)", color: "var(--chalk)", fontWeight: 600, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
               Call (561) 291-2681
             </a>
             <Link prefetch={false} href="/the-audit" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--wire)", color: "var(--chalk)", fontWeight: 600, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
@@ -263,7 +266,7 @@ export default function MedicalSeoWestPalmBeachPage() {
             Ready to Get Found in West Palm Beach?
           </h2>
           <p style={{ color: "var(--ash)", marginBottom: "2rem", fontSize: "1rem" }}>
-            We start with a free audit of your current Google presence — delivered in 3–5 business days.
+            We start with a free audit of your current Google presence.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "1rem", flexWrap: "wrap" }}>
             <a href="tel:+15612912681" style={{ display: "inline-flex", alignItems: "center", backgroundColor: "var(--ember-btn)", color: "#fff", fontWeight: 700, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>

@@ -133,18 +133,18 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
     slug: "boca-raton-fl",
     city: "Boca Raton",
     state: "FL",
-    metaTitle: "Primary Care Marketing in Boca Raton, FL | Primara",
+    metaTitle: "Medical Marketing in Boca Raton for Private Practices",
     metaDescription:
-      "Primara helps Boca Raton primary care practices rank on Google Maps against Boca Raton Regional Hospital and Delray Medical Center. Call (561) 291-2681.",
-    h1: "Digital Marketing for Independent Primary Care Practices in Boca Raton",
+      "Medical marketing in Boca Raton for private practices: Google Maps, reviews, website pages and call tracking. Book a free call or dial (561) 291-2681.",
+    h1: "Medical Marketing in Boca Raton for Private Practices",
     intro:
-      "Boca Raton is one of South Florida's most affluent healthcare markets and one of its most crowded. The city's high household incomes have attracted an unusual density of concierge medicine practices, boutique health systems, and hospital-affiliated clinics — all competing for a patient population that expects premium experiences and researches every provider online before calling. Independent primary care physicians in Boca face a different kind of competition than other South Florida markets: it's not just hospital budgets they're fighting, it's the perception of prestige that concierge brands project online.",
+      "Medical marketing in Boca Raton means making an independent practice easy to find and easy to choose when a patient searches Google. Primara, based in West Palm Beach, builds that for private practices: the Google Business Profile and Maps listing, a steady way to ask for reviews, website pages for the services you offer, and call and form tracking. Book a free call, or dial (561) 291-2681.",
     localContext:
-      "Baptist Health's acquisition of Boca Raton Regional Hospital gave the system a flagship facility in one of the highest-income ZIP codes in Florida. Baptist Health operates with a sophisticated digital marketing team that has rebuilt the hospital's online profile, review collection, and GBP optimization since the acquisition — making it a far more formidable local search competitor than it was under prior leadership. Delray Medical Center (Tenet Healthcare) anchors the corridor between Boca and Delray, with a GBP profile that ranks prominently for searches across both cities. West Boca Medical Center captures the western suburban market along Glades Road and the Arvida Parkway corridor.\n\nBeyond hospital systems, Boca's concierge medicine saturation creates a unique challenge for independent primary care practices. When a patient searches 'primary care doctor Boca Raton,' the results often surface a mix of hospital-employed physicians, high-end concierge practices with strong online presences, and urgent care chains. An independent physician with a genuinely good practice and a poorly optimized digital profile gets buried. Mizner Park and the Boca Town Center area have strong foot traffic and brand awareness for the businesses that appear there — but digital presence matters just as much as physical location. East Boca and Broken Sound practices have found that neighborhood-specific SEO pages can carve out ranking territory that hospital profiles can't efficiently defend.",
+      "Boca Raton patients can choose among large systems and many private offices. Boca Raton Regional Hospital is part of Baptist Health, Delray Medical Center sits to the north, and West Boca Medical Center serves the western side of the city along Glades Road.\n\nThat means a search for a primary care doctor in Boca Raton can show hospital-employed physicians, concierge practices and urgent care offices side by side. An independent practice competes by being accurate and specific: the right Google category, current hours and services, recent honest reviews, and pages that name the parts of town your patients really come from, such as East Boca, Broken Sound or the areas near Mizner Park and Boca Town Center.",
     services:
-      "Boca Raton practices benefit substantially from review management because the market's affluent demographics correlate with high review-reading behavior. Patients in the Broken Sound, BallenIsles, and Mizner Park zip codes read reviews before calling any healthcare provider. A practice with 150+ Google reviews and a 4.8 rating has a visible trust advantage over a hospital-affiliated clinic with 40 reviews. We deploy NFC review cards and manage the full review response process — including HIPAA-compliant replies to every review, positive and negative, within 48 hours.\n\nFor website design in Boca's market, the focus is on positioning. Pages that communicate quality, experience, and personalized care — rather than just service availability — convert better with Boca's patient demographics. We build 30 pages at launch with neighborhood-specific targeting (East Boca, West Boca, Arvida Parkway, Boca Town Center), condition-specific pages for the most-searched primary care terms in this ZIP code cluster, and full MedicalOrganization schema. GBP Optimization and Local SEO content then work continuously to extend your reach into the surrounding cities — Delray Beach, Deerfield Beach, Boynton Beach — where your practice is realistically the closest quality option.",
+      "Healthcare professionals in Boca Raton usually need four things first. A complete Google Business Profile, so Maps shows the right address, hours and services. A simple, fair way to ask every patient for a review, with replies that never confirm anyone is a patient. Website pages written around the services and neighborhoods you serve. And tracking that shows which calls and forms came from search.\n\nPaid search can be added when the calendar has room and someone can answer the phone. The scope is written down before work starts, and you see calls, forms and search terms each month.",
     whyNow:
-      "Baptist Health's digital marketing operation at Boca Raton Regional Hospital is still in an active build phase following the acquisition — they're adding services, building out physician profiles, and collecting reviews at scale. The window to establish Local Pack authority before their optimization fully matures is not permanent. Independent practices that build strong GBP profiles and content-rich websites now will hold ranking positions that are much harder to displace once an incumbent has compounded their review count and content depth.",
+      "Listings, reviews and pages build up over time, so a practice that starts with accurate basics has something to build on. The first step is small: we look at your Google profile and website, then tell you what we would fix first.",
     landmarks: [
       "Mizner Park",
       "Boca Town Center",
@@ -159,24 +159,24 @@ export const primaryCareLocations: PrimaryCareLocation[] = [
     ],
     faqs: [
       {
-        q: "Does Primara work with primary care practices in Boca Raton?",
-        a: "Primara actively works with independent practices in Boca Raton. The engagement itself is standard across every market \u2014 GBP optimization, rank tracking, monthly reports, delivered remotely \u2014 but the strategy is built around who a Boca Raton practice is actually competing against in local search, which here means Boca Raton Regional Hospital (Baptist Health) and Delray Medical Center (Tenet Healthcare).",
+        q: "Does Primara take Boca Raton practices?",
+        a: "Yes. We are based in West Palm Beach and work with independent practices remotely or by arranged meeting. The work is the Google Business Profile, rank tracking, monthly reporting and website pages, shaped around who you compete with in Boca Raton.",
       },
       {
         q: "Who are independent Boca Raton practices competing against in local search?",
-        a: "Most of the competition for Boca Raton primary care searches comes from hospital-affiliated groups, including Boca Raton Regional Hospital (Baptist Health), Delray Medical Center (Tenet Healthcare), and West Boca Medical Center. A solo or small practice will not outspend them, so the work centers on what the practice controls: an accurate Maps listing, a steady flow of new reviews, and pages that match how local patients actually search.",
+        a: "Hospital-affiliated groups such as Boca Raton Regional Hospital (Baptist Health), Delray Medical Center and West Boca Medical Center, plus concierge practices and urgent care offices. A small practice will not outspend them, so the work centers on what it controls: an accurate Maps listing, honest reviews and pages that match how patients search.",
       },
       {
-        q: "What makes Boca Raton's primary care market different from other Florida cities?",
-        a: "Boca Raton is shaped by names like Boca Raton Regional Hospital (Baptist Health) and Delray Medical Center (Tenet Healthcare), and by how patients search by place, such as Mizner Park or Boca Town Center. That is why we build each practice's Google presence around local place names instead of reusing a generic Florida template.",
+        q: "What does medical office marketing in Boca Raton include?",
+        a: "A complete Google Business Profile, a fair review request for every patient, website pages for your services and neighborhoods, and call and form tracking. Ads are optional and come later if you have room to take new patients.",
       },
       {
-        q: "Why should an independent Boca Raton practice start now instead of waiting?",
-        a: "Local rankings and reviews build up over months, not days. Practices tied to Boca Raton Regional Hospital (Baptist Health) are already established in Boca Raton, so an independent practice that starts earlier has more time to earn visibility around Mizner Park and Boca Town Center before patients choose someone else.",
+        q: "How do you handle reviews without exposing patient information?",
+        a: "Every patient gets the same neutral request. Public replies never confirm that someone is a patient and never discuss care.",
       },
       {
-        q: "What areas within Boca Raton does this cover?",
-        a: "This covers all of Boca Raton, with particular focus on Mizner Park, Boca Town Center and Arvida Parkway corridor, since that's where patient search volume concentrates. Boca Raton Regional Hospital (Baptist Health) and Delray Medical Center (Tenet Healthcare) operate across those same areas, so neighborhood-level content is what lets a Boca Raton practice compete with them in local search.",
+        q: "What areas in and around Boca Raton can the pages cover?",
+        a: "East Boca, West Boca, Mizner Park, Boca Town Center and nearby cities such as Delray Beach, Deerfield Beach and Boynton Beach, but only where your patients really come from.",
       },
     ],
   },

@@ -419,15 +419,15 @@ export const guidesPartOne: Guide[] = [
     slug: "seo-vs-google-ads-for-a-therapy-practice",
     keyword: "SEO vs Google Ads for a therapy practice",
     category: "Comparison",
-    title: "SEO vs Google Ads for a Therapy Practice",
-    metaTitle: "SEO vs Google Ads for a Therapy Practice | Primara",
+    title: "Google Ads vs SEO for Therapy Practices",
+    metaTitle: "Google Ads vs SEO for Therapy Practices | Primara",
     metaDescription:
-      "Which fills a caseload faster, and which costs less over a year. A straight comparison of SEO and Google Ads for Florida therapy practices. (561) 291-2681",
+      "Google Ads vs SEO for therapy practices: which to start with, how to compare cost per intake, and ad limits for mental health. (561) 291-2681",
     answer:
-      "Google Ads can bring inquiries sooner, while local SEO takes longer and keeps working without a charge per click. If you need clients now and someone can answer the phone, test a small ad campaign. If you can wait, start with your Google Business Profile and pages, then compare cost per intake from your own records.",
+      "Google Ads vs SEO for therapy practices comes down to open hours and time: ads can bring inquiries sooner, while local SEO takes longer and keeps working without a charge per click. If you need clients now and someone can answer the phone, test a small ad campaign. If you can wait, start with your Google Business Profile and pages, then compare cost per intake from your own records.",
     author: "Gio LaRoche",
     publishDate: "2026-09-21T09:00:00Z",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-25",
     readMinutes: 6,
     sections: [
       {"type": "h2", "text": "Google Ads vs SEO for therapy practices, by situation"},
@@ -444,7 +444,7 @@ export const guidesPartOne: Guide[] = [
           ["Time to first client", "Ads: soon after a campaign is approved. SEO: months, with no fixed date."],
           ["What you pay for", "Ads: each click, plus any management fee. SEO: the work on the profile and pages."],
           ["Cost per intake", "Ads: spend from your ad reports divided by intakes from ads. SEO: fees and staff time divided by intakes from unpaid search and the profile."],
-          ["What happens when you stop", "Ads: calls stop the same day. SEO: rankings decay over quarters, not days."],
+          ["What happens when you stop", "Ads: calls stop the same day. SEO: pages and the profile stay up, though rankings can slip if neglected."],
           ["Who it reaches", "Ads: people searching right now. SEO: the same people, plus everyone comparing later."],
           ["Control", "Ads: precise — budget, geography, hours, keyword. SEO: indirect, you influence rather than set."],
         ],
@@ -491,7 +491,7 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "p",
-        text: "Most therapy practices should not choose. The workable order is: fix the Google Business Profile first because it is free and it is the highest-leverage hour you will spend; publish the six to ten pages that describe what you really treat; then, if the caseload still has gaps, run a tightly geo-fenced ad campaign on your highest-intent terms while the organic work matures. Twelve months in, the ads become optional rather than load-bearing. Visitors who click an ad or a search result are often not ready to book, so offer a low-pressure [free consultation call page](/guides/free-consultation-call-page-for-a-therapy-practice-what-to-say-and-what-to-avoid) that explains exactly what the call is. Whichever channel brings couples to the website, they land best on a page like our [couples counseling page for a counseling practice](/guides/couples-counseling-page-for-a-counseling-practice-without-clinical-claims), which describes the format instead of the outcome. Practices that want both channels can see how they fit together in our [Visibility Package for Google Ads management](/packages/visibility), where ads begin once the profile and pages are ready. If the budget is small, the order of spending matters more than the split, which is the point of our guide to [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice). When the schedule is full, the paid half is the first part to pause, and [what to pause in marketing when a counseling practice has a waitlist](/guides/what-to-pause-in-marketing-when-a-counseling-practice-has-a-full-caseload-and-a-waitlist) explains what to keep running. When ads are live and the phone is silent, use [this check for Google Ads clicks without calls](/guides/google-ads-clicks-but-no-calls-medical-practice).",
+        text: "Most therapy practices should not choose. The workable order is: fix the Google Business Profile first because it is free and it is the highest-leverage hour you will spend; publish the six to ten pages that describe what you really treat; then, if the caseload still has gaps, run a tightly geo-fenced ad campaign on your highest-intent terms while the organic work matures. Once unpaid calls cover the openings, the ads become optional. Visitors who click an ad or a search result are often not ready to book, so offer a low-pressure [free consultation call page](/guides/free-consultation-call-page-for-a-therapy-practice-what-to-say-and-what-to-avoid) that explains exactly what the call is. Whichever channel brings couples to the website, they land best on a page like our [couples counseling page for a counseling practice](/guides/couples-counseling-page-for-a-counseling-practice-without-clinical-claims), which describes the format instead of the outcome. Practices that want both channels can see how they fit together in our [Visibility Package for Google Ads management](/packages/visibility), where ads begin once the profile and pages are ready. If the budget is small, the order of spending matters more than the split, which is the point of our guide to [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice). When the schedule is full, the paid half is the first part to pause, and [what to pause in marketing when a counseling practice has a waitlist](/guides/what-to-pause-in-marketing-when-a-counseling-practice-has-a-full-caseload-and-a-waitlist) explains what to keep running. When ads are live and the phone is silent, use [this check for Google Ads clicks without calls](/guides/google-ads-clicks-but-no-calls-medical-practice).",
       },
       {
         type: "callout",
@@ -522,7 +522,7 @@ export const guidesPartOne: Guide[] = [
         a: "Yes. You may bid on what people search. What you may not do is target or remarket to people based on inferred mental health status — Google's personalized advertising policy restricts that — and you should not send anything that links an individual to a health interest into an ad platform.",
       },
       { q: "How much should a therapy practice budget for Google Ads?", a: "Start with an amount you can afford to spend while learning, not a figure borrowed from someone else. Keep the area and the searches narrow, then read cost per intake from your own ad reports and intake log after several weeks before raising or stopping it." },
-      { q: "How long does SEO take for a therapy practice?", a: "There is no date anyone can honestly promise. Google says a new or recently verified profile can take up to 30 days to show consistently, and ranking takes longer. Watch profile calls, search terms and intakes month by month to see whether the work is moving." },
+      { q: "How long does SEO take for a therapy practice?", a: "There is no date anyone can honestly promise. Watch profile calls, search terms and intakes month by month to see whether the work is moving." },
       {
         q: "Can I run both at once on a small budget?",
         a: "Yes, and it is usually right. Put the free and cheap work first — profile, categories, reviews, core pages — then add a narrow ad campaign on two or three highest-intent terms inside a ten-mile radius. Narrow beats broad at small budgets every time.",

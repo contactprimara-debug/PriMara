@@ -332,6 +332,14 @@ export default function LocationPage({
           >
             {loc.h1}
           </h1>
+          <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", order: 0, marginBottom: "1.5rem" }}>
+            <Link prefetch={false} href="/book-a-call" data-cta="city-hero-book" style={{ display: "inline-flex", alignItems: "center", backgroundColor: "var(--ember-btn)", color: "#fff", fontWeight: 700, padding: "0 1.25rem", minHeight: "48px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
+              Book a free call
+            </Link>
+            <a href="tel:+15612912681" data-cta="city-hero-call" style={{ display: "inline-flex", alignItems: "center", border: "2px solid var(--wire)", color: "var(--chalk)", fontWeight: 600, padding: "0 1.25rem", minHeight: "48px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>
+              Call (561) 291-2681
+            </a>
+          </div>
           <p
             style={{
               color: "var(--ash)",
@@ -1111,7 +1119,7 @@ export default function LocationPage({
               fontSize: "1.0625rem",
             }}
           >
-            Get a free audit of your online presence — delivered in 3–5 business days.
+            Get a free audit of your online presence, with the first fixes we would make.
           </p>
           <div
             style={{
