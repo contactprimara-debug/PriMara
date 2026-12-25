@@ -86,7 +86,7 @@ export default function ReputationPage() {
       <nav aria-label="Breadcrumb" className="mx-auto max-w-content px-6 lg:px-8 py-4">
         <ol
           className="flex items-center gap-2 flex-wrap"
-          style={{ color: "var(--color-text-muted)", fontFamily: "var(--font-mono)", fontSize: "0.8rem" }}
+          style={{ color: "var(--ash)", fontFamily: "var(--font-mono)", fontSize: "0.8rem" }}
         >
           <li><Link prefetch={false} href="/" className="hover:underline">Home</Link></li>
           <li aria-hidden="true">›</li>
@@ -100,7 +100,7 @@ export default function ReputationPage() {
       <section className="mx-auto max-w-content px-6 lg:px-8 pt-4 sm:pt-8 pb-12" aria-labelledby="rep-h1">
         <div
           className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-white mb-6"
-          style={{ backgroundColor: "var(--color-success)", fontFamily: "var(--font-mono)", fontSize: "0.8rem" }}
+          style={{ backgroundColor: "#1f7a4d", fontFamily: "var(--font-mono)", fontSize: "0.8rem" }}
         >
           ✓ Now Accepting New Clients
         </div>
@@ -136,7 +136,7 @@ export default function ReputationPage() {
         </div>
         <p
           className="mt-6"
-          style={{ color: "var(--color-text-muted)", fontFamily: "var(--font-mono)", fontSize: "0.875rem" }}
+          style={{ color: "var(--ash)", fontFamily: "var(--font-mono)", fontSize: "0.875rem" }}
         >
           Liam Costello &amp; Gio LaRoche, Co-Founders · Primara
         </p>
@@ -151,10 +151,10 @@ export default function ReputationPage() {
           >
             What is physician reputation management?
           </h2>
-          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--ash)" }}>
             Physician reputation management is the ongoing work of keeping a doctor&rsquo;s public record accurate and answered: reviews, Google Business Profile, directory listings and bio. It means asking every patient for a review the same way, replying without revealing who was a patient, and correcting wrong details before patients see them.
           </p>
-          <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+          <p className="leading-relaxed mb-12" style={{ color: "var(--ash)" }}>
             Patients searching for a new doctor often read reviews before they call, and a practice with few, old or unanswered reviews may lose them to an office with a more current profile, even when the care is comparable.
           </p>
           <h2
@@ -163,12 +163,12 @@ export default function ReputationPage() {
           >
             What patients see before they call
           </h2>
-          <ul className="list-disc pl-5 space-y-2 leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+          <ul className="list-disc pl-5 space-y-2 leading-relaxed mb-4" style={{ color: "var(--ash)" }}>
             <li>The Google Business Profile: hours, phone number, rating, recent reviews and the practice&rsquo;s replies.</li>
             <li>Directory pages for each provider, such as Healthgrades, Zocdoc, WebMD and Yelp.</li>
             <li>The practice website and provider bios, which should agree with every listing.</li>
           </ul>
-          <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+          <p className="leading-relaxed mb-12" style={{ color: "var(--ash)" }}>
             Google says that <a href="https://support.google.com/business/answer/7091" rel="noopener noreferrer" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>more reviews and positive ratings can help local ranking</a>, and also that there is no way to request or pay for a better one.
           </p>
           <h2
@@ -177,7 +177,7 @@ export default function ReputationPage() {
           >
             How physician reputation management works
           </h2>
-          <ol className="list-decimal pl-5 space-y-2 leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+          <ol className="list-decimal pl-5 space-y-2 leading-relaxed mb-12" style={{ color: "var(--ash)" }}>
             <li>We search each provider and the practice name and record ratings, review counts, unanswered reviews and wrong details.</li>
             <li>We claim or correct the listings and flag duplicates.</li>
             <li>We set up one review request that every patient receives, with cards or a QR code for the front desk.</li>
@@ -190,10 +190,10 @@ export default function ReputationPage() {
           >
             What your practice gets
           </h2>
-          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--ash)" }}>
             A written audit of every profile, review request materials for the front desk, replies to reviews, a record of any review reported to Google and its outcome, and a monthly summary. The work includes:
           </p>
-          <ul className="mb-6 space-y-3" style={{ color: "var(--color-text-muted)" }}>
+          <ul className="mb-6 space-y-3" style={{ color: "var(--ash)" }}>
             {bullets.map((item) => (
               <li key={item} className="flex items-start gap-3">
                 <svg
@@ -216,7 +216,7 @@ export default function ReputationPage() {
               </li>
             ))}
           </ul>
-          <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+          <p className="leading-relaxed mb-12" style={{ color: "var(--ash)" }}>
             The goal is a review profile that accurately reflects the care your practice provides, and that gives prospective patients the confidence to call.
           </p>
           <h2
@@ -225,7 +225,7 @@ export default function ReputationPage() {
           >
             What we will not do
           </h2>
-          <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+          <p className="leading-relaxed mb-12" style={{ color: "var(--ash)" }}>
             We do not screen out unhappy patients, offer anything for a review, write reviews or promise to remove one. <a href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener noreferrer" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>Google&rsquo;s review policy</a> bars incentives and selectively asking for positive reviews, and reviews gathered that way can be removed.
           </p>
           <h2
@@ -234,10 +234,10 @@ export default function ReputationPage() {
           >
             When to consider reputation management
           </h2>
-          <p className="leading-relaxed " style={{ color: "var(--color-text-muted)" }}>
+          <p className="leading-relaxed " style={{ color: "var(--ash)" }}>
             It is worth doing when your reviews are old, few or unanswered, when a listing shows the wrong hours or phone number, when a provider who left is still listed, or when competing practices have a much fuller profile than yours.
           </p>
-          <p className="leading-relaxed mt-4" style={{ color: "var(--color-text-muted)" }}>
+          <p className="leading-relaxed mt-4" style={{ color: "var(--ash)" }}>
             Review work looks different by practice type, so the same approach is written up for <Link prefetch={false} href="/primary-care" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>primary care practices</Link> and <Link prefetch={false} href="/mental-health" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>mental health practices</Link>, alongside our <Link prefetch={false} href="/locations/review-generation-florida" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>review generation guide for Florida practices</Link>. The same review process, run in the market where our team is based, is described on our page for <Link prefetch={false} href="/locations/review-generation-west-palm-beach" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>review generation in West Palm Beach</Link>.
           </p>
         </div>
