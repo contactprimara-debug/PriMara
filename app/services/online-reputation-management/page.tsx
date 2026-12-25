@@ -147,14 +147,14 @@ export default function ReputationPage() {
         <div className="max-w-prose">
           <h2
             className="font-serif font-bold mb-4"
-            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)", animation: "none" }}
           >
             What is physician reputation management?
           </h2>
-          <p className="leading-relaxed mb-4" style={{ color: "var(--ash)" }}>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--ash)", animation: "none" }}>
             Physician reputation management is the ongoing work of keeping a doctor&rsquo;s public record accurate and answered: reviews, Google Business Profile, directory listings and bio. It means asking every patient for a review the same way, replying without revealing who was a patient, and correcting wrong details before patients see them.
           </p>
-          <p className="leading-relaxed mb-12" style={{ color: "var(--ash)" }}>
+          <p className="leading-relaxed mb-12" style={{ color: "var(--ash)", animation: "none" }}>
             Patients searching for a new doctor often read reviews before they call, and a practice with few, old or unanswered reviews may lose them to an office with a more current profile, even when the care is comparable.
           </p>
           <h2
