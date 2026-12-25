@@ -1204,7 +1204,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "If views are steady but calls fall, check that your phone number, hours and primary category are correct and that the call button works. If direction requests fall, check the address and map pin. If website clicks fall, confirm the website link still loads the right page. Our [monthly Business Profile maintenance checklist](/guides/monthly-google-business-profile-maintenance-checklist) lists the checks to run each month. To compare Google's own click numbers with what happens on your site, put a [UTM link on your profile's website button](/guides/utm-links-to-track-google-business-profile-and-directory-clicks-for-a-medical-practice) and check the source in Analytics. If the call count in the profile report looks low, compare it with taps on the website phone button, which our guide to [placing a click-to-call button on mobile pages](/guides/click-to-call-button-and-mobile-layout-for-a-medical-practice-website) explains how to count. Once you can read the call-tap number, compare it against your own phone log each week, a routine described in our guide to a [Google profile call-count and missed-call review](/guides/google-business-profile-call-history-and-missed-call-review-for-a-counseling-practice) for a counseling practice. When you also have a tracking number, the guide to [reading a monthly call report](/guides/reading-a-monthly-call-report-from-a-tracking-number-for-a-medical-practice-without-recordings-or-caller-names) shows how to compare its answered calls with the profile's call taps."
+      "text": "If views are steady but calls fall, check that your phone number, hours and primary category are correct and that the call button works. If direction requests fall, check the address and map pin. If website clicks fall, confirm the website link still loads the right page. Our [monthly Business Profile maintenance checklist](/guides/monthly-google-business-profile-maintenance-checklist) lists the checks to run each month. To compare Google's own click numbers with what happens on your site, put a [UTM link on your profile's website button](/guides/utm-links-to-track-google-business-profile-and-directory-clicks-for-a-medical-practice) and check the source in Analytics. If the call count in the profile report looks low, compare it with taps on the website phone button, which our guide to [placing a click-to-call button on mobile pages](/guides/click-to-call-button-and-mobile-layout-for-a-medical-practice-website) explains how to count. Once you can read the call-tap number, compare it against your own phone log each week, a routine described in our guide to a [Google profile call-count and missed-call review](/guides/google-business-profile-call-history-and-missed-call-review-for-a-counseling-practice) for a counseling practice. When you also have a tracking number, the guide to [reading a monthly call report](/guides/reading-a-monthly-call-report-from-a-tracking-number-for-a-medical-practice-without-recordings-or-caller-names) shows how to compare its answered calls with the profile's call taps. When this month is clearly behind the last one, follow [what to check when Google profile calls are down](/guides/google-business-profile-calls-down-from-last-month)."
     },
     {
       "type": "callout",
@@ -1983,7 +1983,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "You do not compete with every practice in your city. You compete with the ones that appear when your patients search. Looking at them shows what Google is currently rewarding in your area and where yours is thinner. It also shows what patients see when they compare you, which is often the more useful lesson."
+      "text": "You do not compete with every practice in your city. You compete with the ones that appear when your patients search. Looking at them shows what Google is currently rewarding in your area and where yours is thinner. It also shows what patients see when they compare you, which is often the more useful lesson. A common puzzle is [why a practice with fewer reviews ranks above yours](/guides/why-a-practice-with-fewer-reviews-outranks-yours), and the same side-by-side look helps answer it."
     },
     {
       "type": "p",
@@ -2067,7 +2067,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Choose two or three gaps you can close in the next month. Our guides on [running a local SEO audit](/guides/how-to-run-a-local-seo-audit-for-a-medical-practice) and [keyword research](/guides/keyword-research-for-a-medical-practice-seo-campaign) give you the next steps for the work itself."
+      "text": "Choose two or three gaps you can close in the next month. Our guides on [running a local SEO audit](/guides/how-to-run-a-local-seo-audit-for-a-medical-practice) and [keyword research](/guides/keyword-research-for-a-medical-practice-seo-campaign) give you the next steps for the work itself. When a rival profile name carries extra search words, check [how to respond to a competitor keyword-stuffing its name](/guides/competitor-adds-keywords-to-google-business-name) first."
     },
     {
       "type": "h2",

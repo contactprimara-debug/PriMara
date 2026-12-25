@@ -14,53 +14,42 @@ export const guidesPartFour: Guide[] = [
     title: "How Much Do Google Ads Cost for a Medical Practice?",
     metaTitle: "Google Ads Cost for a Medical Practice in Florida (2026)",
     metaDescription:
-      "Real Florida cost-per-click and monthly budget ranges for medical Google Ads, plus what drives the price. Call Primara at (561) 291-2681.",
+      "How to work out what Google Ads cost your medical practice: price per click, daily budget limits and cost per booked patient. (561) 291-2681.",
     answer:
-      "Google Ads for a Florida medical practice typically runs eight to thirty dollars per click, with most single-location practices spending fifteen hundred to five thousand dollars a month on media plus a management fee. The number that matters more than cost-per-click is cost per booked patient, which depends heavily on your landing page and phone tracking, not just the bid.",
+      "There is no single price. Each click is set by an auction that depends on your search terms, area, competitors and ad quality, and you choose the daily budget. Find your own estimate in Keyword Planner, then judge it by cost per booked patient from your ad reports and front desk log.",
     author: "Gio LaRoche",
     publishDate: "2026-09-23T09:00:00Z",
-    dateModified: "2026-11-04",
+    dateModified: "2026-12-24",
     readMinutes: 7,
     sections: [
       {
         type: "h2",
-        text: "Why healthcare clicks cost more than almost any other industry",
+        text: "What sets the price of a click",
       },
       {
         type: "p",
-        text: "Google Ads runs an auction, and every advertiser bidding on a keyword like \"urgent care near me\" or \"med spa Botox\" is bidding against personal injury attorneys, hospital systems, and national telehealth brands with enormous budgets. That competition, combined with the high lifetime value of a new patient, pushes healthcare cost-per-click well above retail or local services. It is not a sign the platform is broken for you — it reflects what a new patient is actually worth to the businesses bidding against you.",
+        text: "Google Ads runs an auction for each search. A practice bidding on a phrase such as urgent care near me may be up against hospital systems, national brands and other local offices, and Google says the actual price of a click depends on ad quality, your bid, how competitive the auction is and the context of the search. Who competes with you, and how hard, differs by town and specialty.",
       },
       {
         type: "h2",
-        text: "2026 cost-per-click ranges we see in Florida",
+        text: "How to find the cost per click in your own market",
       },
-      {
-        type: "table",
-        headers: ["Specialty", "Typical CPC range"],
-        rows: [
-          ["Primary care / family medicine", "$6–$16"],
-          ["Urgent care", "$8–$20"],
-          ["Dental", "$10–$25"],
-          ["Med spa / aesthetics", "$12–$35"],
-          ["Mental health / therapy", "$15–$40"],
-          ["Concierge / DPC", "$20–$45"],
-        ],
-      },
+      { type: "ol", items: ["In your Google Ads account, open Keyword Planner and enter the searches a patient would use for your services.", "Set the location to the area your patients really travel from, not the whole state.", "Read the estimated cost range and monthly searches for each phrase, and treat them as estimates, not a quote.", "Once ads run, replace the estimate with the average cost per click from your own campaign report."] },
       {
         type: "p",
-        text: "These ranges move with your county. Miami-Dade, Broward, and Palm Beach run near the top of each band because of the sheer number of competing practices; Treasure Coast and North Florida markets often sit twenty to thirty percent lower for the same specialty. Branded searches for your own practice name cost a fraction of these numbers and should almost always be part of the plan, since a competitor can otherwise bid on your name. Before setting a budget, compare channels in [local pack vs organic results vs Google Ads for a medical practice](/guides/local-pack-vs-organic-results-vs-google-ads-for-a-medical-practice). Some practices also ask about Google's pay-per-lead [Local Services Ads](/guides/local-services-ads-for-a-medical-practice-eligibility-and-what-to-expect), which depend on whether Google offers your specialty in your area.",
+        text: "Estimates move with the area and the phrase, so run them separately for each office. Keyword Planner asks for a completed account setup, including billing details, before it shows these figures. Check what a search for your own practice name costs and whether anyone else is bidding on it. Before setting a budget, compare channels in [local pack vs organic results vs Google Ads for a medical practice](/guides/local-pack-vs-organic-results-vs-google-ads-for-a-medical-practice). Some practices also ask about Google's pay-per-lead [Local Services Ads](/guides/local-services-ads-for-a-medical-practice-eligibility-and-what-to-expect), which depend on whether Google offers your specialty in your area.",
       },
       {
         type: "h2",
-        text: "What a realistic monthly budget looks like",
+        text: "How to set a monthly budget",
       },
       {
         type: "ul",
         items: [
-          "Media spend (what Google actually keeps): most single-location Florida practices run $1,000–$4,000/mo to generate a meaningful, consistent lead volume. Below about $800/mo the algorithm rarely gets enough data per week to optimize well.",
-          "Management fee: agencies typically charge 10–20% of media spend or a flat $500–$1,500/mo, whichever is larger at small budgets.",
-          "Landing page and tracking: a one-time build of $1,500–$4,000 if you do not already have a page built to convert paid traffic, separate from your main service pages.",
-          "Call tracking: usually $20–$60/mo for a dynamic number pool, and it is the single most common missing piece — without it you are optimizing bids on guesses.",
+          "Pick a daily budget you can afford to spend while learning. Google says to multiply it by 30.4 to get the monthly figure.",
+          "Expect uneven days: actual daily spend can be up to twice the daily budget, while the month is capped at 30.4 times it.",
+          "List the other costs separately, in writing: any management fee, any landing page work and any call tracking.",
+          "Set the date when you will judge the result, and what number would make you raise, hold or stop.",
         ],
       },
       {
@@ -69,7 +58,7 @@ export const guidesPartFour: Guide[] = [
       },
       {
         type: "p",
-        text: "A fourteen-dollar click that converts at eight percent beats a six-dollar click that converts at one percent. The number to actually track is cost per booked appointment, and you cannot see it without tying the ad campaign to a phone call and a form fill, not just a click. This is where most in-house attempts at Google Ads for a practice quietly fail: the ad account shows clicks and impressions, nobody connects them to what happened after the phone rang. Whichever route you choose, ask to see [dated case studies](/case-studies) from practices like yours, and read the part that lists what has not worked yet. In our [Visibility Package](/packages/visibility), management is priced separately from ad spend, and you pay Google directly for the clicks.",
+        text: "A dearer click that often turns into a booked visit can cost less per patient than a cheap one that rarely does. Divide the month's ad spend and fees by the booked first visits that came from ads. The number to actually track is cost per booked appointment, and you cannot see it without tying the ad campaign to a phone call and a form fill, not just a click. This is where most in-house attempts at Google Ads for a practice quietly fail: the ad account shows clicks and impressions, nobody connects them to what happened after the phone rang. Whichever route you choose, ask to see [dated case studies](/case-studies) from practices like yours, and read the part that lists what has not worked yet. In our [Visibility Package](/packages/visibility), management is priced separately from ad spend, and you pay Google directly for the clicks.",
       },
       {
         type: "h2",
@@ -85,7 +74,7 @@ export const guidesPartFour: Guide[] = [
       },
       {
         type: "p",
-        text: "Google restricts or requires certification for ads related to certain healthcare content, including telehealth, prescription drugs, and some mental health services, and personalized advertising is limited on sensitive health categories. Building a campaign without accounting for these restrictions is the most common reason a healthcare ad account gets disapproved mid-launch, which stalls a new campaign for days while it is resolved.",
+        text: "Google restricts or requires certification for ads related to certain healthcare content, including telehealth, prescription drugs, and some mental health services, and personalized advertising is limited on sensitive health categories. Read the healthcare policy for your service before writing ads, because an ad that breaks it can be disapproved and a certification can take time to obtain.",
       },
       {
         type: "callout",
@@ -97,27 +86,24 @@ export const guidesPartFour: Guide[] = [
       },
       {
         type: "p",
-        text: "Ads produce calls within days; SEO takes months but does not stop the moment you stop paying. For a new practice or a location launch, Ads carries the first two to three quarters of demand while organic and the Google Business Profile mature underneath it. For an established practice with a strong map pack presence already, Ads is usually best used narrowly — a specific new service line, or filling appointment gaps in a slow week — rather than as the primary channel. A counseling practice with a small budget should fix the free foundations first, as laid out in [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice).",
+        text: "Ads can show as soon as a campaign is approved and stop when you pause it, while unpaid search takes longer and does not charge per click. A new office often uses ads while its profile and pages are still young. For an established practice with a strong map pack presence already, Ads is usually best used narrowly — a specific new service line, or filling appointment gaps in a slow week — rather than as the primary channel. A counseling practice with a small budget should fix the free foundations first, as laid out in [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice). Before switching a campaign off, read [what happens to calls when you pause Google Ads](/guides/what-happens-to-calls-when-you-pause-google-ads) so the gap is expected.",
       },
       {
         "type": "p",
-        "text": "To put an ad budget next to results, divide the spend by first visits as shown in [how to work out the cost per new patient](/guides/cost-per-new-patient-for-a-primary-care-practice), and see [Google Ads for medical practices](/services/google-ads) for how we set up a primary care campaign."
+        "text": "To put an ad budget next to results, divide the spend by first visits as shown in [how to work out the cost per new patient](/guides/cost-per-new-patient-for-a-primary-care-practice), and see [Google Ads for medical practices](/services/google-ads) for how we set up a primary care campaign. If clicks arrive but the phone stays quiet, work through [the checklist for ads with clicks but no calls](/guides/google-ads-clicks-but-no-calls-medical-practice) before raising the budget."
       }
     ],
     faqs: [
+      { q: "How much should a medical practice budget for Google Ads per month?", a: "Choose a daily amount you can afford to spend while learning, then multiply by 30.4 for the month. Google lets you change it at any time. After several weeks, compare cost per booked first visit with what a new patient is worth to you and adjust." },
       {
-        q: "How much should a medical practice budget for Google Ads per month?",
-        a: "Most single-location Florida practices need $1,000–$4,000 a month in media spend to get consistent lead volume, plus a management fee of 10–20% of that spend. Multi-location practices scale roughly with location count, though shared branded-search budget means it is not a straight multiple.",
-      },
-      {
-        q: "Why is cost-per-click so much higher for healthcare than other industries?",
-        a: "Healthcare keywords are bid on by a wide field of high-value advertisers — attorneys, hospital systems, national telehealth brands — and the lifetime value of a new patient is high, so the auction price rises to match. It reflects competition and patient value, not a platform problem specific to your account.",
+        q: "Why does a click for a medical search cost what it does?",
+        a: "The price comes from an auction. More or stronger competitors for the same search, a higher bid needed to clear the ranking threshold and weaker ad quality can all raise it. Compare your own search terms and locations in Keyword Planner instead of relying on an industry average.",
       },
       {
         q: "Does a higher bid guarantee a better ad position?",
         a: "No. Google's ad rank combines your bid with Quality Score — expected click-through rate, ad relevance, and landing page experience. A well-built, fast, relevant landing page can outrank a higher bidder with a weak page, and pay less per click doing it.",
       },
-      { q: "Can I run Google Ads for mental health or telehealth services?", a: "Yes, but both categories carry extra restrictions and in some cases certification requirements under Google's healthcare and medicines policy. Campaigns built without accounting for this are the most common cause of a healthcare account getting disapproved shortly after launch. We put this in writing before you commit to anything, so there are no surprises later." },
+      { q: "Can I run Google Ads for mental health or telehealth services?", a: "Yes, but both categories carry extra restrictions and in some cases certification requirements under Google's healthcare and medicines policy. Check the policy for your exact service and location before you launch. We put this in writing before you commit to anything, so there are no surprises later." },
       {
         q: "How do I know if my Google Ads spend is actually working?",
         a: "Track cost per booked appointment, not cost per click. That requires connecting ad clicks to phone calls (via a tracked number) and form submissions (via a conversion action), then following those through to an actual booked visit — not just watching the ads dashboard in isolation.",
@@ -126,9 +112,11 @@ export const guidesPartFour: Guide[] = [
     citations: [
       {
         publisher: "Google Ads Help",
-        label: "How the Ads auction works",
+        label: "Actual cost-per-click definition",
         href: "https://support.google.com/google-ads/answer/6297?hl=en",
       },
+      { publisher: "Google Ads Help", label: "Use Keyword Planner", href: "https://support.google.com/google-ads/answer/7337243" },
+      { publisher: "Google Ads Help", label: "Set an average daily budget", href: "https://support.google.com/google-ads/answer/1704424" },
       {
         publisher: "Google Ads Help",
         label: "Healthcare and medicines advertising policy",

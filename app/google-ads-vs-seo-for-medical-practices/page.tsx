@@ -37,7 +37,7 @@ export default function Page() {
         {
           heading: "How each one brings in patients",
           paragraphs: [
-            <>With <Link prefetch={false} href="/services/google-ads" style={a}>Google Ads</Link>, you bid to appear at the top of the results for chosen searches, and you pay when someone clicks. It can start sending visitors soon after launch, and you control the searches, the area and the schedule. When the budget stops, the visits stop.</>,
+            <>With <Link prefetch={false} href="/services/google-ads" style={a}>Google Ads</Link>, you bid to appear at the top of the results for chosen searches, and you pay when someone clicks. It can start sending visitors soon after launch, and you control the searches, the area and the schedule. When the budget stops, the visits stop, and <Link prefetch={false} href="/guides/what-happens-to-calls-when-you-pause-google-ads" style={a}>what happens to calls when you pause Google Ads</Link> shows how to plan that gap.</>,
             <>With <Link prefetch={false} href="/services/seo" style={a}>SEO</Link>, you improve how Google reads your profile and your site so your practice appears in the map and organic results without paying per click. It takes longer to show results, but the work keeps paying after it is done, as long as you keep it current.</>,
           ],
         },
@@ -45,6 +45,7 @@ export default function Page() {
           heading: "Which fits which practice",
           paragraphs: [
             "Ads fit best when you have open appointments to fill soon, a website and phone number that already turn visitors into calls, and a service patients search for directly. SEO fits best when you want steady calls that do not depend on a budget, and when your profile and site have gaps that cost you calls today.",
+            <>If a campaign is already live and the phone stays quiet, run the check for <Link prefetch={false} href="/guides/google-ads-clicks-but-no-calls-medical-practice" style={a}>Google Ads clicks but no calls</Link> before you change channels.</>,
             <>For therapy practices, many searchers compare several local providers, so a strong profile and good reviews carry weight; see <Link prefetch={false} href="/blog/psychology-today-vs-google-seo-for-therapists" style={a}>Psychology Today vs Google SEO for therapists</Link>. For medical practices, insurance and location questions decide a lot, which is why <Link prefetch={false} href="/seo-for-doctors" style={a}>SEO for doctors</Link> puts those answers high on the page.</>,
             <>Whichever channel you pick, count what it produces: <Link prefetch={false} href="/guides/cost-per-new-patient-for-a-primary-care-practice" style={a}>how to work out the cost per new patient</Link> shows how to compare ad spend and SEO fees against first visits, and a therapy practice can read <Link prefetch={false} href="/guides/seo-vs-google-ads-for-a-therapy-practice" style={a}>SEO versus Google Ads for a therapy practice</Link> for the counseling version of this comparison.</>,
           ],

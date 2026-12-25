@@ -713,7 +713,7 @@ export const guidesPartThirtyFive: Guide[] = [
       ),
       h2("If you already have a stuffed name"),
       p(
-        "Change it back to the real name yourself, in the profile, rather than waiting for a competitor to report it. Then check that the profile still shows correctly and that no suggested edits are pending, as covered in [handling suggested edits](/guides/how-to-handle-google-business-profile-suggested-edits). If the profile has already been suspended, work through [fixing a suspended Google Business Profile](/guides/fix-a-suspended-google-business-profile). Choose categories carefully instead, as set out in the [categories guide](/guides/choosing-google-business-profile-categories-for-a-medical-practice), because categories are the legitimate way to tell Google what you do."
+        "Change it back to the real name yourself, in the profile, rather than waiting for a competitor to report it. Then check that the profile still shows correctly and that no suggested edits are pending, as covered in [handling suggested edits](/guides/how-to-handle-google-business-profile-suggested-edits). If the profile has already been suspended, work through [fixing a suspended Google Business Profile](/guides/fix-a-suspended-google-business-profile). Choose categories carefully instead, as set out in the [categories guide](/guides/choosing-google-business-profile-categories-for-a-medical-practice), because categories are the legitimate way to tell Google what you do. If the stuffed name belongs to a rival, see [what to do when a competitor adds keywords to its Google name](/guides/competitor-adds-keywords-to-google-business-name)."
       ),
       h2("A quick audit you can do today"),
       ol(

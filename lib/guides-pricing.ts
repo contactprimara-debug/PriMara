@@ -92,7 +92,7 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "p",
-        text: "Take the project if your site is genuinely broken, you have in-house help to keep things moving afterwards, and your market is not crowded. Take the retainer if map pack position is where your patients come from, because rankings decay. Reviews age, competitors post, Google changes how it weighs categories. A build with nobody maintaining it slides back within a few quarters. For what to expect on timing, see [how long local SEO takes for medical practices](/blog/how-long-does-local-seo-take-for-medical-practices).",
+        text: "Take the project if your site is genuinely broken, you have in-house help to keep things moving afterwards, and your market is not crowded. Take the retainer if map pack position is where your patients come from, because rankings decay. Reviews age, competitors post, Google changes how it weighs categories. A build with nobody maintaining it slides back within a few quarters. For what to expect on timing, see [how long local SEO takes for medical practices](/blog/how-long-does-local-seo-take-for-medical-practices). Comparing this fee with ad spend is easier once you know [what happens to calls when the ads are paused](/guides/what-happens-to-calls-when-you-pause-google-ads).",
       },
       {
         type: "h2",
@@ -424,12 +424,15 @@ export const guidesPartOne: Guide[] = [
     metaDescription:
       "Which fills a caseload faster, and which costs less over a year. A straight comparison of SEO and Google Ads for Florida therapy practices. (561) 291-2681",
     answer:
-      "Google Ads fills a caseload faster and local SEO costs less over time. If you need clients this month and can spend at least one thousand dollars in media, start with ads. If you can wait four to six months and want the channel to keep working after you stop paying, start with local SEO and a Google Business Profile.",
+      "Google Ads can bring inquiries sooner, while local SEO takes longer and keeps working without a charge per click. If you need clients now and someone can answer the phone, test a small ad campaign. If you can wait, start with your Google Business Profile and pages, then compare cost per intake from your own records.",
     author: "Gio LaRoche",
     publishDate: "2026-09-21T09:00:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2026-12-24",
     readMinutes: 6,
     sections: [
+      {"type": "h2", "text": "Google Ads vs SEO for therapy practices, by situation"},
+      {"type": "p", "text": "The answer depends less on the channel than on what your calendar looks like right now. Find the row that sounds like you."},
+      {"type": "table", "headers": ["Your situation", "Where to start"], "rows": [["Just opened, many open hours", "Set up the Google profile and core pages, and add a small ad campaign for the first months"], ["A few open slots in one service", "A narrow campaign for that service while its page is written"], ["Waitlist in most services", "No ads; keep the profile and pages accurate"], ["Phone rings but people do not book", "Neither yet; fix how calls are answered and followed up"], ["No way to count calls by source", "Set up call and form tracking before spending on either"]]},
       {
         type: "h2",
         text: "The comparison in one table",
@@ -438,9 +441,9 @@ export const guidesPartOne: Guide[] = [
         type: "table",
         headers: ["Factor", "How the two compare"],
         rows: [
-          ["Time to first client", "Ads: days. SEO: sixty days for profile-driven calls, four to six months for content."],
-          ["Monthly cost in Florida", "Ads: $600–$3,000 media plus management. SEO: $800–$5,000 depending on practice size."],
-          ["Cost per intake", "Ads: commonly $80–$250 for therapy terms. SEO: falls over time, often under $50 once ranking."],
+          ["Time to first client", "Ads: soon after a campaign is approved. SEO: months, with no fixed date."],
+          ["What you pay for", "Ads: each click, plus any management fee. SEO: the work on the profile and pages."],
+          ["Cost per intake", "Ads: spend from your ad reports divided by intakes from ads. SEO: fees and staff time divided by intakes from unpaid search and the profile."],
           ["What happens when you stop", "Ads: calls stop the same day. SEO: rankings decay over quarters, not days."],
           ["Who it reaches", "Ads: people searching right now. SEO: the same people, plus everyone comparing later."],
           ["Control", "Ads: precise — budget, geography, hours, keyword. SEO: indirect, you influence rather than set."],
@@ -468,7 +471,7 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "p",
-        text: "The Google Business Profile compounds this. For any search with local intent, Google shows a three-result map pack above everything else. Getting into it is largely a function of correct categories, proximity, and review velocity — all three of which are work, not spend. Setup specifics for therapists are in [Google Business Profile for mental health therapists](/blog/google-business-profile-for-mental-health-therapists). Search traffic for a focus such as anxiety usually lands on a dedicated [anxiety, trauma or couples page](/guides/specialty-pages-for-a-therapy-practice-anxiety-trauma-couples-without-clinical-claims), which is why each specialty deserves its own honest page. If words like impression or ranking come up in either option, a [plain glossary of website and Google terms](/guides/plain-glossary-of-website-and-google-terms-for-a-practice-owner-meeting-a-marketing-vendor-for-the-first-time) defines each in one sentence.",
+        text: "The Google Business Profile compounds this. For any search with local intent, Google shows a three-result map pack above everything else. Getting into it is largely a function of correct categories, proximity, and review velocity — all three of which are work, not spend. Setup specifics for therapists are in [Google Business Profile for mental health therapists](/blog/google-business-profile-for-mental-health-therapists). Search traffic for a focus such as anxiety usually lands on a dedicated [anxiety, trauma or couples page](/guides/specialty-pages-for-a-therapy-practice-anxiety-trauma-couples-without-clinical-claims), which is why each specialty deserves its own honest page. If words like impression or ranking come up in either option, a [plain glossary of website and Google terms](/guides/plain-glossary-of-website-and-google-terms-for-a-practice-owner-meeting-a-marketing-vendor-for-the-first-time) defines each in one sentence. Owners weighing a pause can also see [what stops and what stays when Google Ads are paused](/guides/what-happens-to-calls-when-you-pause-google-ads).",
       },
       {
         type: "h2",
@@ -477,8 +480,8 @@ export const guidesPartOne: Guide[] = [
       {
         type: "ol",
         items: [
-          "Do you need clients within thirty days? If yes, ads. Nothing else moves that fast.",
-          "Can you sustain at least a thousand dollars a month in media for three months? Ads below that in a Florida metro rarely gather enough data to optimize, and you end up paying for a learning phase you never finish.",
+          "Do you need clients in the next few weeks? If yes, test ads, because unpaid work rarely moves that fast.",
+          "Can you keep a budget running long enough to judge it? Set the amount you can afford to lose while learning, and check your ad reports and intake count every week.",
           "Will you still be in this practice in two years? If yes, fund SEO regardless of what you do about ads, because it is the only one of the two that accrues.",
         ],
       },
@@ -488,7 +491,7 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "p",
-        text: "Most therapy practices should not choose. The workable order is: fix the Google Business Profile first because it is free and it is the highest-leverage hour you will spend; publish the six to ten pages that describe what you really treat; then, if the caseload still has gaps, run a tightly geo-fenced ad campaign on your highest-intent terms while the organic work matures. Twelve months in, the ads become optional rather than load-bearing. Visitors who click an ad or a search result are often not ready to book, so offer a low-pressure [free consultation call page](/guides/free-consultation-call-page-for-a-therapy-practice-what-to-say-and-what-to-avoid) that explains exactly what the call is. Whichever channel brings couples to the website, they land best on a page like our [couples counseling page for a counseling practice](/guides/couples-counseling-page-for-a-counseling-practice-without-clinical-claims), which describes the format instead of the outcome. Practices that want both channels can see how they fit together in our [Visibility Package for Google Ads management](/packages/visibility), where ads begin once the profile and pages are ready. If the budget is small, the order of spending matters more than the split, which is the point of our guide to [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice). When the schedule is full, the paid half is the first part to pause, and [what to pause in marketing when a counseling practice has a waitlist](/guides/what-to-pause-in-marketing-when-a-counseling-practice-has-a-full-caseload-and-a-waitlist) explains what to keep running.",
+        text: "Most therapy practices should not choose. The workable order is: fix the Google Business Profile first because it is free and it is the highest-leverage hour you will spend; publish the six to ten pages that describe what you really treat; then, if the caseload still has gaps, run a tightly geo-fenced ad campaign on your highest-intent terms while the organic work matures. Twelve months in, the ads become optional rather than load-bearing. Visitors who click an ad or a search result are often not ready to book, so offer a low-pressure [free consultation call page](/guides/free-consultation-call-page-for-a-therapy-practice-what-to-say-and-what-to-avoid) that explains exactly what the call is. Whichever channel brings couples to the website, they land best on a page like our [couples counseling page for a counseling practice](/guides/couples-counseling-page-for-a-counseling-practice-without-clinical-claims), which describes the format instead of the outcome. Practices that want both channels can see how they fit together in our [Visibility Package for Google Ads management](/packages/visibility), where ads begin once the profile and pages are ready. If the budget is small, the order of spending matters more than the split, which is the point of our guide to [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice). When the schedule is full, the paid half is the first part to pause, and [what to pause in marketing when a counseling practice has a waitlist](/guides/what-to-pause-in-marketing-when-a-counseling-practice-has-a-full-caseload-and-a-waitlist) explains what to keep running. When ads are live and the phone is silent, use [this check for Google Ads clicks without calls](/guides/google-ads-clicks-but-no-calls-medical-practice).",
       },
       {
         type: "callout",
@@ -509,16 +512,17 @@ export const guidesPartOne: Guide[] = [
       },
     ],
     faqs: [
+      {"q": "Is Google Ads or SEO better for a therapy practice?", "a": "Neither is better in general. Ads suit a practice with open hours that need filling soon and someone to answer the phone. SEO suits one that wants steady calls over months. Most owners fix the profile and pages first, then add ads only where the calendar is still empty."},
       {
         q: "Which is cheaper for a therapy practice, SEO or Google Ads?",
-        a: "Over a twelve-month horizon, SEO. Ads cost roughly eighty to two hundred fifty dollars per booked intake for therapy terms in Florida and that cost does not fall much. SEO costs more than it returns for the first four to six months and then keeps producing at a declining effective cost per intake.",
+        a: "It depends on your market, so measure both the same way. Divide ad spend and any management fee by the intakes that came from ads. Divide SEO fees and staff time by the intakes from unpaid search and your profile. Compare over the same months, using your intake log.",
       },
       {
         q: "Can therapists run Google Ads legally?",
         a: "Yes. You may bid on what people search. What you may not do is target or remarket to people based on inferred mental health status — Google's personalized advertising policy restricts that — and you should not send anything that links an individual to a health interest into an ad platform.",
       },
-      { q: "How much should a therapy practice budget for Google Ads?", a: "At least a thousand dollars a month in media for a Florida metro, plus management. Below that, campaigns rarely collect enough conversion data to optimize and you pay a premium for every click without ever exiting the learning phase. Every engagement gets a monthly report so you can see exactly what changed and why." },
-      { q: "How long does SEO take for a therapy practice?", a: "Google Business Profile work typically produces calls within thirty to sixty days. Content-driven rankings for modality and insurance searches take four to six months. A full caseload from organic alone is usually a two-to-three-quarter project. This is one of the items we walk through personally with every new practice." },
+      { q: "How much should a therapy practice budget for Google Ads?", a: "Start with an amount you can afford to spend while learning, not a figure borrowed from someone else. Keep the area and the searches narrow, then read cost per intake from your own ad reports and intake log after several weeks before raising or stopping it." },
+      { q: "How long does SEO take for a therapy practice?", a: "There is no date anyone can honestly promise. Google says a new or recently verified profile can take up to 30 days to show consistently, and ranking takes longer. Watch profile calls, search terms and intakes month by month to see whether the work is moving." },
       {
         q: "Can I run both at once on a small budget?",
         a: "Yes, and it is usually right. Put the free and cheap work first — profile, categories, reviews, core pages — then add a narrow ad campaign on two or three highest-intent terms inside a ten-mile radius. Narrow beats broad at small budgets every time.",
@@ -535,6 +539,7 @@ export const guidesPartOne: Guide[] = [
         label: "Improve your local ranking on Google",
         href: "https://support.google.com/business/answer/7091",
       },
+      { publisher: "Google Business Profile Help", label: "Add or claim your Business Profile", href: "https://support.google.com/business/answer/2911778" },
       {
         publisher: "U.S. Dept. of Health & Human Services, OCR",
         label: "Use of online tracking technologies by HIPAA covered entities",

@@ -144,7 +144,7 @@ export const guidesPartForty1: Guide[] = [
         "Search your practice name on a phone, then search a plain request such as primary care near your address. Look at the profile card. Confirm it shows your hours, your phone number and your website, and that no banner says the profile is suspended or needs verification. A profile that was suspended or disabled stops sending calls and direction requests at once, and Google publishes the steps for fixing it."
       ),
       p(
-        "Also glance at the reviews. If the count or the star rating moved, our page on [what to check when Google reviews disappear](/guides/google-reviews-disappeared-or-review-count-dropped-on-a-medical-practice-profile-what-to-check) explains the usual reasons, none of which require panic."
+        "Also glance at the reviews. If the count or the star rating moved, our page on [what to check when Google reviews disappear](/guides/google-reviews-disappeared-or-review-count-dropped-on-a-medical-practice-profile-what-to-check) explains the usual reasons, none of which require panic. If the fall is in profile calls only, use [the check for Google Business Profile calls down month on month](/guides/google-business-profile-calls-down-from-last-month)."
       ),
       h2("Minutes 30 to 45: match what you see to the likely cause"),
       p(

@@ -303,7 +303,7 @@ export const guidesPartForty4: Guide[] = [
       ),
       h3("What to write down"),
       p(
-        "Record three things for each check: the date, what you saw, and what you changed or asked someone to change. Keep it in the same place as your [monthly profile checklist](/guides/monthly-google-business-profile-maintenance-checklist), so the next provider's onboarding starts from a known routine."
+        "Record three things for each check: the date, what you saw, and what you changed or asked someone to change. Keep it in the same place as your [monthly profile checklist](/guides/monthly-google-business-profile-maintenance-checklist), so the next provider's onboarding starts from a known routine. With the listings confirmed, turn to [filling a new provider's open schedule](/guides/filling-a-new-providers-schedule-primary-care) and count bookings by source."
       ),
       h2("What not to put on the page"),
       p(

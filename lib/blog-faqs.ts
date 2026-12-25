@@ -10,6 +10,7 @@ export interface BlogFaq {
 
 export const blogFaqs: Record<string, BlogFaq[]> = {
   "why-your-medical-practice-isnt-showing-up-on-google-maps": [
+      {"q": "How long after verification will my practice show on Maps?", "a": "Google says it can take up to 30 days for a new or recently verified profile to show up consistently in search results. Inside that window, search the exact practice name and city and check the profile for notices. After it, contact Google Business Profile support."},
     {
       q: "Why doesn't my medical practice show up on Google Maps?",
       a: "Usually one or more of five fixable gaps: the profile is unclaimed or unverified, the categories are thin or wrong, new reviews have stopped arriving, your name, address and phone number differ across directories, or the website sends no local signals. Check them in that order, because an unverified profile blocks everything else.",
@@ -32,28 +33,29 @@ export const blogFaqs: Record<string, BlogFaq[]> = {
     },
   ],
   "gbp-categories-for-primary-care-doctors": [
-    {
-      q: "How many categories can a primary care practice have on Google?",
-      a: "Google allows ten categories on a Business Profile: one primary and up to nine additional. Many independent practices use only one or two. Fill the slots that honestly describe what you offer, and leave the rest empty rather than adding categories for services you do not provide.",
-    },
-    {
-      q: "Which category should be the primary one for a family practice?",
-      a: "For a general family medicine practice, Family Medicine Physician is the usual primary choice. An internal medicine practice would lead with Internist or Internal Medicine Physician. Broad categories like Doctor or Medical Clinic work better as secondary categories because they do not tell Google your specialty.",
-    },
-    {
-      q: "Can I add a category for a service I only offer occasionally?",
-      a: "Only if it is a real, regular service your website and patients would recognize. Google compares categories against your website, reviews and third-party sources, and a mismatch can lead to a profile review or suspension. When in doubt, leave the category off.",
-    },
-    {
-      q: "How do I change my categories?",
-      a: "Sign in at business.google.com with the account that owns the profile, choose Edit profile, then Business category. Set the primary category first, add each additional category one at a time and save. Google may take a day or two to show the update in search.",
-    },
-    {
-      q: "Do categories alone get a practice into the map pack?",
-      a: "No. Categories are the foundation, because they tell Google which searches your practice matches. Reviews, website content, citation consistency and distance to the searcher all affect position too. Treat correct categories as table stakes and the starting point rather than a guarantee of ranking.",
-    },
-  ],
+  {
+    "q": "How many categories can a primary care practice have on Google?",
+    "a": "Google lets you select a primary category and up to nine more. That is the limit, not a goal. Its guidelines ask for the fewest categories that describe the core business, as specific as possible, so most offices should stop as soon as the practice is accurately described."
+  },
+  {
+    "q": "Which category should be the primary one for a family practice?",
+    "a": "Choose the most specific option Google offers for what the practice mainly is, such as its family medicine or internal medicine choice. Type the specialty into the category field and read the list, because available categories change. Broad labels tell patients and Google much less."
+  },
+  {
+    "q": "Can I add a category for a service I only offer occasionally?",
+    "a": "Leave it off. Google asks you not to use categories as keywords or to describe features, and to pick ones that say what the business is. List an occasional service in your services section and on your website instead, where it can be explained accurately."
+  },
+  {
+    "q": "How do I change my categories?",
+    "a": "Sign in with the account that manages the profile, open Edit profile and choose the business category field. Set the primary category, adjust any additional ones and save. Note the date and the previous setting so you can compare results and undo a mistake."
+  },
+  {
+    "q": "Do categories alone get a practice into the map pack?",
+    "a": "No. Google describes local results as mainly based on relevance, distance and popularity. Accurate categories help with relevance. Where the searcher is standing, how well known the practice is, reviews and complete information also affect the order, and no setting guarantees a position."
+  }
+],
   "how-many-google-reviews-does-a-medical-practice-need": [
+      {"q": "Does Google require a minimum number of reviews?", "a": "Google does not publish one. Its help page on local ranking says more reviews and positive ratings can help, alongside relevance, distance and popularity. Compare your total and recent pace with the profiles that appear for your own searches, then aim for steady, honest growth."},
     {
       q: "How many Google reviews does a medical practice need?",
       a: "There is no fixed number. What matters is how your reviews compare to the practices already showing in the map pack for your search, and how steadily new ones arrive. Look at the top three listings in your area, note their totals and how recent their reviews are, and use that as your benchmark.",
@@ -76,13 +78,14 @@ export const blogFaqs: Record<string, BlogFaq[]> = {
     },
   ],
   "psychology-today-vs-google-seo-for-therapists": [
+      {"q": "Can a therapist fill a practice without any directory listing?", "a": "Some do, through referrals, a Google Business Profile and a website with a page for each service, but it takes time to build and there is no guaranteed pace. Keeping a listing while those sources start producing, then measuring which ones bring inquiries, is the lower risk path."},
     {
       q: "Is Psychology Today worth it for a private practice therapist?",
       a: "It can be a useful bridge early on, since a listing can produce inquiries quickly. The tradeoff is that you are renting space on someone else's site, and the listing stops working when you stop paying. Many therapists use it while they build a website and Google presence they own.",
     },
     {
       q: "What does a Psychology Today listing cost?",
-      a: "The post prices the directory listing at roughly $29.95 per month, about $360 per year, but check Psychology Today's current pricing before you budget, since vendors change rates. The larger cost is structural: the authority you build belongs to their domain, not yours.",
+      a: "Psychology Today's sign-up page listed $29.95 per month on December 24, 2026, about $360 per year, but check Psychology Today's current pricing before you budget, since vendors change rates. The larger cost is structural: the authority you build belongs to their domain, not yours.",
     },
     {
       q: "Do I have to choose between Psychology Today and Google SEO?",

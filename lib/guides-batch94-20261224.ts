@@ -1,0 +1,387 @@
+// -- Guides batch 94 - 2026-12-24 (page factory, batch 2) --
+// Guides for a primary care or counseling practice owner. Sources fetched and read on 2026-12-24:
+// Google Business Profile Help (local ranking, guidelines, verification, adding a profile, performance,
+// reviews, suspended profiles), Google Maps Help (report a business), Google Ads Help (pausing, call assets,
+// call conversion tracking, search terms report, reported calls), Google Search Central (do you need an SEO).
+
+import type { Guide, GuideSection } from "@/lib/guides";
+
+const h2 = (text: string): GuideSection => ({ type: "h2", text });
+const h3 = (text: string): GuideSection => ({ type: "h3", text });
+const p = (text: string): GuideSection => ({ type: "p", text });
+const ul = (...items: string[]): GuideSection => ({ type: "ul", items });
+const ol = (...items: string[]): GuideSection => ({ type: "ol", items });
+const table = (headers: [string, string], ...rows: [string, string][]): GuideSection => ({ type: "table", headers, rows });
+
+const g = (slug: string, label: string, description: string) => ({ href: `/guides/${slug}`, label, description });
+
+const AUTHOR = "Gio LaRoche" as const;
+const PUB = "2026-12-24T15:00:00Z";
+const MOD = "2026-12-24";
+
+const gbp = (id: string, label: string) => ({ publisher: "Google Business Profile Help", label, href: `https://support.google.com/business/answer/${id}` });
+const ads = (id: string, label: string) => ({ publisher: "Google Ads Help", label, href: `https://support.google.com/google-ads/answer/${id}` });
+const RANK = gbp("7091", "Tips to improve your local ranking on Google");
+const GUIDELINES = gbp("3038177", "Guidelines for representing your business on Google");
+const VERIFY = gbp("7107242", "Verify your business on Google");
+const ADD = gbp("2911778", "Add or claim your Business Profile");
+const PERF = gbp("9918094", "Understand your Business Profile performance and insights");
+const REVIEWS = gbp("3474122", "Tips to get more reviews");
+const OPENING = gbp("9174409", "Add a business opening date");
+const SUSPEND = gbp("4569145", "Fix suspended or disabled profiles");
+const REPORT = { publisher: "Google Maps Help", label: "Report a business on Google Maps", href: "https://support.google.com/maps/answer/16109801" };
+const PAUSE = ads("2404259", "Enable, pause, or remove a campaign");
+const PAUSEAD = ads("2375285", "Pause or resume your ads");
+const CALLASSET = ads("16619278", "How to achieve optimal performance from call assets");
+const CALLTRACK = ads("6100664", "About phone call conversion tracking");
+const TERMS = ads("2472708", "About the search terms report");
+const OIG = { publisher: "HHS Office of Inspector General", label: "Fraud and abuse laws", href: "https://oig.hhs.gov/compliance/physician-education/fraud-abuse-laws/" };
+const HIRE = { publisher: "Google Search Central", label: "Do you need an SEO?", href: "https://developers.google.com/search/docs/fundamentals/do-i-need-seo" };
+
+export const S_NAME = "competitor-adds-keywords-to-google-business-name";
+export const S_OUTRANK = "why-a-practice-with-fewer-reviews-outranks-yours";
+export const S_ADSNC = "google-ads-clicks-but-no-calls-medical-practice";
+export const S_STOPADS = "what-happens-to-calls-when-you-pause-google-ads";
+export const S_FILL = "filling-a-new-providers-schedule-primary-care";
+export const S_DROP = "google-business-profile-calls-down-from-last-month";
+export const S_TIME = "how-long-a-new-google-business-profile-takes-to-show";
+
+export const guidesPartFiftySeven: Guide[] = [
+  {
+    slug: S_NAME,
+    keyword: "competitor using keywords in its Google business name how a medical practice reports it",
+    category: "How-to",
+    title: "A Competitor Stuffed Keywords Into Its Google Name: What To Do",
+    metaTitle: "Competitor Keyword-Stuffing Its Google Business Name?",
+    metaDescription: "A rival practice added keywords to its Google name. Check what the rule says, gather proof and report it through Google's own form. (561) 291-2681",
+    answer: "First confirm the extra words are not the practice's real name, using its sign and website. If they were added to rank, save dated screenshots and report it with Google's Business Redressal Complaint form. Google decides what happens and gives no promised date, so keep improving your own profile meanwhile.",
+    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 5,
+    sections: [
+      h2("Check that it really breaks the rule"),
+      p("Google asks a profile name to match the name the business uses in the real world, on its storefront, website, stationery and as customers know it. Extra details such as an address, hours or a marketing tagline belong in other fields, and adding unnecessary information to the name can get a profile suspended."),
+      p("A long name is not automatically a violation. A practice whose sign, website and paperwork all read Riverside Family Medicine and Walk-In Care is using its name. Before you report anyone, spend ten minutes looking."),
+      table(["What you see in the name", "Where to check it"],
+        ["A city or neighborhood added", "Their website header, footer and any photo of the sign"],
+        ["A specialty list or services", "The name on the door in street-level imagery or their own photos"],
+        ["Words like best, open now or walk-ins", "These read as taglines or hours, which the guidelines do not allow in a name"],
+        ["An unfamiliar phone number or website", "This suggests something worse than wording, so note it separately in your report"],
+        ["A provider's degree or title", "Practitioner profiles may include titles, so read the rules for individual practitioners first"]),
+      h2("Gather proof before you send anything"),
+      ol("Screenshot the profile with the date visible, showing the full name and address.", "Screenshot their website header and, if you can, a photo of the sign.", "Write one sentence that states what the real name appears to be and why.", "Search your main service and city and record where each profile sits that day."),
+      h3("Choose the right channel"),
+      p("Google Maps Help says that misleading business names, phone numbers or website links that suggest fraudulent activity go to the Business Redressal Complaint form, and that several businesses can be reported at once by uploading ten or more profiles or a spreadsheet. For an ordinary correction to business information, the Maps suggest-an-edit feature is the lighter option."),
+      p("Keep the report factual. Name the profile, state the real name, attach your screenshots and leave out opinions about the quality of their care. A short report that a reviewer can check in a minute is more useful than a long complaint."),
+      h3("Look at your own profile first"),
+      p("Open your profile as the owner and read the name exactly as it appears. Staff, a past agency or a suggested edit from the public can add words without anyone noticing. Write the approved name down, with the date you checked it, and compare it again whenever someone with access edits the listing."),
+      p("Then check the names on the profiles of your providers. A practitioner profile that carries the practice name, a list of services or a city can create the same problem under your own roof, and it is easier to fix yours before pointing at anyone else."),
+      h2("What to expect afterwards"),
+      p("Google does not publish a date for a decision, and it may leave the name as it is. Note the day you filed, look again after a couple of weeks, and file again only if you have new evidence."),
+      p("Do not copy the tactic to even things out. A stuffed name on your own profile risks suspension, and getting it lifted takes an appeal. The steadier work is categories, services, hours, photos and a review request process that follows Google's rules, covered in [getting more patients from your Google Business Profile](/guides/how-to-get-more-patients-from-google-business-profile)."),
+      h3("Put a date on your next look"),
+      p("Add one line to the monthly profile check: search your main phrases, read the names in the map results and compare them with what you wrote down last month. New extra words are easy to spot that way, and you will have a dated record showing when they appeared. If nothing has changed, close the sheet and spend the time on your own listing instead."),
+    ],
+    faqs: [
+      { q: "Will Google tell me what it did about my report?", a: "Do not count on a detailed answer. Check the listing yourself after a couple of weeks and compare it with your dated screenshot. If nothing has changed and you have new proof, such as a clearer photo of the sign, send that in a fresh report." },
+      { q: "Can my report get my own practice in trouble?", a: "A truthful report about another listing is a normal use of the channel Google provides. Make sure your own profile follows the same naming rule first, because anyone who looks at your listing will judge it by the very standard you are citing in the report." },
+      { q: "Is a neighborhood in the name always spam?", a: "No. It is fine when the neighborhood is part of the registered and displayed name. It becomes a problem when it appears only on Google and nowhere on the sign, the website, the appointment cards or the other stationery the practice hands to patients." },
+      { q: "Should patients or staff report it too?", a: "Please do not organize a campaign. One clear report with evidence is enough, and asking patients or employees to pile on can look coordinated. Put that energy into your own profile and into how your front desk handles first-time callers instead." },
+    ],
+    citations: [GUIDELINES, REPORT],
+    links: [
+      g("business-name-on-a-google-business-profile-for-a-medical-practice-legal-name-credentials-and-keywords", "What Belongs In Your Business Name", "Check your own name first."),
+      g("how-to-analyze-local-competitors-for-a-medical-practice", "How To Analyze Local Competitors", "Compare profiles on one checklist."),
+      g("how-to-get-more-patients-from-google-business-profile", "Get More Patients From Your Profile", "The work that is in your control."),
+    ],
+  },
+  {
+    slug: S_OUTRANK,
+    keyword: "why a practice with fewer reviews ranks above yours on Google Maps",
+    category: "How-to",
+    title: "Why A Practice With Fewer Reviews Ranks Above Yours",
+    metaTitle: "Fewer Reviews, Higher Ranking? Why It Happens",
+    metaDescription: "A practice with fewer Google reviews sits above you. See what distance, relevance and prominence mean and which parts you can change. (561) 291-2681",
+    answer: "Review count is one input, not the scoreboard. Google says local results come mainly from relevance, distance and popularity, so a practice closer to the searcher or with a better-matched category can sit above one with more reviews. Test from several places before you change anything.",
+    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 5,
+    sections: [
+      h2("The three things Google names"),
+      p("Google describes local results as mainly based on relevance, distance and popularity, which it also calls prominence. Reviews feed into prominence, along with other signs of how well known a practice is, such as how many websites link to it. There is no way to pay or ask for a better local position."),
+      table(["Factor", "What you can do about it"],
+        ["Relevance: how well the profile matches the search", "Primary category, services, complete information"],
+        ["Distance: how far the practice is from the searcher", "Nothing, short of opening where patients are"],
+        ["Prominence: how well known the practice is", "Honest reviews, links from real local organizations, consistent listings"]),
+      h2("Check distance before anything else"),
+      p("Your own search from your office is the worst test, because you are standing on top of yourself. Ask a colleague to search from the other side of town, or compare results for the same phrase with a different neighborhood named in it. If the order changes with the location, distance is doing much of the work."),
+      h3("Then compare the two profiles side by side"),
+      ul("Primary category: does theirs match the search more exactly than yours?", "Services: is the service in the search listed on their profile but missing from yours?", "Name: does theirs contain the searched words, and is that their real name?", "Hours: were they open at the time you searched and you were not?", "Website: do they have a page about that exact service that loads well on a phone?"),
+      p("Most owners find one plain difference in that list, often a category or a missing service. Fix that one first and note the date, so you can tell later whether it did anything."),
+      h3("A worked way to record the test"),
+      table(["What to write down", "Why"],
+        ["The exact phrase searched", "A small change in wording can change the order"],
+        ["Where the searcher was standing", "Distance is measured from that spot"],
+        ["Date and time of day", "A practice that was closed may be shown differently"],
+        ["The first three map results", "This is the comparison that matters"],
+        ["Each one's category and review total", "The quickest visible differences"]),
+      p("Run the same test from two or three places patients really live, not from your parking lot. Fifteen minutes with a sheet of paper usually tells you more than a long argument about why the other practice is above you."),
+      h2("Where reviews still matter"),
+      p("Google does say that more reviews and positive ratings can help local ranking. So keep asking, in the same way for every patient, with no reward of any kind, since Google treats incentives as fake and misleading content. Reply to what arrives without confirming that the writer was a patient."),
+      p("Do not chase the other practice's total. A steady, honest flow is something you can sustain, and a burst gathered in one week is easy to spot."),
+      h2("When to stop looking at their profile"),
+      p("Give your change a few weeks, then search again from the same spots on the same phrase and write down the order. If distance explains the gap, move your attention to searches closer to your door and to services where you can be the clearest answer."),
+      h3("What not to conclude"),
+      p("A higher position is not a verdict on the quality of care, and it does not show that the other practice did anything clever. It may simply be older, closer to a busy road or named in a way that matches the search. Before you pay anyone to copy them, ask which of those you have ruled out, what evidence you used and what single change you are testing now. That answer protects your budget."),
+    ],
+    faqs: [
+      { q: "Does a higher star rating guarantee a higher position?", a: "No. Google lists positive ratings as something that can help, not as a rule that decides the order. A practice with a slightly lower average can still appear first because it is nearer to the searcher, or because its profile matches the words searched more closely than yours does." },
+      { q: "Can I ask Google to move my practice up?", a: "Google says there is no way to request or pay for a better local ranking. Anyone who offers to sell a guaranteed map position is promising something that Google says it does not offer, so treat that offer with real care and ask what exactly you would receive." },
+      { q: "Why do results differ on my phone and my office computer?", a: "Location changes them. Google uses where the searcher is, or what it already knows about that location when it is not shared. Devices and sign-in history can differ too, so compare like with like and always record where each search was made from." },
+      { q: "How often should I check the order?", a: "Once a month is plenty for most practices, using the same phrases and the same places. Daily checking mostly shows normal movement, and reacting to each wobble leads to extra edits that make it much harder to see which change actually helped." },
+    ],
+    citations: [RANK, REVIEWS],
+    links: [
+      g("how-to-analyze-local-competitors-for-a-medical-practice", "How To Analyze Local Competitors", "One checklist for every rival."),
+      g("choosing-google-business-profile-categories-for-a-medical-practice", "Choosing Profile Categories", "Often the plainest gap."),
+      g("getting-more-patient-reviews-without-review-gating", "Reviews Without Review Gating", "Ask everyone the same way."),
+    ],
+  },
+  {
+    slug: S_ADSNC,
+    keyword: "Google Ads getting clicks but no calls for a medical practice",
+    category: "Checklist",
+    title: "Google Ads Clicks But No Calls: A Medical Practice Checklist",
+    metaTitle: "Ads Clicks But No Calls? Practice Checklist",
+    metaDescription: "Your practice pays for Google Ads clicks but the phone stays quiet. Check call tracking, search terms, ad hours and the landing page. (561) 291-2681",
+    answer: "Work in order. Confirm calls are being counted at all, then read the searches that triggered your ads, check that ads run while someone can answer, and open the landing page on a phone. A tap on a number is not the same as a completed call, so compare with the front desk.",
+    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 5,
+    sections: [
+      h2("Is the call being counted?"),
+      p("Before blaming the ad, check the measuring stick. Google says a call from an ad counts as a conversion only if it lasts at least the minimum length set in the account, and that the default is sixty seconds. A practice whose callers book in forty seconds would see calls that never appear as conversions."),
+      table(["Kind of call", "What has to be in place"],
+        ["Call from the ad itself", "Call reporting on, a call asset, and the conversion marked primary"],
+        ["Call to the number on your website after an ad click", "The Google tag plus the website call snippet, using a forwarding number"],
+        ["Tap on a number on your mobile site", "Only the tap is tracked, not whether a call happened"],
+        ["Caller who reads the number and dials by hand", "Not counted as an ad conversion"]),
+      h3("Ring it yourself"),
+      p("Open the landing page on a phone, tap the number and listen. A wrong digit, a dead forwarding number or a menu that loses the caller explains a quiet account better than any bid setting."),
+      h2("Read what people actually typed"),
+      p("The search terms report in Google Ads shows searches that triggered your ads. Look for people who want a job, a school program, a free service or a condition you do not treat. Add the ones that will never book as negative keywords, and check the report again after a week of traffic."),
+      h2("Are the ads running when nobody answers?"),
+      p("Set the ad schedule and the call asset hours to the hours someone picks up. Also confirm the account time zone, because a schedule in the wrong zone quietly shows ads at night. If calls go unanswered at lunch, decide who covers the phone before raising the budget."),
+      h3("Where the ads are being shown"),
+      p("Check the campaign location setting against the area patients actually travel from. Clicks from two counties away are common when the area is drawn too wide, and those people will not drive to you. Compare the places in the location report with the addresses your front desk sees."),
+      table(["Symptom", "Check first"],
+        ["Clicks, no calls at all", "Tracking setup and the number on the page"],
+        ["Many clicks from odd searches", "Search terms and negative keywords"],
+        ["Calls recorded but none answered", "Ad schedule and who picks up"],
+        ["Calls answered but not booked", "The front desk script and your open slots"]),
+      h2("Then the page"),
+      p("A visitor from an ad wants to know quickly whether you take their insurance, where you are, whether you are accepting new patients and how to call. Put a tappable number at the top, keep the form short and never ask for symptoms. The same checks for organic visitors are in [website visitors but no calls](/guides/website-visitors-but-no-calls-at-a-primary-care-practice)."),
+      h3("Decide with the numbers, not the clicks"),
+      p("For the last full month, write down clicks, calls that connected and first visits booked, using your front desk log for the last two. If calls are healthy and bookings are not, the problem is after the ring, not inside Google Ads."),
+      h3("Who fixes what"),
+      p("Split the work so nothing waits on a vague owner. Whoever manages the ad account checks the call settings, search terms, location and schedule. Whoever manages the website checks the phone link, page speed and form. The office manager checks who answers, what callers hear on hold and how missed calls are returned. Give each person one item and a date, then look at the same three numbers together: clicks, connected calls and booked first visits."),
+    ],
+    faqs: [
+      { q: "How many clicks should produce one call?", a: "There is no honest universal number. It depends on the search, the service, the hour and the page. Compare your own months using the same conversion settings each time, and investigate when the share of clicks that turn into connected calls drops sharply." },
+      { q: "Should I lower the call length setting?", a: "Only to match reality. If real booking calls are usually short, a lower threshold such as fifteen to thirty seconds counts them, which Google itself suggests reviewing. Raising the count this way does not add a single patient, so note the date you changed it." },
+      { q: "Does a tap on the number mean the patient called?", a: "Not necessarily. Google notes that tapping a call button opens the dialer and is charged as a click, while a call is recorded only if the person then places it. Count connected calls, not taps, when you judge the campaign." },
+      { q: "Is this a reason to stop the ads?", a: "Not on its own. Fix tracking and the landing page first, then watch a few weeks of clean data. If real calls stay near zero with good searches and an answered phone, pausing is a reasonable choice and your settings are saved." },
+    ],
+    citations: [CALLTRACK, CALLASSET, TERMS],
+    links: [
+      g("google-ads-cost-for-a-medical-practice", "Google Ads Cost For A Practice", "What drives the price of a click."),
+      g("website-visitors-but-no-calls-at-a-primary-care-practice", "Visitors But No Calls", "The same question for unpaid traffic."),
+      { href: "/services/google-ads", label: "Google Ads For Medical Practices", description: "How we run campaigns." },
+    ],
+  },
+  {
+    slug: S_STOPADS,
+    keyword: "what happens to calls when a medical practice stops Google Ads",
+    category: "How-to",
+    title: "What Happens To Calls When A Practice Pauses Google Ads",
+    metaTitle: "What Happens To Calls When You Pause Google Ads",
+    metaDescription: "Pausing Google Ads stops the ad calls, not your Google profile or your website. Plan the gap and keep your tracking clean first. (561) 291-2681",
+    answer: "Calls that came from the ads stop, because paused campaigns do not show and do not charge. Calls from your Google profile, organic results, referrals and repeat patients continue. Google says advertising has no effect on your site's presence in its search results. Measure before pausing so you can see the gap.",
+    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 5,
+    sections: [
+      h2("What stops and what stays"),
+      table(["Source of calls", "When ads are paused"],
+        ["Call button or call asset on an ad", "Gone, since the ad no longer shows"],
+        ["Forwarding number shown to ad visitors", "No new ad visitors to see it"],
+        ["Google Business Profile", "Still there, unaffected by the ad account"],
+        ["Unpaid search results and your website", "Still there, though they are not guaranteed to grow"],
+        ["Referrals and returning patients", "Unaffected"]),
+      p("A practice does not learn how much the ads were carrying until the spend is off. Deciding with a count in hand is better than finding out from an empty afternoon."),
+      h2("Count a baseline first"),
+      ol("Note calls and form requests for the last four to eight weeks.", "Split them by source where your tracking allows: ads, profile, website, referral.", "Ask the front desk to record how each new patient heard of you.", "Mark the pause date on your calendar and on the tracking sheet."),
+      h3("Pause, do not remove"),
+      p("Google says a paused campaign can be resumed, keeping its settings and history, while a removed one cannot be restored. If you also paused ad groups or keywords, resuming the campaign will not restart them, so write down exactly what you switched off."),
+      h2("Plan for the gap"),
+      p("Pause in a slower stretch if you can, not the week a new provider starts. Before the date, check that your profile has correct hours, services and phone, that the booking page works and that recent reviews have replies. Those are the places a patient will reach you without an ad."),
+      p("If a number on your website was supplied by an ad vendor or call tracking tool, confirm who owns it and what happens to it when the billing stops. A forwarding number that goes dead is a worse problem than the missing ads."),
+      h3("Tell the front desk"),
+      p("The people answering the phone will notice the change before any report does. Tell them the pause date, ask them to keep noting how each new patient found the practice, and ask them to mention if callers quote an ad that is no longer running. Cached offers and saved screenshots can keep being quoted for a while."),
+      table(["Before pausing", "Done"],
+        ["Baseline counted by source", "Figures saved where you can find them"],
+        ["Profile hours and number checked", "Confirmed from a patient's phone"],
+        ["Call forwarding numbers reviewed", "Owner and end date written down"],
+        ["Restart plan", "Which campaign comes back first, and why"]),
+      h2("Judge it after a fair window"),
+      p("Compare the weeks after the pause with the baseline, using the same count. If calls barely move, the ads were buying little. If they fall and the schedule has openings, restarting a narrow campaign is reasonable. [SEO versus Google Ads for a therapy practice](/guides/seo-vs-google-ads-for-a-therapy-practice) walks through that choice for counseling owners."),
+      h3("If you restart later"),
+      p("A resumed campaign keeps its settings and history, so read them before switching it back on. Confirm that the phone number, landing page, hours and insurance details are still true, because a campaign paused for a few months can point to a page that has since changed. Set a budget you are willing to judge, turn on call tracking first and write down the restart date next to the pause date, so both periods can be compared honestly by the same person using the same sheet."),
+    ],
+    faqs: [
+      { q: "Will pausing ads hurt my Google ranking?", a: "Google states that advertising with it has no effect on your site's presence in search results, so pausing does not push your unpaid listing down. If calls fall afterwards, it is usually because the paid visitors are gone, not because your unpaid listing was penalized." },
+      { q: "Do paused campaigns keep charging?", a: "Google says paused ads do not accrue charges. Confirm inside your own account that every campaign you meant to stop shows as paused, and check the billing page a few days later, since a second account or a forgotten campaign is easy to miss." },
+      { q: "Should I pause everything at once?", a: "If you want to learn what the ads carry, pausing one campaign or one service at a time gives a clearer answer. If money is the urgent problem, pause all of them and keep the written list so you can restart the best one first." },
+      { q: "How long before I can judge the result?", a: "Allow at least a few weeks, because appointment requests arrive unevenly and a single slow week proves little. Compare like weeks, note holidays and provider vacations, and avoid changing your profile or website in the middle of the test." },
+    ],
+    citations: [PAUSE, PAUSEAD, HIRE],
+    links: [
+      g("google-ads-cost-for-a-medical-practice", "Google Ads Cost For A Practice", "What the spend buys."),
+      g("how-much-does-medical-seo-cost", "How Much Medical SEO Costs", "The unpaid side of the budget."),
+      { href: "/google-ads-vs-seo-for-medical-practices", label: "Google Ads vs SEO", description: "How the two compare." },
+    ],
+  },
+  {
+    slug: S_FILL,
+    keyword: "how to get patients for a new provider with an open schedule",
+    category: "Playbook",
+    title: "Filling A New Provider's Open Schedule At A Primary Care Office",
+    metaTitle: "Fill A New Provider's Schedule: Where To Start",
+    metaDescription: "A new provider has open slots. Start with patients already asking, then your profile, directories, referrals and only then paid ads. (561) 291-2681",
+    answer: "Start with people who already want in: waitlisted and overdue patients, and callers you turned away. Then make sure every listing says the provider is accepting new patients, tell referring offices, and count bookings weekly by source. Buy ads only for gaps those free steps leave.",
+    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 6,
+    sections: [
+      h2("Measure the gap first"),
+      p("Write down how many new patient slots the provider has in the next four weeks and how many are booked. Repeat every Friday. Without this number, any effort feels busy and nobody can say whether it worked."),
+      h2("Start with demand you already have"),
+      table(["Where to look", "What to do"],
+        ["Cancellation list and waitlist", "Offer the new provider's openings first, by phone or your usual channel"],
+        ["Callers turned away in recent months", "Call back the ones who agreed to be contacted"],
+        ["Family members of current patients", "Let the front desk mention openings when a household books"],
+        ["Patients overdue for a routine visit", "Offer the new provider as a way to be seen sooner"]),
+      p("Follow your own consent and privacy rules for any outreach, and keep messages free of anything about a patient's health. The front desk needs one short sentence to say, not a script with promises in it."),
+      h3("Make the openings findable"),
+      p("A new patient usually learns about availability from a listing, not a newsletter. Confirm the provider appears on your website, your Google profile and each insurer directory, and that each place says whether they accept new patients. A directory that still says no will undo the rest."),
+      h2("Tell the people who send patients"),
+      ul("Specialists and therapists who often ask where to send someone without a doctor.", "Nearby employers, schools and senior communities that keep a resource list.", "Your own after-hours message and new patient page."),
+      p("Send a plain note with the provider's name, credentials as licensed, start date, plans accepted and the phone number. No ranking claims, no comparisons."),
+      h3("Make booking easy for a first-time caller"),
+      p("Someone choosing a new provider is often choosing quickly. Check that the online booking tool lists the provider, that the first available time shown is real and that a caller is not told to wait for a form before hearing open times. Ask the front desk to offer the new provider by name when the usual provider is booked for weeks."),
+      p("If a plan is missing from the provider's credentialing, say so on the page and to callers rather than booking a visit that cannot be billed. A patient who finds out at the desk is unlikely to come back."),
+      h2("Add paid search only where the calendar is empty"),
+      p("If slots are still open after a few weeks, a small campaign aimed at new patient searches near the office can add volume. Schedule it to run while the phone is answered, and stop it when the calendar fills. The landing page should name the provider and state that they are accepting patients."),
+      h3("Review weekly and adjust"),
+      p("Each Friday, add the source of every booking to the slot count. Keep whatever produced bookings and drop what produced only clicks. The pages that introduce the person are covered in [introducing a new provider online](/guides/introducing-a-new-provider-to-patients-online-for-a-primary-care-practice-without-clinical-claims), and this page is about the schedule that follows."),
+      h3("What to stop doing"),
+      p("Stop judging the effort by posts published or clicks received, since neither fills a slot. Stop announcing the provider again every week, which tires current patients. If a channel has produced no bookings after a fair trial, drop it and give that staff time to returning missed calls, which is often the quickest source of new visits an office already has. Keep the slot count going until the calendar looks like your other providers\u2019."),
+    ],
+    faqs: [
+      { q: "How long does it take a new provider to fill up?", a: "It varies with your location, the plans accepted and how much demand you already turn away, and nobody can honestly give you a date. Track booked new patient slots weekly and you will see your own pace within the first month or two." },
+      { q: "Should the new provider get a separate Google profile?", a: "Google allows individual practitioners to have their own profile when they are public-facing and can be contacted at that location. Weigh the upkeep first, because a second profile that nobody manages can show old hours or a wrong phone number, which costs more calls than it brings in." },
+      { q: "Can we offer a discount or gift to get the first patients?", a: "Do not offer anything in exchange for reviews, which Google prohibits. The HHS Office of Inspector General also describes civil penalties for offering things of value to Medicare or Medicaid patients to influence which provider they use, so ask your attorney before advertising any discount or free item." },
+      { q: "What should the front desk say to callers?", a: "Something simple and true: a new provider has openings, when the first one is, and which plans they accept. Staff should offer the choice without pushing, and write down how the caller heard about the practice so that the weekly count stays accurate." },
+    ],
+    citations: [ADD, GUIDELINES, OIG],
+    links: [
+      g("introducing-a-new-provider-to-patients-online-for-a-primary-care-practice-without-clinical-claims", "Introducing A New Provider Online", "The announcement itself."),
+      g("checking-the-website-and-google-profile-the-week-after-a-new-provider-joins-a-primary-care-practice", "The Week-After Check", "Catch listings that lag."),
+      g("primary-care-patient-acquisition-playbook", "Primary Care Acquisition Playbook", "The wider channel order."),
+    ],
+  },
+  {
+    slug: S_DROP,
+    keyword: "fewer calls from Google Business Profile than last month what to check",
+    category: "Checklist",
+    title: "Fewer Google Profile Calls Than Last Month: What To Check",
+    metaTitle: "Google Profile Calls Down? What To Check",
+    metaDescription: "Profile calls fell from last month. Compare equal date ranges, check profile status, hours and number, then views and search terms. (561) 291-2681",
+    answer: "Compare two equal date ranges first, then confirm the profile is live, the number is right and hours were correct. Google counts Calls as taps on the profile's call button, so also ask the front desk what actually rang. If views fell too, look at visibility; if not, look at the profile.",
+    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 5,
+    sections: [
+      h2("Make the comparison fair"),
+      p("Open Performance on your Business Profile and set the dates so both periods have the same number of days and weekdays. A month with a holiday or a week your office was closed will look like a drop that is only the calendar."),
+      h2("Know what the number counts"),
+      p("Google describes Calls as the number of times someone clicked the call button on your profile. It does not show whether the call connected, and a person who reads your number and dials it is not in it. Ask the front desk whether the phones themselves got quieter."),
+      h3("Check the profile itself"),
+      ol("Sign in and look for a suspension or a notice asking you to verify again.", "Confirm the primary number is correct and rings in the office.", "Check regular and holiday hours, since a closed label sends people elsewhere.", "Look at the business information for edits you did not make.", "Make sure the primary category is still the one you chose."),
+      h2("Read views and searches next to calls"),
+      table(["Pattern", "Likely place to look"],
+        ["Views and calls both down", "Visibility: season, a new competitor, a category or status change"],
+        ["Views steady, calls down", "The listing: number, hours, photos, reviews without replies"],
+        ["Views up, calls down", "New searches that are a poor match, or the website link taking the clicks"],
+        ["Calls zero with normal views", "Recheck the number and button, then contact Google support"]),
+      p("Views count unique people once a day, so they will not match the totals you see elsewhere. Search terms update at the start of each month and can take up to five days to appear, so a fresh month may look empty."),
+      h3("Three outside causes worth ruling out"),
+      ul("Season: compare with the same weeks a year earlier if your profile is old enough to show them.", "Your own changes: a new phone system, a removed website link or an ad campaign switched off.", "The office: a provider away, a closed week or a full schedule that stopped you from promoting openings."),
+      p("Write the answer to each next to the number. An owner who can say the drop lines up with a two-week closure does not need to edit anything, and editing anyway can introduce a real problem."),
+      h2("If the profile was suspended"),
+      p("Do not open a second profile for the same practice. Google says to submit an appeal for the existing one, with documents that show the same business name and address. Our guide to [fixing a suspended profile](/guides/fix-a-suspended-google-business-profile) lists what to gather."),
+      h3("Change one thing and write it down"),
+      p("If you find a fault, fix that one, note the date and compare again in two weeks. Several edits at once leave you guessing which mattered, and frequent name or address changes can trigger a new review."),
+      h3("A short note to keep"),
+      p("Write five lines and save them with the month: the two date ranges, profile calls in each, views in each, what you found on the profile and what the front desk said. Next month, anyone in the office can repeat the same check without starting from nothing. It also gives an outside vendor facts to work from, and it shows whether a change you made was followed by more calls or by none, which is the only question that matters."),
+    ],
+    faqs: [
+      { q: "Is a ten percent drop a problem?", a: "Small swings are normal, especially with low call counts where a handful of calls changes the percentage a lot. Look at two or three months together. Investigate sooner if calls fell by half, the profile status changed or the front desk noticed the same thing." },
+      { q: "Do Google Ads calls show in profile performance?", a: "Google says performance data includes activity from both unpaid results and Google Ads. So if you paused or changed ad campaigns between the two periods, write that down first, before you read the drop as a ranking problem with your listing." },
+      { q: "Why does my call tracking tool show different numbers?", a: "They measure different things. Profile Calls counts button taps, while a tracking number counts calls that reach it, including people who dialed from your website. Compare each tool only with itself over time, and use the front desk log as the tiebreaker." },
+      { q: "Can a competitor cause a sudden drop?", a: "A new or newly improved practice nearby can change the order for some searches. You can see its categories and services on its public profile and compare them with yours. If its name looks stuffed with keywords, Google provides a separate reporting form for that." },
+    ],
+    citations: [PERF, SUSPEND],
+    links: [
+      g("how-to-read-google-business-profile-performance-reports-each-month", "Reading Profile Performance Monthly", "A routine that catches drops early."),
+      g("what-to-check-in-the-first-hour-when-calls-or-traffic-drop-on-a-medical-practice-website", "First Hour When Calls Drop", "For a sudden fall across the website too."),
+      g("how-to-get-more-patients-from-google-business-profile", "Get More Patients From Your Profile", "Once the fault is fixed."),
+    ],
+  },
+  {
+    slug: S_TIME,
+    keyword: "how long a new Google Business Profile takes to show up for a new practice",
+    category: "How-to",
+    title: "How Long A New Practice's Google Profile Takes To Show Up",
+    metaTitle: "How Long Until A New Google Profile Shows Up?",
+    metaDescription: "A new practice profile can take up to 30 days to appear consistently after verification. See each stage and what to check while you wait. (561) 291-2681",
+    answer: "Google says a new or recently verified profile can take up to 30 days to show up consistently in search results. Before that, the verification review itself takes up to five business days in most cases. Showing up is not the same as ranking, which depends on relevance, distance and prominence.",
+    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 5,
+    sections: [
+      h2("The stages between signing up and being found"),
+      table(["Stage", "What Google says about timing"],
+        ["Request verification", "Methods are chosen by Google; a mailed code mostly arrives within 14 days and expires after 30"],
+        ["Google reviews what you sent", "Up to five business days, longer on rare occasions"],
+        ["Profile shows consistently", "Up to 30 days for a new or recently verified profile"]),
+      p("Some practices are verified instantly, for example when the website is already verified in Search Console. Do not plan your opening around that happening."),
+      h2("Start before the doors open"),
+      ol("Set up the profile as soon as you have a real address and permission to use it.", "Get permanent signage up and a phone number that someone answers.", "Gather the documents and photos you may be asked to show.", "Leave name, address and category alone while a mailed code is in transit, or the code will not work."),
+      h3("Count backwards from your opening"),
+      p("Add the verification stage to the 30 days and you have the realistic lead time. A practice that begins two months ahead has room for a lost postcard or a rejected video. One that begins the week before opening does not."),
+      h2("What to check while you wait"),
+      ul("Search the practice name and city, then look on Maps as well as Search.", "Open the profile while signed in and read any notice about pending review or missing information.", "Make sure the website names the same practice, address and number.", "Add hours, services, photos and a description so the profile is complete when it appears."),
+      p("If the listing has not appeared once the 30 days have passed, contact Google Business Profile support. Creating a second profile does not speed anything up and can leave you with duplicates to merge."),
+      h3("If verification stalls"),
+      p("A rejected video usually means the recording did not show what Google asked for, and the profile offers a Review issues step. A button asking you to verify again means Google could not finish the first attempt, so retry with the method offered. Keep a note of each attempt and its date."),
+      table(["What you see", "Sensible next step"],
+        ["Get verified button returns", "Verify again with an offered method"],
+        ["Review issues notice", "Fix what it lists and resubmit"],
+        ["Mailed code never arrives", "Check the address, then request one more"],
+        ["Verified but missing after 30 days", "Contact Google Business Profile support"]),
+      h2("Showing up is the first step"),
+      p("A new profile with no reviews may sit below older neighbors for searches such as primary care near me. Support cannot move it by hand. Completing the profile, asking every patient for a review the same way and keeping information accurate are the things you control, as described in [verifying a Google Business Profile](/guides/how-to-verify-a-google-business-profile-for-a-medical-practice)."),
+      h3("Do not let the waiting month go quiet"),
+      p("A practice can still be found while the profile settles. Publish the website page with the address, phone, opening date and services, tell referring offices and insurers, and make sure someone answers the number from the first day it appears on a sign. Ask early patients how they heard of you and write it down. When the profile does start showing, you will already know which other sources were bringing people in, and you can keep the ones that did."),
+    ],
+    faqs: [
+      { q: "My profile is verified but I cannot find it. Is something wrong?", a: "Not yet, if you are inside the first 30 days. Search the exact name and city, check Maps too and look for a notice inside the profile. After that window, contact support with the profile's details and the date it was verified." },
+      { q: "Can I pay to make a new profile appear faster?", a: "Google does not sell faster listing or better local placement. Ads are a separate product that can put your practice in front of searchers while the unpaid profile settles in, but they do not change how or when that unpaid profile appears." },
+      { q: "Should I wait to verify until the office is open?", a: "No. Verification and the waiting period take time, so start when you have the real address and signs that prove it. Google lets you add an opening date up to a year ahead, and the profile does not show publicly until 90 days before that date." },
+      { q: "Will changing my hours or photos restart the wait?", a: "Ordinary updates to hours and photos are part of keeping a profile current. Changes to your name, address or category are more sensitive and can prompt Google to ask for verification again, so settle all three before you request a code." },
+    ],
+    citations: [VERIFY, ADD, OPENING],
+    links: [
+      g("how-to-verify-a-google-business-profile-for-a-medical-practice", "How To Verify The Profile", "Methods and preparation."),
+      g("opening-date-and-coming-soon-page-for-a-new-counseling-practice-on-google", "Opening Date And Coming Soon Page", "Tell people before you open."),
+      { href: "/services/google-business-profile", label: "Google Business Profile Service", description: "How we set up and maintain it." },
+    ],
+  },
+];

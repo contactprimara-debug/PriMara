@@ -969,7 +969,7 @@ export const guidesPartThirtyThree: Guide[] = [
     sections: [
       h2("The weeks before the first session"),
       p(
-        "A new counseling practice has a quiet stretch between signing a lease or finishing licensure and seeing the first client. Most owners spend it on furniture and paperwork, and the website sits empty. That is a lost opportunity, because search engines and the people nearby have no idea the practice is coming, and the first weeks after opening are when the profile and site start building history."
+        "A new counseling practice has a quiet stretch between signing a lease or finishing licensure and seeing the first client. Most owners spend it on furniture and paperwork, and the website sits empty. That is a lost opportunity, because search engines and the people nearby have no idea the practice is coming, and the first weeks after opening are when the profile and site start building history. Allow for the wait, because [a new Google profile can take weeks to show consistently](/guides/how-long-a-new-google-business-profile-takes-to-show)."
       ),
       p(
         "A short coming soon page and a correctly set opening date let you begin that history honestly. They tell the public when you open, collect a contact list, and avoid the confusing impression of a practice that exists but cannot take calls. New practices should also explain where insurance stands, and our guide to [insurance credentialing in progress for a new practice](/guides/insurance-credentialing-in-progress-wording-for-a-new-counseling-practice-website) gives honest wording by status."

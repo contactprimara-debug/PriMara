@@ -919,7 +919,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "You do not choose which method you get. Google offers the ones it considers appropriate for your business, and the options can change. Do not enter the same details repeatedly hoping for a different option, because repeated attempts can slow the process. Note the date of each request so you know when the window you are waiting on began. Verification is only one reason a listing can be missing from Maps; [why a practice isn't showing up on Google Maps](/blog/why-your-medical-practice-isnt-showing-up-on-google-maps) covers the others."
+        "text": "You do not choose which method you get. Google offers the ones it considers appropriate for your business, and the options can change. Do not enter the same details repeatedly hoping for a different option, because repeated attempts can slow the process. Note the date of each request so you know when the window you are waiting on began. Verification is only one reason a listing can be missing from Maps; [why a practice isn't showing up on Google Maps](/blog/why-your-medical-practice-isnt-showing-up-on-google-maps) covers the others. For the wait after approval, see [how long a new Google Business Profile takes to show up](/guides/how-long-a-new-google-business-profile-takes-to-show)."
       },
       {
         "type": "h2",

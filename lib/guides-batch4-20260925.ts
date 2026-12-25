@@ -300,9 +300,14 @@ export const guidesPartSeven: Guide[] = [
       "New-patient acquisition for primary care runs on three channels in this order: a Google Business Profile that ranks in the local map pack for \"primary care doctor near me\" and insurance-specific searches, a website with a fast, simple new-patient scheduling path, and reviews that build trust before the first call. Paid ads can accelerate volume once those three are solid, but running ads on top of a weak listing or a slow site wastes spend on visitors who bounce before booking.",
     author: "Liam Costello",
     publishDate: "2026-09-25T09:00:00Z",
-    dateModified: "2026-10-16",
+    dateModified: "2026-12-24",
     readMinutes: 9,
     sections: [
+      {"type": "h2", "text": "What primary care patient acquisition means"},
+      {"type": "p", "text": "It is the work of turning people who need a doctor into booked new patient visits, and counting each step so you know where they drop. A practice does not need more marketing until it knows which of these steps is losing people:"},
+      {"type": "table", "headers": ["Step", "What to count each month"], "rows": [["Found", "Profile views and searches, and visits to your new patient page"], ["Contacted", "Calls that connected and new patient forms received"], ["Booked", "First visits scheduled, from the front desk log"], ["Kept", "First visits that happened"]]},
+      {"type": "h3", "text": "Where to start this week"},
+      {"type": "p", "text": "Count one full month for all four rows before changing anything. If few people find you, work on the profile and pages. If they find you but do not call, fix the phone and the page. If they call but do not book, the answer is at the front desk, not in advertising."},
       { type: "h2", text: "Primary care patients search differently than specialty patients" },
       {
         type: "p",
@@ -350,15 +355,16 @@ export const guidesPartSeven: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Once the channels are running, the figures can be tied to patients using [how to work out the cost per new patient](/guides/cost-per-new-patient-for-a-primary-care-practice), and a quiet phone can be traced with [website visitors but no calls at a primary care practice](/guides/website-visitors-but-no-calls-at-a-primary-care-practice); the wider service picture is under [digital marketing for independent medical practices](/services/digital-marketing-for-independent-medical-practices)."
+        "text": "Once the channels are running, the figures can be tied to patients using [how to work out the cost per new patient](/guides/cost-per-new-patient-for-a-primary-care-practice), and a quiet phone can be traced with [website visitors but no calls at a primary care practice](/guides/website-visitors-but-no-calls-at-a-primary-care-practice); the wider service picture is under [digital marketing for independent medical practices](/services/digital-marketing-for-independent-medical-practices). A new hire has its own order of work, set out in [filling a new provider's schedule](/guides/filling-a-new-providers-schedule-primary-care)."
       }
     ],
     faqs: [
+      {"q": "What is primary care patient acquisition?", "a": "It is how a practice gets people who need a primary care provider to find it, contact it and attend a first visit. It covers the Google profile, website, reviews, referrals, ads and how the front desk handles calls, measured by first visits booked rather than traffic."},
       { q: "What's the fastest way to grow a primary care patient panel?", a: "A complete, actively maintained Google Business Profile with accurate insurance and new-patient status is the fastest lever, because it captures the local, insurance-driven searches primary care patients actually run. Paid ads can add volume on top of that foundation but rarely outperform it alone." },
       { q: "Should a primary care practice run Google Ads?", a: "It can help once the Google Business Profile and website conversion path are solid — running paid traffic against a weak listing or slow scheduling path wastes spend on visitors who bounce before booking, which is the most common reason primary care ad campaigns underperform." },
       { q: "How important are reviews for a primary care practice specifically?", a: "Very — primary care is a longer-term trust decision than most local searches, and patients specifically read reviews for signals about wait times, communication, and staff friendliness, not only clinical outcomes. This is one of the items we walk through personally with every new practice." },
       { q: "Does insurance information need to be on the website?", a: "Yes, and it should be easy to find, not buried — an unclear or missing insurance list is one of the most common reasons a website visitor leaves without calling or booking. We're happy to go deeper on this for your specific market during a free audit." },
-      { q: "How long does it take to see results from primary care marketing?", a: "Google Business Profile improvements can show up in local visibility within a few weeks; organic website SEO for competitive primary care terms typically takes three to six months to show meaningful ranking movement. You can ask about your specific practice on a free audit call before deciding anything." },
+      { q: "How long does it take to see results from primary care marketing?", a: "There is no fixed timeline. Google says a new or recently verified profile can take up to 30 days to show consistently in search, and ranking for competitive terms usually takes longer still. You can ask about your specific practice on a free audit call before deciding anything." },
     ],
     citations: [
       { publisher: "Google Business Profile Help", label: "Improve your local ranking on Google", href: "https://support.google.com/business/answer/7091?hl=en" },

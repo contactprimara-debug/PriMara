@@ -37,7 +37,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "Unclaimed profiles, wrong categories, and no review velocity keep Florida practices off Google Maps. Here's exactly what's wrong and how to fix it.",
     excerpt:
-      "Most independent practices in Florida aren't showing up on Google Maps not because of competition, but because of fixable configuration errors. Unclaimed profiles, incorrect categories, and zero review velocity are the three culprits behind 90% of the ranking failures we audit. Here's a breakdown of what's going wrong and what the fix actually looks like.",
+      "Most independent practices in Florida aren't showing up on Google Maps not because of competition, but because of fixable configuration errors. Unclaimed profiles, incorrect categories, and a review flow that has stopped are three of the first things to check. Here's a breakdown of what's going wrong and what the fix actually looks like.",
     author: "Liam Costello",
     publishDate: "2026-06-02T09:00:00Z",
     keyword: "medical practice Google Maps ranking",
@@ -46,6 +46,11 @@ export const blogPosts: BlogPost[] = [
         type: "p",
         text: "When a patient in West Palm Beach types \"primary care doctor near me\" into Google, they see a map pack — three listings with star ratings, hours, and a phone number. If your practice isn't in that map pack, that patient is calling someone else. After auditing dozens of Florida practices, the same four problems appear every time. None of them require a big budget to fix. They require attention.",
       },
+      {"type": "h2", "text": "First, Find Out Which Kind of Missing It Is"},
+      {"type": "p", "text": "\"Not showing up\" can mean three different things, and each has a different fix. Search your exact practice name and city, then search a general phrase such as primary care near me from a few streets away."},
+      {"type": "ul", "items": ["The name search finds nothing: the profile may not exist, may be unverified or may be suspended. Sign in and read any notice before creating anything.", "The profile is new or recently verified: Google says it can take up to 30 days to show up consistently in search results.", "The name search finds you but general searches do not: the profile is visible, and the question is relevance, distance and prominence, which the problems below address."]},
+      {"type": "h3", "text": "If the profile was suspended"},
+      {"type": "p", "text": "Do not open a second one. Google asks you to appeal the existing profile and lists registration documents and utility bills as helpful evidence. Our guide to [fixing a suspended Google Business Profile](/guides/fix-a-suspended-google-business-profile) lists what to gather."},
       {
         type: "h2",
         text: "Problem 1: Your Google Business Profile Is Unclaimed or Unverified",
@@ -64,11 +69,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Google Business Profile categories are the single most impactful ranking factor in the local algorithm — more than reviews, more than your website, more than anything else on the profile. Most independent practices select one primary category and stop there. \"Family Medicine Physician\" or \"Doctor.\" That's leaving eight to nine category slots empty, and each one is a ranking signal.",
+        text: "Categories tell Google what the practice is, which decides the searches it can match. Many practices pick one broad category, such as Doctor, when a more specific one describes them better.",
       },
       {
         type: "p",
-        text: "A fully configured primary care profile should use categories like: Family Medicine Physician, Internist, General Practitioner, Medical Clinic, Doctor, Primary Care Physician, Medical Group, Physician, Family Doctor, and Internal Medicine Physician. Each additional category increases the surface area of searches where your practice can appear in the map pack. When Primara optimizes a GBP for a primary care practice, this alone typically produces map pack movement within 30 to 45 days. See our full breakdown in the post on GBP categories for primary care doctors in Florida.",
+        text: "Google's guidelines ask you to choose the fewest categories that describe your core business, as specific as possible. Pick the primary one for what the practice mainly is, add a secondary one only where it describes a real part of the work, and compare with [choosing Google Business Profile categories for a medical practice](/guides/choosing-google-business-profile-categories-for-a-medical-practice).",
       },
       {
         type: "h2",
@@ -76,16 +81,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Google's local ranking algorithm rewards recency. A practice with 200 reviews collected three years ago and no new reviews ranks below a practice with 45 reviews that receives three to five new reviews per month. This is called review velocity — the rate at which new reviews arrive — and it's a stronger signal than total review count.",
+        text: "Google says more reviews and positive ratings can help local ranking. A profile whose newest review is old also looks neglected to a patient, so watch the pace at which new ones arrive as well as the total. This is often called review velocity.",
       },
       {
         type: "p",
         text: "Most independent practices in Florida have no system for generating reviews. They rely on patients to volunteer reviews spontaneously, which produces a trickle. The practices that dominate their local map packs have a repeatable system: NFC tap cards at checkout, QR codes in exam rooms and the waiting area, and HIPAA-compliant email follow-ups sent within 24 hours of a visit. Primara installs all three as part of our Google Business Profile optimization service.",
-      },
-      {
-        type: "blockquote",
-        text: "A practice that gets 4 reviews per month for 12 months will, in most Florida markets, outrank a practice that collected 150 reviews two years ago and stopped.",
-        cite: "Liam Costello, Primara",
       },
       {
         type: "h2",
@@ -119,7 +119,7 @@ export const blogPosts: BlogPost[] = [
         type: "ul",
         items: [
           "GBP claim and verification in week one — we handle the process end to end",
-          "Full category optimization: 8–10 categories configured based on your specialty mix",
+          "Category review: the most specific primary category, and only the secondary ones that fit",
           "Review generation system installed: NFC cards, QR codes, and a HIPAA-compliant email sequence",
           "Local service pages built into your website targeting city and condition combinations",
           "Monthly Local Falcon rank tracking with before/after screenshots",
@@ -142,113 +142,96 @@ export const blogPosts: BlogPost[] = [
     title: "The Right Google Business Profile Categories for Primary Care Doctors in Florida",
     metaTitle: "GBP Categories for Primary Care Doctors in Florida | Primara",
     metaDescription:
-      "Most Florida primary care practices use only 1–2 GBP categories. Here are the correct 8–10 categories that expand your map pack ranking surface area.",
+      "How a primary care practice picks Google Business Profile categories: the most specific primary one, only the extras that fit, per Google's own rules.",
     excerpt:
-      "GBP categories are the highest-leverage ranking factor in Google's local algorithm, yet most primary care practices in Florida have only one or two selected. The correct configuration uses eight to ten categories that map to every variation of how patients search for a primary care physician. Here's the exact list.",
+      "Google asks for the fewest categories that describe what a practice is. Here is how to choose the primary one, when a second is justified and what belongs in services instead.",
     author: "Gio LaRoche",
     publishDate: "2026-06-04T09:00:00Z",
     keyword: "GBP categories primary care",
     sections: [
-      {
-        type: "p",
-        text: "Google Business Profile categories determine which searches your practice can appear in the local map pack for. They are not tags or keywords — they are a structured taxonomy that Google uses to match practices to patient search intent. When a patient searches \"internist West Palm Beach\" or \"family doctor accepting new patients near me,\" Google looks at the primary and secondary categories on every GBP in the area before deciding who shows up in the three-pack.",
-      },
-      {
-        type: "p",
-        text: "The average independent primary care practice in Florida has exactly one GBP category selected: \"Family Medicine Physician\" or \"Doctor.\" A fully optimized profile uses the maximum allowed — currently ten categories. Each additional category creates a new ranking opportunity for a different search variation. Here's the complete list we configure for primary care clients.",
-      },
-      {
-        type: "h2",
-        text: "The 10 GBP Categories for Primary Care Practices",
-      },
-      {
-        type: "ul",
-        items: [
-          "Family Medicine Physician — your primary category if you practice family medicine",
-          "Internist — covers searches for \"internist\" and \"internal medicine doctor\"",
-          "General Practitioner — captures patients searching for a \"GP\" or general doctor",
-          "Medical Clinic — broader category that helps you appear in clinic-intent searches",
-          "Doctor — generic category Google uses as a catch-all for physician searches",
-          "Primary Care Physician — exact match for the phrase \"primary care physician near me\"",
-          "Medical Group — relevant if you have multiple providers or locations",
-          "Physician — covers the broad \"physician\" search term",
-          "Family Doctor — captures patients using the informal \"family doctor\" phrase",
-          "Internal Medicine Physician — alternate category name for internist-type practices",
-        ],
-      },
-      {
-        type: "h2",
-        text: "Primary Category vs. Secondary Categories",
-      },
-      {
-        type: "p",
-        text: "Your primary GBP category carries more ranking weight than secondary categories. It's the single most important field on your entire profile. For a general family medicine practice in Florida, the primary category should be \"Family Medicine Physician.\" For an internal medicine specialist, it should be \"Internist\" or \"Internal Medicine Physician.\" Don't use \"Doctor\" or \"Medical Clinic\" as your primary — those are too broad and signal to Google that you're a generalist facility rather than a specific specialty.",
-      },
-      {
-        type: "p",
-        text: "Secondary categories expand the surface area of searches where you can appear, but they carry less individual weight. The strategy is to fill all available secondary category slots with the most relevant options from the list above. You're not choosing between categories — you're stacking them.",
-      },
-      {
-        type: "h2",
-        text: "Why Most Practices Only Have 1–2 Categories",
-      },
-      {
-        type: "p",
-        text: "The GBP interface only shows your primary category prominently. Secondary categories are added through a separate \"Edit\" workflow that isn't obvious on first setup. Most practices either set up their profile themselves, had a front desk staff member do it, or used a vendor who didn't specialize in local SEO for medical practices. The result is a profile with one category — the first one that came up when they typed their specialty — and nothing else.",
-      },
-      {
-        type: "p",
-        text: "We've audited practices in Miami, Fort Lauderdale, and West Palm Beach where the only GBP category was \"Doctor.\" That's a legitimate category but a brutally competitive one that gives Google no useful information about what the practice specializes in. Adding eight more specific categories alongside it immediately increases ranking precision.",
-      },
-      {
-        type: "h2",
-        text: "How GBP Categories Affect Map Pack Ranking in Florida",
-      },
-      {
-        type: "p",
-        text: "Florida's primary care market is unusually competitive because of the combination of high population density, large retiree demographics, and the presence of hospital-owned clinic networks. HCA, Baptist Health, and AdventHealth all have internal teams running their GBP profiles. Their profiles have complete category configurations, 100+ photos, weekly posts, and review generation systems running in parallel. An independent practice with one category and 12 reviews is not competing in the same league.",
-      },
-      {
-        type: "p",
-        text: "The GBP categories for primary care practices listed above are not a shortcut — they're table stakes. Once categories are configured correctly, the next layer of ranking comes from review velocity, website local signals, and citation consistency. But categories are the foundation. Every other optimization sits on top of them.",
-      },
-      {
-        type: "blockquote",
-        text: "In a side-by-side GBP audit of two West Palm Beach primary care practices with similar review counts, the one with 9 categories filled ranked in the map pack for 14 search variations. The one with 2 categories ranked for 3.",
-        cite: "Gio LaRoche, Primara",
-      },
-      {
-        type: "h2",
-        text: "What to Do If You're a Multi-Specialty Practice",
-      },
-      {
-        type: "p",
-        text: "If your practice offers both primary care and an additional specialty — say, sports medicine or geriatrics — you'll want to include specialty-specific categories alongside the primary care list. Google allows categories that reflect your actual service mix, not just your primary specialty. However, don't add categories for services you don't offer. Google increasingly verifies category accuracy against patient reviews, website content, and third-party sources. A mismatch can trigger a profile suspension or ranking penalty.",
-      },
-      {
-        type: "p",
-        text: "For practices with mental health providers on staff, see our guide on Google Business Profile for therapists, which covers the specific category set for behavioral health. The category taxonomy for mental health is entirely separate from the primary care list above. See our Google Business Profile optimization service for more on how we configure both.",
-      },
-      {
-        type: "h2",
-        text: "How to Update Your GBP Categories",
-      },
-      {
-        type: "ul",
-        items: [
-          "Go to business.google.com and sign in with the account that owns your profile",
-          "Click 'Edit profile' on your listing",
-          "Click 'Business category' to open the category editor",
-          "Set your primary category first — this carries the most ranking weight",
-          "Click 'Add another category' to add each secondary category one at a time",
-          "Save changes and allow 24–48 hours for Google to reindex your profile",
-        ],
-      },
-      {
-        type: "p",
-        text: "If you're unsure which categories to use as primary vs. secondary for your specific specialty mix, or if your practice also serves mental health patients, the team at Primara runs a free GBP audit as part of our online presence review. We'll show you the exact category configuration your competitors are using and what it would take to match or exceed it.",
-      },
-    ],
+  {
+    "type": "p",
+    "text": "Categories tell Google what a practice is, and that affects which local searches it can match. The useful question is not how many you can fill. It is which few describe the business truthfully. Google's [guidelines for representing a business](https://support.google.com/business/answer/3038177) say to choose the fewest categories it takes to describe the overall core business, and to make them as specific as possible."
+  },
+  {
+    "type": "h2",
+    "text": "What Google Allows and What It Asks For"
+  },
+  {
+    "type": "p",
+    "text": "Google's page on [editing a Business Profile](https://support.google.com/business/answer/3039617) says you can select a primary category and up to nine more. That is a ceiling, not a target. The guidelines add three limits that matter for a medical office:"
+  },
+  {
+    "type": "ul",
+    "items": [
+      "Do not use a category only as a keyword or to describe a feature of the business.",
+      "Do not use a category that belongs to another business nearby or inside yours.",
+      "Pick categories that finish the sentence \"this business is a\", not \"this business has a\"."
+    ]
+  },
+  {
+    "type": "h2",
+    "text": "Choose the Primary Category First"
+  },
+  {
+    "type": "p",
+    "text": "The primary category should name what the practice mainly is. Type your specialty into the category field and read the choices Google offers you, since the list changes over time. A family medicine office and an internal medicine office will usually lead with different ones. Choose the most specific option that is true for most of your visits."
+  },
+  {
+    "type": "p",
+    "text": "Google says that when you pick a specific category, it can treat more general ones as included, and that you can skip a category that seems redundant beside a more specific one. Adding several near-identical physician labels therefore adds clutter without describing anything new."
+  },
+  {
+    "type": "h3",
+    "text": "When a second category is worth adding"
+  },
+  {
+    "type": "p",
+    "text": "Add one only where it describes a real, regular part of the practice that the primary category does not cover. A short test helps:"
+  },
+  {
+    "type": "ul",
+    "items": [
+      "Would a patient recognize it as something you are, not only something you sometimes do?",
+      "Does your website have a page that says the same thing?",
+      "Is it offered every week, by someone on staff today?",
+      "Would it still be true if a regulator or a competitor looked at it?"
+    ]
+  },
+  {
+    "type": "h2",
+    "text": "Providers, Departments and Mixed Practices"
+  },
+  {
+    "type": "p",
+    "text": "If a practice has more than one public-facing provider, Google's guidelines describe how a practitioner may have a separate profile from the organization. Keep each profile's categories to what that listing is. A practice with mental health staff should not copy every counseling category onto a primary care profile; see [Google Business Profile for therapists](/blog/google-business-profile-for-mental-health-therapists) for that side."
+  },
+  {
+    "type": "h3",
+    "text": "Services belong in services"
+  },
+  {
+    "type": "p",
+    "text": "Visit types, screenings and programs usually belong in the services list and on your website, not in the category field. That keeps the categories clean and still tells a patient what you offer. Our guide to [choosing Google Business Profile categories for a medical practice](/guides/choosing-google-business-profile-categories-for-a-medical-practice) walks through the same choice step by step."
+  },
+  {
+    "type": "h2",
+    "text": "How to Change Your Categories"
+  },
+  {
+    "type": "ul",
+    "items": [
+      "Sign in to the Google account that manages the profile and open Edit profile.",
+      "Open the business category field and check what is set now; screenshot it before you touch it.",
+      "Set the primary category, then add or remove additional ones.",
+      "Save, then look at the live profile again after Google has reviewed the edit."
+    ]
+  },
+  {
+    "type": "p",
+    "text": "Change one thing, write down the date and compare profile calls and search terms over the following weeks. If you remove categories that never described the practice, record that too, so nobody adds them back. Our [Google Business Profile service](/services/google-business-profile) includes this review."
+  }
+],
   },
 
   {
@@ -261,45 +244,47 @@ export const blogPosts: BlogPost[] = [
     title: "How Many Google Reviews Does a Medical Practice Need to Rank in Florida?",
     metaTitle: "How Many Google Reviews Does a Medical Practice Need to Rank? | Primara",
     metaDescription:
-      "Review velocity matters more than total count. Here's how many Google reviews Florida medical practices need to rank in Miami, Fort Lauderdale, and West Palm Beach.",
+      "Google publishes no minimum review count. How a Florida medical practice sets its own target from the profiles shown beside it, and asks within the rules.",
     excerpt:
-      "The answer isn't a single number — it depends on your market, your competitors, and how recently your reviews arrived. A West Palm Beach family medicine practice needs a different review threshold than a Miami internist competing against hospital-owned clinics. Here's a market-by-market breakdown with HIPAA-compliant methods to get there.",
+      "The answer isn't a single number — it depends on your market, your competitors, and how recently your reviews arrived. The practices that show up beside yours set the comparison, so this is how to measure your own market and build a steady, HIPAA-conscious way of asking.",
     author: "Liam Costello",
     publishDate: "2026-06-06T09:00:00Z",
     keyword: "Google reviews medical practice Florida",
     sections: [
       {
         type: "p",
-        text: "\"How many Google reviews do I need?\" is the wrong question. The right question is: how many reviews per month does my top-ranking competitor receive? Because Google's local algorithm cares less about your total review count and more about your review velocity — the rate at which new reviews arrive. A practice that earned 300 reviews three years ago and stopped is losing ground to a practice that earns 5 reviews per month consistently.",
+        text: "\"How many Google reviews do I need?\" is the wrong question. The more useful questions are how your total compares with the practices shown beside you on Maps, how recent their reviews are, and whether your own keep arriving.",
       },
+      {"type": "h2", "text": "The Short Answer for a Primary Care Practice"},
+      {"type": "p", "text": "Google publishes no minimum number of reviews for ranking or for trust. It says local results come mainly from relevance, distance and popularity, and that more reviews and positive ratings can help. So your target is relative to the practices that show up for your searches, not a fixed figure."},
+      {"type": "ul", "items": ["Search your main phrase from where patients live and write down the three profiles in the map results.", "Note each one's total, rating and how recent the last few reviews are.", "Compare your own pace over the last three months with theirs.", "Set a pace your front desk can keep, asking every patient the same way with no reward."]},
       {
         type: "h2",
         text: "Review Velocity vs. Total Count",
       },
       {
         type: "p",
-        text: "Google's local ranking algorithm treats reviews as a freshness signal, not just a social proof signal. A review left this week carries more ranking weight than the same review left 18 months ago. This is why you'll sometimes see a newer practice with 40 reviews outranking an established practice with 200 reviews — the newer practice is generating reviews consistently, while the older one's review activity has flatlined.",
+        text: "Patients read the date on a review as well as the stars. A profile whose newest review is old looks less current than one with a smaller total that keeps receiving them. Google says more reviews and positive ratings can help local ranking, but it does not publish how it weighs age, so judge both your total and your recent pace.",
       },
       {
         type: "p",
-        text: "The minimum viable velocity for most Florida markets is 3 to 5 new Google reviews per month. Below that threshold, your Google reviews medical practice Florida ranking stagnates while competitors who are actively generating reviews continue to gain ground. Above that threshold, you start to compound — each month's reviews build on the previous month's, and the algorithm rewards the consistency.",
+        text: "Your own pace is easy to measure. Open your reviews, sort them by newest and count how many arrived in each of the last three months. That monthly figure, not a number borrowed from another town, is the one to improve.",
       },
       {
         type: "h2",
-        text: "Competitor Benchmarks by Florida Market",
+        text: "How to Measure the Benchmark in Your Own Market",
       },
       {
         type: "p",
-        text: "We've audited practices across South Florida and tracked the review profiles of the top three map pack results in each market. Here's what we see:",
+        text: "Markets differ by town and specialty, so build the comparison yourself. It takes a phone, a sheet of paper and the searches your patients use:",
       },
       {
         type: "ul",
         items: [
-          "West Palm Beach: Top-ranking primary care practices average 85–140 total reviews with a velocity of 4–6 new reviews per month. Practices below 50 reviews rarely hold a top-3 map pack position for competitive terms.",
-          "Fort Lauderdale: Higher competition from hospital-owned clinic networks pushes the benchmark up. Top practices average 120–200 reviews with a velocity of 5–8 per month. A practice at 60 reviews with no active system is invisible.",
-          "Miami: The most competitive market in South Florida. Map pack leaders in primary care average 180–350 reviews with velocities of 8–15 per month. Independent practices competing here need a sophisticated review generation system running from day one.",
-          "Boca Raton / Delray Beach: Mid-tier competition. 70–120 total reviews with a velocity of 3–5 per month is enough to hold a top-3 position for most primary care terms.",
-          "Jupiter / Palm Beach Gardens: Lower competition than downtown markets. 40–80 total reviews with consistent velocity of 2–4 per month is often sufficient to rank.",
+          "Search your main phrase from the neighborhoods patients come from, and list the practices in the map results.",
+          "Open each profile and write down its total reviews, star rating and the dates of the newest ones.",
+          "Count how many of those reviews arrived in the last three months, then count yours the same way.",
+          "Repeat once a quarter from the same places, so you compare like with like.",
         ],
       },
       {
@@ -308,7 +293,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "The most common reason Florida practices don't have enough Google reviews is that they ask patients verbally at checkout — once, inconsistently, with no follow-up mechanism. Verbal requests produce a response rate under 3%. A properly designed review generation system produces response rates of 12–18%. Here are the three methods Primara installs for every client.",
+        text: "The most common reason Florida practices don't have enough Google reviews is that they ask patients verbally at checkout — once, inconsistently, with no follow-up mechanism. A written link or code gives them something to act on after they leave, and a simple count of requests sent against reviews received shows which one your patients use. Here are the three methods Primara installs for every client.",
       },
       {
         type: "h3",
@@ -316,7 +301,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "NFC (Near Field Communication) cards look like business cards but contain a chip. When a patient taps the card with their phone, it opens directly to your Google review page — no searching, no typing. These are placed at the checkout counter, at the nurses' station, and on the exam room counter. A patient who taps the card takes 45 seconds to leave a review. The friction is nearly zero. HIPAA compliance is maintained because the card contains no patient information — it simply links to your public review page.",
+        text: "NFC (Near Field Communication) cards look like business cards but contain a chip. When a patient taps the card with their phone, it opens directly to your Google review page — no searching, no typing. These are placed at the checkout counter, at the nurses' station, and on the exam room counter. There is very little for the patient to do. HIPAA compliance is maintained because the card contains no patient information — it simply links to your public review page.",
       },
       {
         type: "h3",
@@ -332,7 +317,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Post-visit emails are the highest-volume method when executed correctly. The key HIPAA constraint: the email cannot reference the patient's medical condition, appointment reason, or any PHI. A compliant follow-up email says something like: \"Thank you for visiting [Practice Name]. If you have a moment, we'd appreciate a Google review — it helps other patients find our practice.\" It includes a direct link to your Google review page. That's it. No details about the visit, no mention of diagnoses, no personally tailored copy that could imply treatment. The Google reviews medical practice Florida results from this method alone, when emails are sent within 24 hours of a visit, typically generate 8–12 reviews per month from a practice seeing 25+ patients per day.",
+        text: "Post-visit emails are the highest-volume method when executed correctly. The key HIPAA constraint: the email cannot reference the patient's medical condition, appointment reason, or any PHI. A compliant follow-up email says something like: \"Thank you for visiting [Practice Name]. If you have a moment, we'd appreciate a Google review — it helps other patients find our practice.\" It includes a direct link to your Google review page. That's it. No details about the visit, no mention of diagnoses, no personally tailored copy that could imply treatment. Send it soon after the visit, then count the reviews that follow in your own profile to see what this method produces for your practice.",
       },
       {
         type: "h2",
@@ -354,7 +339,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you're starting from 15 reviews and the top competitor in your market has 120, you need a consistent system running for 18–24 months to close that gap organically. But ranking improvement starts before you reach parity. Most practices see map pack movement on secondary keywords within 60 to 90 days of implementing a review velocity system, even while the total count is still building. The algorithm responds to momentum, not just totals.",
+        text: "If the profiles beside yours have far larger totals, expect the gap to take a long time to close, and do not try to close it with a burst. Judge progress by your own monthly count and by where you appear for the same searches from the same places. The algorithm responds to momentum, not just totals. If a rival with a smaller total already sits above you, read [why fewer reviews can still rank higher](/guides/why-a-practice-with-fewer-reviews-outranks-yours) before chasing numbers.",
       },
       {
         type: "p",
@@ -390,7 +375,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "The Psychology Today directory listing runs approximately $29.95 per month, or roughly $360 per year. That's not a prohibitive cost on its own. The real cost is structural: every dollar you invest in your Psychology Today profile builds equity in Psychology Today's domain authority, not yours. You're renting a slot in someone else's database. When you stop paying, you disappear. There's no compounding return, no organic traffic that builds month over month, and no Google ranking for your own website.",
+        text: "Psychology Today's [sign-up page](https://join.psychologytoday.com/us/signup) lists a fixed fee of $29.95 per month, about $360 per year, checked on December 24, 2026. That's not a prohibitive cost on its own. The real cost is structural: every dollar you invest in your Psychology Today profile builds equity in Psychology Today's domain authority, not yours. You're renting a slot in someone else's database. When you stop paying, you disappear. There's no compounding return, no organic traffic that builds month over month, and no Google ranking for your own website.",
       },
       {
         type: "p",
@@ -419,7 +404,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "The Psychology Today vs Google SEO therapist comparison changes significantly when you look at a 24-month horizon. In month one, Psychology Today wins — it generates profile views and some inquiries almost immediately. In month six, Google SEO starts to compete on lower-competition local terms. By month 18, a well-executed Google strategy sends more qualified, private-pay referrals per month than Psychology Today ever did, and those referrals cost nothing incremental per month because you own the organic ranking.",
+        text: "The Psychology Today vs Google SEO therapist comparison changes significantly as time passes. A directory listing can produce views as soon as it is live, while your own pages and profile take longer and come with no guaranteed date. The way to compare them is to ask every new inquiry how they found you and count the answers by source each month.",
       },
       {
         type: "h2",
@@ -429,10 +414,15 @@ export const blogPosts: BlogPost[] = [
         type: "ul",
         items: [
           "Psychology Today: $360/year x 3 years = $1,080 spent. Zero website authority built. Zero compounding SEO equity. Traffic stops the day you stop paying.",
-          "Google SEO (GBP + website + content): Upfront investment in setup and content, then maintenance. After 18 months, organic ranking generates inquiries at $0 per click. After 36 months, compounding — each piece of content and each review adds to an existing authority base that's hard to displace.",
-          "Net difference at 36 months: Google SEO produces a business asset you own. Psychology Today produces a rental history.",
+          "Google SEO (GBP + website + content): Upfront investment in setup and content, then maintenance. A visit from an unpaid result carries no per-click charge, though the work to earn and keep it is not free.",
+          "The difference over time: Google SEO produces a business asset you own. Psychology Today produces a rental history.",
         ],
       },
+      {"type": "h2", "text": "How Therapists Get Clients Without Relying on Psychology Today"},
+      {"type": "p", "text": "Leaving a directory is safer when something else is already producing inquiries. Build these first, then decide whether the listing still earns its fee."},
+      {"type": "ul", "items": ["A verified Google Business Profile with your real practice name, correct categories, hours and a phone number that is answered or returned the same day.", "One page for each service you offer, saying who it is for, whether it is in person or by telehealth, and how fees or insurance work.", "Referral relationships with physicians, schools and other therapists whose clients need something you do, with a short note of what you take and when you have openings.", "Former colleagues, professional associations and community talks, which bring people who already heard your name.", "A contact form and a way to book a consultation that ask for no clinical details."]},
+      {"type": "h3", "text": "Test before you cancel"},
+      {"type": "p", "text": "Ask each new inquiry how they found you and keep the tally for two or three months. If the directory produces few of them, pause it and watch the same count. If it produces many, keep it while the other sources grow."},
       {
         type: "h2",
         text: "Which Should You Use?",
@@ -443,7 +433,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "The mental health practices Primara works with typically see Psychology Today inquiry volume plateau after 12 to 18 months, while their Google Business Profile and website traffic continues to grow. At that point, the Google channel is generating more inquiries per month at a lower marginal cost. If you want to see how your current online presence compares to the top-ranking therapists in your market, our free audit maps the gap in concrete terms.",
+        text: "To decide with your own numbers, put two counts side by side each month: inquiries that came through the directory and inquiries that came through your profile and website. If you want to see how your current online presence compares to the top-ranking therapists in your market, our free audit maps the gap in concrete terms.",
       },
       {
         type: "h2",
@@ -510,7 +500,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "You can't control distance — your practice is where it is. But you can control relevance (through GBP categories, services, and attributes) and prominence (through review velocity, regular posts, and a strong supporting website). This is why local SEO for doctors in Florida is primarily GBP management in the first 90 days, and then a combination of GBP and website optimization over the following 6 to 12 months.",
+        text: "You can't control distance — your practice is where it is. But you can control relevance (through GBP categories, services, and attributes) and prominence (through review velocity, regular posts, and a strong supporting website). This is why local SEO for doctors in Florida is primarily GBP management in the first 90 days, and then a combination of GBP and website optimization over the following 6 to 12 months. For the common case of a smaller review count winning, see [why a practice with fewer reviews can rank above you](/guides/why-a-practice-with-fewer-reviews-outranks-yours).",
       },
       {
         type: "h2",
@@ -586,7 +576,7 @@ export const blogPosts: BlogPost[] = [
     slug: "hipaa-compliant-google-review-responses",
     related: [
       { href: "/services/online-reputation-management", label: "Online Reputation Management", description: "Review generation and response systems built for medical practices." },
-      { href: "/blog/how-many-google-reviews-does-a-medical-practice-need", label: "How Many Google Reviews Do You Need?", description: "How many reviews it actually takes to rank in a competitive Florida market." },
+      { href: "/blog/how-many-google-reviews-does-a-medical-practice-need", label: "How Many Google Reviews Do You Need?", description: "How to set a review target from the profiles shown beside yours." },
       { href: "/mental-health", label: "Mental Health Marketing", description: "How Primara helps independent therapists and mental health practices nationwide." },
     ],
     title: "How to Respond to Google Reviews Without Violating HIPAA",

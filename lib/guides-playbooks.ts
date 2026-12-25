@@ -64,7 +64,7 @@ export const guidesPartTwo: Guide[] = [
       },
       {
         type: "p",
-        text: "Google's own documentation on local ranking names three factors: relevance, distance, and prominence. You cannot change distance. Relevance is categories, services, and description. Prominence is reviews, links, and how well known your practice is. So the levers are categories and reviews, in that order. If you see a different box for a physician or organization, see [what a Knowledge Panel is and how a practice can claim one](/guides/google-knowledge-panel-for-a-medical-practice). Once the work is done, check the profile's monthly numbers; our guide on [reading Google Business Profile performance reports](/guides/how-to-read-google-business-profile-performance-reports-each-month) explains how to read them.",
+        text: "Google's own documentation on local ranking names three factors: relevance, distance, and prominence. You cannot change distance. Relevance is categories, services, and description. Prominence is reviews, links, and how well known your practice is. So the levers are categories and reviews, in that order. If you see a different box for a physician or organization, see [what a Knowledge Panel is and how a practice can claim one](/guides/google-knowledge-panel-for-a-medical-practice). Once the work is done, check the profile's monthly numbers; our guide on [reading Google Business Profile performance reports](/guides/how-to-read-google-business-profile-performance-reports-each-month) explains how to read them. When the monthly call count slips, [this checklist for fewer profile calls than last month](/guides/google-business-profile-calls-down-from-last-month) shows where to look.",
       },
       {
         type: "h2",
