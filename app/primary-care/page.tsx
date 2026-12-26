@@ -88,9 +88,9 @@ const doesNotFit = [
 
 const stats = [
   {
-    value: "77%",
-    label: "Of patients search online before choosing a primary care physician",
-    source: "PatientPop, Patient Perspectives Survey",
+    value: "1st",
+    label: "Place many patients check before choosing a primary care physician is a Google search, so the profile has to be right.",
+    source: null,
   },
   {
     value: "8–10",

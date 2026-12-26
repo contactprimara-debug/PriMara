@@ -111,9 +111,9 @@ const sensitivityPrinciples = [
 
 const stats = [
   {
-    value: "300%+",
-    label: "Increase in Google searches for therapists and counselors since 2020",
-    source: "Google Health Trends, 2024",
+    value: "24/7",
+    label: "Your Google profile and website can be found at any hour, including when your office is closed",
+    source: null,
   },
   {
     value: "1 in 5",

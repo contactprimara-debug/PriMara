@@ -120,8 +120,8 @@ export default function MentalHealthAuditPage() {
 
             <div className={styles.proofRow}>
               <div className={styles.proofStat}>
-                <div className={styles.num}>300%+</div>
-                <div className={styles.label}>increase in Google searches for therapists since 2020</div>
+                <div className={styles.num}>2</div>
+                <div className={styles.label}>founders, Liam and Gio, who review every audit</div>
               </div>
               <div className={styles.proofStat}>
                 <div className={styles.num}>100+</div>

@@ -48,19 +48,16 @@ const valueAreas = [
 
 const stats = [
   {
-    number: "77%",
-    label: "of patients search online before choosing a doctor",
-    source: "PatientPop, Patient Perspectives Survey, 2022",
+    number: "Search",
+    label: "Patients look you up before they call, so your hours, phone number and services need to be right",
   },
   {
-    number: "88%",
-    label: "trust online reviews as much as a personal recommendation",
-    source: "BrightLocal, Local Consumer Review Survey, 2023",
+    number: "Reviews",
+    label: "Recent reviews and calm, private replies are part of what a new patient reads",
   },
   {
-    number: "75%",
-    label: "never scroll past Google's first page of results",
-    source: "Backlinko, Google Organic CTR Research, 2023",
+    number: "Calls",
+    label: "If calls and form requests are not counted, you cannot tell what is working",
   },
 ];
 
@@ -278,7 +275,7 @@ export default function AssessmentLandingPage() {
               <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "var(--ash)", marginBottom: "0" }}>
                 Why this assessment matters
               </p>
-              {stats.map(({ number, label, source }) => (
+              {stats.map(({ number, label }) => (
                 <div key={number} style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                   <div
                     style={{
@@ -295,9 +292,6 @@ export default function AssessmentLandingPage() {
                   <div style={{ width: "24px", height: "1px", background: "var(--gold)" }} />
                   <div style={{ fontFamily: "system-ui, sans-serif", fontSize: "13px", letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--chalk)", lineHeight: 1.6, margin: 0, opacity: 0.72 }}>
                     {label}
-                  </div>
-                  <div style={{ fontFamily: "var(--font-mono, 'Courier New', monospace)", fontSize: "9px", letterSpacing: "0.06em", color: "var(--smoke)", lineHeight: 1.4, margin: 0, borderLeft: "1px solid var(--wire)", paddingLeft: "8px" }}>
-                    {source}
                   </div>
                 </div>
               ))}
