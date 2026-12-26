@@ -71,8 +71,8 @@ export default function ContactPage() {
         <a
           href="/book-a-call"
           data-cta="contact-book"
-          className="inline-flex items-center gap-2 rounded-lg px-6 font-bold text-white"
-          style={{ backgroundColor: "var(--ember-btn)", height: "52px", fontSize: "1rem" }}
+          className="inline-flex items-center gap-2 rounded-lg px-6 py-3 text-center font-bold text-white"
+          style={{ backgroundColor: "var(--ember-btn)", minHeight: "52px", lineHeight: 1.3, fontSize: "1rem" }}
         >
           Book a free 30 minute strategy call
         </a>

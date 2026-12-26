@@ -514,7 +514,7 @@ export default function Header() {
 
         {/* Right — mobile hamburger */}
         <div
-          className="flex min-[1120px]:hidden"
+          className="col-start-3 flex justify-self-end min-[1120px]:hidden"
           style={{ justifyContent: "flex-end" }}
         >
           <button

@@ -289,7 +289,7 @@ export const guidesPartFiftyEight: Guide[] = [
     ],
     citations: [gbp("2911778", "Add or claim your Business Profile"), gbp("4566671", "Request ownership of a Business Profile"), gbp("7107242", "Verify your business on Google")],
     links: [
-      g("protecting-your-online-presence-when-a-medical-practice-changes-hands", "When A Practice Changes Hands", "The full handover list."),
+      g("protecting-your-online-presence-when-a-medical-practice-changes-hands-or-a-provider-retires", "When A Practice Changes Hands", "The full handover list."),
       g("fix-duplicate-google-business-profile-listings", "Fix Duplicate Listings", "If two listings exist."),
       g("who-should-own-a-medical-practices-google-accounts-and-domain", "Who Should Own The Accounts", "Keep access with the practice."),
     ],
