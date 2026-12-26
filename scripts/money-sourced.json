@@ -1,0 +1,110 @@
+{
+ "app/pricing/page.tsx": [
+  "$78,760"
+ ],
+ "app/primary-care/page.tsx": [
+  "3% score"
+ ],
+ "app/specialties/concierge-medicine/page.tsx": [
+  "83.1% from"
+ ],
+ "app/specialties/direct-primary-care/page.tsx": [
+  "83.1% from"
+ ],
+ "app/specialties/page.tsx": [
+  "83.1% from",
+  "stat: \"Concierge and direct primary care practice sites grew 83.1% from 2018 to 2023.\""
+ ],
+ "components/AboutSection.tsx": [
+  "45% text",
+  "55% photo"
+ ],
+ "components/Marquee.tsx": [
+  "50% loops"
+ ],
+ "lib/blog-faqs.ts": [
+  "$29.95",
+  "$360"
+ ],
+ "lib/blog.ts": [
+  "$1,080",
+  "$29.95",
+  "$30",
+  "$360"
+ ],
+ "lib/case-studies.ts": [
+  "12.3% while",
+  "4.7% fits"
+ ],
+ "lib/guides-batch2-20260923.ts": [
+  "$3,209",
+  "$78,760"
+ ],
+ "lib/guides-batch25-20261023.ts": [
+  "200 percent"
+ ],
+ "lib/guides-batch3-20260924.ts": [
+  "$3,209",
+  "98% patient"
+ ],
+ "lib/guides-batch4-20260925.ts": [
+  "$1,200",
+  "$150",
+  "$180."
+ ],
+ "lib/guides-batch40-20261110.ts": [
+  "$150",
+  "$300",
+  "$450",
+  "$50",
+  "$600",
+  "$67"
+ ],
+ "lib/guides-batch48-20261118.ts": [
+  "200 percent",
+  "30 percent",
+  "400 percent",
+  "97.5 percent"
+ ],
+ "lib/guides-batch51-20261123.ts": [
+  "200 percent"
+ ],
+ "lib/guides-batch52-20261123.ts": [
+  "200 percent"
+ ],
+ "lib/guides-batch6-20261001.ts": [
+  "$500",
+  "20% off",
+  "400 percent"
+ ],
+ "lib/guides-batch61-20261201.ts": [
+  "90 percent"
+ ],
+ "lib/guides-batch7-20261002.ts": [
+  "1% conversion",
+  "1% needs",
+  "2% conversion",
+  "3% conversion"
+ ],
+ "lib/guides-batch70-20261208.ts": [
+  "30 percent",
+  "70 percent"
+ ],
+ "lib/guides-batch73-20261209.ts": [
+  "25 percent"
+ ],
+ "lib/guides-batch75-20261209.ts": [
+  "75 percent",
+  "90 percent"
+ ],
+ "lib/guides-pricing.ts": [
+  "$1,000",
+  "$111,",
+  "$2,501",
+  "$29.95",
+  "$3,209",
+  "$5,000",
+  "$501",
+  "$78,760"
+ ]
+}
