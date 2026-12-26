@@ -101,7 +101,7 @@ export default function WebsiteDesignPage() {
       <section className="mx-auto max-w-content px-6 lg:px-8 pt-8 pb-12" aria-labelledby="web-h1">
         <div
           className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-white mb-6"
-          style={{ backgroundColor: "var(--color-success)", fontFamily: "var(--font-mono)", fontSize: "0.8rem" }}
+          style={{ backgroundColor: "#21764a", fontFamily: "var(--font-mono)", fontSize: "0.8rem" }}
         >
           ✓ Now Accepting New Clients
         </div>
