@@ -82,7 +82,7 @@ const faqs = [
     a: "Yes. We work with mental health therapists and group practices as well as primary care. Therapy clients tend to search by approach, availability and whether video visits are offered, and we build pages around those questions without clinical claims. Our page on SEO for therapists has the details.",
     link: { href: "/therapist-seo", label: "SEO for therapists" },
   },
-  { q: "How soon does work start after we sign?", a: "The audit and baseline come first, usually within the first couple of weeks. Changes to the Business Profile and the site follow in the order described above, and you can see each change in the monthly report." },
+  { q: "What happens first after we sign?", a: "The audit and baseline come first. Changes to the Business Profile and the site follow in the order described above, and you can see each change in the monthly report." },
   { q: "Is medical SEO the same as healthcare SEO?", a: "In practice, yes. Both mean getting a practice found in search. We use medical SEO for physician offices and healthcare SEO for the wider set that includes counseling and therapy practices. The setup and the monthly report are the same for both." },
   { q: "Do you replace our website or work with what we have?", a: "We work with what you have wherever it is sound. If the site's structure is the problem, we say so in the audit and give you the choice, rather than rebuilding it by default." },
 ];
@@ -258,6 +258,46 @@ export default function MedicalSeoFloridaPage() {
         </div>
       </section>
 
+      <section style={{ backgroundColor: "var(--void)", padding: "clamp(48px, 7vw, 80px) 0", borderBottom: "1px solid var(--wire)" }}>
+        <div className="mx-auto max-w-content px-6 lg:px-8">
+          <div style={{ maxWidth: "760px" }}>
+            <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 400, color: "var(--chalk)", lineHeight: 1.2, marginBottom: "24px" }}>
+              Medical website SEO for a Florida practice
+            </h2>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              A medical website has to be readable by Google before it can be found by a patient. On a Florida practice site we check five things first.
+            </p>
+            <ul style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: "0 0 20px", paddingLeft: "1.2rem", listStyle: "disc" }}>
+              <li>Each service and each provider has its own page, with a title that says what it is and where.</li>
+              <li>The pages load and read well on a phone, with a phone number a patient can tap.</li>
+              <li>Google can reach every page: a current sitemap, no accidental noindex, no broken links.</li>
+              <li>Structured data describes the practice, its providers and the questions the page answers.</li>
+              <li>Tracking counts calls and forms without sending health information to an ad or analytics platform.</li>
+            </ul>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              If the site itself cannot do these, see <Link prefetch={false} href="/locations/medical-website-design-florida" style={{ color: "var(--gold)", textDecoration: "underline", textUnderlineOffset: "3px" }}>medical website design across Florida</Link>.
+            </p>
+
+            <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 400, color: "var(--chalk)", lineHeight: 1.2, margin: "40px 0 24px" }}>
+              How to compare medical SEO companies in Florida
+            </h2>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Ask each company the same questions and write the answers side by side.
+            </p>
+            <ul style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, margin: "0 0 20px", paddingLeft: "1.2rem", listStyle: "disc" }}>
+              <li>Who does the work, and will you meet that person before you sign?</li>
+              <li>What will be delivered each month, as a list you can check?</li>
+              <li>Who owns the Business Profile, website, domain and analytics if you leave?</li>
+              <li>Does the report show calls and form requests, or only traffic and rankings?</li>
+              <li>Does anyone promise a position or a date? No one controls either.</li>
+            </ul>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Our own answers: Liam Costello and Gio LaRoche, the two founders, do the work from West Palm Beach, and there is no long-term contract. You can <Link prefetch={false} href="/book-a-call" style={{ color: "var(--gold)", textDecoration: "underline", textUnderlineOffset: "3px" }}>book a call with us</Link> and put the same questions to us, or read <Link prefetch={false} href="/guides/how-to-pick-a-healthcare-marketing-agency" style={{ color: "var(--gold)", textDecoration: "underline", textUnderlineOffset: "3px" }}>how to pick a healthcare marketing agency</Link> first.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Regions */}
       <section style={{ backgroundColor: "var(--void)", padding: "clamp(48px, 7vw, 80px) 0" }}>
         <div className="mx-auto max-w-content px-6 lg:px-8">
@@ -324,7 +364,7 @@ export default function MedicalSeoFloridaPage() {
             Ready to Get Found Across Florida?
           </h2>
           <p style={{ color: "var(--ash)", marginBottom: "2rem", fontSize: "1rem" }}>
-            We start with a free audit of your current Google presence — delivered in 3–5 business days.
+            We start with a free audit of your current Google presence and tell you what we would fix first.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "1rem", flexWrap: "wrap" }}>
             <a href="tel:+15612912681" style={{ display: "inline-flex", alignItems: "center", backgroundColor: "var(--ember-btn)", color: "#fff", fontWeight: 700, padding: "0 1.5rem", height: "52px", borderRadius: "6px", textDecoration: "none", fontSize: "1rem" }}>

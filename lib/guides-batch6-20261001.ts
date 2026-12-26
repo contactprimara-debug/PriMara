@@ -880,7 +880,7 @@ export const guidesPartNine: Guide[] = [
       "The Telephone Consumer Protection Act (TCPA) requires a medical practice to get prior express written consent before sending marketing text messages to a patient's cell phone — a higher bar than email's opt-out standard — plus a clear STOP opt-out honored immediately. This is a plain-language summary, not legal advice; confirm specifics with a healthcare attorney before launching a texting program.",
     author: "Liam Costello",
     publishDate: "2026-10-01T09:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-26",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "Why text messaging is held to a higher bar than email" },
@@ -941,7 +941,7 @@ export const guidesPartNine: Guide[] = [
       },
       {
         q: "What's the penalty for a TCPA violation?",
-        a: "TCPA violations carry statutory damages that can run from roughly $500 to $1,500 per message for willful violations, and claims are frequently brought as class actions given how many messages a single non-compliant campaign can involve. This is why written consent and a working opt-out matter more here than in most other marketing channels.",
+        a: "Under 47 U.S.C. 227(b)(3), a person can recover actual loss or $500 per violation, whichever is greater, and a court may treble that for willful or knowing violations. Claims are frequently brought as class actions given how many messages a single non-compliant campaign can involve. This is why written consent and a working opt-out matter more here than in most other marketing channels.",
       },
       {
         q: "Does Primara handle TCPA consent for review-request texts?",
@@ -954,6 +954,7 @@ export const guidesPartNine: Guide[] = [
       { "q": "Can a reminder text include a link?", "a": "It can, but patients and carriers are wary of unknown links. If you include one, use your own domain, say so in the message and avoid any link that leads to a page showing health details." },
     ],
     citations: [
+      { publisher: "Cornell Legal Information Institute", label: "47 U.S.C. 227, Telephone Consumer Protection Act", href: "https://www.law.cornell.edu/uscode/text/47/227" },
       { publisher: "Federal Communications Commission", label: "Telephone Consumer Protection Act (TCPA) rules", href: "https://www.fcc.gov/general/telephone-consumer-protection-act-1991" },
       { publisher: "Federal Trade Commission", label: "Telemarketing Sales Rule", href: "https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule" },
     ],

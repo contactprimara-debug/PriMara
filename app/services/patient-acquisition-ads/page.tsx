@@ -71,7 +71,7 @@ const faqs = [
   { q: "Google Ads or Meta ads — which is better for a medical practice?", a: "It depends on the service. High-intent, ready-to-book searches (like ‘urgent care near me’) convert best on Google Ads, where the patient is already looking. Meta ads work better for awareness-stage services — cosmetic, wellness, elective — where you’re introducing the offer to someone who wasn’t actively searching yet." },
   { q: "How do you keep ad spend from being wasted on unqualified clicks?", a: "Through negative keyword lists, geographic and demographic targeting matched to your actual service area, and landing pages built specifically for the ad — not your homepage. We review spend against booked appointments monthly, not just clicks, so wasted spend gets caught and corrected." },
   { q: "Do you handle HIPAA compliance on ad tracking and landing pages?", a: "Yes. Conversion tracking is built to capture that a lead occurred without capturing protected health information in analytics or ad platforms, and landing pages avoid the clinical claims and outcome promises that create compliance risk for a healthcare advertiser, and every form and tracking pixel is reviewed against that standard before a campaign goes live." },
-  { q: "Is there a minimum ad budget to make this worthwhile?", a: "We typically recommend starting around $1,500–$2,500/month in ad spend so a campaign has enough volume to gather real conversion data within the first month. Below that, campaigns can run but take longer to optimize because there isn’t enough click volume to learn from." },
+  { q: "Is there a minimum ad budget to make this worthwhile?", a: "It depends on click costs in your specialty and city. Check the estimates in Google Keyword Planner for your own terms, then set a budget that buys enough clicks to show what converts. With too small a budget, campaigns can run but take longer to optimize because there isn’t enough click volume to learn from." },
 ];
 
 
@@ -218,35 +218,6 @@ export default function PatientAdsPage() {
         </div>
       </section>
 
-      {/* Industry stat */}
-      <section className="mx-auto max-w-content px-6 lg:px-8 pb-16">
-        <blockquote
-          className="p-8 rounded-xl max-w-prose"
-          style={{
-            backgroundColor: "var(--color-card)",
-            boxShadow: "0 2px 12px rgba(0,0,0,0.07)",
-            borderLeft: "4px solid var(--color-gold)",
-          }}
-        >
-          <p className="leading-relaxed" style={{ fontSize: "1.05rem", color: "var(--color-text)", fontStyle: "italic" }}>
-            &ldquo;Acquiring a new patient through Google Ads costs between $300–$700 in most Florida
-            primary care markets. Fewer than three new patients per month breaks even at a typical
-            primary care billing rate — which is why we only introduce ads after your GBP and website
-            foundation are already working.&rdquo;
-          </p>
-          <cite
-            className="block mt-4"
-            style={{
-              fontSize: "0.85rem",
-              color: "var(--color-text-muted)",
-              fontStyle: "normal",
-              fontFamily: "var(--font-mono)",
-            }}
-          >
-            — Primara, on Google Ads timing for primary care practices
-          </cite>
-        </blockquote>
-      </section>
 
       {/* Related links (contextual internal linking) */}
       <FaqSection faqs={faqs} />

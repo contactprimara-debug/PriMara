@@ -215,9 +215,8 @@ export default function MentalHealthAuditPage() {
           <div className={styles.eyebrowBlock}>Why Now</div>
           <h2 className={`${styles.serif} ${styles.sectionTitle}`}>Why this matters right now for mental health practices</h2>
           <p className={styles.sectionSub} style={{ marginBottom: "20px" }}>
-            Searches for therapists and mental health counselors on Google have grown more than 300% since 2020, and
-            that demand hasn&rsquo;t slowed &mdash; more people are actively looking for a provider on their phone,
-            right now, than at any point before. The practices capturing that demand aren&rsquo;t necessarily the
+            People look for therapists and mental health counselors on Google, often on a phone at the moment
+            they decide to reach out. The practices capturing that demand aren&rsquo;t necessarily the
             best clinicians in a given market; they&rsquo;re the ones whose Google Business Profile is complete,
             whose reviews are current, and whose website actually answers what a prospective client is searching for.
           </p>

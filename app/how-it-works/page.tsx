@@ -122,7 +122,7 @@ const phases: Phase[] = [
     items: [
       "Secondary keywords begin ranking as domain authority builds from consistent content and review velocity",
       "Review volume accelerates — each new review lifts map pack signal cumulatively",
-      "GBP engagement (calls, direction requests) typically 40–80% above baseline by Month 6",
+      "GBP engagement (calls, direction requests) is compared with the baseline each month",
       "Content strategy activates if applicable — blog posts targeting high-intent search terms your competitors miss",
       "Year 1 roadmap drafted — next expansion opportunities, new service pages, neighborhood targeting",
     ],

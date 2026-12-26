@@ -14,12 +14,12 @@ export const guidesPartOne: Guide[] = [
     title: "How Much Does Medical SEO Cost in Florida?",
     metaTitle: "How Much Does Medical SEO Cost in Florida? (2026)",
     metaDescription:
-      "Real 2026 ranges for medical SEO in Florida: monthly retainers, one-time projects, and what each tier actually buys. Call Primara at (561) 291-2681.",
+      "What drives the price of medical SEO in Florida, the published survey figures for SEO fees, and how to compare written quotes. Call (561) 291-2681.",
     answer:
-      "Medical SEO in Florida usually costs between one thousand five hundred and six thousand dollars a month on retainer, or eight thousand to twenty-five thousand dollars for a one-time project. What moves the number is competition in your city, how many locations you have, and whether the work includes content and review generation or only the Google Business Profile.",
+      "We know of no published survey that prices medical SEO in Florida on its own. The closest figure is Ahrefs' survey of 439 SEO providers across all industries (updated August 2024): $501 to $1,000 a month was the most common retainer, and agency retainers averaged about $3,209. Your number depends on competition in your city, your number of locations, and whether content and review work are included.",
     author: "Gio LaRoche",
     publishDate: "2026-09-21T09:00:00Z",
-    dateModified: "2026-11-09",
+    dateModified: "2026-12-26",
     readMinutes: 7,
     sections: [
       {
@@ -42,35 +42,35 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "h2",
-        text: "Typical 2026 price ranges in Florida",
+        text: "Published SEO fee figures, and what each level of work includes",
       },
       {
         type: "p",
-        text: "These are the ranges we see quoted to independent practices across South Florida, Tampa, Orlando, and Jacksonville. They are market observations, not Primara's fee. Anything meaningfully below the entry tier is almost always automated directory submissions sold as SEO. If budget is tight, [local pack vs organic results vs Google Ads](/guides/local-pack-vs-organic-results-vs-google-ads-for-a-medical-practice) explains which channel to fund first. Before you commit to a monthly fee, compare it against [client case studies with dates and sources](/case-studies) so you can see what a practice actually received over a stated period.",
+        text: "[Ahrefs' SEO pricing survey](https://ahrefs.com/blog/seo-pricing/) of 439 providers (all industries, updated August 2024) reports $501 to $1,000 as the most common monthly retainer, an average agency retainer of about $3,209, an average hourly rate of $111, and $2,501 to $5,000 as the most common project fee. It is not specific to healthcare or Florida and it is not Primara's fee. Use it to sanity check a quote, then compare the scope underneath. If budget is tight, [local pack vs organic results vs Google Ads](/guides/local-pack-vs-organic-results-vs-google-ads-for-a-medical-practice) explains which channel to fund first. Before you commit to a monthly fee, compare it against [client case studies with dates and sources](/case-studies) so you can see what a practice actually received over a stated period.",
       },
       {
         type: "table",
-        headers: ["Tier", "What it usually includes"],
+        headers: ["Level of work", "What it usually includes"],
         rows: [
           [
-            "$500–$1,200/mo",
-            "Profile housekeeping only. Occasional posts, a citation cleanup, a report. Rarely enough to move a competitive city.",
+            "Profile housekeeping",
+            "Occasional posts, a citation cleanup and a report. Little to show in a crowded city.",
           ],
           [
-            "$1,500–$3,000/mo",
-            "Managed Google Business Profile, two to four content pages a month, review requests, basic rank reporting. The realistic entry point for a single-location practice in a mid-competition market.",
+            "Managed profile and content",
+            "Managed Google Business Profile, two to four content pages a month, review requests, basic rank reporting. A common starting scope for a single-location practice.",
           ],
           [
-            "$3,000–$6,000/mo",
-            "Everything above plus a real content program, technical work on the site, structured data, conversion tracking, and a rank grid across the service area. What competing in Miami, Fort Lauderdale, or Tampa generally requires.",
+            "Full program",
+            "Everything above plus a real content program, technical work on the site, structured data, conversion tracking, and a rank grid across the service area. Suited to crowded metros such as Miami, Fort Lauderdale or Tampa.",
           ],
           [
-            "$8,000–$25,000 one-time",
+            "One-time project",
             "A project build: new site or rebuild, full schema, location pages, GBP overhaul. Usually paired with a smaller ongoing retainer afterwards.",
           ],
           [
-            "$150–$300/hr",
-            "Consulting or audit-only work, where your team does the implementation.",
+            "Consulting or audit only",
+            "Advice and audits, where your team does the implementation.",
           ],
         ],
       },
@@ -84,7 +84,7 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "p",
-        text: "Multi-location practices scale the same way. Each location needs its own profile, its own page, its own review flow, and its own reporting. Three locations is not three times the work, but it is not the same work as one either — budget roughly sixty to seventy percent more per additional location.",
+        text: "Multi-location practices scale the same way. Each location needs its own profile, its own page, its own review flow, and its own reporting. Three locations is not three times the work, but it is not the same work as one either, so ask each agency to price every added location separately.",
       },
       {
         type: "h2",
@@ -100,7 +100,7 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "p",
-        text: "Work the math backwards from one patient. Take your average new-patient value over the first twelve months, multiply by your close rate on inbound calls, and ask how many additional new patients per month the engagement has to produce to pay for itself. For most primary care and mental health practices in Florida the answer is between one and three. If an agency cannot tell you what number they are aiming at, that is the problem, not the price. Statewide pricing varies with the number of locations and how competitive the market is, and our page on [medical SEO for Florida practices](/locations/medical-seo-florida) explains how an engagement is sequenced and what each month includes.",
+        text: "Work the math backwards from one patient. Take your average new-patient value over the first twelve months, multiply by your close rate on inbound calls, and ask how many additional new patients per month the engagement has to produce to pay for itself. Run that with your own numbers for each quote. If an agency cannot tell you what number they are aiming at, that is the problem, not the price. Statewide pricing varies with the number of locations and how competitive the market is, and our page on [medical SEO for Florida practices](/locations/medical-seo-florida) explains how an engagement is sequenced and what each month includes.",
       },
       {
         type: "callout",
@@ -132,7 +132,7 @@ export const guidesPartOne: Guide[] = [
     faqs: [
       {
         q: "How much does medical SEO cost per month in Florida?",
-        a: "Most independent Florida practices pay between fifteen hundred and six thousand dollars a month. Single-location practices in mid-competition cities sit near the bottom of that band; multi-location practices, or anyone competing in Miami, Fort Lauderdale, or Tampa, sit near the top. Below about a thousand a month you are usually buying automated directory work, not SEO.",
+        a: "There is no published Florida healthcare benchmark we can point to. Ahrefs surveyed 439 SEO providers across all industries (updated August 2024) and found $501 to $1,000 a month was the most common retainer, with agency retainers averaging about $3,209. Ask each agency to write down the deliverables, then compare the price for the same list.",
       },
       {
         q: "How long before medical SEO pays for itself?",
@@ -140,11 +140,11 @@ export const guidesPartOne: Guide[] = [
       },
       {
         q: "Is medical SEO cheaper than Google Ads?",
-        a: "Over a year, usually yes. Ads stop producing the day you stop paying, and healthcare clicks in Florida commonly run eight to thirty dollars. SEO costs more up front relative to results but the asset persists. Most practices we work with run both, with ads carrying demand while the organic work matures.",
+        a: "Over a year, usually yes. Ads stop producing the day you stop paying, and what a click costs depends on your specialty and city, so check the estimates in Google Keyword Planner for your own search terms. SEO costs more up front relative to results but the asset persists. Most practices we work with run both, with ads carrying demand while the organic work matures.",
       },
       {
         q: "Should I hire an in-house marketer instead?",
-        a: "A full-time marketing coordinator in Florida costs roughly forty-eight to sixty-five thousand dollars a year before benefits, tools, and training, and you get generalist skills rather than healthcare local search specifically. For a single-location practice, an agency retainer is usually the better output per dollar. Above five locations, an in-house hire starts to make sense.",
+        a: "The U.S. Bureau of Labor Statistics reports a national median wage of $78,760 a year (May 2025) for market research analysts and marketing specialists, before benefits, tools and training. One hire also brings generalist skills and not necessarily healthcare local search. Compare that figure with written agency quotes for the same list of tasks.",
       },
       {
         q: "What should never be included in the price?",
@@ -167,6 +167,8 @@ export const guidesPartOne: Guide[] = [
         label: "Rule on the Use of Consumer Reviews and Testimonials",
         href: "https://www.ftc.gov/legal-library/browse/rules/rulemaking-use-consumer-reviews-testimonials",
       },
+      { publisher: "Ahrefs", label: "SEO pricing survey of 439 providers", href: "https://ahrefs.com/blog/seo-pricing/" },
+      { publisher: "U.S. Bureau of Labor Statistics", label: "Market research analysts and marketing specialists", href: "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm" },
     ],
     links: [
       { href: "/guides/how-long-does-local-seo-take-for-a-medical-practice", label: "How Long Does Local SEO Take for a Medical Practice?", description: "The timeline question that usually comes right after the cost question." },
@@ -231,40 +233,40 @@ export const guidesPartOne: Guide[] = [
     slug: "therapist-marketing-pricing",
     keyword: "therapist marketing pricing",
     category: "Pricing",
-    title: "Therapist Marketing Pricing: What Private Practices Pay",
-    metaTitle: "Therapist Marketing Pricing: What Practices Pay | Primara",
+    title: "Therapist Marketing Pricing: How to Set Your Budget",
+    metaTitle: "Therapist Marketing Pricing and Budget Guide | Primara",
     metaDescription:
-      "What solo therapists and group practices in Florida pay for marketing in 2026 — directories, SEO, ads, and what each one returns. (561) 291-2681.",
+      "How solo therapists and group practices can set a marketing budget from their own numbers: directories, local SEO, ads and a website. (561) 291-2681.",
     answer:
-      "A solo therapist in Florida typically spends three hundred to fifteen hundred dollars a month on marketing, and a group practice spends two thousand to five thousand. The cheapest option is a directory listing at roughly thirty dollars a month; the most durable is local SEO and a Google Business Profile, which costs more but keeps producing after you stop paying.",
+      "We know of no reliable published figure for what Florida therapists spend on marketing, so set the budget from your own numbers: what one client is worth to you, how many new clients you need each month, and what each channel costs per inquiry. One fixed reference point is Psychology Today, whose sign-up page listed $29.95 a month on December 26, 2026. Local SEO and a Google Business Profile take more work and build something you keep.",
     author: "Liam Costello",
     publishDate: "2026-09-21T09:00:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-26",
     readMinutes: 7,
     sections: [
       {
         type: "h2",
-        text: "The four things therapists actually spend on",
+        text: "The four things therapists spend on",
       },
       {
         type: "table",
-        headers: ["Channel", "Typical monthly cost and what you get"],
+        headers: ["Channel", "How it is priced and what you get"],
         rows: [
           [
             "Directory listing",
-            "$30–$60 per clinician. Steady but shrinking referral volume, zero ownership, and you are listed next to every competitor in your ZIP code. Fine as a floor, poor as a strategy.",
+            "A monthly fee per clinician; Psychology Today listed $29.95 on December 26, 2026. Steady but shrinking referral volume, zero ownership, and you are listed next to every competitor in your ZIP code. Fine as a floor, poor as a strategy.",
           ],
           [
             "Google Business Profile + local SEO",
-            "$800–$2,500 for a solo practice, $2,500–$5,000 for a group. Builds an asset you own. This is where 'therapist near me' searches land.",
+            "A monthly fee set by the scope of work, usually higher for a group. Builds an asset you own. This is where 'therapist near me' searches land.",
           ],
           [
             "Google Ads",
-            "$600–$3,000 in media plus management. Clicks for therapy terms in Florida commonly run six to twenty-five dollars. Immediate, but it stops the day the card stops.",
+            "Ad spend paid to Google, plus management. Check Keyword Planner for click estimates on your own terms. Immediate, but it stops the day the card stops.",
           ],
           [
             "Website build",
-            "$2,500–$12,000 one-time for a real site with service pages, scheduling, and schema. A template site from a practice-management vendor is cheaper and ranks accordingly.",
+            "A one-time fee for a real site with service pages, scheduling, and schema. A template site from a practice-management vendor is cheaper and ranks accordingly.",
           ],
         ],
       },
@@ -286,11 +288,11 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "p",
-        text: "A solo therapist has one problem: fill a caseload of roughly twenty to twenty-five clients and keep it filled. That is a small number, which means a small, cheap, well-aimed effort is usually enough. Claim the profile, publish six honest pages about the modalities you actually practice, collect reviews from clients who volunteer, and answer the phone. Eight hundred to fifteen hundred a month of managed work is a reasonable ceiling. Budget a little time as well for a plain fees page, because our guide to the [therapy practice fees page](/guides/therapy-practice-fees-page-sliding-scale-out-of-network-and-superbills-explained) explains how to state rates, out-of-network payment and a sliding scale without confusing a first-time client. If your caseload is already full, spend less on new demand and publish a [waitlist page that explains timing honestly](/guides/waitlist-page-for-a-therapy-practice-with-a-full-caseload) while you decide what to do next. For clients paying out of pocket, the practice should also publish the notice described in [a plain-language good faith estimate page for self-pay clients](/guides/good-faith-estimate-and-no-surprises-act-notice-page-for-a-therapy-practice), reviewed by its adviser.",
+        text: "A solo therapist has one problem: fill a caseload of roughly twenty to twenty-five clients and keep it filled. That is a small number, which means a small, cheap, well-aimed effort is usually enough. Claim the profile, publish six honest pages about the modalities you actually practice, collect reviews from clients who volunteer, and answer the phone. Before paying for managed work, decide the most you would pay to gain one new client, and hold every quote against that number. Budget a little time as well for a plain fees page, because our guide to the [therapy practice fees page](/guides/therapy-practice-fees-page-sliding-scale-out-of-network-and-superbills-explained) explains how to state rates, out-of-network payment and a sliding scale without confusing a first-time client. If your caseload is already full, spend less on new demand and publish a [waitlist page that explains timing honestly](/guides/waitlist-page-for-a-therapy-practice-with-a-full-caseload) while you decide what to do next. For clients paying out of pocket, the practice should also publish the notice described in [a plain-language good faith estimate page for self-pay clients](/guides/good-faith-estimate-and-no-surprises-act-notice-page-for-a-therapy-practice), reviewed by its adviser.",
       },
       {
         type: "p",
-        text: "A group practice has a different problem: every new clinician needs a pipeline from day one or they leave. That means per-clinician pages, per-modality pages, intake capacity that can absorb the volume, and usually paid search to smooth the gaps. Two thousand five hundred to five thousand a month is the normal band, and the number that matters is cost per booked intake, not cost per click. Part of any therapy marketing budget goes to writing [specialty pages without clinical claims](/guides/specialty-pages-for-a-therapy-practice-anxiety-trauma-couples-without-clinical-claims), and each one needs its own substance rather than a reworded copy. Many therapists offer an introductory call before the first session, and our guide to the [free consultation call page](/guides/free-consultation-call-page-for-a-therapy-practice-what-to-say-and-what-to-avoid) explains what to say and what to avoid.",
+        text: "A group practice has a different problem: every new clinician needs a pipeline from day one or they leave. That means per-clinician pages, per-modality pages, intake capacity that can absorb the volume, and usually paid search to smooth the gaps. The number that matters is cost per booked intake, not cost per click. Part of any therapy marketing budget goes to writing [specialty pages without clinical claims](/guides/specialty-pages-for-a-therapy-practice-anxiety-trauma-couples-without-clinical-claims), and each one needs its own substance rather than a reworded copy. Many therapists offer an introductory call before the first session, and our guide to the [free consultation call page](/guides/free-consultation-call-page-for-a-therapy-practice-what-to-say-and-what-to-avoid) explains what to say and what to avoid.",
       },
       {
         type: "h2",
@@ -326,13 +328,13 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "p",
-        text: "For a solo therapist in a Florida metro: roughly three thousand for a website that is actually yours, then eight hundred to twelve hundred a month for profile and content work, and a directory listing kept as a backstop. That is around fifteen thousand in year one. At an average client value of well over a thousand dollars across an episode of care, the channel breaks even on a single steady client and everything after that is margin. To decide how to divide whatever you can afford each month, read [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice) before you sign a contract. A paid directory listing should earn its fee in calls and booked consults, and the checklist in [therapist directory profiles for a counseling practice](/guides/psychology-today-and-therapist-directory-profiles-for-a-counseling-practice) shows how to match the profile to your website and check it twice a year.",
+        text: "Work it out in four lines. Write down what one client is worth to you across a typical course of care. Write down how many new clients you need in a year. Get written quotes for the website, the profile and content work, and any directory listing. Then check that the year's total is well below what those clients are worth. To decide how to divide whatever you can afford each month, read [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice) before you sign a contract. A paid directory listing should earn its fee in calls and booked consults, and the checklist in [therapist directory profiles for a counseling practice](/guides/psychology-today-and-therapist-directory-profiles-for-a-counseling-practice) shows how to match the profile to your website and check it twice a year.",
       },
     ],
     faqs: [
       {
         q: "How much should a solo therapist spend on marketing per month?",
-        a: "Between three hundred and fifteen hundred dollars, depending on whether you are doing the work or paying someone. A solo caseload is small enough that a claimed Google Business Profile, six honest service pages, and a steady review habit will usually fill it without paid media.",
+        a: "Set it from your own numbers: what one client is worth to you, and how many you need. A solo caseload is small enough that a claimed Google Business Profile, six honest service pages and a steady review habit may fill it without paid media.",
       },
       {
         q: "Is Psychology Today worth it for a Florida therapist?",
@@ -340,7 +342,7 @@ export const guidesPartOne: Guide[] = [
       },
       {
         q: "What does therapist SEO cost for a group practice?",
-        a: "Two thousand five hundred to five thousand dollars a month is the normal band in Florida, because a group needs per-clinician and per-modality pages, multi-location profile management if you have more than one office, and enough content velocity to keep new hires busy.",
+        a: "It depends on the scope, so ask for a written quote. A group needs per-clinician and per-modality pages, multi-location profile management if you have more than one office, and enough content to keep new hires busy. Price those items separately so quotes can be compared.",
       },
       {
         q: "Can I ask clients for Google reviews as a therapist?",
@@ -613,10 +615,10 @@ export const guidesPartOne: Guide[] = [
     metaDescription:
       "What drives the cost of a medical practice website, from templates to custom and multi-location builds, and what to ask before you sign. (561) 291-2681",
     answer:
-      "A medical practice website costs about two thousand to five thousand dollars on a template, eight thousand to twenty-five thousand custom, and twenty-five thousand or more for a multi-location or multi-provider build. Hosting and maintenance add roughly fifty to five hundred dollars a month. Content volume and integrations drive the number far more than design does.",
+      "We know of no published benchmark for medical practice websites that we trust enough to quote. The price is driven by page count, integrations such as online scheduling, accessibility and privacy work, and who writes the content. Get three written quotes for the same page list, with hosting and maintenance priced separately.",
     author: "Gio LaRoche",
     publishDate: "2026-09-21T09:00:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2026-12-26",
     readMinutes: 6,
     sections: [
       {
@@ -625,26 +627,26 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "table",
-        headers: ["Build type", "Cost and what you get"],
+        headers: ["Build type", "How it is priced and what you get"],
         rows: [
           [
             "Practice-management template",
-            "$0–$300/mo bundled with your PM or EHR vendor. Fast, and you own nothing. Shared code, shared templates, and usually no ability to add schema or real service pages.",
+            "Often bundled into your PM or EHR vendor fee. Fast, and you own nothing. Shared code, shared templates, and usually no ability to add schema or real service pages.",
           ],
           [
-            "Template build ($2,000–$5,000)",
+            "Template build",
             "A theme configured for you. Ten to fifteen pages, a contact form, mobile-responsive. Fine for a new solo practice that needs to exist online this month.",
           ],
           [
-            "Custom build ($8,000–$25,000)",
+            "Custom build",
             "Built around your services and your search targets: one page per service, location pages, structured data, fast load, accessible markup, tracking wired end to end.",
           ],
           [
-            "Multi-location / multi-provider ($25,000+)",
+            "Multi-location or multi-provider",
             "Provider directory, per-location pages and profiles, scheduling integration, and a content system your staff can actually use.",
           ],
           [
-            "Ongoing ($50–$500/mo)",
+            "Ongoing care",
             "Hosting, SSL, platform and plugin updates, backups, accessibility fixes, and content changes.",
           ],
         ],
@@ -659,7 +661,7 @@ export const guidesPartOne: Guide[] = [
           "Page count. A twelve-page site and a sixty-page site are different projects. Every service you want to rank for is a page somebody has to write, and writing is the largest line item on most healthcare builds.",
           "Integrations. Online scheduling, patient portal links, insurance verification, and an EHR handoff each add real hours and real testing.",
           "Compliance work. Accessibility remediation, a privacy policy that matches what your site actually collects, cookie consent if you use anything beyond first-party analytics, and tracking configured so it does not send health information anywhere it should not go.",
-          "Content. Whether you are supplying copy or paying for it. Expect three hundred to eight hundred dollars per professionally written service page in the healthcare space.",
+          "Content. Whether you are supplying copy or paying for it. Ask for a price per written service page, so you can compare quotes.",
         ],
       },
       {
@@ -694,7 +696,7 @@ export const guidesPartOne: Guide[] = [
       },
       {
         type: "p",
-        text: "Start from the searches you want to win, not from a sitemap template. List the twelve to twenty things patients type that you can honestly serve, and make each one a page. Then add the location pages for the cities you actually draw from. Then design. Scoped that way, a custom build in the ten-to-fifteen-thousand range covers most single-location practices and does not need to be redone when you add a service line. Ask whether the price includes accessibility work, and see [what the ADA requires of a practice website](/guides/ada-web-accessibility-for-a-medical-practice-website) for what to expect. Small edits after launch are best handled with the [questions to ask a freelancer before a small website fix](/guides/questions-to-ask-a-freelance-web-developer-before-a-small-fix-on-a-medical-practice-website).",
+        text: "Start from the searches you want to win, not from a sitemap template. List the twelve to twenty things patients type that you can honestly serve, and make each one a page. Then add the location pages for the cities you actually draw from. Then design. Scoped that way, the site does not need to be redone when you add a service line. Ask whether the price includes accessibility work, and see [what the ADA requires of a practice website](/guides/ada-web-accessibility-for-a-medical-practice-website) for what to expect. Small edits after launch are best handled with the [questions to ask a freelancer before a small website fix](/guides/questions-to-ask-a-freelance-web-developer-before-a-small-fix-on-a-medical-practice-website).",
       },
       {
         type: "callout",
@@ -716,12 +718,12 @@ export const guidesPartOne: Guide[] = [
       },
       {
         q: "Do I need to pay monthly for a website?",
-        a: "You need hosting, SSL, and updates, which is fifty to a few hundred dollars a month. You do not need a monthly fee that bundles the site itself — that is a lease, and at the end of five years you own nothing.",
+        a: "You need hosting, SSL, and updates, usually billed monthly or yearly; ask for that figure in writing. You do not need a monthly fee that bundles the site itself — that is a lease, and at the end of five years you own nothing.",
       },
       { q: "Will a new website improve my Google ranking?", a: "Only if it adds pages, speed, and structure the old one lacked. A visual redesign on the same twelve pages typically changes nothing. Ranking follows content depth and local signals far more than it follows design. We're happy to go deeper on this for your specific market during a free audit." },
       {
         q: "What does accessibility remediation cost?",
-        a: "Building accessibly from the start adds little. Fixing an existing site typically costs one thousand five hundred to six thousand dollars depending on size and how it was built. It is cheaper than the alternative, and healthcare sites receive a disproportionate share of ADA demand letters.",
+        a: "Building accessibly from the start adds little. Fixing an existing site depends on its size and how it was built, so ask for a written list of the failures and a price to fix each.",
       },
     ],
     citations: [

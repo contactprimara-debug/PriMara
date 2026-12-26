@@ -221,35 +221,6 @@ export default function GBPPage() {
         </div>
       </section>
 
-      {/* Industry stat */}
-      <section className="mx-auto max-w-content px-6 lg:px-8 pb-16">
-        <blockquote
-          className="p-8 rounded-xl max-w-prose"
-          style={{
-            backgroundColor: "var(--color-card)",
-            boxShadow: "0 2px 12px rgba(0,0,0,0.07)",
-            borderLeft: "4px solid var(--color-gold)",
-          }}
-        >
-          <p className="leading-relaxed" style={{ fontSize: "1.05rem", color: "var(--color-text)", fontStyle: "italic" }}>
-            &ldquo;93% of consumers used the internet to find a local business in the last year.
-            The businesses that appear in Google&rsquo;s local 3-pack capture the overwhelming majority
-            of those clicks. For most independent practices, not ranking there is a fixable optimization
-            problem — not a size or budget problem.&rdquo;
-          </p>
-          <cite
-            className="block mt-4"
-            style={{
-              fontSize: "0.85rem",
-              color: "var(--color-text-muted)",
-              fontStyle: "normal",
-              fontFamily: "var(--font-mono)",
-            }}
-          >
-            — BrightLocal, Local Search Consumer Survey, 2023
-          </cite>
-        </blockquote>
-      </section>
 
       {/* Related links (contextual internal linking) */}
       <FaqSection faqs={faqs} />

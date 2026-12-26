@@ -32,8 +32,7 @@ const challenges = [
   },
   {
     title: "Mobile-first parent searches",
-    body: "63% of health-related searches come from smartphones. Parents searching for a pediatrician at 9pm on their phone need to see your hours, your phone number, your reviews, and your directions instantly — or they move on.",
-    source: "Think with Google, Health Micro-Moments Study, 2022",
+    body: "Parents searching for a pediatrician at 9pm on their phone need to see your hours, your phone number, your reviews, and your directions instantly — or they move on.",
   },
 ];
 

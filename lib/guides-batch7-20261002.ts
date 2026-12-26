@@ -805,11 +805,11 @@ export const guidesPartTen: Guide[] = [
     faqs: [
       {
         q: "What's a good conversion rate for a medical practice website?",
-        a: "There's no single universal number — it varies by specialty, traffic source, and page design — but most practices with a reasonably fast, clear site see somewhere between 1% and 5% of sessions convert into a call or form submission. The honest answer is to measure your own rate rather than chase an industry average.",
+        a: "There's no single universal number — it varies by specialty, traffic source, and page design — so measure your own rate. Divide calls and form submissions by sessions for the same month, then watch that number as you change the page.",
       },
       {
         q: "Is it better to spend my budget on more traffic or improving conversion rate?",
-        a: "Check your current conversion rate first. If it's well below 2% and your page is slow or hard to use on mobile, fixing that usually produces a bigger, cheaper gain than buying more traffic to the same leaky page. If conversion rate is already solid, adding traffic through SEO or ads becomes the better next dollar.",
+        a: "Check your current conversion rate first. If your page is slow or hard to use on a phone, fixing that usually produces a bigger, cheaper gain than buying more traffic to the same leaky page. If conversion rate is already solid, adding traffic through SEO or ads becomes the better next dollar.",
       },
       {
         q: "How do I find out my website's actual conversion rate?",

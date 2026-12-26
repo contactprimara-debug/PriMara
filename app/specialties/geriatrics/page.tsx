@@ -128,13 +128,10 @@ export default function GeriatricsPage() {
           </ul>
           <div style={{ marginTop: "40px", padding: "24px 28px", background: "var(--surface-2)", borderLeft: "3px solid var(--gold)" }}>
             <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9rem", color: "var(--ash)", lineHeight: 1.75, margin: "0 0 12px" }}>
-              <strong style={{ color: "var(--chalk)" }}>Over 20% of Florida residents are 65+</strong> — the highest share of any large state.
-              The geriatrician shortage is severe. A well-optimized independent geriatric practice
+              <strong style={{ color: "var(--chalk)" }}>Florida has a large population aged 65 and over.</strong>{" "}
+              Check Census QuickFacts for the share in your own county. A well-optimized independent geriatric practice
               often finds less online competition than other specialties.
             </p>
-            <cite style={{ fontFamily: "var(--font-mono, 'Courier New', monospace)", fontSize: "9px", letterSpacing: "0.06em", color: "var(--smoke)", lineHeight: 1.4, fontStyle: "normal", display: "block" }}>
-              — U.S. Census Bureau, 2022 American Community Survey
-            </cite>
           </div>
         </div>
       </section>

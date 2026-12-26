@@ -31,8 +31,8 @@ const primaryCareSpecialties = [
     title: "Internal Medicine",
     description:
       "Internists manage complex chronic disease in adults. The specialty name itself is an SEO challenge — most patients search “adult doctor” or “primary care,” not “internist.”",
-    stat: "30% of US adults reported having no primary care provider in 2022, up from 21% in 2013.",
-    source: "Commonwealth Fund, 2022 Health Care Quality Survey",
+    stat: "Many adults search for a primary care doctor, not an internist. Pages should use both words.",
+    source: null,
   },
   {
     href: "/specialties/pediatrics",
@@ -40,8 +40,8 @@ const primaryCareSpecialties = [
     title: "Pediatrics",
     description:
       "Parents — not patients — do the searching. Reviews from other parents drive decisions. High rates of relocation nationwide create a constant stream of families urgently seeking a new pediatrician.",
-    stat: "63% of health-related searches are made on smartphones — local Maps presence is critical.",
-    source: "Think with Google, Health Micro-Moments Study, 2022",
+    stat: "Parents often search on a phone, so hours, phone number and directions must be easy to find.",
+    source: null,
   },
   {
     href: "/specialties/geriatrics",
@@ -58,8 +58,8 @@ const primaryCareSpecialties = [
     title: "Concierge Medicine",
     description:
       "Premium positioning, smaller patient panels, and affluent audiences in high-income markets nationwide. The marketing challenge is standing out from national concierge chains like MDVIP and One Medical.",
-    stat: "Concierge medicine grew approximately 80% nationally from 2018–2023.",
-    source: "American Academy of Private Physicians (AAPP), Annual Membership Survey, 2023",
+    stat: "Concierge and direct primary care practice sites grew 83.1% from 2018 to 2023.",
+    source: "Zhu et al., Health Affairs, December 2025",
   },
   {
     href: "/specialties/direct-primary-care",

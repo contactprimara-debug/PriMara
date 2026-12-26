@@ -61,7 +61,7 @@ const bullets = [
   "On-page optimization: title tags, meta descriptions, H1/H2 structure, and internal linking",
   "Schema markup for LocalBusiness, Physician, and MedicalClinic",
   "Technical SEO audit: page speed, mobile usability, Core Web Vitals, and crawlability",
-  "Monthly Local Falcon grid reports to track ranking movement across your service area",
+  "Rank grid reports that show where you appear across your service area",
   "Neighborhood and service-area content strategy (built only where search volume justifies it)",
 ];
 
@@ -299,34 +299,6 @@ export default function LocalSEOPage() {
         </div>
       </section>
 
-      {/* Industry stat */}
-      <section className="mx-auto max-w-content px-6 lg:px-8 pb-16">
-        <blockquote
-          className="p-8 rounded-xl max-w-prose"
-          style={{
-            backgroundColor: "var(--color-card)",
-            boxShadow: "0 2px 12px rgba(0,0,0,0.07)",
-            borderLeft: "4px solid var(--color-gold)",
-          }}
-        >
-          <p className="leading-relaxed" style={{ fontSize: "1.05rem", color: "var(--color-text)", fontStyle: "italic" }}>
-            &ldquo;Most agencies are building for last year&rsquo;s Google. We&rsquo;re building for 18
-            months from now — including Google&rsquo;s April 2026 AskMaps update, which surfaces
-            practices based on semantic signals your current website may not yet carry.&rdquo;
-          </p>
-          <cite
-            className="block mt-4"
-            style={{
-              fontSize: "0.85rem",
-              color: "var(--color-text-muted)",
-              fontStyle: "normal",
-              fontFamily: "var(--font-mono)",
-            }}
-          >
-            — Primara, on the April 2026 AskMaps update
-          </cite>
-        </blockquote>
-      </section>
 
       {/* Related links (contextual internal linking) */}
       <FaqSection faqs={faqs} />

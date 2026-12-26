@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 const problemBlocks = [
   {
     heading: "Demand for therapy is at an all-time high. Supply of visible independent providers is not.",
-    body: "Google searches for therapists, counselors, and psychologists have increased over 300% since 2020 (Google Health Trends, 2024). That demand is real — and most of it is going to Psychology Today, BetterHelp, and Zocdoc because they've built the SEO infrastructure independent practices haven't. An independent therapist or group practice with a well-optimized local presence can capture clients that $100M platforms are currently intercepting.",
+    body: "People look for therapists, counselors, and psychologists on Google — and most of it is going to Psychology Today, BetterHelp, and Zocdoc because they've built the SEO infrastructure independent practices haven't. An independent therapist or group practice with a well-optimized local presence can capture clients that large platforms are currently intercepting.",
   },
   {
     heading: "Psychology Today is renting you your own audience",

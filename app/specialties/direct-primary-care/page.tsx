@@ -128,12 +128,12 @@ export default function DirectPrimaryCarePage() {
           </ul>
           <div style={{ marginTop: "40px", padding: "24px 28px", background: "var(--surface-2)", borderLeft: "3px solid var(--gold)" }}>
             <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9rem", color: "var(--ash)", lineHeight: 1.75, margin: "0 0 12px" }}>
-              <strong style={{ color: "var(--chalk)" }}>The DPC market is projected to reach $90.6 billion by 2029.</strong>{" "}
+              <strong style={{ color: "var(--chalk)" }}>Concierge and direct primary care practice sites grew 83.1% from 2018 to 2023.</strong>{" "}
               The practices that own local search now will own the market as awareness of the model grows.
               Primara builds that foundation for independent DPC practices.
             </p>
             <cite style={{ fontFamily: "var(--font-mono, 'Courier New', monospace)", fontSize: "9px", letterSpacing: "0.06em", color: "var(--smoke)", lineHeight: 1.4, fontStyle: "normal", display: "block" }}>
-              — Allied Market Research, Direct Primary Care Market Report, 2022
+              — <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12965179" target="_blank" rel="noopener" style={{ color: "inherit", textDecoration: "underline" }}>Zhu et al., Health Affairs, December 2025</a>
             </cite>
           </div>
         </div>

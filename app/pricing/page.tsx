@@ -33,7 +33,7 @@ const pricingFaqs = [
   },
   {
     q: "How does Primara compare on cost to hiring in-house?",
-    a: "A full-time marketing coordinator costs $48,000–$65,000 annually in salary, plus benefits, tools, and training — and delivers generalist work, not healthcare SEO expertise. Primara's engagement fee is a fraction of that, with no hiring overhead, no tool costs, and founders who have worked healthcare local search exclusively. The comparison isn't close on output per dollar.",
+    a: "The U.S. Bureau of Labor Statistics reports a national median wage of $78,760 a year (May 2025) for marketing specialists and market research analysts, before benefits, tools, and training. One hire delivers generalist work, not healthcare SEO expertise. With Primara there is no hiring overhead or tool bill, and the founders do the work. Compare our quote after the audit with that wage.",
   },
 ];
 
@@ -731,7 +731,7 @@ export default function PricingPage() {
               </thead>
               <tbody>
                 {[
-                  ["Monthly cost", "Engagement fee", "$4,000–$5,400/mo (salary + benefits)", "Platform fee + add-on fee"],
+                  ["Monthly cost", "Engagement fee", "Salary + benefits (BLS median wage $78,760/yr, May 2025)", "Platform fee + add-on fee"],
                   ["Healthcare specialization", "Primary care + mental health only", "Generalist", "General healthcare (templated)"],
                   ["Who does the work", "Founders Liam & Gio", "1 junior coordinator", "Automated systems + shared templates"],
                   ["Website quality", "Custom, locally targeted", "Depends on vendor", "Shared theme library"],

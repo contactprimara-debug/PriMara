@@ -128,13 +128,9 @@ export default function InternalMedicinePage() {
           </ul>
           <div style={{ marginTop: "40px", padding: "24px 28px", background: "var(--surface-2)", borderLeft: "3px solid var(--gold)" }}>
             <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9rem", color: "var(--ash)", lineHeight: 1.75, margin: "0 0 12px" }}>
-              <strong style={{ color: "var(--chalk)" }}>30% of US adults reported having no primary care provider in 2022</strong>{" "}
-              — up from 21% in 2013. Independent internists who rank well locally are positioned to absorb
-              that demand as patients actively search for a new physician.
+              <strong style={{ color: "var(--chalk)" }}>Patients often search for a primary care or adult doctor, not an internist.</strong>{" "}
+              Independent internists whose pages and profile use both words are easier to find.
             </p>
-            <cite style={{ fontFamily: "var(--font-mono, 'Courier New', monospace)", fontSize: "9px", letterSpacing: "0.06em", color: "var(--smoke)", lineHeight: 1.4, fontStyle: "normal", display: "block" }}>
-              — Commonwealth Fund, 2022 Health Care Quality Survey
-            </cite>
           </div>
         </div>
       </section>

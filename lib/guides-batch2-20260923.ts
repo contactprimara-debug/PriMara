@@ -19,10 +19,10 @@ export const guidesPartFive: Guide[] = [
     metaDescription:
       "Real cost and capability comparison between hiring in-house and hiring an agency for medical practice marketing. Call Primara at (561) 291-2681.",
     answer:
-      "A full-time in-house marketer costs fifty to eighty thousand dollars a year in salary alone, plus tools and training, and typically covers one or two disciplines well. An agency costs one to six thousand dollars a month and brings a full team — SEO, ads, content, and GBP management — but knows your practice less personally than an employee who sits in your building every day.",
+      "For scale, the U.S. Bureau of Labor Statistics reports a national median wage of $78,760 a year (May 2025) for marketing specialists and market research analysts, before tools and training. A single hire typically covers one or two disciplines well. An agency charges a monthly fee and brings a full team — SEO, ads, content, and GBP management — but knows your practice less personally than an employee who sits in your building every day.",
     author: "Gio LaRoche",
     publishDate: "2026-09-23T09:00:00Z",
-    dateModified: "2026-11-09",
+    dateModified: "2026-12-26",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "The real cost comparison" },
@@ -30,8 +30,8 @@ export const guidesPartFive: Guide[] = [
         type: "table",
         headers: ["Cost factor", "In-house marketer"],
         rows: [
-          ["Base cost", "$50,000–$80,000/yr salary + benefits"],
-          ["Tools", "$300–$1,000/mo (SEO tools, ad platforms, design software)"],
+          ["Base cost", "National median wage $78,760 a year (BLS, May 2025), plus benefits"],
+          ["Tools", "Paid for by the practice (SEO tools, ad platforms, design software)"],
           ["Specialization", "One or two disciplines (often SEO or social, rarely both plus ads plus web)"],
           ["Ramp time", "1–3 months to learn the practice, then ongoing training as platforms change"],
         ],
@@ -40,7 +40,7 @@ export const guidesPartFive: Guide[] = [
         type: "table",
         headers: ["Cost factor", "Agency"],
         rows: [
-          ["Base cost", "$1,000–$6,000/mo, scales with scope"],
+          ["Base cost", "Monthly fee that scales with scope"],
           ["Tools", "Usually included in the fee"],
           ["Specialization", "Full team: SEO, ads, GBP, content, sometimes web development"],
           ["Ramp time", "Days to weeks — agency already runs current best practices across many accounts"],
@@ -87,13 +87,15 @@ export const guidesPartFive: Guide[] = [
       },
     ],
     faqs: [
-      { q: "Is it cheaper to hire in-house or use an agency for medical marketing?", a: "For most single-location practices, an agency is cheaper — $1,000–$6,000/mo buys a fraction of a full team's time across several disciplines, versus $50,000–$80,000/yr plus tools and benefits for one in-house generalist. You can ask about your specific practice on a free audit call before deciding anything." },
+      { q: "Is it cheaper to hire in-house or use an agency for medical marketing?", a: "Compare written quotes with the full cost of a hire. The Bureau of Labor Statistics puts the national median wage for marketing specialists at $78,760 a year (May 2025), before benefits and tools. For SEO alone, Ahrefs' survey of 439 providers across all industries put the average agency retainer at about $3,209 a month (updated August 2024). You can ask about your specific practice on a free audit call before deciding anything." },
       { q: "Can one in-house marketer really cover SEO, ads, and content?", a: "Rarely well. Each discipline changes fast enough that staying current in all three, on top of day-to-day practice needs, is a heavy load for one person — most practices that try this end up strong in one area and weak in the others." },
       { q: "When does hiring in-house make more sense than an agency?", a: "When the role needs daily physical presence — coordinating photo shoots, managing front-desk experience, handling same-day requests — or when the practice is large enough to fully occupy one person's time on marketing alone. We put this in writing before you commit to anything, so there are no surprises later." },
       { q: "Can a practice use both an in-house hire and an agency at once?", a: "Yes, and it's a common, effective setup: an in-house coordinator handles day-to-day content and front-desk coordination while an agency runs SEO, ads, and Google Business Profile strategy on top of what the coordinator gathers. Every engagement gets a monthly report so you can see exactly what changed and why." },
       { q: "What should I check before signing with a marketing agency?", a: "Ask for specific, verifiable results from practices like yours, confirm who actually does the work (not just who sells it), and get clarity on reporting cadence and what's included versus billed separately. This is one of the items we walk through personally with every new practice." },
     ],
     citations: [
+      { publisher: "U.S. Bureau of Labor Statistics", label: "Market research analysts and marketing specialists", href: "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm" },
+      { publisher: "Ahrefs", label: "SEO pricing survey of 439 providers", href: "https://ahrefs.com/blog/seo-pricing/" },
       { publisher: "Google Business Profile Help", label: "Guidelines for representing your business", href: "https://support.google.com/business/answer/3038177" },
       { publisher: "Google Ads Help", label: "Healthcare and medicines advertising policy", href: "https://support.google.com/adspolicy/answer/176031" },
       { publisher: "FTC Consumer Advice", label: "Advertising and marketing basics", href: "https://www.ftc.gov/business-guidance/advertising-marketing" },

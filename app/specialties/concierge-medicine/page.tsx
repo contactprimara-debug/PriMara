@@ -74,8 +74,8 @@ export default function ConciergeMedicinePage() {
           Marketing for Concierge Medicine Practices
         </h1>
         <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.8, maxWidth: "660px", marginBottom: "8px" }}>
-          Concierge medicine grew approximately 80% nationally from 2018 to 2023 — and Florida is a top-3 state
-          by practice count. The market is growing, but so is the competition from national chains.
+          Concierge and direct primary care practice sites grew 83.1% from 2018 to 2023, and Florida was among the four states
+          with the most (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12965179" target="_blank" rel="noopener" style={{ color: "var(--gold)" }}>Health Affairs, December 2025</a>). The market is growing, but so is the competition from national chains.
           Independent concierge physicians who establish a premium digital presence now will own the
           patient relationships that define long-term practice health.
         </p>

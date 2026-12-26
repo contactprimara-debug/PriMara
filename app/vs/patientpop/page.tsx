@@ -23,7 +23,7 @@ const faqItems = [
   { q: "Is PatientPop good for local SEO?", a: "PatientPop websites are built on a shared template infrastructure deployed across thousands of practices. Google's local search algorithm rewards geographic specificity — city- and neighborhood-specific content, domain authority built through local links, and GBP signals reinforced by a practice-specific website. A template shared across thousands of practices produces none of those signals. For basic web presence, PatientPop is functional." },
   {
     q: "What does PatientPop cost?",
-    a: "PatientPop pricing is not published publicly and varies by practice size and add-ons. Independent reviews and practice management forums cite monthly fees ranging from $299 to over $1,000 per month, plus additional fees for marketing add-ons. The platform fee structure combines software (website hosting, appointment booking, patient communication) with marketing features — making it difficult to isolate what you're paying for marketing versus software.",
+    a: "PatientPop pricing is not published publicly and varies by practice size and add-ons. Ask PatientPop for a written quote that lists the monthly fee, any add-on fees and the contract term. The platform fee structure combines software (website hosting, appointment booking, patient communication) with marketing features — making it difficult to isolate what you're paying for marketing versus software.",
   },
   {
     q: "Can I keep my website if I leave PatientPop?",

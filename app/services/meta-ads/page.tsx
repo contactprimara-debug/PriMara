@@ -112,7 +112,7 @@ const faqs = [
   { q: "Can you target people on Facebook by medical condition or treatment interest?", a: "No, and any agency telling you otherwise is either out of date or making it up. Meta removed detailed targeting options tied to health, causes, and other sensitive categories in 2022. Modern healthcare campaigns are built on geography, first-party customer lists, lookalike audiences, and — most importantly — creative that self-selects the right respondent." },
   { q: "Is the Meta Pixel a HIPAA problem for my practice?", a: "It can be a serious one. Meta does not sign Business Associate Agreements, so protected health information must never be transmitted to it. A default Pixel installation that fires on a patient portal, an appointment confirmation URL, or a page whose address names a condition can send identifying data alongside health context — the pattern behind a large volume of healthcare tracking litigation in recent years." },
   { q: "What is the difference between running Meta Ads and Google Ads?", a: "Intent and time horizon. A Google searcher has already decided they need care and is choosing a provider, so the click is expensive and converts quickly. A Meta viewer is scrolling and has decided nothing, so the impression is cheap, the conversion window is longer, and the creative carries nearly all of the weight. The reporting also differs: Meta attribution is modeled and privacy-constrained, so we reconcile it against booked appointments rather than treating the platform's number as truth." },
-  { q: "How much should a primary care or mental health practice budget for Meta Ads?", a: "Meta rewards volume of data, so under-funded accounts learn too slowly to optimize. In most markets the minimum effective ad spend is $1,000–$2,500 per month, plus Primara's management fee, plus creative production if you want us handling the shoot. Practices in a crowded city or promoting several offers at once usually need the upper half of that range or more to gather enough conversion signal." },
+  { q: "How much should a primary care or mental health practice budget for Meta Ads?", a: "Meta rewards volume of data, so under-funded accounts learn too slowly to optimize. Set the budget from your goal: what one new patient is worth to you and how many you want. Ad spend goes to Meta, separate from Primara's management fee and any creative production if you want us handling the shoot. A crowded city or several offers at once needs more spend to gather enough conversion signal." },
   { q: "Do we need a videographer, or can you work with what we have?", a: "You do not need a production crew. The highest-performing healthcare creative on Meta is usually a provider talking straight into a phone camera in good light — it reads as real, which is exactly the signal a skeptical viewer is looking for. We write the scripts, give you a shot list you can film in under an hour, and edit." },
 ];
 
@@ -355,7 +355,7 @@ export default function MetaAdsPage() {
             }}
           >
             {[
-              { stat: "$1,000–$2,500", label: "Minimum effective monthly ad\nspend in most markets" },
+              { stat: "Your goal", label: "Sets the monthly ad budget,\nnot a fixed package" },
               { stat: "10–14 days", label: "Setup: tracking, landing page,\ncreative, and policy review" },
               { stat: "4–8 assets", label: "Creative variants live at once,\nrefreshed on fatigue signals" },
               { stat: "Zero", label: "Protected health information\nsent to Meta, by design" },

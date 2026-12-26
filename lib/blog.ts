@@ -484,7 +484,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "The Google Maps pack — sometimes called the local three-pack — is the cluster of three business listings that appears above the organic website results for local searches. It includes your business name, star rating, number of reviews, address, hours, and a click-to-call button. Studies consistently show that 44 to 56 percent of clicks on local searches go to map pack results. If your practice isn't in the three-pack for searches like \"primary care West Palm Beach\" or \"internist Boca Raton,\" you're effectively invisible to the majority of patients who are searching for you.",
+        text: "The Google Maps pack — sometimes called the local three-pack — is the cluster of three business listings that appears above the organic website results for local searches. It includes your business name, star rating, number of reviews, address, hours, and a click-to-call button. It sits above the website results, so it is often the first thing a nearby patient taps. If your practice isn't in the three-pack for searches like \"primary care West Palm Beach\" or \"internist Boca Raton,\" you're effectively invisible to the majority of patients who are searching for you.",
       },
       {
         type: "p",

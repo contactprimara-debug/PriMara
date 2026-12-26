@@ -580,7 +580,7 @@ export const guidesPartTwo: Guide[] = [
       },
       {
         q: "How much should a new practice budget for marketing in year one?",
-        a: "Plan roughly eight to twenty thousand dollars for the site and initial setup, then one to three thousand a month for ongoing work in a typical Florida metro. Ads are optional in the first quarter and useful from the second once tracking can show what they produced.",
+        a: "List what you need first: a website, profile setup, content and any ads. Then get written quotes for each, and check the total against what new patients are worth to you. Ads are optional in the first quarter and useful from the second once tracking can show what they produced.",
       },
       {
         q: "Can I create a Google Business Profile before the practice opens?",

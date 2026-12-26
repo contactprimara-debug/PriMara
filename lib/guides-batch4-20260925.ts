@@ -211,7 +211,7 @@ export const guidesPartSeven: Guide[] = [
     metaDescription:
       "What a medical practice's ads and tracking need to comply with Google's healthcare policy, HIPAA, and FTC advertising rules. Call (561) 291-2681.",
     answer:
-      "A compliant healthcare ad checklist covers three areas: platform policy (Google requires healthcare advertiser verification for many categories; Meta restricts special-ad-category targeting for health), tracking (never send patient-identifying data — name, condition, appointment details — to an ad platform's pixel or conversion API), and claims (no outcome guarantees, no \"cure,\" no implied diagnosis in ad copy). Violating any of the three usually gets an account suspended, not just a single ad rejected.",
+      "A compliant healthcare ad checklist covers three areas: platform policy (Google requires certification for some healthcare topics, such as addiction services, online pharmacies and health insurance; Meta restricts special-ad-category targeting for health), tracking (never send patient-identifying data — name, condition, appointment details — to an ad platform's pixel or conversion API), and claims (no outcome guarantees, no \"cure,\" no implied diagnosis in ad copy). Violating any of the three usually gets an account suspended, not just a single ad rejected.",
     author: "Gio LaRoche",
     publishDate: "2026-09-25T09:00:00Z",
     dateModified: "2026-10-22",
