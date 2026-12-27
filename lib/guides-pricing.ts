@@ -136,7 +136,7 @@ export const guidesPartOne: Guide[] = [
       },
       {
         q: "How long before medical SEO pays for itself?",
-        a: "Google Business Profile changes and review velocity typically show movement in thirty to sixty days. Content and authority work takes four to six months. Plan on three months before the first meaningful rank report and six to nine months before the engagement is clearly paying for itself in booked patients.",
+        a: "There is no fixed date. Google's SEO starter guide says some changes take effect in a few hours and others take several months, and suggests waiting a few weeks before judging. Ask for a monthly report that shows calls, form requests and search impressions, so you can see whether the work is paying for itself.",
       },
       {
         q: "Is medical SEO cheaper than Google Ads?",
@@ -350,7 +350,7 @@ export const guidesPartOne: Guide[] = [
       },
       {
         q: "How long until marketing fills a caseload?",
-        a: "Profile and review work typically shows in thirty to sixty days. Content-driven ranking takes four to six months. Ads produce calls in days but stop when the budget stops. Most solo practices we see reach a full caseload within two to three quarters of consistent work.",
+        a: "There is no fixed date. Google's SEO starter guide says some changes take effect in a few hours and others take several months, and suggests waiting a few weeks before judging. Ads can bring calls sooner, but they stop when the budget stops.",
       },
     ],
     citations: [

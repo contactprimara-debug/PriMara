@@ -469,7 +469,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "Local SEO for doctors in Florida means ranking in Google Maps and organic search for the searches your patients are actually making. Here's how it works.",
     excerpt:
-      "Local SEO for doctors is not the same as general SEO, and it's not the same as running Google ads. It's the system that determines whether your practice appears when a patient in your city searches for a doctor on Google. Here's a plain-English explanation of what it is, how it works, and what results look like at 30, 60, and 90 days.",
+      "Local SEO for doctors is not the same as general SEO, and it's not the same as running Google ads. It's the system that determines whether your practice appears when a patient in your city searches for a doctor on Google. Here's a plain-English explanation of what it is, how it works, and what to look for in the first three months.",
     author: "Liam Costello",
     publishDate: "2026-06-10T09:00:00Z",
     keyword: "local SEO for doctors Florida",
@@ -516,11 +516,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "h2",
-        text: "What Results Look Like at 30, 60, and 90 Days",
+        text: "What the First Three Months Should Look Like",
       },
       {
         type: "h3",
-        text: "30 Days: Profile Live, Baseline Established",
+        text: "Month 1: Profile Live, Baseline Established",
       },
       {
         type: "p",
@@ -528,19 +528,19 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "h3",
-        text: "60 Days: Review Velocity Building, Early Movement",
+        text: "Month 2: Reviews Coming In, Early Signals",
       },
       {
         type: "p",
-        text: "By day 60, you should have 8 to 15 new Google reviews from the NFC cards, QR codes, and email follow-up system. You'll likely see early map pack movement on lower-competition local terms — your practice name, your street address area, long-tail searches with your city and specialty. Primary keyword movement takes longer; this is not failure, it's the expected timeline for local SEO for doctors in Florida.",
+        text: "By month two, the review request system should be in daily use and new reviews should be arriving at a steady pace. Look for early movement on less contested searches first, such as your practice name or your specialty with your neighborhood. Main keywords usually take longer. Google says some changes take several months to show, so a quiet second month is not a failure.",
       },
       {
         type: "h3",
-        text: "90 Days: Secondary Keywords Ranking, Website Traffic Growing",
+        text: "Month 3: Compare Against Your Baseline",
       },
       {
         type: "p",
-        text: "By day 90, most Primara clients see map pack appearances on 3 to 8 secondary keyword combinations. Website organic traffic is growing modestly. Local Falcon shows meaningful rank improvement in the immediate proximity of the practice. Phone calls from GBP are measurably increasing — Google's own data in your dashboard shows calls attributed to your profile.",
+        text: "By month three, run the same rank grid again and set it beside the first one. Do the same with calls, direction requests and website clicks in your Google Business Profile, and with impressions in Search Console. If none of them has moved, ask what was done, what was measured and what changes next. You should get a clear answer to all three.",
       },
       {
         type: "h2",
@@ -563,7 +563,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Google Ads for doctors produces immediate visibility — your ad appears at the top of search results the day your campaign launches. But it stops the moment you stop paying. There's no compounding, no asset built, and no organic ranking improvement. Local SEO for doctors Florida works more slowly but builds an asset. The practice that invests 18 months in local SEO has a ranking position that competitors have to actively work to displace. The practice that runs Google Ads for 18 months and then stops has nothing to show for it the following month.",
+        text: "Google Ads for doctors produces immediate visibility — your ad appears at the top of search results the day your campaign launches. But it stops the moment you stop paying. There's no compounding, no asset built, and no organic ranking improvement. Local SEO for doctors Florida works more slowly but builds an asset. The pages, reviews and profile you build stay with the practice. When a Google Ads budget stops, the ads stop with it.",
       },
       {
         type: "p",
@@ -728,16 +728,16 @@ export const blogPosts: BlogPost[] = [
     title: "How Long Does Local SEO Take for a Medical Practice in Florida?",
     metaTitle: "How Long Does Local SEO Take for a Medical Practice? | Primara",
     metaDescription:
-      "Local SEO for Florida medical practices takes 6–18 months for competitive keywords. Here's a realistic month-by-month timeline and what to track along the way.",
+      "How long does local SEO take for a Florida medical practice? What Google says, what tends to move first, and what to track each month.",
     excerpt:
-      "The honest answer is that meaningful local SEO results for a Florida medical practice take 6 to 18 months, depending on your market competition, starting point, and how consistently the work gets done. Here's a month-by-month breakdown of what happens when, what to measure, and why slow compounding beats fast volatility.",
+      "The honest answer is that no one can give you a date. Google says some changes take effect in a few hours and others take several months. It depends on your market, your starting point and how consistently the work gets done. Here's the order things usually happen in, what to measure, and why slow compounding beats fast volatility.",
     author: "Liam Costello",
     publishDate: "2026-06-14T09:00:00Z",
     keyword: "how long local SEO medical practice",
     sections: [
       {
         type: "p",
-        text: "Every independent physician or practice manager who contacts Primara asks the same question in the first consultation: \"How long until I see results?\" It's the right question, and it deserves an honest answer — not a hedge. Local SEO for medical practices in Florida follows a predictable timeline if the foundational work is done correctly. Here's what that timeline actually looks like.",
+        text: "Every independent physician or practice manager who contacts Primara asks the same question in the first consultation: \"How long until I see results?\" It's the right question, and it deserves an honest answer — not a hedge. No agency controls the date, and Google's [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says some changes take several months to show. What we can lay out is the order of the work and what to check at each stage.",
       },
       {
         type: "h2",
@@ -753,24 +753,19 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "By month two, the review generation system is active — NFC tap cards in place, QR codes posted, email follow-up sequence running. Most practices onboarded with Primara generate 8 to 20 new reviews in the first 60 days from a near-zero baseline. This velocity is immediately visible to Google's algorithm as a freshness and prominence signal.",
+        text: "By month two, the review generation system is active — NFC tap cards in place, QR codes posted, email follow-up sequence running. The goal is a steady flow of honest reviews rather than a single burst. Google says more reviews and positive ratings can help a business's local ranking.",
       },
       {
         type: "p",
-        text: "Secondary keyword movement typically begins in months two and three. \"Secondary\" means searches with lower competition than your primary terms — longer-tail combinations like \"[your practice name] West Palm Beach,\" \"family doctor accepting new patients [your neighborhood],\" or specific condition searches where competition is thin. Ranking movement on these terms is a leading indicator that primary keyword movement is coming.",
+        text: "Secondary keywords usually move before primary ones. \"Secondary\" means searches with lower competition than your primary terms — longer-tail combinations like \"[your practice name] West Palm Beach,\" \"family doctor accepting new patients [your neighborhood],\" or specific condition searches where competition is thin. Ranking movement on these terms is a leading indicator that primary keyword movement is coming.",
       },
       {
         type: "h2",
-        text: "Months 4–6: Primary Keyword Appearance Begins",
+        text: "Months 4–6: Watch the Primary Keywords",
       },
       {
         type: "p",
-        text: "This is where most practices start to see meaningful movement on their primary target terms — \"primary care West Palm Beach,\" \"internist Fort Lauderdale,\" \"family medicine Boca Raton.\" Map pack appearances on these terms begin, though not yet consistent three-pack placement. GBP impressions are noticeably higher than the month-one baseline. Phone calls attributed to GBP are measurably increasing.",
-      },
-      {
-        type: "blockquote",
-        text: "Month six is when the investment starts to look obviously worthwhile on paper. Before that, you're trusting the process. The practices that stick with it past six months are the ones that build dominant local positions.",
-        cite: "Liam Costello, Primara",
+        text: "This is the stage to watch your primary target terms — \"primary care West Palm Beach,\" \"internist Fort Lauderdale,\" \"family medicine Boca Raton.\" Compare map position, profile impressions and phone calls from your profile with the month-one baseline. If they are rising, keep going. If they are flat, find out which part of the work is missing before adding more of it.",
       },
       {
         type: "h2",
@@ -782,15 +777,15 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "By month 12, most Primara clients in South Florida markets outside Miami hold consistent map pack positions for their primary keyword combinations. GBP phone calls have typically doubled or tripled from baseline. Website organic traffic from local searches is growing monthly. The review generation system is running on autopilot.",
+        text: "At month 12 you have a full year to compare, which removes seasonal swings. Put this year's calls, form requests and search clicks beside the same months last year. That comparison tells you more than any single ranking.",
       },
       {
         type: "h2",
-        text: "Month 12–18: Primary Keywords Consolidate, Competitive Markets Crack",
+        text: "After Month 12: Competitive Markets Like Miami",
       },
       {
         type: "p",
-        text: "Miami is the exception to the 12-month primary keyword rule. In Miami-Dade County, the top-ranked primary care practices in competitive ZIP codes have 200+ reviews, 50+ website pages targeting local terms, and 18 to 36 months of consistent GBP activity. Breaking into the map pack for \"primary care Miami\" or \"internist Coral Gables\" requires that accumulated weight. Fort Lauderdale and West Palm Beach are achievable earlier; Miami requires patience.",
+        text: "Crowded markets take longer. In Miami-Dade, a new or thin practice competes with groups that already have many reviews, more pages and years of activity. Before setting expectations for \"primary care Miami\" or \"internist Coral Gables,\" look up the practices in the top three today and count their reviews and service pages. That gap is the real measure of how much work is ahead.",
       },
       {
         type: "h2",
@@ -817,7 +812,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Primara's approach to how long local SEO medical practice results take is built on Google's own publicly stated ranking factors: relevance, distance, and prominence. These build slowly and hold durably. A map pack position earned through 18 months of consistent review velocity, complete GBP optimization, and website local content is significantly harder for a competitor to displace than one earned through a burst of short-term tactics.",
+        text: "Primara's approach to how long local SEO medical practice results take is built on Google's own publicly stated ranking factors: relevance, distance, and prominence. These build slowly and hold durably. A position built on steady reviews, a complete profile and useful local pages rests on things a competitor cannot copy overnight.",
       },
       {
         type: "p",

@@ -184,8 +184,8 @@ export default function HomePage() {
           <h2 className="rh-h2" data-split>Built around independent practices.</h2>
           <div className="rh-stats" data-rv>
             <div><b><span data-count="100">100</span>+</b><span>Physicians and clinicians across our clients</span></div>
-            <div><b><span data-count="20">20</span>+</b><span>Patient locations across our client roster</span></div>
-            <small>As of August 2026</small>
+            <div><b><span data-count="19">19</span></b><span>Patient locations across our client roster</span></div>
+            <small>As of December 2026</small>
           </div>
           <div className="rh-cases">
             {caseStudies.map((c, ci) => (

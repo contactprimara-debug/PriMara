@@ -6,13 +6,13 @@ import { resultsFaqs } from "@/lib/page-faqs";
 export const metadata: Metadata = {
   title: "Results for Independent Medical Practices | Primara",
   description:
-    "See what independent primary care and mental health practices achieve with Primara — GBP rankings, review velocity, new patient growth in 90-180 days.",
+    "See what independent primary care and mental health practices achieve with Primara — GBP rankings, review velocity, and new patient growth.",
   alternates: { canonical: "https://primara365.com/results" },
   robots: { index: true, follow: true },
   openGraph: {
     title: "Results for Independent Medical Practices | Primara",
     description:
-      "See what independent primary care and mental health practices achieve with Primara — GBP rankings, review velocity, new patient growth in 90-180 days.",
+      "See what independent primary care and mental health practices achieve with Primara — GBP rankings, review velocity, and new patient growth.",
     type: "website",
     url: "https://primara365.com/results",
     images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
@@ -53,7 +53,7 @@ const milestones: Milestone[] = [
     items: [
       "GBP impressions graph shows a measurable trend — the volume of searches in which your profile appeared, tracked week over week.",
       "Review velocity is established: new Google reviews start arriving as the tap card and QR system activates patient behavior, and we count them every week.",
-      "First rank movement typically visible on secondary keywords (condition-specific or neighborhood-specific searches) where competition is lower.",
+      "Secondary keywords (condition-specific or neighborhood-specific searches) checked first, because competition is usually lower there.",
       "Local Falcon comparison: 60-day grid overlaid on baseline — green cells show rank improvement, red cells show where work remains.",
     ],
   },
@@ -74,7 +74,7 @@ const milestones: Milestone[] = [
     items: [
       "Local Falcon grid at 180 days shows the clearest picture: the comparison against your day-one baseline shows how far your primary keywords have moved. Lower-competition markets tend to move first, and we do not promise a rank number.",
       "GBP impressions are compared to your baseline, reflecting the compounding effect of review velocity, consistent posting, and profile completeness. You see the real number, up or down.",
-      "Review velocity benchmark: practices maintaining 2–4 new reviews per month consistently outrank practices with higher total review counts but stagnant acquisition.",
+      "Review pace checked against your named competitor: new reviews per month on both sides, not only the totals.",
       "Patient inquiry volume from GBP: the \"Calls\" metric in GBP Insights provides a direct count of calls initiated from your Maps listing — we report it monthly next to your baseline.",
       "Website organic traffic (Visibility Package clients): city- and condition-specific pages begin appearing in Google Search Console impressions data, and we report which pages are earning impressions on targeted local searches.",
     ],
@@ -111,7 +111,7 @@ export default function ResultsPage() {
               We don&apos;t promise specific numbers because every market is different. The review count threshold that defines the top of Miami&apos;s local pack is not the same as the one in Palm Beach Gardens. The time required to move from outside the local 3-Pack to inside it varies based on your starting review velocity, your competitor&apos;s GBP configuration, your website authority, and the volume of search traffic in your market. Anyone who promises you a specific rank position on a specific date is selling a guarantee they can&apos;t deliver.
             </p>
             <p style={{ fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.8 }}>
-              What we can tell you is what the consistent patterns look like across every engagement we run — what happens at 30 days, 60 days, 90 days, and 180 days for practices that follow the system. These timelines are grounded in real client data tracked via Local Falcon grid rankings, GBP Insights impression counts, review velocity numbers, and Google Search Console organic traffic. The milestones below are what you should hold us accountable to.
+              What we can tell you is the work we do and what we measure at 30, 60, 90 and 180 days. We track it with grid rankings, Google Business Profile impressions and calls, review counts, and Google Search Console traffic. The milestones below are what you should hold us accountable to.
              For dated numbers from three practices we run, including the ones that have not moved yet, read the case studies for <Link prefetch={false} href="/case-studies/family-life-counseling-center" style={{ color: "var(--gold)" }}>Family Life Counseling Center</Link>, <Link prefetch={false} href="/case-studies/serenity-by-a-dr-sareen" style={{ color: "var(--gold)" }}>Serenity By A Dr. Sareen</Link> and <Link prefetch={false} href="/case-studies/making-heaven-crowded" style={{ color: "var(--gold)" }}>Making Heaven Crowded</Link>, or see the <Link prefetch={false} href="/case-studies" style={{ color: "var(--gold)" }}>full list</Link>.</p>
           </div>
         </div>

@@ -110,7 +110,7 @@ export default function AboutPage() {
           <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
             Today, that means managing digital marketing for independent practices across primary care
             and mental health &mdash; representing more than 100 physicians and clinicians
-            across 20+ patient locations.
+            across 19 patient locations as of December 2026.
           </p>
           <p className="leading-relaxed" style={{ color: "var(--color-text-muted)" }}>
             We work exclusively with independent, physician-owned practices &mdash; primary care and mental health.

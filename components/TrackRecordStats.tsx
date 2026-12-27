@@ -13,14 +13,16 @@ import { useEffect, useRef } from 'react';
    or competitor ever asks.
 
    Locations = sum of patient locations across the current client roster
-   (14 + 4 + 1 + 1 + 1 = 21 as of Aug 2026) — rounded DOWN to 20+, never up.
+   (14 + 4 + 1 = 19, recounted 2026-12-27 from the current clients' own live
+   sites; two clients left since August). Same number is in app/page.tsx,
+   app/about/page.tsx and app/mental-health-audit/page.tsx: change all four.
 
    Deliberately no client names — see reference_primara_files memory,
    "anonymized/aggregate only" per Gio's 2026-08-17 decision. Do not turn
    these into named case studies or attributed quotes without asking again.
 */
 
-const MONTH_YEAR = "August 2026";
+const MONTH_YEAR = "December 2026";
 
 interface Stat {
   target: string;
@@ -35,8 +37,8 @@ const stats: Stat[] = [
     label: "Physicians & Clinicians Across Our Clients",
   },
   {
-    target: "20",
-    suffix: "+",
+    target: "19",
+    suffix: "",
     label: "Patient Locations Across Our Client Roster",
   },
 ];

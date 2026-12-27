@@ -132,7 +132,7 @@ export const guidesPartTwo: Guide[] = [
     faqs: [
       {
         q: "How long does it take to rank in the Google map pack?",
-        a: "Category and profile changes are usually reflected within two to six weeks. Review velocity shows over sixty to ninety days. Moving into the top three in a competitive Florida city typically takes three to six months of consistent work, less in a smaller market.",
+        a: "No one can promise a date. Google says a new or recently verified profile can take up to 30 days to show consistently, and that some search changes take several months. A crowded city usually takes longer than a small one, so track calls, direction requests and map position every month.",
       },
       {
         q: "How many Google Business Profile categories should a medical practice use?",

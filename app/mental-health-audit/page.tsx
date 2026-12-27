@@ -128,8 +128,8 @@ export default function MentalHealthAuditPage() {
                 <div className={styles.label}>physicians &amp; clinicians across our clients</div>
               </div>
               <div className={styles.proofStat}>
-                <div className={styles.num}>20+</div>
-                <div className={styles.label}>patient locations across our client roster</div>
+                <div className={styles.num}>19</div>
+                <div className={styles.label}>patient locations across our client roster, December 2026</div>
               </div>
             </div>
           </div>
