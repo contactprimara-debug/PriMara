@@ -18,7 +18,9 @@ export const SITE_URL = "https://primara365.com";
 export const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "ProfessionalService"],
+  "@id": `${SITE_URL}/#organization`,
   name: "Primara",
+  alternateName: "Primara365",
   url: SITE_URL,
   logo: `${SITE_URL}/primara-logo-square.png`,
   image: [`${SITE_URL}/primara-logo.png`, `${SITE_URL}/primara-logo-square.png`],

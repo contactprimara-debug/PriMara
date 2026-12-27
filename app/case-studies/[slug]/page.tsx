@@ -1,3 +1,4 @@
+import pageDates from "@/lib/page-dates.json";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -39,7 +40,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
     url,
     mainEntityOfPage: url,
     datePublished: c.dataDate,
-    dateModified: c.dataDate,
+    dateModified: [(pageDates as Record<string, string>)[`/case-studies/${c.slug}`], c.dataDate].filter(Boolean).sort().pop(),
     author: { "@type": "Organization", name: "Primara", url: SITE_URL },
     publisher: { "@type": "Organization", name: "Primara", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/primara-logo-square.png` } },
     about: { "@type": "Organization", name: c.name, url: c.url },

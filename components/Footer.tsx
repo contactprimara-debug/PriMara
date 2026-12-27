@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { siteConfig, STANDALONE_ROUTES } from "@/lib/siteConfig";
+import PageStamp from "@/components/PageStamp";
 
 /* ── Footer ────────────────────────────────────────────────────────────────
    Site-wide footer rendered in layout.tsx.
@@ -455,6 +456,10 @@ export default function Footer({
             gap: "12px",
           }}
         >
+          <div style={{ width: "100%", color: "var(--smoke)" }}>
+            <PageStamp />
+          </div>
+
           {/* Copyright */}
           <span
             style={{

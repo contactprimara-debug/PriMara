@@ -1,3 +1,4 @@
+import pageDates from "@/lib/page-dates.json";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { toJsonLd, SITE_URL } from "@/lib/schema";
@@ -73,7 +74,7 @@ const collectionSchema = {
   "@type": "CollectionPage",
   name: "Primara case studies",
   url: PAGE_URL,
-  dateModified: CASE_DATA_DATE,
+  dateModified: [(pageDates as Record<string, string>)["/case-studies"], CASE_DATA_DATE].filter(Boolean).sort().pop(),
   publisher: { "@type": "Organization", name: "Primara", url: SITE_URL },
   mainEntity: {
     "@type": "ItemList",
