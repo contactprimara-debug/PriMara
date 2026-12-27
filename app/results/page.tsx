@@ -6,13 +6,13 @@ import { resultsFaqs } from "@/lib/page-faqs";
 export const metadata: Metadata = {
   title: "Results for Independent Medical Practices | Primara",
   description:
-    "See what independent primary care and mental health practices achieve with Primara — GBP rankings, review velocity, new patient growth in 90-180 days.",
+    "See what independent primary care and mental health practices achieve with Primara — GBP rankings, review velocity, and new patient growth.",
   alternates: { canonical: "https://primara365.com/results" },
   robots: { index: true, follow: true },
   openGraph: {
     title: "Results for Independent Medical Practices | Primara",
     description:
-      "See what independent primary care and mental health practices achieve with Primara — GBP rankings, review velocity, new patient growth in 90-180 days.",
+      "See what independent primary care and mental health practices achieve with Primara — GBP rankings, review velocity, and new patient growth.",
     type: "website",
     url: "https://primara365.com/results",
     images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
