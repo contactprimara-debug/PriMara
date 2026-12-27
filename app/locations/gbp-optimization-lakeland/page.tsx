@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     q: "How long until GBP work shows results?",
-    a: "Local visibility usually moves faster than organic SEO — typically within 60–90 days. We track it with rank grids across your real Polk County service area, so you can see exactly where your profile shows up across Lakeland, not just from one spot.",
+    a: "There is no fixed number of days. Google says some changes take effect in a few hours and others take several months, and suggests waiting a few weeks before judging. We track it with rank grids across your real Polk County service area, so you can see exactly where your profile shows up across Lakeland, not just from one spot.",
   },
 ];
 

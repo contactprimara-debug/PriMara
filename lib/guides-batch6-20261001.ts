@@ -276,12 +276,12 @@ export const guidesPartNine: Guide[] = [
     title: "How Long Does Local SEO Take for a Medical Practice?",
     metaTitle: "How Long Does Local SEO Take for a Medical Practice?",
     metaDescription:
-      "Realistic timelines for local SEO at a Florida medical practice — what moves in 30 days, 90 days, and 6+ months, and why. Call (561) 291-2681.",
+      "How long local SEO takes for a medical practice, in Google's own words: what tends to move first, what takes months, and what to watch. Call (561) 291-2681.",
     answer:
-      "Most medical practices see Google Business Profile changes reflect within days to a few weeks, early call and website-visit lift within 60-90 days, and meaningful Google Maps and organic ranking movement at 4-6 months. A practice with a thin or inconsistent online presence to start usually takes longer than one that already has reviews and a working website.",
+      "There is no fixed number of days. Google says some changes take effect in a few hours and others take several months, and suggests waiting a few weeks before judging. Profile fixes tend to show first and competitive searches last. A practice starting with few reviews and a thin website usually takes longer.",
     author: "Gio LaRoche",
     publishDate: "2026-10-01T09:00:00Z",
-    dateModified: "2026-11-09",
+    dateModified: "2026-12-27",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "Why this question doesn't have a single number" },
@@ -291,27 +291,27 @@ export const guidesPartNine: Guide[] = [
       },
       {
         type: "p",
-        text: "What we can give you instead is what tends to move, and roughly when, based on running this for medical practices across Florida. Progress can also be interrupted by a broad ranking update, and [how to tell if a core update hit your practice site](/guides/google-core-updates-how-to-tell-if-your-practice-site-was-hit) explains how to check.",
+        text: "What we can give you instead is the order in which things tend to move. Google's [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says some changes take effect in a few hours and others take several months. Progress can also be interrupted by a broad ranking update, and [how to tell if a core update hit your practice site](/guides/google-core-updates-how-to-tell-if-your-practice-site-was-hit) explains how to check.",
       },
-      { type: "h2", text: "The realistic timeline, phase by phase" },
+      { type: "h2", text: "The usual order, phase by phase" },
       {
         type: "table",
-        headers: ["Timeframe", "What typically moves"],
+        headers: ["Order", "What typically moves"],
         rows: [
           [
-            "0-30 days",
-            "Google Business Profile fixes (categories, hours, services, photos) reflect in Maps within days. New website pages get discovered and crawled, but rarely rank yet.",
+            "First",
+            "Google Business Profile fixes (categories, hours, services, photos) are the first thing a searcher can see. New website pages get discovered and crawled, but rarely rank yet.",
           ],
           [
-            "30-90 days",
+            "Next",
             "First ranking movement for lower-competition, longer search phrases. Call and direction-request volume from GBP often ticks up before organic traffic does.",
           ],
           [
-            "90-180 days",
-            "Service and location pages start ranking for their intended terms if the on-page work and review growth have been consistent. This is usually when a practice first sees a real increase in new-patient calls traceable to search.",
+            "Later",
+            "Service and location pages start ranking for their intended terms if the on-page work and review growth have been consistent.",
           ],
           [
-            "6+ months",
+            "Last",
             "Competitive, high-value terms (the ones a hospital system or large group practice also wants) move here, if at all — these take sustained review growth, content, and sometimes paid search to support while organic catches up.",
           ],
         ],
@@ -330,12 +330,12 @@ export const guidesPartNine: Guide[] = [
       { type: "h2", text: "What \"it's working\" looks like before rankings move" },
       {
         type: "p",
-        text: "The mistake we see most is a practice judging the first 60 days purely by Google ranking position, which is the slowest-moving signal. Watch Google Business Profile insights (calls, direction requests, website clicks from the listing) and Search Console impressions (how often your pages are shown, even before they're clicked) instead — both typically move weeks before rankings do, and both are early, honest evidence the work is taking hold. To measure that movement properly, use the routine in our guide to [tracking local search rankings](/guides/how-to-track-local-search-rankings-for-a-medical-practice).",
+        text: "The mistake we see most is a practice judging the first weeks purely by Google ranking position, which is the slowest-moving signal. Watch Google Business Profile insights (calls, direction requests, website clicks from the listing) and Search Console impressions (how often your pages are shown, even before they're clicked) instead — both show whether more people are finding the practice, even while positions are still settling. To measure that movement properly, use the routine in our guide to [tracking local search rankings](/guides/how-to-track-local-search-rankings-for-a-medical-practice).",
       },
-      { type: "h2", text: "What to do if nothing has moved by month four" },
+      { type: "h2", text: "What to do if nothing has moved after several months" },
       {
         type: "p",
-        text: "If GBP insights and Search Console impressions are both flat at the 90-day mark, the problem usually isn't patience — it's that one of the inputs above was never actually fixed. The three most common culprits we find on a stalled account: the technical health of the site is bad enough that Google can't crawl new or updated pages properly, the practice has fewer than 10-15 Google reviews so there's no local-ranking signal to work with yet, or the work itself was inconsistent (a strong first month, then nothing for the following two). Before extending the timeline further, re-run a basic audit of those three things rather than assuming more time alone will fix it. Track progress month to month in Search Console, using [this guide to reading its reports](/guides/how-to-read-google-search-console-for-a-medical-practice-website). Timelines also depend on what the audit finds first, and the order of work on our [Florida medical SEO page](/locations/medical-seo-florida) shows why foundations are fixed before new pages are built.",
+        text: "If GBP insights and Search Console impressions are both still flat after several months, the problem usually isn't patience — it's that one of the inputs above was never actually fixed. The three most common culprits we find on a stalled account: the technical health of the site is bad enough that Google can't crawl new or updated pages properly, the practice has fewer than 10-15 Google reviews so there's no local-ranking signal to work with yet, or the work itself was inconsistent (a strong first month, then nothing for the following two). Before extending the timeline further, re-run a basic audit of those three things rather than assuming more time alone will fix it. Track progress month to month in Search Console, using [this guide to reading its reports](/guides/how-to-read-google-search-console-for-a-medical-practice-website). Timelines also depend on what the audit finds first, and the order of work on our [Florida medical SEO page](/locations/medical-seo-florida) shows why foundations are fixed before new pages are built.",
       },
       {
         type: "p",
@@ -349,7 +349,7 @@ export const guidesPartNine: Guide[] = [
     faqs: [
       {
         q: "How fast will my Google Business Profile changes show up?",
-        a: "Most edits — hours, categories, services, photos — reflect in Google Maps within a few days to about two weeks. More significant changes, like a new address or a reinstated listing, can take longer and sometimes trigger a re-verification step.",
+        a: "Google reviews edits before they show, so the time varies. A new or recently verified profile can take up to 30 days to show consistently, according to Google. Bigger changes, like a new address or a reinstated listing, can take longer and sometimes trigger a re-verification step.",
       },
       {
         q: "Can local SEO work faster with a bigger budget?",
@@ -364,8 +364,8 @@ export const guidesPartNine: Guide[] = [
         a: "Generally yes, mainly because a new practice also lacks the reviews and link history an established one has built up. The GBP and on-site work move at the same pace; the review and reputation signal is what takes longer to catch up from zero.",
       },
       {
-        q: "Is 6 months a guarantee of results?",
-        a: "No — it's a realistic point by which most well-run local SEO programs show measurable movement, not a guarantee. Market competitiveness and starting condition both affect the actual timeline, and anyone promising a guaranteed ranking by a specific date is not describing how Google's systems work.",
+        q: "Can anyone guarantee results by a certain month?",
+        a: "No. Google says no one can guarantee a number one ranking. Market competitiveness and starting condition both affect the actual timeline, and anyone promising a guaranteed ranking by a specific date is not describing how Google's systems work.",
       },
     ],
     citations: [
