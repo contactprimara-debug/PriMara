@@ -396,7 +396,7 @@ export const guidesPartForty7B: Guide[] = [
       ),
       h2("What to do when you find a mismatch"),
       p(
-        "Most mismatches are small: a middle initial, an old title or a renewal date. Fix the website first, then the places that copy it. If a provider's name differs because of a recent change, ask the provider which version they use professionally and make every listing match it, including the Google profile, the NPI record and insurance directories."
+        "Most mismatches are small: a middle initial, an old title or a renewal date. Fix the website first, then the places that copy it. If a provider's name differs because of a recent change, ask the provider which version they use professionally and make every listing match it, including the Google profile, the NPI record and insurance directories. Clean provider details are also part of [medical SEO for Florida practices](/locations/medical-seo-florida), where pages and profiles should agree."
       ),
       p(
         "Keep a short log of what changed and when. It makes next year's check faster and gives you a record if a patient or a directory ever asks why a detail was updated."

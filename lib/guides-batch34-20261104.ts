@@ -1059,7 +1059,7 @@ export const guidesPartThirtySeven: Guide[] = [
       ),
       h2("What to do on the Google profile"),
       p(
-        "Google's Business Profile guidelines let you list a primary phone number and additional numbers. Put the number that the front desk actually answers as the primary one, and add the other as additional if it rings the same office. The primary number should match your website. Questions about changing a number safely are covered in [call tracking numbers without changing the profile phone number](/guides/call-tracking-numbers-on-a-counseling-practice-website-without-changing-the-google-profile-phone-number)."
+        "Google's Business Profile guidelines let you list a primary phone number and additional numbers. Put the number that the front desk actually answers as the primary one, and add the other as additional if it rings the same office. The primary number should match your website. Questions about changing a number safely are covered in [call tracking numbers without changing the profile phone number](/guides/call-tracking-numbers-on-a-counseling-practice-website-without-changing-the-google-profile-phone-number). Ads check the number too, and an [unverified phone number disapproval](/guides/unverified-phone-number-google-ads-practice) is fixed on the website."
       ),
       ul(
         "Do not swap the profile's number for a tracking number without a plan for consistency.",
@@ -1411,7 +1411,7 @@ export const guidesPartThirtySeven: Guide[] = [
       ),
       h2("Why paid ads come last"),
       p(
-        "Ads send people to your site. If the site is slow, vague or hard to use on a phone, the money is wasted. If the front desk cannot answer within a day, the inquiry goes elsewhere. Google also has special rules for health-related ads, described in its [healthcare and medicines policy](https://support.google.com/adspolicy/answer/176031), and an unprepared account can be limited or refused. Our guide to [what Google Ads costs a medical practice](/guides/google-ads-cost-for-a-medical-practice) explains the cost side. Plan for uneven days too, since [ad spend can run above the daily budget](/guides/google-ads-spent-more-than-your-daily-budget) while the month stays capped."
+        "Ads send people to your site. If the site is slow, vague or hard to use on a phone, the money is wasted. If the front desk cannot answer within a day, the inquiry goes elsewhere. Google also has special rules for health-related ads, described in its [healthcare and medicines policy](https://support.google.com/adspolicy/answer/176031), and an unprepared account can be limited or refused. Our guide to [what Google Ads costs a medical practice](/guides/google-ads-cost-for-a-medical-practice) explains the cost side. Plan for uneven days too, since [ad spend can run above the daily budget](/guides/google-ads-spent-more-than-your-daily-budget) while the month stays capped. A small budget should also decide [whether search partner sites should show the ad](/guides/google-ads-search-partners-setting-medical-practice) at all."
       ),
       ul(
         "Do not start ads before the website has a working phone link and a form that sends to a monitored inbox.",
@@ -1425,7 +1425,7 @@ export const guidesPartThirtySeven: Guide[] = [
       ),
       h2("Reviewing the split"),
       p(
-        "Every quarter, look at where inquiries came from and what each channel cost in money and time. Move spending toward what produces first sessions and away from what only produces clicks. If the schedule is full, pause paid spend and keep the foundations running. If openings are many, test a small paid campaign for the services with the most room. To make that comparison with real figures, [divide each channel's cost by the new inquiries it produced](/guides/working-out-the-cost-of-one-new-inquiry-from-the-website-compared-with-a-directory-listing-for-a-counseling-practice) over the same quarter."
+        "Every quarter, look at where inquiries came from and what each channel cost in money and time. Move spending toward what produces first sessions and away from what only produces clicks. If the schedule is full, pause paid spend and keep the foundations running. If openings are many, test a small paid campaign for the services with the most room. To make that comparison with real figures, [divide each channel's cost by the new inquiries it produced](/guides/working-out-the-cost-of-one-new-inquiry-from-the-website-compared-with-a-directory-listing-for-a-counseling-practice) over the same quarter. While you review paid spend, open the [auto-applied recommendation settings in Google Ads](/guides/google-ads-auto-applied-recommendations-practice) so nothing is changing unnoticed."
       ),
       p(
         "A practice that wants help deciding can compare the choices in [SEO versus Google Ads for a therapy practice](/guides/seo-vs-google-ads-for-a-therapy-practice) and review the pricing context in [therapist marketing pricing](/guides/therapist-marketing-pricing). The aim is a budget that fits the caseload, not the largest budget possible."

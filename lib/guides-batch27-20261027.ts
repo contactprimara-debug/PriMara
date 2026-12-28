@@ -219,7 +219,7 @@ export const guidesPartThirty: Guide[] = [
         "From late fall to spring, Florida fills with people who live in other states for part of the year. Some already see a therapist back home and want to keep going. Others arrive, find the winter harder than expected and look for help close to where they are staying. Both groups search in the same way: counseling for snowbirds, therapist for winter residents, therapist who takes part year clients."
       ),
       p(
-        "Most practices have no page for them, so the question gets answered by phone, one caller at a time. A single clear page saves that time and lets the right people book."
+        "Most practices have no page for them, so the question gets answered by phone, one caller at a time. A single clear page saves that time and lets the right people book. How such pages fit a wider search plan is covered on our page about [medical SEO in Florida](/locations/medical-seo-florida)."
       ),
       h2("Be exact about licensure"),
       p(

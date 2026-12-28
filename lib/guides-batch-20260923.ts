@@ -74,7 +74,7 @@ export const guidesPartFour: Guide[] = [
       },
       {
         type: "p",
-        text: "Google restricts or requires certification for ads related to certain healthcare content, including telehealth, prescription drugs, and some mental health services, and personalized advertising is limited on sensitive health categories. Read the healthcare policy for your service before writing ads, because an ad that breaks it can be disapproved and a certification can take time to obtain.",
+        text: "Google restricts or requires certification for ads related to certain healthcare content, including telehealth, prescription drugs, and some mental health services, and personalized advertising is limited on sensitive health categories. Read the healthcare policy for your service before writing ads, because an ad that breaks it can be disapproved and a certification can take time to obtain. Separately, Google may ask you to complete [advertiser verification for your practice account](/guides/google-ads-advertiser-verification-medical-practice) by a deadline.",
       },
       {
         type: "callout",
@@ -86,7 +86,7 @@ export const guidesPartFour: Guide[] = [
       },
       {
         type: "p",
-        text: "Ads can show as soon as a campaign is approved and stop when you pause it, while unpaid search takes longer and does not charge per click. A new office often uses ads while its profile and pages are still young. For an established practice with a strong map pack presence already, Ads is usually best used narrowly — a specific new service line, or filling appointment gaps in a slow week — rather than as the primary channel. A counseling practice with a small budget should fix the free foundations first, as laid out in [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice). Before switching a campaign off, read [what happens to calls when you pause Google Ads](/guides/what-happens-to-calls-when-you-pause-google-ads) so the gap is expected. Spend also goes further when the [ad schedule follows the hours your phone is answered](/guides/google-ads-ad-schedule-for-a-medical-office) rather than running all night.",
+        text: "Ads can show as soon as a campaign is approved and stop when you pause it, while unpaid search takes longer and does not charge per click. A new office often uses ads while its profile and pages are still young. For an established practice with a strong map pack presence already, Ads is usually best used narrowly — a specific new service line, or filling appointment gaps in a slow week — rather than as the primary channel. A counseling practice with a small budget should fix the free foundations first, as laid out in [splitting a small monthly marketing budget for a counseling practice](/guides/splitting-a-small-monthly-marketing-budget-for-a-counseling-practice). Before switching a campaign off, read [what happens to calls when you pause Google Ads](/guides/what-happens-to-calls-when-you-pause-google-ads) so the gap is expected. Spend also goes further when the [ad schedule follows the hours your phone is answered](/guides/google-ads-ad-schedule-for-a-medical-office) rather than running all night. Also check whether [Google is auto-applying recommendations to your campaigns](/guides/google-ads-auto-applied-recommendations-practice), since that changes what the budget buys.",
       },
       {
         "type": "p",

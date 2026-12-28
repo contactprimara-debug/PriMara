@@ -119,7 +119,7 @@ export const guidesPartThirtyEight: Guide[] = [
         "A front desk manager notices that the profile showed forty-one reviews last month and shows thirty-eight today. Nobody on staff deleted anything, so the first reaction is worry. In most cases the cause is ordinary and fixable, and the order in which you check matters, because the first few checks take two minutes and rule out the most common explanations."
       ),
       p(
-        "Reviews are written by patients and owned by the people who wrote them. A practice can reply to a review and report one that breaks the rules, but it cannot edit, hide or restore a review. That is why the useful question is not how to get it back but which of five things happened."
+        "Reviews are written by patients and owned by the people who wrote them. A practice can reply to a review and report one that breaks the rules, but it cannot edit, hide or restore a review. That is why the useful question is not how to get it back but which of five things happened. When one does break the rules, see [how to report it and read the decision](/guides/report-inappropriate-google-review-medical-practice)."
       ),
       h2("Check these in order"),
       table(
@@ -709,7 +709,7 @@ export const guidesPartThirtyEight: Guide[] = [
         ["An ad that looks like yours and sends calls elsewhere", "Possible impersonation. Treat it as urgent and report it."],
       ),
       p(
-        "Search from a clean browser and a phone, not only from the office computer, because ads vary by location and device. Take screenshots with the date and time."
+        "Search from a clean browser and a phone, not only from the office computer, because ads vary by location and device. Take screenshots with the date and time. Then check [which real searches your own ads were shown for](/guides/google-ads-search-terms-report-practice-owner) in the account."
       ),
       h2("Make sure your own result is strong"),
       p(
@@ -717,7 +717,7 @@ export const guidesPartThirtyEight: Guide[] = [
       ),
       h3("Consider a small brand ad"),
       p(
-        "A low-budget search ad on your own name keeps the top spot, and it usually costs little because few other advertisers compete for it and relevance is high. It is worth it only when the competitor is actually taking clicks. The explanation of [Google Ads quality score](/guides/google-ads-quality-score-explained-for-a-medical-practice) shows why brand terms are often cheap, and the [negative keywords checklist](/guides/google-ads-negative-keywords-checklist-for-a-medical-practice) keeps the ad from showing for unrelated searches."
+        "A low-budget search ad on your own name keeps the top spot, and it usually costs little because few other advertisers compete for it and relevance is high. It is worth it only when the competitor is actually taking clicks. The explanation of [Google Ads quality score](/guides/google-ads-quality-score-explained-for-a-medical-practice) shows why brand terms are often cheap, and the [negative keywords checklist](/guides/google-ads-negative-keywords-checklist-for-a-medical-practice) keeps the ad from showing for unrelated searches. Set the name keyword with care, using [exact or phrase match for a small campaign](/guides/google-ads-keyword-match-types-medical-practice)."
       ),
       h2("When to report an ad"),
       p(

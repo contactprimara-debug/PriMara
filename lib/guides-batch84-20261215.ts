@@ -160,7 +160,7 @@ export const guidesPartForty47: Guide[] = [
       "Google's guidelines let a public-facing practitioner have a dedicated Business Profile, and where several practitioners share a location the organization creates its own profile, separate from theirs. Each practitioner's profile carries only that person's name. A practitioner should not hold multiple profiles to cover specialties, and support staff should not have their own.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2026-12-28",
     readMinutes: 8,
     sections: [
       h2("One office, several clinicians, one question"),
@@ -214,6 +214,13 @@ export const guidesPartForty47: Guide[] = [
       p(
         "Keep one page listing every profile the practice manages, the owner of each login and the date it was last checked."
       ),
+      h2("When a clinician joins the practice"),
+      p(
+        "Before the first client visit, check whether the new clinician already has a profile from an earlier office. Google's help on duplicate profiles says a business that moves should update its existing profile rather than create a new one, so do not open a second listing for a person who already has one. Ask who controls its login."
+      ),
+      p(
+        "Then check the two conditions above: a public-facing role, and being reachable at this location during stated hours. If both are met, set the title to the clinician's name only and use the address and hours that are true for them here. Add the clinician to the practice website the same week."
+      ),
       h2("When a clinician leaves the practice"),
       p(
         "A departure is where profiles go wrong. The clinician's profile may still show the old address and phone number, and clients who search the name may arrive at an office the person has left. Add the profile to the practice's departure checklist, next to returning keys and turning off system access."
@@ -249,8 +256,9 @@ export const guidesPartForty47: Guide[] = [
         q: "Where do I check the current wording?",
         a: "On Google's page titled Guidelines for representing your business on Google, linked under Sources below. Policies can change, so read it before each edit.",
       },
+      { q: "A new clinician already has a profile at another office. What now?", a: "Find out who holds the login and whether the clinician still sees clients at that other address. If the move is complete, update the existing profile with the new details instead of creating a second one, and confirm the old office no longer appears." },
     ],
-    citations: [GBP_GUIDELINES],
+    citations: [GBP_GUIDELINES, { publisher: "Google Business Profile Help", label: "Resolve duplicate profiles and ownership issues", href: "https://support.google.com/business/answer/4669139" }],
     links: [
       g("business-name-on-a-google-business-profile-for-a-medical-practice-legal-name-credentials-and-keywords", "Business Name On A Google Business Profile", "Legal name, credentials and keywords."),
       g("introducing-a-new-clinician-to-clients-for-a-counseling-practice", "Introducing A New Clinician To Clients", "What the practice says publicly."),

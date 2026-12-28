@@ -20,6 +20,7 @@ const faqs = [
   { q: "What does SEO for doctors involve?", a: "It is the work that helps your practice appear when people in your area search for a doctor. It centers on your Google Business Profile, a page on your website for each service and each town you serve, accurate details wherever your practice is listed, and genuine reviews." },
   { q: "Can you help a doctor in Miami, Tampa or another large city?", a: "Yes. We work with independent practices across Florida and outside the state. In a big market, competition is stronger, so the work is more specific: separate pages for the neighborhoods and services you want, a fully built profile and steady reviews. Our Florida page shows how a statewide approach is set up market by market.", link: { href: "/locations/medical-seo-florida", label: "Medical SEO in Florida" } },
   { q: "Does SEO work for doctors who are not taking new patients from every insurance?", a: "Yes. The pages and the profile can say plainly which plans you accept and which visits you offer, so the people who call are the ones you can see. Clear answers up front also cut calls you cannot use." },
+  { q: "What do SEO services for doctors include?", a: "A review of your Google profile and website, fixes to the profile categories, services and hours, a page for each service and area you serve, call and form tracking, and a regular check of which searches and pages bring contact. Ask any company to list these in writing before work starts." },
   { q: "Will you make medical claims on my site?", a: "No. We write about what your practice offers and how to book. We make no clinical or outcome claims, we never use patient stories or details, and you review anything written about your practice before it goes live." },
   { q: "How do I know the calls are real new patients?", a: "Every call and form is tracked back to the page or Google listing it came from, and you see the counts each week. We count calls and forms, not impressions." },
   { q: "Should I run Google Ads or invest in SEO?", a: "They do different jobs. Ads can bring calls while you build; SEO builds visibility that does not stop when a budget does. Most practices need to look at their own market to decide. We compare the two in a separate guide.", link: { href: "/google-ads-vs-seo-for-medical-practices", label: "Google Ads vs SEO for medical practices" } },
@@ -71,6 +72,22 @@ export default function Page() {
         { heading: "Fix the profile and the pages", body: "Category, services, hours and insurance details on the profile, plus a clear page for each service and area you serve." },
         { heading: "Track every call and form", body: "Call tracking and form tracking set up before anything else, so the weekly counts are real." },
         { heading: "Keep it moving", body: "Weekly Google posts, review requests that follow healthcare rules, and a monthly look at what moved." },
+      ]}
+      after={[
+        {
+          heading: "SEO services for doctors: what you should be able to see",
+          paragraphs: [
+            "Before signing with anyone, ask to see each service as a thing you can check. The profile work should show as a list of changed categories, services, hours and photos. The website work should show as named pages with addresses you can open. The tracking work should show as a count of calls and forms that your front desk can compare with its own log.",
+            <>Ask who owns the accounts. The practice should keep the domain, the website, the Business Profile and the analytics, with the company added as a user that can be removed. Our guide on <Link prefetch={false} href="/guides/who-should-own-a-medical-practices-google-accounts-and-domain" style={a}>who should own a practice&apos;s Google accounts</Link> sets this out.</>,
+          ],
+        },
+        {
+          heading: "SEO for doctors in Miami and other dense markets",
+          paragraphs: [
+            "A doctor in Miami competes with practices a few streets away, so the useful question is which searches your office can honestly answer. List the services you want more of, the neighborhoods your patients already come from and the languages your staff speak. Each item that is true for your practice can be stated on the profile or a page. Anything that is not true stays off.",
+            <>Then watch where the calls come from for several weeks before adding more pages. Our page on <Link prefetch={false} href="/locations/miami-fl" style={a}>medical marketing in Miami</Link> covers the local setup.</>,
+          ],
+        },
       ]}
       faqs={faqs}
       related={[

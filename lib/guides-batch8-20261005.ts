@@ -1332,7 +1332,7 @@ export const guidesPartEleven: Guide[] = [
       },
       {
         "type": "p",
-        "text": "There are real exceptions. A brand-new practice with no reviews and an empty calendar may need paid traffic to fill it while the slower channels build. A new service line or a second location may need an early push. In those cases, treat ads as a bridge, not a replacement, and keep building the assets underneath. Practices should also follow Google's healthcare advertising policy, which restricts some products and claims. Our [healthcare ad compliance checklist](/guides/healthcare-ad-compliance-checklist) lists what to check, and our [Google Ads cost guide](/guides/google-ads-cost-for-a-medical-practice) explains what to budget."
+        "text": "There are real exceptions. A brand-new practice with no reviews and an empty calendar may need paid traffic to fill it while the slower channels build. A new service line or a second location may need an early push. In those cases, treat ads as a bridge, not a replacement, and keep building the assets underneath. Practices should also follow Google's healthcare advertising policy, which restricts some products and claims. Our [healthcare ad compliance checklist](/guides/healthcare-ad-compliance-checklist) lists what to check, and our [Google Ads cost guide](/guides/google-ads-cost-for-a-medical-practice) explains what to budget. When a Search campaign does run, decide [whether to include Google search partners in it](/guides/google-ads-search-partners-setting-medical-practice) rather than leaving the default unread."
       },
       {
         "type": "h2",

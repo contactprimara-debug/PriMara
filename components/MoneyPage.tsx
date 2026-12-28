@@ -14,6 +14,8 @@ export type MoneyPageProps = {
   lead: string;
   /* Optional answer-depth prose placed right after the hero (added 2026-12-19 for the 4 query pages). */
   sections?: { heading: string; paragraphs: ReactNode[] }[];
+  /* Optional prose after "How we work", well below the fold (added 2026-12-28). */
+  after?: { heading: string; paragraphs: ReactNode[] }[];
   searches: { heading: string; terms: string[] }[];
   problems: { heading: string; body: string }[];
   steps: { heading: string; body: string }[];
@@ -140,6 +142,17 @@ export default function MoneyPage(p: MoneyPageProps) {
         </ol>
         <div style={{ marginTop: "36px" }}><Ctas where="mp-mid" /></div>
       </section>
+
+      {p.after && p.after.map((sec, i) => (
+        <section key={sec.heading} aria-labelledby={`mp-after-${i}`} style={{ padding: pad, borderTop: "1px solid var(--wire)" }}>
+          <div style={{ maxWidth: "760px" }}>
+            <h2 id={`mp-after-${i}`} style={{ ...h2s, maxWidth: "26ch" }}>{sec.heading}</h2>
+            <div style={{ display: "grid", gap: "18px" }}>
+              {sec.paragraphs.map((para, j) => (<p key={j} style={body}>{para}</p>))}
+            </div>
+          </div>
+        </section>
+      ))}
 
       <FaqSection faqs={p.faqs} />
 

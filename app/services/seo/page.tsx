@@ -320,6 +320,15 @@ export default function SEOServicePage() {
             <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
               Whichever it is, ask for the same three things before any work starts: a written baseline of where the practice ranks today, a list of what will change on the site and the profile, and tracking that counts calls and forms, so a later month can be compared with the first one.
             </p>
+            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.25rem", fontWeight: 400, color: "var(--chalk)", lineHeight: 1.3, margin: "32px 0 16px" }}>
+              Choosing a primary care practice SEO agency
+            </h3>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              A primary care practice is searched in particular ways: a doctor near home, a physical, a same-week sick visit, a physician who takes a given plan. An SEO agency for primary care should be able to show which of those searches your office can answer today, which page or profile field answers each one, and what is missing. If the proposal is the same one it would send any local business, ask what changes for a medical practice, including how patient information is kept out of tracking.
+            </p>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Primara works with independent primary care and mental health practices. The founders do the work, and you see counts of calls and forms. The page on <Link prefetch={false} href="/seo-for-primary-care-practices" style={{ color: "var(--gold)" }}>SEO for primary care practices</Link> explains how patients search and what the practice needs in order to be found.
+            </p>
           </div>
         </div>
       </section>

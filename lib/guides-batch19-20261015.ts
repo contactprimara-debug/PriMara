@@ -1105,7 +1105,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       ),
       h3("Keep the page current"),
       p(
-        "Review the page whenever a license is renewed, a clinician is added, or a state joins a compact. A stale page is worse than no page, and the date of the last review should be visible. If someone leaves, update this page along with the steps in [what to update when a provider joins or leaves a practice](/guides/what-to-update-when-a-provider-joins-or-leaves-a-medical-practice). Once the states you can serve are written on the page, the same list should guide the service area on your listing, as covered in setting up a [Google Business Profile with no storefront](/guides/google-business-profile-for-a-telehealth-only-counseling-practice-without-a-storefront)."
+        "Review the page whenever a license is renewed, a clinician is added, or a state joins a compact. A stale page is worse than no page, and the date of the last review should be visible. If someone leaves, update this page along with the steps in [what to update when a provider joins or leaves a practice](/guides/what-to-update-when-a-provider-joins-or-leaves-a-medical-practice). Once the states you can serve are written on the page, the same list should guide the service area on your listing, as covered in setting up a [Google Business Profile with no storefront](/guides/google-business-profile-for-a-telehealth-only-counseling-practice-without-a-storefront). The same upkeep matters for [how medical SEO in Florida is set up for a practice](/locations/medical-seo-florida)."
       ),
       h2("Link it to the rest of the telehealth experience"),
       p(

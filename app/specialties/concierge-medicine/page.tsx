@@ -43,11 +43,14 @@ const services = [
   "Content strategy addressing high-intent searches: membership pricing comparisons, what's included, and why independent beats corporate",
 ];
 
+const prose = { fontFamily: "system-ui, sans-serif", fontSize: "0.9375rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" } as const;
+
 const faqs = [
   { q: "How do we compete with national concierge medicine chains?", a: "National chains have brand recognition but often lack the personal, single-physician relationship that’s the actual selling point of concierge medicine. We build your marketing around that difference directly — named provider, direct-access messaging, and a smaller panel — rather than trying to out-advertise a chain on generic terms." },
   { q: "With such a small patient panel, does every lead really matter that much?", a: "Yes — a concierge practice typically needs far fewer new patients per month than a volume-based practice, so a single missed or mishandled inquiry is a meaningfully larger cost. We build a lead-response process alongside the SEO work specifically because your close rate per lead matters more than lead volume." },
   { q: "Most people don’t understand the concierge model — how do you address that?", a: "Through dedicated educational content explaining what concierge medicine actually includes — same-day access, longer visits, direct physician contact — and what it costs, since prospective patients who don’t understand the model rarely convert. Clear, upfront pricing on the page reduces wasted inquiries." },
   { q: "Does it matter that we’re in a high-income Florida market?", a: "It does — concierge medicine’s target market is concentrated in specific high-income areas, so we target neighborhood- and city-level searches precisely rather than broad regional terms, which keeps your ad spend and content focused on the ZIP codes where prospective concierge patients actually live." },
+  { q: "Where does marketing for concierge medical practices start?", a: "With the membership page and the physician bio, because those are what a prospective member reads before asking. Then the Google profile and call tracking, so you can tell which pages and searches lead to inquiries. Paid ads come after that, when the pages can answer the visitor." },
   { q: "How long before a concierge practice sees new patient inquiries?", a: "There is no fixed number of days. Google says some changes take effect in a few hours and others take several months, and suggests waiting a few weeks before judging. Because concierge practices need a small number of high-quality patients rather than high volume, we also weight paid search more heavily than we would for a high-volume specialty, since a handful of well-targeted clicks can fill a concierge panel." },
 ];
 
@@ -129,6 +132,25 @@ export default function ConciergeMedicinePage() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="how-heading" style={{ borderTop: "1px solid var(--wire)", background: "var(--surface)" }}>
+        <div className="mx-auto max-w-content px-6 lg:px-8 py-16">
+          <div style={{ maxWidth: "720px" }}>
+            <h2 id="how-heading" style={{ fontFamily: "var(--font-display), Georgia, serif", fontStyle: "italic", fontSize: "clamp(1.75rem, 3vw, 2.5rem)", color: "var(--chalk)", fontWeight: 400, marginBottom: "24px" }}>
+              Concierge medical practice marketing, in order
+            </h2>
+            <p style={prose}>
+              Marketing for concierge medical practices has to answer a question ordinary practice marketing does not: why pay a membership when a plan already covers a doctor. Say what a member gets in plain terms, such as how visits are booked, how the physician is reached and what is and is not included. Write only what the practice actually delivers, and keep it the same on the website, the Google profile and the enrollment papers.
+            </p>
+            <p style={prose}>
+              Then make the physician easy to find by name and by need. That means a bio page with licensed credentials, a page that explains the membership, a page for each service and a clear way to ask for a meet-the-doctor conversation. Someone considering a membership often reads several of these before calling, so none of them should be a dead end.
+            </p>
+            <p style={prose}>
+              Count inquiries separately from calls by current members, or the numbers will mislead you. A tracked number or a form that asks whether the person is already a member does this without collecting health details. Review the count monthly with open membership places beside it, so marketing effort rises or pauses with real capacity. The <Link prefetch={false} href="/specialties/direct-primary-care" style={{ color: "var(--gold)" }}>direct primary care page</Link> covers the related membership model.
+            </p>
+          </div>
         </div>
       </section>
 

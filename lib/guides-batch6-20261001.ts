@@ -650,7 +650,7 @@ export const guidesPartNine: Guide[] = [
       { type: "h2", text: "What a negative keyword does" },
       {
         type: "p",
-        text: "Google Ads matches your keywords to real searches using its own judgment about relevance, which means a campaign targeting \"family doctor near me\" can also show for \"family doctor salary,\" \"family doctor jobs,\" or \"family doctor vs internist\" if you haven't told it not to. A negative keyword is an explicit instruction: never show my ad for a search containing this term. Every dollar spent on a click from an irrelevant search is a dollar not spent reaching an actual patient.",
+        text: "Google Ads matches your keywords to real searches using its own judgment about relevance, which means a campaign targeting \"family doctor near me\" can also show for \"family doctor salary,\" \"family doctor jobs,\" or \"family doctor vs internist\" if you haven't told it not to. A negative keyword is an explicit instruction: never show my ad for a search containing this term. Every dollar spent on a click from an irrelevant search is a dollar not spent reaching an actual patient. How widely that happens depends on [the match type on each keyword in the campaign](/guides/google-ads-keyword-match-types-medical-practice).",
       },
       { type: "h2", text: "The standard list every medical practice needs on day one" },
       {
@@ -677,7 +677,7 @@ export const guidesPartNine: Guide[] = [
       { type: "h2", text: "Where to find the ones a generic list misses" },
       {
         type: "p",
-        text: "The starting list above catches the predictable waste. The search terms report — the literal list of what people typed before your ad showed — catches what's specific to your market and campaign. Pull it weekly for the first month of any new campaign, and monthly after that. Anything that got a click but clearly wasn't a real prospect (a city you don't serve, a service you don't offer, a question-only phrase with no booking intent) becomes a new negative.",
+        text: "The starting list above catches the predictable waste. The search terms report — the literal list of what people typed before your ad showed — catches what's specific to your market and campaign. Pull it weekly for the first month of any new campaign, and monthly after that. Anything that got a click but clearly wasn't a real prospect (a city you don't serve, a service you don't offer, a question-only phrase with no booking intent) becomes a new negative. Our walkthrough on [reading the search terms report as a practice owner](/guides/google-ads-search-terms-report-practice-owner) shows how to sort each line.",
       },
       { type: "h2", text: "A mistake we see often: over-negating" },
       {

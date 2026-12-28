@@ -171,7 +171,7 @@ export default function GBPPage() {
             service area configuration, attributes (telehealth availability, wheelchair access, new patient acceptance),
             and NAP (Name, Address, Phone) formatting to confirm it matches your other directory listings exactly.
             Consistent NAP data across Google, Healthgrades, Zocdoc, WebMD, and Yelp is one of the foundational signals
-            Google uses to verify a business&rsquo;s legitimacy and rank it accurately in local results.
+            Google uses to verify a business&rsquo;s legitimacy and rank it accurately in local results. Access matters too, so we confirm the practice knows how to <Link prefetch={false} href="/guides/add-or-remove-google-business-profile-managers-practice" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>add or remove profile owners and managers</Link>.
           </p>
           <ul className="mb-6 space-y-3" style={{ color: "var(--color-text-muted)" }}>
             {bullets.map((item) => (
