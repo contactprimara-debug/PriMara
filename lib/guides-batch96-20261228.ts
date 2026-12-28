@@ -373,7 +373,7 @@ export const guidesPartFiftyNine: Guide[] = [
       h3("If real reviews vanish"),
       p("Google says its automated spam detection sometimes removes legitimate reviews by mistake, and suggests contacting support when that happens. That is a different problem from reporting a bad one, so keep the two records apart."),
       h2("Keep one log for every report"),
-      p("A shared sheet with the review date, the reason chosen, the day it was flagged, the status seen and the day of any appeal keeps the work in one place. It stops two people reporting the same review and shows whether the one-time appeal has already been used. Leave out anything about a patient or a visit. The log records what was posted and what Google answered."),
+      p("A shared sheet with the review date, the reason chosen, the day it was flagged, the status seen and the day of any appeal keeps the work in one place. It stops two people reporting the same review and shows whether the one-time appeal has already been used. Leave out anything about a patient or a visit. The log records what was posted and what Google answered. Read it once a month beside your review count, so a pattern from one account or one week is noticed while the dates are still fresh."),
     ],
     faqs: [
       { q: "Who at the practice can report a review?", a: "Anyone with access to the Business Profile can flag it from the profile. Pick one person, so reports and dates are kept in one place and nobody sends duplicates." },
