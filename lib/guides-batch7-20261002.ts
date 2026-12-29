@@ -452,13 +452,13 @@ export const guidesPartTen: Guide[] = [
       "Quality Score is Google's 1-10 diagnostic rating of how relevant your keyword, ad, and landing page are to a search, built from expected click-through rate, ad relevance, and landing page experience. It isn't used directly in the ad auction, but a low score reliably means a higher cost per click for the same position — and healthcare keywords already carry some of the highest costs in any industry.",
     author: "Gio LaRoche",
     publishDate: "2026-10-02T09:00:00Z",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-29",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "What the number means, and what it doesn't" },
       {
         type: "p",
-        text: "Quality Score is a 1-10 rating visible in the Google Ads interface at the keyword level. Google has stated plainly that Quality Score itself is a diagnostic tool, not an actual input into the real-time ad auction — the auction uses more granular, query-specific versions of the same underlying signals. What that means practically: you can't 'buy' a better auction position by chasing the visible Quality Score number directly, but the number is still a reliable proxy for whether your account structure is working, and accounts with low scores consistently pay more for the same clicks.",
+        text: "Quality Score is a 1-10 rating visible in the Google Ads interface at the keyword level. Google has stated plainly that Quality Score itself is a diagnostic tool, not an actual input into the real-time ad auction — the auction uses more granular, query-specific versions of the same underlying signals. What that means practically: you can't 'buy' a better auction position by chasing the visible Quality Score number directly, but the number is still a reliable proxy for whether your account structure is working, and accounts with low scores consistently pay more for the same clicks. Do not confuse it with the ad strength rating, explained in [what to do when ad strength says poor](/guides/google-ads-ad-strength-practice-responsive-search-ad).",
       },
       { type: "h2", text: "The three components" },
       {
@@ -486,7 +486,7 @@ export const guidesPartTen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "The way we structure ad groups for primary care searches and Local Service Ads is covered on [Google Ads for primary care practices](/services/google-ads). For practices that want phone calls from the ad itself, the guide to [Google Ads call assets for a medical practice](/guides/google-ads-call-assets-for-a-medical-practice) covers the setup."
+        "text": "The way we structure ad groups for primary care searches and Local Service Ads is covered on [Google Ads for primary care practices](/services/google-ads). For practices that want phone calls from the ad itself, the guide to [Google Ads call assets for a medical practice](/guides/google-ads-call-assets-for-a-medical-practice) covers the setup. Links and short facts under the ad are explained in [sitelinks and callouts for a practice](/guides/google-ads-sitelinks-and-callouts-medical-practice)."
       }
     ],
     faqs: [

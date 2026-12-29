@@ -775,7 +775,7 @@ export const guidesPartThirtySix: Guide[] = [
       "A near me search is decided mostly by distance, relevance and prominence. A primary care practice cannot change where the searcher stands, but it controls relevance and prominence: an accurate Business Profile, the right category, consistent address details, honest reviews and a website that matches what the profile says.",
     author: "Gio LaRoche",
     publishDate: "2026-11-03T15:00:00Z",
-    dateModified: "2026-11-03",
+    dateModified: "2026-12-29",
     readMinutes: 6,
     sections: [
       h2("What near me means to the searcher"),
@@ -822,7 +822,7 @@ export const guidesPartThirtySix: Guide[] = [
         "Last, ask whether the person who finds you can book. A strong listing that leads to a slow phone line or a form that is never answered wastes the work. Match the effort in search with the effort at the front desk."
       ),
       p(
-        "A counseling practice faces the same three factors with different searches and a different location setup, described in [how a therapy practice shows up for therapist near me searches](/guides/therapist-near-me-searches-and-how-a-practice-shows-up)."
+        "A counseling practice faces the same three factors with different searches and a different location setup, described in [how a therapy practice shows up for therapist near me searches](/guides/therapist-near-me-searches-and-how-a-practice-shows-up). Our page on [primary care SEO](/seo-for-primary-care-practices) shows how these pieces are put together for a family practice."
       ),
     ],
     faqs: [

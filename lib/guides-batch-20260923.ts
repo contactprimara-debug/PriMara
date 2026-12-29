@@ -19,7 +19,7 @@ export const guidesPartFour: Guide[] = [
       "There is no single price. Each click is set by an auction that depends on your search terms, area, competitors and ad quality, and you choose the daily budget. Find your own estimate in Keyword Planner, then judge it by cost per booked patient from your ad reports and front desk log.",
     author: "Gio LaRoche",
     publishDate: "2026-09-23T09:00:00Z",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-29",
     readMinutes: 7,
     sections: [
       {
@@ -28,7 +28,7 @@ export const guidesPartFour: Guide[] = [
       },
       {
         type: "p",
-        text: "Google Ads runs an auction for each search. A practice bidding on a phrase such as urgent care near me may be up against hospital systems, national brands and other local offices, and Google says the actual price of a click depends on ad quality, your bid, how competitive the auction is and the context of the search. Who competes with you, and how hard, differs by town and specialty.",
+        text: "Google Ads runs an auction for each search. A practice bidding on a phrase such as urgent care near me may be up against hospital systems, national brands and other local offices, and Google says the actual price of a click depends on ad quality, your bid, how competitive the auction is and the context of the search. Who competes with you, and how hard, differs by town and specialty. Google also offers campaign types that widen the auction, such as [Performance Max, which practices should read about first](/guides/google-ads-performance-max-medical-practice).",
       },
       {
         type: "h2",
@@ -58,7 +58,7 @@ export const guidesPartFour: Guide[] = [
       },
       {
         type: "p",
-        text: "A dearer click that often turns into a booked visit can cost less per patient than a cheap one that rarely does. Divide the month's ad spend and fees by the booked first visits that came from ads. The number to actually track is cost per booked appointment, and you cannot see it without tying the ad campaign to a phone call and a form fill, not just a click. This is where most in-house attempts at Google Ads for a practice quietly fail: the ad account shows clicks and impressions, nobody connects them to what happened after the phone rang. Whichever route you choose, ask to see [dated case studies](/case-studies) from practices like yours, and read the part that lists what has not worked yet. In our [Visibility Package](/packages/visibility), management is priced separately from ad spend, and you pay Google directly for the clicks.",
+        text: "A dearer click that often turns into a booked visit can cost less per patient than a cheap one that rarely does. Divide the month's ad spend and fees by the booked first visits that came from ads. The number to actually track is cost per booked appointment, and you cannot see it without tying the ad campaign to a phone call and a form fill, not just a click. This is where most in-house attempts at Google Ads for a practice quietly fail: the ad account shows clicks and impressions, nobody connects them to what happened after the phone rang. Whichever route you choose, ask to see [dated case studies](/case-studies) from practices like yours, and read the part that lists what has not worked yet. In our [Visibility Package](/packages/visibility), management is priced separately from ad spend, and you pay Google directly for the clicks. Keep the card on file current too, since [a declined Google Ads payment](/guides/google-ads-payment-declined-medical-practice) can stop the ads before you have judged them.",
       },
       {
         type: "h2",

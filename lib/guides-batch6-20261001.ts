@@ -644,13 +644,13 @@ export const guidesPartNine: Guide[] = [
       "Negative keywords stop your Google Ads from showing on searches you don't want to pay for — \"jobs,\" \"salary,\" \"free,\" and a competitor's name, for example. A medical practice should load a standard exclusion list before the first dollar spends, then review the search terms report weekly for the first month to catch the waste a generic list can't predict.",
     author: "Gio LaRoche",
     publishDate: "2026-10-01T09:00:00Z",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-29",
     readMinutes: 6,
     sections: [
       { type: "h2", text: "What a negative keyword does" },
       {
         type: "p",
-        text: "Google Ads matches your keywords to real searches using its own judgment about relevance, which means a campaign targeting \"family doctor near me\" can also show for \"family doctor salary,\" \"family doctor jobs,\" or \"family doctor vs internist\" if you haven't told it not to. A negative keyword is an explicit instruction: never show my ad for a search containing this term. Every dollar spent on a click from an irrelevant search is a dollar not spent reaching an actual patient. How widely that happens depends on [the match type on each keyword in the campaign](/guides/google-ads-keyword-match-types-medical-practice).",
+        text: "Google Ads matches your keywords to real searches using its own judgment about relevance, which means a campaign targeting \"family doctor near me\" can also show for \"family doctor salary,\" \"family doctor jobs,\" or \"family doctor vs internist\" if you haven't told it not to. A negative keyword is an explicit instruction: never show my ad for a search containing this term. The wording of the ad itself is rated separately, as in [the guide to Google Ads ad strength](/guides/google-ads-ad-strength-practice-responsive-search-ad). Every dollar spent on a click from an irrelevant search is a dollar not spent reaching an actual patient. How widely that happens depends on [the match type on each keyword in the campaign](/guides/google-ads-keyword-match-types-medical-practice).",
       },
       { type: "h2", text: "The standard list every medical practice needs on day one" },
       {
@@ -1110,7 +1110,7 @@ export const guidesPartNine: Guide[] = [
       "Keyword research for a medical practice means listing every service you offer, crossing each one against every city or neighborhood you actually serve, and checking real search volume and competition for each combination with a tool like Google Keyword Planner — then prioritizing phrases with clear booking intent (\"therapist in Lakeland\") over purely informational ones (\"what is therapy\").",
     author: "Gio LaRoche",
     publishDate: "2026-10-01T09:00:00Z",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-29",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "Start with the service × city grid, not a brainstorm" },
@@ -1151,7 +1151,7 @@ export const guidesPartNine: Guide[] = [
       { type: "h2", text: "What to do with the finished list" },
       {
         type: "p",
-        text: "Group it by intent, not alphabetically. Transactional service × city phrases become dedicated pages. Related informational phrases that don't deserve their own page become FAQ sections or blog posts. Phrases with real volume but no clear match to anything you currently offer are worth a second look — sometimes they reveal a service patients want that isn't on the site yet at all, which is as valuable a finding as the keyword itself. Pages only rank if Google can crawl and index them; [XML sitemaps and robots.txt for a practice website](/guides/xml-sitemaps-and-robots-txt-for-a-medical-practice-website) covers the basics. Searching your top phrases yourself and noting who shows up gives you a short list of real competitors; see [how to analyze local competitors for a medical practice](/guides/how-to-analyze-local-competitors-for-a-medical-practice). Tools show what people search, but the front desk hears the exact words, and a simple weekly tally of practical questions as described in [choosing page topics from the phrases clients use on calls and forms](/guides/using-the-phrases-patients-say-on-calls-and-forms-to-choose-page-topics-for-a-counseling-practice) adds real phrases to your list. Your own Search Console data holds real questions people typed, and [a custom regex filter in Search Console](/guides/using-a-custom-regex-filter-in-search-console-to-find-the-question-searches-that-lead-to-a-primary-care-practice-website) can list them without any paid keyword tool.",
+        text: "Group it by intent, not alphabetically. Transactional service × city phrases become dedicated pages. Related informational phrases that don't deserve their own page become FAQ sections or blog posts. Phrases with real volume but no clear match to anything you currently offer are worth a second look — sometimes they reveal a service patients want that isn't on the site yet at all, which is as valuable a finding as the keyword itself. The wider plan is described on [local SEO for private practices](/seo-for-private-practices). Pages only rank if Google can crawl and index them; [XML sitemaps and robots.txt for a practice website](/guides/xml-sitemaps-and-robots-txt-for-a-medical-practice-website) covers the basics. Searching your top phrases yourself and noting who shows up gives you a short list of real competitors; see [how to analyze local competitors for a medical practice](/guides/how-to-analyze-local-competitors-for-a-medical-practice). Tools show what people search, but the front desk hears the exact words, and a simple weekly tally of practical questions as described in [choosing page topics from the phrases clients use on calls and forms](/guides/using-the-phrases-patients-say-on-calls-and-forms-to-choose-page-topics-for-a-counseling-practice) adds real phrases to your list. Your own Search Console data holds real questions people typed, and [a custom regex filter in Search Console](/guides/using-a-custom-regex-filter-in-search-console-to-find-the-question-searches-that-lead-to-a-primary-care-practice-website) can list them without any paid keyword tool.",
       },
     ],
     faqs: [

@@ -18,7 +18,7 @@ export const guidesPartTwo: Guide[] = [
       "To get more patients from a Google Business Profile, claim and verify it, set the most specific primary category, fill every applicable secondary category, add your services and hours, collect reviews steadily from every patient, post and add photos monthly, and track calls. Categories and review velocity move ranking more than anything else on the profile.",
     author: "Liam Costello",
     publishDate: "2026-09-21T09:00:00Z",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-29",
     readMinutes: 8,
     howTo: {
       name: "How to get more patients from a Google Business Profile",
@@ -64,7 +64,7 @@ export const guidesPartTwo: Guide[] = [
       },
       {
         type: "p",
-        text: "Google's own documentation on local ranking names three factors: relevance, distance, and prominence. You cannot change distance. Relevance is categories, services, and description. Prominence is reviews, links, and how well known your practice is. So the levers are categories and reviews, in that order. If you see a different box for a physician or organization, see [what a Knowledge Panel is and how a practice can claim one](/guides/google-knowledge-panel-for-a-medical-practice). Once the work is done, check the profile's monthly numbers; our guide on [reading Google Business Profile performance reports](/guides/how-to-read-google-business-profile-performance-reports-each-month) explains how to read them. When the monthly call count slips, [this checklist for fewer profile calls than last month](/guides/google-business-profile-calls-down-from-last-month) shows where to look.",
+        text: "Google's own documentation on local ranking names three factors: relevance, distance, and prominence. You cannot change distance. Relevance is categories, services, and description. Prominence is reviews, links, and how well known your practice is. So the levers are categories and reviews, in that order. For family and internal medicine offices, [primary care SEO that works alongside the profile](/seo-for-primary-care-practices) adds the website side. If you see a different box for a physician or organization, see [what a Knowledge Panel is and how a practice can claim one](/guides/google-knowledge-panel-for-a-medical-practice). Once the work is done, check the profile's monthly numbers; our guide on [reading Google Business Profile performance reports](/guides/how-to-read-google-business-profile-performance-reports-each-month) explains how to read them. When the monthly call count slips, [this checklist for fewer profile calls than last month](/guides/google-business-profile-calls-down-from-last-month) shows where to look.",
       },
       {
         type: "h2",

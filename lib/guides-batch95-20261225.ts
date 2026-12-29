@@ -77,7 +77,7 @@ export const guidesPartFiftyEight: Guide[] = [
     metaTitle: "Google Ads Ad Schedule For A Medical Office",
     metaDescription: "Stop paying for ad calls nobody answers. Match the ad schedule to staffed phone hours, include lunch and holidays, and check the result. (561) 291-2681",
     answer: "Open the campaign's ad schedule and set the days and hours when a person really answers the phone, not the hours printed on the door. Leave out lunch if nobody covers it, check the account time zone, and keep call asset hours in step. Without a schedule, ads can show all day.",
-    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 5,
+    author: AUTHOR, publishDate: PUB, dateModified: "2026-12-29", readMinutes: 5,
     sections: [
       h2("Why the default costs calls"),
       p("Google says campaigns are set to show ads all day unless you add a schedule. An evening search can still produce a tap on your number, and if it reaches a full mailbox the person often tries the next listing. You paid for the click that got them there."),
@@ -91,7 +91,7 @@ export const guidesPartFiftyEight: Guide[] = [
         ["Public holidays and closures", "Pause or adjust the campaign ahead of time"]),
       h3("Build the schedule"),
       ol("Check which time zone the account uses before you enter any hours.", "Open the ad schedule for the campaign and add each day with its answered hours.", "Edit the call asset so the number shows only during those hours.", "Confirm the campaign schedule and the asset schedule do not contradict each other.", "Put a reminder on the calendar to revisit the hours when staffing changes."),
-      p("Google notes that with a schedule in place, a campaign still paces toward a monthly spend of 30.4 times the average daily budget. Fewer open hours can therefore mean more spend inside the hours you keep, so watch the daily figures for a week."),
+      p("Google notes that with a schedule in place, a campaign still paces toward a monthly spend of 30.4 times the average daily budget. Fewer open hours can therefore mean more spend inside the hours you keep, so watch the daily figures for a week. How that money is bid matters too, so [pick a Google Ads bid strategy that fits a small budget](/guides/google-ads-bid-strategy-small-practice-budget)."),
       h2("When to keep ads running after hours"),
       p("Some offices answer through a service in the evening, or offer online booking that works at night. If the person can finish what they came to do, showing the ad can make sense. If the only path is a phone nobody answers, switch those hours off."),
       h3("Cover the calls you still miss"),

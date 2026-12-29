@@ -886,7 +886,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "Track the click that opens the booking tool and, where the vendor allows it, the confirmation step, using events that carry no names or visit reasons. Many hosted schedulers limit what you can install, so check the vendor's documentation, keep a clean record of where bookings come from and never pass health details into analytics.",
     author: "Liam Costello",
     publishDate: "2026-10-15T11:40:00Z",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-29",
     readMinutes: 6,
     sections: [
       h2("The gap between a click and a booking"),
@@ -923,7 +923,7 @@ export const guidesPartTwentyTwo: Guide[] = [
         "Analytics will never match the schedule exactly. Some patients book by phone after reading the site, some complete the tool in a private window, and some tools block scripts. Treat the schedule as the truth and use analytics for direction. Add a how-did-you-hear question at booking, as described in [how did you hear about us](/guides/how-did-you-hear-about-us-attributing-new-patients-to-marketing), to cross-check the channel. When a vendor's report and your schedule disagree, [the five questions in this checklist](/guides/comparing-two-marketing-reports-from-different-vendors-that-count-calls-and-forms-differently-for-a-practice-owner) help you find which number counts what."
       ),
       p(
-        "If the numbers differ by a wide margin, look first for a broken redirect, a blocked script or a booking page opened in a new tab that lost its session. Fix the cause, then record the date of the fix so later trends are read in context."
+        "If the numbers differ by a wide margin, look first for a broken redirect, a blocked script or a booking page opened in a new tab that lost its session. Fix the cause, then record the date of the fix so later trends are read in context. If booking clicks feed Google Ads, decide [whether that click is a primary or secondary conversion](/guides/google-ads-primary-vs-secondary-conversions-practice) there."
       ),
       h2("A monthly reconciliation worth doing"),
       p(

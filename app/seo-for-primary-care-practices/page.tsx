@@ -55,6 +55,16 @@ export default function Page() {
           ],
         },
       ]}
+      after={[
+        {
+          heading: "A primary care SEO checklist for this month",
+          paragraphs: [
+            "Start with the Google profile. Confirm that the primary category matches the care most patients come for, that every service you really offer is listed, and that the hours match the hours someone picks up the phone. Then search your own practice from a phone and tap the number, to make sure it rings the front desk.",
+            "Next, look at the website with a new patient in mind. Within the first screen they should learn whether you are accepting new patients, which plans you take, where the office is and how to book. A family practice with one page for adults and children alike often loses both searches, so give each real service its own page.",
+            <>Last, count. Write down calls and form requests for one month, and note which came from the profile. Our <Link prefetch={false} href="/guides/primary-care-patient-acquisition-playbook" style={a}>primary care patient acquisition playbook</Link> shows how to read those numbers against booked first visits.</>,
+          ],
+        },
+      ]}
       searches={[
         { heading: "Ready to book", terms: ["primary care doctor near me accepting new patients", "family doctor [city]", "primary care physician who takes my insurance", "same-week primary care appointment"] },
         { heading: "Practices comparing marketing help", terms: ["primary care seo", "primary care practice seo agency", "primary care marketing", "seo for family medicine practices"] },

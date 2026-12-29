@@ -1980,7 +1980,7 @@ export const guidesPartFifteen: Guide[] = [
   "answer": "Search the terms your patients use, note the three to five practices that show up in the map results and organic listings, and compare each against yours on the same checklist: Business Profile completeness, review count and pace, website pages, and content. Look for gaps you can honestly close, not for ways to copy.",
   "author": "Liam Costello",
   "publishDate": "2026-10-08T09:00:00Z",
-  "dateModified": "2026-10-08",
+  "dateModified": "2026-12-29",
   "readMinutes": 7,
   "sections": [
     {
@@ -2055,7 +2055,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Write the results in one sheet. A comparison you can read in a minute is a comparison you will use. You can see their categories on their public profile and their review counts on the listing; you cannot, and should not try to, see their private data."
+      "text": "Write the results in one sheet. A comparison you can read in a minute is a comparison you will use. You can see their categories on their public profile and their review counts on the listing; you cannot, and should not try to, see their private data. Their ads are public too, so you can [look up what another office has advertised on Google](/guides/see-competitor-ads-google-ads-transparency-center-practice)."
     },
     {
       "type": "h2",

@@ -1269,7 +1269,7 @@ export const guidesPartEleven: Guide[] = [
     answer: "For most single-location practices, spend first on the local pack by completing your Google Business Profile and earning reviews, because it costs the least and sits above organic results for nearby searches. Fix your service pages second. Add Google Ads third, when the foundation can convert the clicks you pay for.",
     author: "Gio LaRoche",
     publishDate: "2026-10-05T09:00:00Z",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-29",
     readMinutes: 7,
     sections: [
       {
@@ -1324,7 +1324,7 @@ export const guidesPartEleven: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Google's own documentation on local ranking names relevance, distance, and prominence as the factors, and you can influence relevance and prominence directly through profile completeness and reviews. If your practice is not appearing in the pack at all, start with [why a practice isn't showing up on Google Maps](/blog/why-your-medical-practice-isnt-showing-up-on-google-maps). Searching your own key phrases and noting who holds the pack is the first step of a competitor comparison, described in [how to analyze local competitors for a medical practice](/guides/how-to-analyze-local-competitors-for-a-medical-practice)."
+        "text": "Google's own documentation on local ranking names relevance, distance, and prominence as the factors, and you can influence relevance and prominence directly through profile completeness and reviews. If your practice is not appearing in the pack at all, start with [why a practice isn't showing up on Google Maps](/blog/why-your-medical-practice-isnt-showing-up-on-google-maps). Searching your own key phrases and noting who holds the pack is the first step of a competitor comparison, described in [how to analyze local competitors for a medical practice](/guides/how-to-analyze-local-competitors-for-a-medical-practice). Paid listings can be checked as well by [searching an office in the Ads Transparency Center](/guides/see-competitor-ads-google-ads-transparency-center-practice)."
       },
       {
         "type": "h2",
@@ -1340,7 +1340,7 @@ export const guidesPartEleven: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Track calls, form submissions, direction requests, and booked appointments by source, not clicks alone. If the pack and organic channels bring in patients at a lower cost, shift ad spend toward the services where they are weakest. If ads are the only thing producing leads, the foundation needs work before you scale spending. Practices in the state can see how the same steps are planned market by market on our page about [medical SEO in Florida](/locations/medical-seo-florida). Before any ad goes live, decide [which towns and areas should see it](/guides/google-ads-location-targeting-for-a-medical-practice) based on where current patients travel from."
+        "text": "Track calls, form submissions, direction requests, and booked appointments by source, not clicks alone. If the pack and organic channels bring in patients at a lower cost, shift ad spend toward the services where they are weakest. If ads are the only thing producing leads, the foundation needs work before you scale spending. Practices in the state can see how the same steps are planned market by market on our page about [medical SEO in Florida](/locations/medical-seo-florida). Before any ad goes live, decide [which towns and areas should see it](/guides/google-ads-location-targeting-for-a-medical-practice) based on where current patients travel from. An office address can also ride along with the ad, set up with [location assets from your Business Profile](/guides/google-ads-location-assets-medical-practice)."
       }
     ],
     faqs: [

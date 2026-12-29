@@ -694,7 +694,7 @@ export const guidesPartThirtyEight: Guide[] = [
       "If another office advertises on your practice name, first confirm it is not a lookalike or directory. Then make sure your own listing ranks first, consider a small brand ad, and report any ad that uses your trademarked name in its text through Google's process. Do not bid on theirs in return.",
     author: "Liam Costello",
     publishDate: "2026-11-05T11:20:00Z",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-29",
     readMinutes: 5,
     sections: [
       h2("First, check what is really happening"),
@@ -709,7 +709,7 @@ export const guidesPartThirtyEight: Guide[] = [
         ["An ad that looks like yours and sends calls elsewhere", "Possible impersonation. Treat it as urgent and report it."],
       ),
       p(
-        "Search from a clean browser and a phone, not only from the office computer, because ads vary by location and device. Take screenshots with the date and time. Then check [which real searches your own ads were shown for](/guides/google-ads-search-terms-report-practice-owner) in the account."
+        "Search from a clean browser and a phone, not only from the office computer, because ads vary by location and device. Take screenshots with the date and time. Then check [which real searches your own ads were shown for](/guides/google-ads-search-terms-report-practice-owner) in the account. You can also [view the ads a competing office has run](/guides/see-competitor-ads-google-ads-transparency-center-practice) in Google's Ads Transparency Center."
       ),
       h2("Make sure your own result is strong"),
       p(
@@ -717,7 +717,7 @@ export const guidesPartThirtyEight: Guide[] = [
       ),
       h3("Consider a small brand ad"),
       p(
-        "A low-budget search ad on your own name keeps the top spot, and it usually costs little because few other advertisers compete for it and relevance is high. It is worth it only when the competitor is actually taking clicks. The explanation of [Google Ads quality score](/guides/google-ads-quality-score-explained-for-a-medical-practice) shows why brand terms are often cheap, and the [negative keywords checklist](/guides/google-ads-negative-keywords-checklist-for-a-medical-practice) keeps the ad from showing for unrelated searches. Set the name keyword with care, using [exact or phrase match for a small campaign](/guides/google-ads-keyword-match-types-medical-practice)."
+        "A low-budget search ad on your own name keeps the top spot, and it usually costs little because few other advertisers compete for it and relevance is high. It is worth it only when the competitor is actually taking clicks. The explanation of [Google Ads quality score](/guides/google-ads-quality-score-explained-for-a-medical-practice) shows why brand terms are often cheap, and the [negative keywords checklist](/guides/google-ads-negative-keywords-checklist-for-a-medical-practice) keeps the ad from showing for unrelated searches. Set the name keyword with care, using [exact or phrase match for a small campaign](/guides/google-ads-keyword-match-types-medical-practice). A brand ad can also carry [sitelinks and callouts that point patients to booking and insurance](/guides/google-ads-sitelinks-and-callouts-medical-practice)."
       ),
       h2("When to report an ad"),
       p(

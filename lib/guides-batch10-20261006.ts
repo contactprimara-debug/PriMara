@@ -546,7 +546,7 @@ export const guidesPartThirteen: Guide[] = [
     "answer": "Track a short list of patient searches on a fixed schedule, using more than one source. Google Search Console shows average position for your website, the Google Business Profile performance report shows the searches that found your listing, and a map-grid scan shows where you appear around your office. Searching yourself shows only your own view.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-06T09:00:00Z",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-29",
     "readMinutes": 6,
     "sections": [
       {
@@ -610,7 +610,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Use Search Console for website rank, the profile report for listing activity, and a grid scan for local map position. A geo-grid scan needs a tool that checks rank from many coordinates, and it generally works only when your profile shows a public address. A service-area practice with a hidden address is not visible to those tools, so for that profile lean on Search Console position and the profile's search terms. Rankings move slowly, so [how long local SEO takes for medical practices](/blog/how-long-does-local-seo-take-for-medical-practices) helps set expectations, and [what local SEO for doctors involves](/blog/what-is-local-seo-for-doctors) explains what is being tracked."
+        "text": "Use Search Console for website rank, the profile report for listing activity, and a grid scan for local map position. A geo-grid scan needs a tool that checks rank from many coordinates, and it generally works only when your profile shows a public address. A service-area practice with a hidden address is not visible to those tools, so for that profile lean on Search Console position and the profile's search terms. What to improve once you have the numbers is set out in [SEO for private practices](/seo-for-private-practices). Rankings move slowly, so [how long local SEO takes for medical practices](/blog/how-long-does-local-seo-take-for-medical-practices) helps set expectations, and [what local SEO for doctors involves](/blog/what-is-local-seo-for-doctors) explains what is being tracked."
       },
       {
         "type": "h2",

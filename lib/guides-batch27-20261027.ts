@@ -558,7 +558,7 @@ export const guidesPartThirty: Guide[] = [
       "If a copycat website or fake social profile imitates your medical practice, document it with dated screenshots and web addresses, report it to the host, platform and the FTC, tell patients how to reach the real office, and keep your own listings accurate. Do not contact the operator or share any patient information.",
     author: "Gio LaRoche",
     publishDate: "2026-10-27T09:00:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2026-12-29",
     readMinutes: 7,
     sections: [
       h2("What a copycat looks like"),
@@ -591,7 +591,7 @@ export const guidesPartThirty: Guide[] = [
       ),
       h2("Tell patients without alarming them"),
       p(
-        "Publish a short notice on the real site and give the front desk a script. It should say how the office really contacts patients, what it never asks for and which web address and phone number are correct. Our guide to [scam texts and emails that impersonate a practice](/guides/scam-texts-and-emails-that-impersonate-a-medical-practice-what-to-tell-patients) gives wording that fits here as well."
+        "Publish a short notice on the real site and give the front desk a script. It should say how the office really contacts patients, what it never asks for and which web address and phone number are correct. Our guide to [scam texts and emails that impersonate a practice](/guides/scam-texts-and-emails-that-impersonate-a-medical-practice-what-to-tell-patients) gives wording that fits here as well. Also [put your real social accounts on the Google profile](/guides/social-media-links-google-business-profile-practice) so people can compare."
       ),
       p(
         "Never describe an individual patient's experience, and do not name anyone who reported the problem. If a patient may have given a card number or password to the fake, tell them to contact their bank and to report it, and ask your privacy officer to document the contact."

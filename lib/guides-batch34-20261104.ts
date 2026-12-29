@@ -1390,7 +1390,7 @@ export const guidesPartThirtySeven: Guide[] = [
       "With a small budget, fix the free and cheap foundations first: an accurate Google profile, clear service pages, one or two paid directories and a way to count inquiries. Add paid search only after those work and the practice can answer every inquiry quickly. Review the split every quarter.",
     author: "Gio LaRoche",
     publishDate: "2026-11-04T15:00:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-29",
     readMinutes: 6,
     sections: [
       h2("Start with the order, not the amounts"),
@@ -1411,7 +1411,7 @@ export const guidesPartThirtySeven: Guide[] = [
       ),
       h2("Why paid ads come last"),
       p(
-        "Ads send people to your site. If the site is slow, vague or hard to use on a phone, the money is wasted. If the front desk cannot answer within a day, the inquiry goes elsewhere. Google also has special rules for health-related ads, described in its [healthcare and medicines policy](https://support.google.com/adspolicy/answer/176031), and an unprepared account can be limited or refused. Our guide to [what Google Ads costs a medical practice](/guides/google-ads-cost-for-a-medical-practice) explains the cost side. Plan for uneven days too, since [ad spend can run above the daily budget](/guides/google-ads-spent-more-than-your-daily-budget) while the month stays capped. A small budget should also decide [whether search partner sites should show the ad](/guides/google-ads-search-partners-setting-medical-practice) at all."
+        "Ads send people to your site. If the site is slow, vague or hard to use on a phone, the money is wasted. If the front desk cannot answer within a day, the inquiry goes elsewhere. Google also has special rules for health-related ads, described in its [healthcare and medicines policy](https://support.google.com/adspolicy/answer/176031), and an unprepared account can be limited or refused. Our guide to [what Google Ads costs a medical practice](/guides/google-ads-cost-for-a-medical-practice) explains the cost side. Then [choose a bid strategy your call counts can support](/guides/google-ads-bid-strategy-small-practice-budget) before spending. Plan for uneven days too, since [ad spend can run above the daily budget](/guides/google-ads-spent-more-than-your-daily-budget) while the month stays capped. A small budget should also decide [whether search partner sites should show the ad](/guides/google-ads-search-partners-setting-medical-practice) at all."
       ),
       ul(
         "Do not start ads before the website has a working phone link and a form that sends to a monitored inbox.",

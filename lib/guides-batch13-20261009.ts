@@ -17,7 +17,7 @@ export const guidesPartSixteen: Guide[] = [
     "answer": "Local Services Ads are Google's pay-per-lead ads that sit above search results with a verification badge. Whether you can run them depends on your specialty and location, because Google offers them only for certain categories. Check eligibility on Google's own signup page before you plan a budget around them.",
     "author": "Liam Costello",
     "publishDate": "2026-10-09T09:00:00Z",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-29",
     "readMinutes": 7,
     "sections": [
       {
@@ -105,7 +105,7 @@ export const guidesPartSixteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "If your category is eligible, Local Services Ads can complement a strong Google Business Profile, but they do not replace it. Patients still read your reviews and check your hours before they call. Many practices compare the cost per lead against what [Google Ads costs for a medical practice](/guides/google-ads-cost-for-a-medical-practice) before deciding where the next dollar goes."
+        "text": "If your category is eligible, Local Services Ads can complement a strong Google Business Profile, but they do not replace it. Patients still read your reviews and check your hours before they call. Many practices compare the cost per lead against what [Google Ads costs for a medical practice](/guides/google-ads-cost-for-a-medical-practice) before deciding where the next dollar goes. A different option is [Performance Max for a medical practice](/guides/google-ads-performance-max-medical-practice), which spreads one budget across several Google channels."
       },
       {
         "type": "p",
