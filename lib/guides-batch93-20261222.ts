@@ -50,7 +50,7 @@ export const guidesPartForty56: Guide[] = [
     metaTitle: "Marketing Agency Stopped Answering? Do This First",
     metaDescription: "Your practice's agency went quiet. Check what you still control, ask in writing, take back your Google profile and protect calls. (561) 291-2681",
     answer: "Do not cancel anything in anger. First list which accounts you can sign into yourself, then send one written request with a date. If there is no reply, add yourself back through each platform's own recovery or ownership process, starting with the domain and the Google Business Profile, and record every step.",
-    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 6,
+    author: AUTHOR, publishDate: PUB, dateModified: "2026-12-30", readMinutes: 6,
     sections: [
       h2("Find out what you still hold"),
       p("Silence feels like a single problem but it is several. Some accounts may sit under your own email, others under the agency's. Spend twenty minutes signing in to each one and write down the result before you send a single angry message."),
@@ -73,7 +73,7 @@ export const guidesPartForty56: Guide[] = [
       h3("Keep a record"),
       p("Save every email, take dated screenshots of each settings page and note the time of each call. If you later report a policy problem to Google or speak with an attorney about the contract, this log is what you will need."),
       h2("Stop the spending you can stop"),
-      p("In your own ad account you can pause campaigns. If the ads run in an account the agency owns but your card pays, speak to your card issuer about the charge and ask the agency in writing to pause. Read your agreement for the notice period before you stop a retainer."),
+      p("In your own ad account you can pause campaigns. If the ads run in an account the agency owns but your card pays, speak to your card issuer about the charge and ask the agency in writing to pause. Read your agreement for the notice period before you stop a retainer. Our guide on [who owns the Google Ads account when an agency runs it](/guides/who-owns-the-google-ads-account-when-an-agency-runs-it) lists what to ask for in writing."),
       h2("Only then decide what comes next"),
       p("Once access is yours, the practice is safe and you can choose slowly. Our guide on [handing over accounts when a vendor relationship ends](/guides/handing-over-website-google-and-ads-accounts-when-a-marketing-vendor-relationship-ends) covers a planned exit, which is the calmer version of this one."),
     ],

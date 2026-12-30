@@ -77,10 +77,10 @@ export const guidesPartFiftyEight: Guide[] = [
     metaTitle: "Google Ads Ad Schedule For A Medical Office",
     metaDescription: "Stop paying for ad calls nobody answers. Match the ad schedule to staffed phone hours, include lunch and holidays, and check the result. (561) 291-2681",
     answer: "Open the campaign's ad schedule and set the days and hours when a person really answers the phone, not the hours printed on the door. Leave out lunch if nobody covers it, check the account time zone, and keep call asset hours in step. Without a schedule, ads can show all day.",
-    author: AUTHOR, publishDate: PUB, dateModified: "2026-12-29", readMinutes: 5,
+    author: AUTHOR, publishDate: PUB, dateModified: "2026-12-30", readMinutes: 5,
     sections: [
       h2("Why the default costs calls"),
-      p("Google says campaigns are set to show ads all day unless you add a schedule. An evening search can still produce a tap on your number, and if it reaches a full mailbox the person often tries the next listing. You paid for the click that got them there."),
+      p("Google says campaigns are set to show ads all day unless you add a schedule. An evening search can still produce a tap on your number, and if it reaches a full mailbox the person often tries the next listing. You paid for the click that got them there. Hours are half of the control, and the other half is place, covered in our guide on [Google Ads location targeting for a medical practice](/guides/google-ads-location-targeting-for-a-medical-practice)."),
       h2("Write down the answered hours first"),
       p("Ask the front desk when the phone is picked up by a person on a normal week. The answer often differs from the posted hours."),
       table(["Gap to look for", "What to do in the schedule"],

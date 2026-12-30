@@ -537,11 +537,11 @@ export const guidesPartNine: Guide[] = [
     metaDescription:
       "What schema markup is, which types a doctor or health practice site needs, and how to check yours with Google's free testing tools. (561) 291-2681",
     answer:
-      "Schema markup is structured code added to a webpage that states facts directly to Google and AI search tools — your practice name, address, hours, services, and FAQ answers — instead of making them infer it from prose. A medical practice site should carry LocalBusiness or MedicalBusiness, Service, FAQPage, and BreadcrumbList schema at minimum, verified with Google's free Rich Results Test.",
+      "Schema markup is structured code added to a webpage that states facts directly to Google and AI search tools — your practice name, address, hours, services, and FAQ answers — instead of making them infer it from prose. A medical practice site should carry MedicalBusiness or a narrower type, Service and BreadcrumbList schema, checked with Google's free Rich Results Test.",
     author: "Gio LaRoche",
     publishDate: "2026-10-01T09:00:00Z",
-    dateModified: "2026-12-11",
-    readMinutes: 7,
+    dateModified: "2026-12-30",
+    readMinutes: 8,
     sections: [
       { type: "h2", text: "What schema markup actually is" },
       {
@@ -551,7 +551,7 @@ export const guidesPartNine: Guide[] = [
       { type: "h2", text: "Why it matters more now than it used to" },
       {
         type: "p",
-        text: "Schema has always helped traditional Google results — it's what produces star ratings, FAQ dropdowns, and breadcrumb trails directly in the search listing. What's changed is that AI-generated answers (Google's AI Overviews, ChatGPT browsing, Perplexity) lean on structured data even more heavily than traditional ranking does, because it's the fastest way for those systems to extract a clean, attributable fact without summarizing an entire paragraph and risking an error. A medical practice that wants to be the source an AI answer cites needs the facts stated in a format those systems can lift directly, which matters even more once you understand [what AI Overviews mean for a medical practice's organic traffic](/guides/what-ai-overviews-mean-for-a-medical-practices-organic-traffic) in the first place. Remember that markup must also exist on the mobile version of a page, which is the subject of [mobile-first indexing for a medical practice website](/guides/mobile-first-indexing-explained-for-a-medical-practice-website). Hiring pages can carry their own markup, and [careers page and job posting markup for a medical practice](/guides/careers-page-and-job-posting-markup-for-a-medical-practice) lists the fields Google expects for open roles. Event markup is one of the less common types and suits a practice that runs sessions, as shown in this guide to an [online workshop page for a counseling practice](/guides/online-workshop-and-webinar-page-with-event-markup-for-a-counseling-practice) with the required fields. Markup is one piece of [medical practice SEO](/services/seo), alongside page content and your Google profile.",
+        text: "Schema helps Google understand a page and can make it eligible for rich results such as breadcrumb trails. It is not a shortcut into AI answers. Google's [guide to generative AI features in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says structured data is not required for them and there is no special schema.org markup to add, although it remains worth keeping as part of ordinary SEO. Clear, correct facts on the visible page come first, which matters even more once you understand [what AI Overviews mean for a medical practice's organic traffic](/guides/what-ai-overviews-mean-for-a-medical-practices-organic-traffic) in the first place. Remember that markup must also exist on the mobile version of a page, which is the subject of [mobile-first indexing for a medical practice website](/guides/mobile-first-indexing-explained-for-a-medical-practice-website). Hiring pages can carry their own markup, and [careers page and job posting markup for a medical practice](/guides/careers-page-and-job-posting-markup-for-a-medical-practice) lists the fields Google expects for open roles. Event markup is one of the less common types and suits a practice that runs sessions, as shown in this guide to an [online workshop page for a counseling practice](/guides/online-workshop-and-webinar-page-with-event-markup-for-a-counseling-practice) with the required fields. Markup is one piece of [medical practice SEO](/services/seo), alongside page content and your Google profile.",
       },
       { type: "h2", text: "The schema types a medical practice site needs" },
       {
@@ -560,10 +560,35 @@ export const guidesPartNine: Guide[] = [
         rows: [
           ["LocalBusiness / MedicalBusiness", "Your practice's name, address, phone, hours, and category — the core entity every other schema type on the site references back to."],
           ["Service", "Each specific service you offer (e.g. \"Family Medicine,\" \"Botox\") as its own named, describable thing, not just a heading in body text."],
-          ["FAQPage", "Question-and-answer pairs that can surface as an expandable dropdown directly in Google results, and are the clearest format for an AI system to quote verbatim."],
-          ["BreadcrumbList", "The page's position in your site's structure (Home > Services > Family Medicine), which both helps ranking and often renders directly in the search snippet."],
+          ["FAQPage", "Question-and-answer pairs that match a visible FAQ. Google no longer shows FAQ rich results, so this describes the page and does not change how your listing looks."],
+          ["BreadcrumbList", "The page's position in your site's structure (Home > Services > Family Medicine), which can also show in the search result."],
           ["Physician / Person", "Named providers with their credentials, when the page is about a specific provider rather than the practice generally — never invented or unverified."],
         ],
+      },
+      { type: "h2", text: "Schema markup for healthcare: which type fits which page" },
+      {
+        type: "p",
+        text: "Healthcare markup is mostly a matter of choosing the narrowest true type. Google's [local business structured data guidance](https://developers.google.com/search/docs/appearance/structured-data/local-business) asks for the most specific subtype possible, and schema.org lists medical ones under [MedicalBusiness](https://schema.org/MedicalBusiness), including MedicalClinic, Physician, Dentist, PrimaryCare and Psychiatric.",
+      },
+      {
+        type: "table",
+        headers: ["Page", "Markup that fits"],
+        rows: [
+          ["Home or office page", "MedicalClinic or another MedicalBusiness subtype, with the real name, address, phone and hours."],
+          ["Service page", "Service, naming care the practice actually offers, plus BreadcrumbList."],
+          ["Provider bio", "Physician for a physician, Person for other named staff."],
+          ["Health information article", "MedicalWebPage, with the author and review date only as they really happened."],
+        ],
+      },
+      { type: "h3", text: "Doctor schema markup: use Physician" },
+      {
+        type: "p",
+        text: "Schema.org defines [Physician](https://schema.org/Physician) as an individual physician or a physician's office. Fill in only what a visitor can also read on the page, such as name, address, telephone, web address and medical specialty. A nurse practitioner or therapist is not a physician, so mark that bio up as a person and state the licensed title.",
+      },
+      { type: "h3", text: "What MedicalWebPage schema is for" },
+      {
+        type: "p",
+        text: "Schema.org describes [MedicalWebPage](https://schema.org/MedicalWebPage) as a web page that provides medical information, with fields such as lastReviewed and reviewedBy. It is not on Google's list of supported rich result features, so use it to describe an article truthfully rather than to expect a different look in search. Leave the review fields out if nobody with that role reviewed the text.",
       },
       { type: "h2", text: "How to check if your schema is actually working" },
       {
@@ -579,7 +604,7 @@ export const guidesPartNine: Guide[] = [
     faqs: [
       {
         q: "Does schema markup directly improve Google rankings?",
-        a: "Not on its own — Google has said structured data is not a direct ranking factor. What it does is make your page eligible for richer search results (FAQ dropdowns, breadcrumbs, star ratings) and makes your facts easier for AI search tools to extract and cite accurately.",
+        a: "Not on its own — Google has said structured data is not a direct ranking factor. What it can do is make a page eligible for some richer results, such as breadcrumb trails, and state your facts without guesswork. Google says no special markup is needed to appear in its AI features.",
       },
       {
         q: "Can I see my schema markup without any technical tools?",
@@ -594,13 +619,20 @@ export const guidesPartNine: Guide[] = [
         a: "Google generally just ignores the invalid portion rather than penalizing the page, but it also means you lose whatever rich-result eligibility that schema type would have provided. Errors are common after redesigns, which is why checking with the Rich Results Test after any site change matters.",
       },
       {
+        q: "Is there a doctor schema type?",
+        a: "Not under that name. The closest type is Physician, which covers one physician or a physician's office. Choose it only when the page really is about a physician or that office, keep the name and title identical to what the page shows, and test the result before publishing.",
+      },
+      {
         q: "Is FAQPage schema worth adding to every page?",
-        a: "Only where the page has genuine, truthfully-answered questions — Google's guidelines are specific that FAQPage markup should reflect real content on the page, not be added purely to try to win the dropdown result. A service page with 4-6 real patient questions is a good fit; a generic page with none is not.",
+        a: "It is optional. Google no longer shows the FAQ rich result, so it will not change how your listing looks. If you add it, it must match questions and answers that visitors can actually see on the page. A page with no real questions should not carry it.",
       },
     ],
     citations: [
       { publisher: "Google Search Central", label: "Understand how structured data works", href: "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" },
       { publisher: "Schema.org", label: "Schema.org vocabulary", href: "https://schema.org/" },
+      { publisher: "Google Search Central", label: "Local business structured data", href: "https://developers.google.com/search/docs/appearance/structured-data/local-business" },
+      { publisher: "Google Search Central", label: "Optimizing for generative AI features in Search", href: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" },
+      { publisher: "Schema.org", label: "Physician type", href: "https://schema.org/Physician" },
     ],
     links: [
       {

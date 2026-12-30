@@ -198,9 +198,27 @@ export default function LocalSEOPage() {
             pediatrician needs to see that exact service on your profile and on its own page. If you want the wider
             picture, read <Link prefetch={false} href="/seo-for-doctors" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>SEO for doctors</Link>, <Link prefetch={false} href="/seo-for-private-practices" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>SEO for private practices</Link> or <Link prefetch={false} href="/seo-for-primary-care-practices" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>SEO for primary care practices</Link>.
           </p>
-          <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+          <p className="leading-relaxed mb-8" style={{ color: "var(--color-text-muted)" }}>
             Membership models search differently, so we cover <Link prefetch={false} href="/specialties/concierge-medicine" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>concierge medicine marketing</Link> and <Link prefetch={false} href="/specialties/direct-primary-care" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>direct primary care marketing</Link> on their own pages.
             Practices in our home state can see how we approach <Link prefetch={false} href="/locations/medical-seo-florida" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>Florida SEO for medical practices</Link> market by market.
+          </p>
+          <h3
+            className="font-serif font-bold mb-3"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.2rem", color: "var(--color-text)" }}
+          >
+            What does local SEO for primary care need first?
+          </h3>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--color-text-muted)" }}>
+            Primary care searches are usually someone choosing a regular doctor: family doctor, internal medicine or
+            doctor accepting new patients, with a town name. Pick the profile category that matches the main business,
+            list annual physicals, same-day sick visits and follow-up care only if you offer them, and say plainly
+            whether you are taking new patients. Change that line the day it stops being true.
+          </p>
+          <p className="leading-relaxed mb-12" style={{ color: "var(--color-text-muted)" }}>
+            To earn a place in the local pack, a primary care office works on the two factors it can influence:
+            relevance, through an accurate category, services and pages, and popularity, through honest reviews and
+            mentions from local organizations. Check progress by searching from the neighborhoods your patients live
+            in, not only from your own desk, and compare profile calls month to month.
           </p>
 
           <h2

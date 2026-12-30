@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import MoneyPage from "@/components/MoneyPage";
 
 const T = "Psychiatrist Marketing and SEO for Private Practices | Primara";
@@ -17,6 +18,7 @@ const faqs = [
   { q: "Can you write about conditions and treatments?", a: "We keep marketing copy to what your practice offers and how to book. We do not make clinical or outcome claims, and we never use patient stories or details. Anything you want said about care is written from your own words and reviewed by you before it goes live." },
   { q: "Do you handle telehealth and in-person searches both?", a: "Yes. Telehealth searches are tied to your state, in-person searches to your office and nearby towns. We set up the Google Business Profile, the service pages and the call tracking so each kind of visit is counted separately." },
   { q: "How do I know the calls are real new patients?", a: "Every call and form is tracked back to the page or Google listing it came from, and you see the counts each week. We count calls and forms, not impressions." },
+  { q: "Do I need an SEO agency that works only with psychiatrists?", a: "Not necessarily. Ask whether the company works with independent medical or mental health practices, keeps clinical and outcome claims out of the copy, and reports calls and forms by source. Primara works with primary care and mental health practices, and psychiatry is one of them." },
   { q: "Is there a contract?", a: "We explain how engagements work on the free call, and whether we are a fit for your practice. There is no obligation to hire us." },
 ];
 
@@ -44,6 +46,16 @@ export default function Page() {
         { heading: "Fix the profile and the pages", body: "Categories, services, hours, insurance and telehealth details on the profile, plus a clear page for each visit type you offer." },
         { heading: "Track every call and form", body: "Call tracking and form tracking set up before anything else, so the counts you see each week are real." },
         { heading: "Keep it moving", body: "Weekly Google posts, review requests that follow the rules for healthcare, and a monthly look at what moved." },
+      ]}
+      after={[
+        {
+          heading: "What should an SEO company for psychiatrists do?",
+          paragraphs: [
+            <>An SEO agency for psychiatrists has a narrow job: help people who are looking for a psychiatric evaluation or medication care near them find your practice, then show you which calls came from that work. The parts are your Google Business Profile, a page for each visit type and office, and tracking on the phone and the form. Our page on <Link prefetch={false} href="/services/local-seo-for-medical-practices" style={{ color: "var(--gold)" }}>local SEO for medical practices</Link> explains the profile side.</>,
+            <>Before you hire anyone, including us, ask for these in writing: who owns the profile, website and analytics accounts, which pages will be written and who approves the wording, how calls are counted without recording anything clinical, and how you leave. Google says in its <a href="https://support.google.com/business/answer/7091" rel="noopener" target="_blank" style={{ color: "var(--gold)" }}>local ranking guide</a> that you cannot request or pay for a better local position, so treat a promised spot as a warning sign.</>,
+            <>Psychiatry adds its own checks. The company should publish only what you have confirmed: the ages you see, the kinds of evaluation you offer, the plans you take and whether visits are by video. If a psychiatric nurse practitioner sees patients, the page should give that title exactly, never a looser one.</>,
+          ],
+        },
       ]}
       faqs={faqs}
       related={[

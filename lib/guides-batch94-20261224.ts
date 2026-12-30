@@ -55,7 +55,7 @@ export const guidesPartFiftySeven: Guide[] = [
     metaTitle: "Competitor Keyword-Stuffing Its Google Business Name?",
     metaDescription: "A rival practice added keywords to its Google name. Check what the rule says, gather proof and report it through Google's own form. (561) 291-2681",
     answer: "First confirm the extra words are not the practice's real name, using its sign and website. If they were added to rank, save dated screenshots and report it with Google's Business Redressal Complaint form. Google decides what happens and gives no promised date, so keep improving your own profile meanwhile.",
-    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 5,
+    author: AUTHOR, publishDate: PUB, dateModified: "2026-12-30", readMinutes: 5,
     sections: [
       h2("Check that it really breaks the rule"),
       p("Google asks a profile name to match the name the business uses in the real world, on its storefront, website, stationery and as customers know it. Extra details such as an address, hours or a marketing tagline belong in other fields, and adding unnecessary information to the name can get a profile suspended."),
@@ -217,7 +217,7 @@ export const guidesPartFiftySeven: Guide[] = [
       p("Google says a paused campaign can be resumed, keeping its settings and history, while a removed one cannot be restored. If you also paused ad groups or keywords, resuming the campaign will not restart them, so write down exactly what you switched off."),
       h2("Plan for the gap"),
       p("Pause in a slower stretch if you can, not the week a new provider starts. Before the date, check that your profile has correct hours, services and phone, that the booking page works and that recent reviews have replies. Those are the places a patient will reach you without an ad."),
-      p("If a number on your website was supplied by an ad vendor or call tracking tool, confirm who owns it and what happens to it when the billing stops. A forwarding number that goes dead is a worse problem than the missing ads."),
+      p("If a number on your website was supplied by an ad vendor or call tracking tool, confirm who owns it and what happens to it when the billing stops. A forwarding number that goes dead is a worse problem than the missing ads. The same question applies to the ad account itself, so check [who holds the Google Ads account and its history](/guides/who-owns-the-google-ads-account-when-an-agency-runs-it) before you change vendors."),
       h3("Tell the front desk"),
       p("The people answering the phone will notice the change before any report does. Tell them the pause date, ask them to keep noting how each new patient found the practice, and ask them to mention if callers quote an ad that is no longer running. Cached offers and saved screenshots can keep being quoted for a while. A pause nobody chose, such as a refused card, needs a different fix, covered in [what a practice does when a Google Ads payment is declined](/guides/google-ads-payment-declined-medical-practice)."),
       table(["Before pausing", "Done"],
