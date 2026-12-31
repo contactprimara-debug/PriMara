@@ -90,7 +90,7 @@ export const guidesPartForty30: Guide[] = [
       ),
       h2("What the test cannot tell you"),
       p(
-        "Passing the test means the markup is readable and eligible, not that Google will show anything special. Google decides on its own whether to display a rich result. Since Google has limited which pages can show question and answer results, the [FAQ schema guide](/guides/faq-schema-for-a-medical-practice-website-after-google-limited-faq-rich-results) explains why a valid block may still show nothing in results."
+        "Passing the test means the markup is readable and eligible, not that Google will show anything special. Google decides on its own whether to display a rich result. Google stopped showing FAQ results altogether in May 2026, and the [FAQ schema guide](/guides/faq-schema-for-a-medical-practice-website-after-google-limited-faq-rich-results) explains what that markup is still good for."
       ),
       p(
         "Keep the markup honest. It should describe only what is on the page, and for a healthcare practice that means no clinical claims and no invented credentials. The broader [explainer on schema markup](/guides/schema-markup-for-a-medical-practice-website-explained) covers which item types suit a practice. A WebSite block that states the practice short name is one more item worth checking, as [website structured data for a site name](/guides/website-structured-data-for-a-site-name-so-google-shows-a-counseling-practice-by-its-short-name-in-search-results) explains."

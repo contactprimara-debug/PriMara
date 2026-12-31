@@ -480,7 +480,7 @@ export const guidesPartFive: Guide[] = [
       "A medical service page that ranks answers the patient's actual question in the first two sentences, names the specific procedure or condition exactly how patients search for it, includes provider credentials and real practice details, and answers the two or three follow-up questions every patient has before booking. Generic \"we offer excellent care\" copy ranks poorly because it answers nothing a real search actually asked.",
     author: "Liam Costello",
     publishDate: "2026-09-23T09:00:00Z",
-    dateModified: "2026-11-09",
+    dateModified: "2026-12-31",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "Start with the question, not the service name" },
@@ -512,7 +512,7 @@ export const guidesPartFive: Guide[] = [
         headers: ["Schema type", "What it does"],
         rows: [
           ["MedicalProcedure or Service", "Tells search engines specifically what the page offers, beyond what the text alone conveys"],
-          ["FAQPage", "Makes your FAQ answers eligible to appear directly in Google's rich results and AI-generated answers"],
+          ["FAQPage", "Labels the questions and answers on the page. Google no longer shows FAQ rich results, so it does not change how your listing looks"],
           ["BreadcrumbList", "Shows the page's place in your site structure in search results, and helps Google understand site architecture"],
           ["Physician (where applicable)", "Attaches verified credentials to the provider performing the service, strengthening trust signals"],
         ],
@@ -535,13 +535,13 @@ export const guidesPartFive: Guide[] = [
     faqs: [
       { q: "How long should a medical service page be?", a: "700–1,200 words of genuinely unique content is the sweet spot for most service pages — long enough to answer real follow-up questions and support FAQ schema, short enough that it doesn't bury the answer patients came for. You can ask about your specific practice on a free audit call before deciding anything." },
       { q: "Should one page target multiple related procedures?", a: "No — split genuinely different search intents into separate pages. A page trying to rank for several distinct procedures at once usually ranks weakly for all of them instead of well for one. We put this in writing before you commit to anything, so there are no surprises later." },
-      { q: "What schema markup does a medical service page need?", a: "At minimum: Service or MedicalProcedure, FAQPage, and BreadcrumbList. Add Physician schema when a specific, credentialed provider is named as performing the service. Every engagement gets a monthly report so you can see exactly what changed and why. This is one of the items we walk through personally with every new practice." },
-      { q: "How many FAQs should a service page have?", a: "Four to six real questions patients actually ask, each answered directly in about 40–80 words, marked up with FAQPage schema so they're eligible for rich results and AI-generated answers. We're happy to go deeper on this for your specific market during a free audit." },
+      { q: "What schema markup does a medical service page need?", a: "At minimum: Service or MedicalProcedure, and BreadcrumbList. FAQPage is optional, since Google no longer shows FAQ rich results. Add Physician schema when a specific, credentialed provider is named as performing the service. Every engagement gets a monthly report so you can see exactly what changed and why. This is one of the items we walk through personally with every new practice." },
+      { q: "How many FAQs should a service page have?", a: "Four to six real questions patients actually ask, each answered directly in about 40–80 words, written so the answer makes sense by itself. FAQPage schema is optional, since Google stopped showing FAQ rich results in May 2026. We're happy to go deeper on this for your specific market during a free audit." },
       { q: "Does provider information belong on the service page or a separate bio page?", a: "Both, ideally — a short credentials line on the service page builds immediate trust, linked out to a full provider bio page for anyone who wants more detail before booking." },
     ],
     citations: [
       { publisher: "Google Search Central", label: "SEO Starter Guide", href: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" },
-      { publisher: "Google Search Central", label: "FAQPage structured data guidelines", href: "https://developers.google.com/search/docs/appearance/structured-data/faqpage" },
+      { publisher: "Google Search Central", label: "Search documentation updates: FAQ rich result removed", href: "https://developers.google.com/search/updates#removing-faq-rich-result" },
       { publisher: "Google Search Central", label: "E-E-A-T and quality rater guidelines overview", href: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
     ],
     links: [

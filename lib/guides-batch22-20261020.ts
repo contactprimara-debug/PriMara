@@ -660,7 +660,7 @@ export const guidesPartTwentyFive: Guide[] = [
       "A primary care FAQ page should answer the practical questions patients ask the front desk: hours, new patients, insurance, referrals, forms, refills, portal use and what to do in an emergency. It should leave out diagnosis, treatment and symptom advice, and send those questions to a clinician or to 911 when urgent.",
     author: "Gio LaRoche",
     publishDate: "2026-10-20T09:00:00Z",
-    dateModified: "2026-11-04",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       h2("Mine the phone log, not your imagination"),
@@ -697,7 +697,7 @@ export const guidesPartTwentyFive: Guide[] = [
       ),
       h2("Mark it up so machines can read it"),
       p(
-        "Use the question as a heading and the answer as the paragraph under it, and add FAQ structured data that matches the visible text exactly. Google has narrowed which sites show FAQ rich results, so do not build the page for the markup. Build it for the people who call, and treat the markup as a tidy bonus; our guide to [writing patient FAQs that answer AI search](/guides/how-to-write-patient-faqs-that-answer-ai-search) covers the details."
+        "Use the question as a heading and the answer as the paragraph under it, and add FAQ structured data that matches the visible text exactly. Google stopped showing FAQ rich results in May 2026, so do not build the page for the markup. Build it for the people who call, and treat the markup as an optional label; our guide to [writing patient FAQs that answer AI search](/guides/how-to-write-patient-faqs-that-answer-ai-search) covers the details."
       ),
       h3("Keep answers current"),
       p(
@@ -705,7 +705,7 @@ export const guidesPartTwentyFive: Guide[] = [
       ),
       h3("Where to link it from"),
       p(
-        "Link the FAQ from the contact page, the new-patient page and the footer. Do not repeat all the answers across those pages. A link plus one sentence is enough, and it keeps each page distinct. If your practice also sees patients for counseling, keep that FAQ separate. If you add markup to this page, remember that Google now shows FAQ results for few sites, which our guide on [FAQ schema after the rich result change](/guides/faq-schema-for-a-medical-practice-website-after-google-limited-faq-rich-results) explains in plain terms."
+        "Link the FAQ from the contact page, the new-patient page and the footer. Do not repeat all the answers across those pages. A link plus one sentence is enough, and it keeps each page distinct. If your practice also sees patients for counseling, keep that FAQ separate. If you add markup to this page, remember that Google no longer shows FAQ results for any site, which our guide on [FAQ schema after the rich result change](/guides/faq-schema-for-a-medical-practice-website-after-google-limited-faq-rich-results) explains in plain terms."
       ),
     ],
     faqs: [

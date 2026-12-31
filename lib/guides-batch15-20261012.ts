@@ -804,8 +804,8 @@ export const guidesPartEighteen: Guide[] = [
       },
       {
         "publisher": "Google Search Central",
-        "label": "Structured data for FAQ content",
-        "href": "https://developers.google.com/search/docs/appearance/structured-data/faqpage"
+        "label": "Search documentation updates: FAQ rich result removed",
+        "href": "https://developers.google.com/search/updates#removing-faq-rich-result"
       }
     ],
     "links": [

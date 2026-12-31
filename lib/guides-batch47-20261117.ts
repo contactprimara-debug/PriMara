@@ -989,7 +989,7 @@ export const guidesPartForty10: Guide[] = [
       ),
       h3("Markup and visible text must tell the same story"),
       p(
-        "If you add FAQ markup, the questions and answers in it should be the same as the visible ones. Our guide on [FAQ schema after Google limited FAQ rich results](/guides/faq-schema-for-a-medical-practice-website-after-google-limited-faq-rich-results) explains what the markup can and cannot do now."
+        "If you add FAQ markup, the questions and answers in it should be the same as the visible ones. Our guide on [FAQ schema after Google dropped FAQ rich results](/guides/faq-schema-for-a-medical-practice-website-after-google-limited-faq-rich-results) explains what the markup can and cannot do now."
       ),
       h2("What the answers should say"),
       p(

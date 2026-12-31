@@ -64,8 +64,8 @@ const GOOGLE_HELPFUL = {
 };
 const GOOGLE_FAQ = {
   publisher: "Google Search Central",
-  label: "FAQPage structured data",
-  href: "https://developers.google.com/search/docs/appearance/structured-data/faqpage",
+  label: "Search documentation updates: FAQ rich result removed",
+  href: "https://developers.google.com/search/updates#removing-faq-rich-result",
 };
 const GOOGLE_FAQ_CHANGE = {
   publisher: "Google Search Central Blog",
@@ -402,17 +402,17 @@ export const guidesPartThirtySeven: Guide[] = [
     title: "FAQ Schema For A Medical Practice After Google's Change",
     metaTitle: "FAQ Schema For A Medical Practice After Google's Change",
     metaDescription:
-      "Google now limits FAQ rich results to a few well-known sites. What a medical practice should still do with FAQ markup and content. Call (561) 291-2681.",
+      "Google removed FAQ rich results in May 2026. What a medical practice should still do with its FAQ markup and its FAQ content. Call (561) 291-2681.",
     answer:
-      "Google stopped showing FAQ rich results for most sites in 2023, and keeps them for a small set of well-known government and health sites. A medical practice should still write visible FAQs and keep matching FAQ markup, but treat the markup as a clear label, not a way to win extra space in results.",
+      "Google limited FAQ rich results in 2023 and removed them completely on May 7, 2026, so no website gets the expandable questions in search now. A medical practice should still write visible FAQs for patients. Accurate FAQ markup can stay as a label, but it will not change how your result looks.",
     author: "Gio LaRoche",
     publishDate: "2026-11-04T15:00:00Z",
-    dateModified: "2026-11-04",
+    dateModified: "2026-12-31",
     readMinutes: 5,
     sections: [
       h2("What changed"),
       p(
-        "In August 2023, Google announced that it would show FAQ rich results only for well-known, authoritative government and health websites, and that HowTo rich results would be limited to desktop and then removed. The practical result is that a typical medical practice website no longer gets the expandable question boxes that used to appear under its link."
+        "The change came in two steps. In August 2023, Google said it would show FAQ rich results only for well-known, authoritative government and health websites. Then Google's documentation log recorded that the feature would stop appearing in Search from May 7, 2026, and the FAQ help page was taken down afterward. The expandable question boxes that used to sit under a link are gone for every site, including large health systems."
       ),
       p(
         "Many practices read that as a reason to delete their FAQ sections. That is the wrong conclusion. The change affected how a result looks, not whether questions and answers help patients, and not whether search and AI tools can read your answers. Visible answers matter more than markup, so see [collapsible FAQ and accordion sections for a practice page](/guides/collapsible-faq-and-accordion-sections-on-a-counseling-practice-page-that-stay-readable-by-search-engines-and-screen-readers) on keeping collapsed answers readable."
@@ -429,28 +429,28 @@ export const guidesPartThirtySeven: Guide[] = [
       ),
       h2("What to do with the markup"),
       p(
-        "FAQPage structured data is still valid, and Google's documentation still describes how to write it. The rules have not changed: the markup must match the visible text, each question needs a real answer, and the content must not be advertising. Leaving markup in place does no harm if it is accurate, and it labels the questions clearly for any system that reads it."
+        "FAQPage is still a valid type in the Schema.org vocabulary, but Google no longer documents a search feature for it. If you keep the markup, hold it to a simple standard: it matches the visible text, each question has a real answer, and nothing in it is advertising. Accurate markup can stay in place, and it labels the questions clearly for any system that chooses to read it."
       ),
       table(
         ["Question", "Practical answer"],
         ["Keep existing FAQ markup?", "Yes, if it matches the visible text. Remove it only if it is out of date and you cannot update it."],
-        ["Add markup to new pages?", "Yes, as a low-cost label, but do not expect a visible change in results."],
+        ["Add markup to new pages?", "Optional. It is a low-cost label with no visible effect in Google results."],
         ["Add FAQs just to fill a page?", "No. Add only questions patients actually ask your front desk."],
         ["Use one FAQ block on every page?", "No. Repeating the same questions across pages creates duplicate content."],
       ),
       h3("Check what is live"),
       p(
-        "Use the Rich Results Test or the process in [testing structured data on a medical practice website](/guides/how-to-test-and-validate-structured-data-on-a-medical-practice-website) to confirm the markup parses and matches the page. If your Search Console shows an FAQ report with warnings, fix mismatches first. Do not be alarmed if the report shows pages with no impressions. That is expected after the change."
+        "Because Google has retired the feature, use the Schema Markup Validator for FAQ markup, or follow the process in [testing structured data on a medical practice website](/guides/how-to-test-and-validate-structured-data-on-a-medical-practice-website) to confirm the markup parses and matches the page. If a vendor report still counts missing FAQ rich results as a problem to fix, that report is out of date. A drop to zero in those numbers after May 2026 is expected and does not mean your pages lost their rankings."
       ),
       h2("Where to get the questions"),
       p(
-        "The best source is the front desk. Ask which five questions come in by phone each week, and answer those on the relevant page. Our guide on [writing patient FAQs that answer AI search](/guides/how-to-write-patient-faqs-that-answer-ai-search) goes through the wording, and [the schema markup overview](/guides/schema-markup-for-a-medical-practice-website-explained) shows how FAQ markup fits with the other types a practice uses. You can confirm that the question block is still readable by running the page through [the Rich Results Test and the Schema Markup Validator](/guides/checking-structured-data-on-a-practice-page-with-googles-rich-results-test-before-publishing-an-edit-at-a-medical-practice) before and after each edit."
+        "The best source is the front desk. Ask which five questions come in by phone each week, and answer those on the relevant page. Our guide on [writing patient FAQs that answer AI search](/guides/how-to-write-patient-faqs-that-answer-ai-search) goes through the wording, and [the schema markup overview](/guides/schema-markup-for-a-medical-practice-website-explained) shows how FAQ markup fits with the other types a practice uses. You can check the other markup on the page, such as breadcrumbs and business details, with [the Rich Results Test and the Schema Markup Validator](/guides/checking-structured-data-on-a-practice-page-with-googles-rich-results-test-before-publishing-an-edit-at-a-medical-practice) before and after each edit."
       ),
     ],
     faqs: [
       {
         q: "Does a medical practice still get FAQ rich results?",
-        a: "Almost never. Google says it shows them for well-known government and health sites. A private practice should not expect expandable questions under its result, and should not judge its markup by whether they appear.",
+        a: "No. Google limited them to well-known government and health sites in 2023, then stopped showing them for everyone on May 7, 2026. No practice, hospital or agency can win expandable questions under a Google result now, so do not pay for work that promises them.",
       },
       {
         q: "Should we remove FAQ schema from our site?",
