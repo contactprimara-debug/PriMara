@@ -22,7 +22,7 @@ const challenges = [
   },
   {
     title: "Smaller patient panel means every lead matters",
-    body: "A concierge practice may serve 150–600 patients instead of the typical 2,000+. The economics of membership mean that filling 20 open slots is the difference between a full practice and one operating below capacity. Wasted marketing spend is painful at this volume.",
+    body: "A concierge practice keeps a much smaller panel than a volume-based primary care office, so each open membership place counts and marketing spend that brings the wrong inquiries is felt quickly.",
   },
   {
     title: "Educating prospective patients on the model",
@@ -51,6 +51,7 @@ const faqs = [
   { q: "Most people don’t understand the concierge model — how do you address that?", a: "Through dedicated educational content explaining what concierge medicine actually includes — same-day access, longer visits, direct physician contact — and what it costs, since prospective patients who don’t understand the model rarely convert. Clear, upfront pricing on the page reduces wasted inquiries." },
   { q: "Does it matter that we’re in a high-income Florida market?", a: "It does — concierge medicine’s target market is concentrated in specific high-income areas, so we target neighborhood- and city-level searches precisely rather than broad regional terms, which keeps your ad spend and content focused on the ZIP codes where prospective concierge patients actually live." },
   { q: "Where does marketing for concierge medical practices start?", a: "With the membership page and the physician bio, because those are what a prospective member reads before asking. Then the Google profile and call tracking, so you can tell which pages and searches lead to inquiries. Paid ads come after that, when the pages can answer the visitor." },
+  { q: "Can a concierge practice website say the membership covers Medicare services?", a: "It should not. Medicare.gov states that Medicare does not cover concierge membership fees and that a doctor who accepts assignment cannot charge extra for covered services. Describe what the membership adds, and have an attorney compare the page with the agreement before publishing." },
   { q: "How long before a concierge practice sees new patient inquiries?", a: "There is no fixed number of days. Google says some changes take effect in a few hours and others take several months, and suggests waiting a few weeks before judging. Because concierge practices need a small number of high-quality patients rather than high volume, we also weight paid search more heavily than we would for a high-volume specialty, since a handful of well-targeted clicks can fill a concierge panel." },
 ];
 
@@ -76,15 +77,12 @@ export default function ConciergeMedicinePage() {
         <h1 style={{ fontFamily: "var(--font-display), Georgia, serif", fontStyle: "italic", fontSize: "clamp(2rem, 5vw, 3.5rem)", color: "var(--chalk)", fontWeight: 400, lineHeight: 1.05, letterSpacing: "-0.02em", marginBottom: "24px", maxWidth: "820px" }}>
           Marketing for Concierge Medicine Practices
         </h1>
-        <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.8, maxWidth: "660px", marginBottom: "8px" }}>
+        <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.8, maxWidth: "660px", marginBottom: "32px" }}>
           Concierge and direct primary care practice sites grew 83.1% from 2018 to 2023, and Florida was among the four states
           with the most (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12965179" target="_blank" rel="noopener" style={{ color: "var(--gold)" }}>Health Affairs, December 2025</a>). The market is growing, but so is the competition from national chains.
           Independent concierge physicians who establish a premium digital presence now will own the
           patient relationships that define long-term practice health.
         </p>
-        <cite style={{ display: "block", fontFamily: "var(--font-mono, 'Courier New', monospace)", fontSize: "9px", letterSpacing: "0.06em", color: "var(--smoke)", lineHeight: 1.4, fontStyle: "normal", marginBottom: "32px" }}>
-          — American Academy of Private Physicians (AAPP), Annual Membership Survey, 2023
-        </cite>
         <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
           <a href="tel:+15612912681" style={{ display: "inline-flex", alignItems: "center", background: "var(--ember-btn)", color: "#fff", fontFamily: "system-ui, sans-serif", fontWeight: 700, fontSize: "13px", letterSpacing: "0.08em", textTransform: "uppercase", padding: "14px 28px", borderRadius: "3px", textDecoration: "none" }}>
             Call (561) 291-2681
@@ -149,6 +147,24 @@ export default function ConciergeMedicinePage() {
             </p>
             <p style={prose}>
               Count inquiries separately from calls by current members, or the numbers will mislead you. A tracked number or a form that asks whether the person is already a member does this without collecting health details. Review the count monthly with open membership places beside it, so marketing effort rises or pauses with real capacity. The <Link prefetch={false} href="/specialties/direct-primary-care" style={{ color: "var(--gold)" }}>direct primary care page</Link> covers the related membership model.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="claims-heading" style={{ borderTop: "1px solid var(--wire)" }}>
+        <div className="mx-auto max-w-content px-6 lg:px-8 py-16">
+          <div style={{ maxWidth: "720px" }}>
+            <h2 id="claims-heading" style={{ fontFamily: "var(--font-display), Georgia, serif", fontStyle: "italic", fontSize: "clamp(1.75rem, 3vw, 2.5rem)", color: "var(--chalk)", fontWeight: 400, marginBottom: "24px" }}>
+              What to check before the membership page goes live
+            </h2>
+            <p style={prose}>
+              Read the page the way a Medicare patient would. Medicare&rsquo;s own{" "}
+              <a href="https://www.medicare.gov/coverage/concierge-care" target="_blank" rel="noopener" style={{ color: "var(--gold)" }}>concierge care page</a>{" "}
+              says Medicare does not cover membership fees, and that a doctor who accepts assignment cannot charge extra for services Medicare already covers. Wording that suggests the fee buys covered visits or tests can mislead the reader and cause trouble for the practice.
+            </p>
+            <p style={prose}>
+              So list what the membership adds in ordinary words, say plainly that it is not health insurance if that is true of your agreement, and have your attorney read the page beside the agreement itself. Then check that the Google profile and any ad use the same wording, because a prospective member may see those first.
             </p>
           </div>
         </div>

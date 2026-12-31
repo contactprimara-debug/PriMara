@@ -62,6 +62,7 @@ export default function Page() {
           paragraphs: [
             "Local SEO for private practices is the part that decides whether you appear in the map results for nearby searches. It begins with one accurate profile per real location, the same name, address and phone on every listing, and a website page that matches each service on the profile.",
             "A solo counselor and a four-provider medical office need different amounts of work, but the order is the same. Fix wrong details first, because a patient who calls a dead number is lost however well you rank. Then fill the gaps in services and pages, then ask real patients for reviews in a way that protects their privacy.",
+            <>Once a practice grows to several providers or a second office, the work changes from one listing to many; our page on <Link prefetch={false} href="/group-practice-marketing" style={a}>marketing for group practices</Link> covers that stage.</>,
             "If patients see you only by video, or you work from a home address you do not publish, the map rules differ. Say so early, so the plan leans on your website and service area rather than on a street pin you cannot show.",
           ],
         },

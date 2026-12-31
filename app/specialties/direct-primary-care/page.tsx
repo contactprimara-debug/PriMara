@@ -18,15 +18,15 @@ export const metadata: Metadata = {
 const challenges = [
   {
     title: "Most patients have never heard of DPC",
-    body: "Direct Primary Care is the fastest-growing model in independent medicine — but most people searching for care don't know it exists. A DPC practice must rank for both model-education searches ('what is direct primary care') and traditional care searches ('primary care near me') simultaneously.",
+    body: "Direct Primary Care has grown quickly, but many people searching for care still don't know it exists. A DPC practice must rank for both model-education searches ('what is direct primary care') and traditional care searches ('primary care near me') simultaneously.",
   },
   {
     title: "Overcoming the 'no insurance' misconception",
     body: "Patients often assume 'no insurance billing' means expensive or inaccessible. The opposite is true — but that message has to be clear, prominent, and convincing before a prospective patient ever reads past the headline.",
   },
   {
-    title: "Florida's self-employed audience is large and underserved",
-    body: "Florida has a large gig economy and small business owner population — the exact demographic most likely to pay out of pocket for quality primary care. These patients are searching for affordable options, and DPC is the answer they haven't found yet.",
+    title: "Florida's self-employed patients are a natural audience",
+    body: "Self-employed people and small business owners often choose and pay for their own coverage. A page that explains plainly what a DPC membership includes, and what it does not, speaks to the decision they are already making.",
   },
   {
     title: "Competing with traditional insurance-based practices",
@@ -46,11 +46,16 @@ const services = [
 const faqs = [
   { q: "Most people have never heard of DPC — how do you market something unfamiliar?", a: "With dedicated educational content that explains the model plainly — flat monthly fee, no insurance billing, direct physician access — before asking for the call. A prospective DPC patient almost always needs to understand what they’re buying before they’ll book, so we build that explanation into the page itself." },
   { q: "How do you overcome the ‘this must not take insurance’ hesitation?", a: "By addressing it directly and early in the page copy, rather than avoiding it. DPC not billing insurance is a feature we explain clearly — many patients still keep a high-deductible plan for emergencies — because a prospect left to guess usually assumes the worst and leaves." },
-  { q: "Is Florida’s self-employed population actually a real market for DPC?", a: "Yes, and it’s underserved — a large population of self-employed and gig workers in Florida is actively looking for affordable, direct primary care alternatives to expensive individual insurance plans. We target that audience specifically with terms like ‘direct primary care for self-employed [city].’" },
+  { q: "Is Florida’s self-employed population actually a real market for DPC?", a: "It is a sensible audience to write for, because self-employed people pick their own coverage. How large it is near you is something to check in your own search data and calls, and we target it with terms like ‘direct primary care for self-employed [city].’" },
   { q: "How do we compete with traditional insurance-based practices online?", a: "By not competing on the same terms. Traditional practices rank for volume-based, insurance-focused searches; we instead target people already searching for membership medicine, flat-fee healthcare, or an alternative to insurance-based care — a smaller but far more qualified audience for a DPC practice." },
   { q: "Do you help explain pricing on the website?", a: "Yes — and we recommend it. DPC prospects respond better to clear, upfront membership pricing than to a ‘contact us for pricing’ page, since ambiguity about cost is one of the biggest reasons an interested visitor never calls a direct primary care practice." },
+  { q: "What is DPC marketing?", a: "It is the marketing of a direct primary care practice: explaining the membership in plain words and getting that explanation in front of people nearby who are looking for a doctor. It covers the Google profile, the website, reviews and tracking, and it cannot lean on an insurer directory to bring patients in." },
 ];
 
+
+const h2s = { fontFamily: "var(--font-display), Georgia, serif", fontStyle: "italic", fontSize: "clamp(1.75rem, 3vw, 2.5rem)", color: "var(--chalk)", fontWeight: 400, marginBottom: "24px" } as const;
+const h3s = { fontFamily: "system-ui, sans-serif", fontWeight: 700, fontSize: "1rem", color: "var(--chalk)", margin: "24px 0 12px" } as const;
+const prose = { fontFamily: "system-ui, sans-serif", fontSize: "0.9375rem", color: "var(--ash)", lineHeight: 1.75, margin: "0 0 16px" } as const;
 
 export default function DirectPrimaryCarePage() {
   return (
@@ -74,9 +79,9 @@ export default function DirectPrimaryCarePage() {
           Marketing for Direct Primary Care Practices
         </h1>
         <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "1.0625rem", color: "var(--ash)", lineHeight: 1.8, maxWidth: "660px", marginBottom: "32px" }}>
-          Over 2,700 DPC practices exist nationwide — and Florida ranks in the top 4 states by practice count.
-          The model is growing fast, but most patients still don&rsquo;t know it exists. Primara helps DPC
-          practices rank for both education-driven searches and traditional care searches,
+          Concierge and direct primary care practice sites grew from 1,658 in 2018 to 3,036 in 2023, according to a study in
+          Health Affairs. Many patients still don&rsquo;t know what the model is. Primara helps DPC
+          practices show up for both education-driven searches and traditional care searches,
           so the right patients find you before they default to an insurance-based practice.
         </p>
         <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
@@ -135,6 +140,32 @@ export default function DirectPrimaryCarePage() {
             <cite style={{ fontFamily: "var(--font-mono, 'Courier New', monospace)", fontSize: "9px", letterSpacing: "0.06em", color: "var(--smoke)", lineHeight: 1.4, fontStyle: "normal", display: "block" }}>
               — <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12965179" target="_blank" rel="noopener" style={{ color: "inherit", textDecoration: "underline" }}>Zhu et al., Health Affairs, December 2025</a>
             </cite>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="dpc-mkt-heading" style={{ borderTop: "1px solid var(--wire)", background: "var(--surface)" }}>
+        <div className="mx-auto max-w-content px-6 lg:px-8 py-16">
+          <div style={{ maxWidth: "720px" }}>
+            <h2 id="dpc-mkt-heading" style={h2s}>DPC marketing: how it differs from other primary care marketing</h2>
+            <p style={prose}>
+              Most primary care marketing leans on two things: being listed with an insurer and being found nearby. A direct primary care practice gets little from the first, so DPC marketing has to do more of the explaining itself. The page a searcher lands on should answer what the monthly fee includes, what it leaves out, how to reach the doctor and how to join.
+            </p>
+            <p style={prose}>
+              Work in this order. Fix the Google profile so the name, address, phone and category are right. Publish a membership page and a plain comparison with insurance-based care. Add a bio page for each clinician. Then ask every member for a review in the same way, and count calls and join requests by the page or listing they came from.
+            </p>
+            <h3 style={h3s}>Wording to check for a Florida practice</h3>
+            <p style={prose}>
+              Florida&rsquo;s{" "}
+              <a href="https://www.flsenate.gov/Laws/Statutes/2026/624.27" target="_blank" rel="noopener" style={{ color: "var(--gold)" }}>direct health care agreement statute, section 624.27</a>,{" "}
+              says such an agreement is not insurance, and requires the signed agreement to state that it is not health insurance. The website should never say anything that reads the other way. Have your attorney compare the membership page with the agreement.
+            </p>
+            <h3 style={h3s}>Health savings accounts since 2026</h3>
+            <p style={prose}>
+              The{" "}
+              <a href="https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-new-tax-benefits-for-health-savings-account-participants-under-the-one-big-beautiful-bill" target="_blank" rel="noopener" style={{ color: "var(--gold)" }}>IRS says</a>{" "}
+              that from January 1, 2026, an otherwise eligible person enrolled in certain direct primary care arrangements may contribute to a health savings account and use it to pay the periodic fee. The conditions matter, so say that some patients may qualify and point them to their tax adviser rather than promising it.
+            </p>
           </div>
         </div>
       </section>

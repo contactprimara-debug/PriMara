@@ -392,7 +392,7 @@ export const guidesPartFifteen: Guide[] = [
   "answer": "A practice listing represents the location where patients are seen. A practitioner listing represents one individual provider. Google's guidelines allow an individual practitioner a separate listing in some cases, but a provider who works at the same location as a practice and is not the practice's public face risks duplicates. Check the current guidelines before creating one.",
   "author": "Gio LaRoche",
   "publishDate": "2026-10-08T09:00:00Z",
-  "dateModified": "2026-11-11",
+  "dateModified": "2026-12-31",
   "readMinutes": 7,
   "sections": [
     {
@@ -468,7 +468,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Whichever you choose, make the details agree. The provider's page on your website, the practitioner listing, directory profiles and state license records should show the same name, credentials and specialty. Our guide on [NAP consistency](/guides/nap-consistency-what-breaks-it-and-how-to-fix-it) covers how mismatches build up. Never list credentials a provider does not hold. The [week-after check when a new provider joins](/guides/checking-the-website-and-google-profile-the-week-after-a-new-provider-joins-a-primary-care-practice) includes confirming that the provider's listing uses the practice phone number and website."
+      "text": "Whichever you choose, make the details agree. The provider's page on your website, the practitioner listing, directory profiles and state license records should show the same name, credentials and specialty. Our guide on [NAP consistency](/guides/nap-consistency-what-breaks-it-and-how-to-fix-it) covers how mismatches build up. Never list credentials a provider does not hold. The [week-after check when a new provider joins](/guides/checking-the-website-and-google-profile-the-week-after-a-new-provider-joins-a-primary-care-practice) includes confirming that the provider's listing uses the practice phone number and website. A group with clinicians at more than one address needs one owner for every profile, which is part of our [group practice marketing service](/group-practice-marketing)."
     },
     {
       "type": "h2",

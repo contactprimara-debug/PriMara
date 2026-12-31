@@ -19,10 +19,10 @@ export const guidesPartEight: Guide[] = [
     metaDescription:
       "How a multi-therapist group practice builds referral volume and a steady flow of new clients without competing against its own clinicians. (561) 291-2681",
     answer:
-      "A group therapy practice markets differently than a solo therapist: instead of one personal brand, it needs a practice-level Google Business Profile plus individual clinician visibility, a website that routes each inquiry to the right specialty and availability, and a review and referral system that doesn't pit therapists against each other for the same leads. Getting the routing wrong is the most common reason group practices grow slower than their solo-therapist competitors.",
+      "A group therapy practice markets differently than a solo therapist: instead of one personal brand, it needs a practice-level Google Business Profile plus individual clinician visibility, a website that routes each inquiry to the right specialty and availability, and a review and referral system that doesn't pit therapists against each other for the same leads. When the routing is wrong, callers cannot tell whom to ask for and the front desk cannot answer quickly.",
     author: "Liam Costello",
     publishDate: "2026-09-29T09:00:00Z",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-31",
     readMinutes: 8,
     sections: [
       { type: "h2", text: "Group practices have a structural marketing problem solo therapists don't" },
@@ -39,7 +39,7 @@ export const guidesPartEight: Guide[] = [
       {
         type: "ul",
         items: [
-          "One practice-level Google Business Profile with the group's real address, hours, and a services list matching every specialty offered — not a separate GBP per therapist, which Google's guidelines treat as duplicate listings for one location.",
+          "One practice-level Google Business Profile with the group's real address, hours, and a services list matching every specialty offered — with a separate clinician profile only where Google's individual practitioner rules allow one, and never a second listing for the practice itself.",
           "Individual clinician bio pages with credentials, specialties, modality, insurance accepted, and a direct way to request that specific person — this is what turns a generic inquiry into a booked intake.",
           "A specialty landing page per real service line, each with its own title, its own FAQ, and links to the clinicians who provide it.",
           "An intake routing process — form or phone — that captures specialty need and insurance before assigning a clinician, so leads don't sit unassigned for days.",
@@ -57,20 +57,25 @@ export const guidesPartEight: Guide[] = [
       },
       {"type": "h2", "text": "How do you market a group therapy practice, in order?"},
       {"type": "ol", "items": ["List each clinician with specialties, age groups, insurance and current openings.", "Make one practice profile on Google with the services the team really offers.", "Build a page for each service line, linked to the clinicians who take new clients.", "Give the front desk one short set of questions that routes each inquiry to a person.", "Count inquiries and first sessions by service and clinician every month.", "Move attention toward the clinicians with open time."]},
+      {"type": "h2", "text": "Where therapy group referrals come from"},
+      {"type": "p", "text": "Search is only part of how to market your group practice. Primary care offices, pediatric and psychiatry practices, schools and past clients also send people, and each needs something different. Give a referring office one page that lists which clinicians are taking new clients, the ages and concerns they see, the plans they accept and one way to send a referral. Our guide to a [referral source page for a counseling practice](/guides/referral-source-page-for-a-counseling-practice-how-doctors-schools-and-clients-refer) shows the layout."},
+      {"type": "p", "text": "Keep that page current, because a referrer who reaches a full clinician twice tends to stop calling. Do not offer money, gifts or a share of fees for referrals: Florida's [patient brokering statute, section 817.505](https://www.flsenate.gov/Laws/Statutes/2026/817.505), prohibits paying to induce them."},
+      {"type": "p", "text": "This playbook is the do it yourself route. If the partners would rather have outside help keeping listings, office pages and call counts in order, see our [marketing for group practices](/group-practice-marketing)."},
       {"type": "h3", "text": "Marketing a therapy group is a different job"},
       {"type": "p", "text": "If you mean the groups themselves, such as a weekly anxiety or grief group, each one needs its own page that states who it is for in plain terms, when and where it meets, how to join and what happens first. Avoid promising results. A referral note to local primary care offices and a short notice to current clients, without pressure, are sensible places to start."},
       {"type": "ul", "items": ["Name the start date and whether people can join late.", "Say how screening works before someone attends.", "Explain privacy expectations among members in ordinary words.", "Take the page down or mark it full when the group closes to new members."]},
     ],
     faqs: [
-      { q: "Should each therapist in a group practice have their own Google Business Profile?", a: "No, not at the same address. Google's guidelines treat one physical location as one listing; separate profiles for each therapist at the same address violate that and risk suspension of all of them. Give the practice one strong profile and give each clinician a bio page on the website instead." },
-      { q: "How do we market therapists at different experience levels fairly?", a: "Route by specialty and availability, not seniority. A newer clinician with an open calendar and a real specialty in, say, teen anxiety should get equal visibility on that specialty page as a senior clinician who is already full. We review capacity monthly with every group practice client so promotion follows openings, not tenure." },
+      { q: "Should each therapist in a group practice have their own Google Business Profile?", a: "Not automatically. Google lets an individual practitioner, a public-facing professional with their own client base, have a separate profile when its conditions are met, but not extra listings for the practice itself at one location. Read the current rules first, and start with one strong practice profile and a bio page per clinician." },
+      { q: "How do we market therapists at different experience levels fairly?", a: "Route by specialty and availability, not seniority. A newer clinician with an open calendar and a real specialty in, say, teen anxiety should get equal visibility on that specialty page as a senior clinician who is already full. Review capacity monthly so promotion follows openings, not tenure." },
       { q: "Do we need a separate website for each service line, like couples counseling versus individual therapy?", a: "No — separate pages on one site, not separate sites. Splitting a small practice's authority across multiple domains dilutes rankings that would otherwise compound on one site. One domain, one page per specialty, internally linked, performs better than fragments competing with each other." },
       { q: "How should reviews work when clients see a specific therapist, not \"the practice\"?", a: "Ask for the review after the intake or a positive session, and route it to the practice's single Google Business Profile rather than a personal page — most clients are comfortable saying which specialty or general experience they had without naming the clinician if privacy is a concern. We never gate which reviews get asked for based on expected sentiment; every eligible client gets the same request." },
-      { q: "What's the biggest mistake group practices make marketing themselves?", a: "Building one generic \"meet our therapists\" page and stopping there. It forces every prospective client to read six or ten bios to guess who fits, and most give up and call a competitor with a clearer specialty page instead. Splitting that into real specialty pages is usually the single highest-leverage fix we make." },
+      { q: "What's the biggest mistake group practices make marketing themselves?", a: "Building one generic \"meet our therapists\" page and stopping there. It forces every prospective client to read six or ten bios to guess who fits, and most give up and call a competitor with a clearer specialty page instead. Splitting that into real specialty pages is usually a sensible first fix." },
       {"q": "How many people does a new therapy group need before we advertise it?", "a": "Set the minimum with your clinicians before promoting it, and say on the page what happens if it is not reached, such as a later start date. Running ads for a group with no confirmed start can leave people waiting, so collect interest first and publish a date once the clinician agrees."},
     ],
     citations: [
       { publisher: "Google Business Profile Help", label: "Guidelines for representing your business", href: "https://support.google.com/business/answer/3038177" },
+      { publisher: "The Florida Senate", label: "Section 817.505, patient brokering prohibited", href: "https://www.flsenate.gov/Laws/Statutes/2026/817.505" },
       { publisher: "Google Search Central", label: "SEO Starter Guide", href: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" },
     ],
     links: [
@@ -97,13 +102,13 @@ export const guidesPartEight: Guide[] = [
       "Direct primary care and concierge practices aren't selling a doctor visit, they're selling a membership and a relationship, so the marketing has to explain the model itself before it explains the practice — what the membership fee covers, what it doesn't (usually specialist care, labs, and hospitalization still route through insurance or separate cost), and why a patient would pay out of pocket for access most people assume insurance already provides.",
     author: "Gio LaRoche",
     publishDate: "2026-09-29T09:00:00Z",
-    dateModified: "2026-10-16",
+    dateModified: "2026-12-31",
     readMinutes: 8,
     sections: [
       { type: "h2", text: "The membership model has to be explained before the practice can be sold" },
       {
         type: "p",
-        text: "Most prospective patients researching a doctor have never encountered the direct primary care or concierge model and don't automatically understand why they'd pay a monthly or annual fee on top of, or instead of, insurance. A site that jumps straight into \"same-day appointments\" and \"unhurried visits\" without first explaining what the membership actually includes and costs loses visitors who are still trying to figure out if this is even a category of care they want. The first page a prospective patient lands on needs to do the explaining insurance-based competitors never have to do. Members of a direct primary care practice also ask about refills, so publish a plain [refill request page that stays on process](/guides/prescription-refill-request-page-for-a-primary-care-practice-without-clinical-advice). For visit types that repeat, [a follow-up visits page for ongoing care that avoids clinical claims](/guides/chronic-condition-follow-up-visits-page-for-a-primary-care-practice-without-clinical-claims) covers scheduling, refills and results in plain language.",
+        text: "Most prospective patients researching a doctor have never encountered the direct primary care or concierge model and don't automatically understand why they'd pay a monthly or annual fee on top of, or instead of, insurance. A site that jumps straight into \"same-day appointments\" and \"unhurried visits\" without first explaining what the membership actually includes and costs loses visitors who are still trying to figure out if this is even a category of care they want. The first page a prospective patient lands on needs to do the explaining insurance-based competitors never have to do. Members of a direct primary care practice also ask about refills, so publish a plain [refill request page that stays on process](/guides/prescription-refill-request-page-for-a-primary-care-practice-without-clinical-advice). For visit types that repeat, [a follow-up visits page for ongoing care that avoids clinical claims](/guides/chronic-condition-follow-up-visits-page-for-a-primary-care-practice-without-clinical-claims) covers scheduling, refills and results in plain language. If the practice runs on a flat membership with no insurance billing, our [direct primary care marketing](/specialties/direct-primary-care) page shows what we build for it. A practice that charges a retainer alongside insurance billing has a different message to get across, and [marketing for concierge medicine practices](/specialties/concierge-medicine) is written for it.",
       },
       { type: "h2", text: "What the membership page needs to cover, explicitly" },
       {

@@ -941,7 +941,7 @@ export const guidesPartTwentyOne: Guide[] = [
       "When a medical practice moves, change the address everywhere on the same day the new office opens: Google Business Profile, the website and its schema, insurance directories, the NPI record, Apple and Bing, health directories, reminders and signage. Keep the old address visible for a while, and re-check search results weekly until every listing agrees.",
     author: "Gio LaRoche",
     publishDate: "2026-10-14T12:00:00Z",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-31",
     readMinutes: 7,
     sections: [
       h2("A move quietly breaks your local search results"),
@@ -994,7 +994,7 @@ export const guidesPartTwentyOne: Guide[] = [
       h2("Assign an owner and a date to every line"),
       p("The checklist only works when each line has a name and a due date beside it. Give the website items to whoever manages the site, the directory items to the practice manager, and the insurer items to the credentialing contact. Put the list in a shared document that the whole team can see."),
       p("Hold a short check-in a week after the move and again at one month. Look for patients who went to the wrong address, calls that began with a question about the old office, and listings that still disagree. Those are the lines to chase next, and they tell you what to add to the checklist for the next time."),
-      p("Remember the small things that patients actually touch. Update the address on parking permits, building directories, delivery instructions for specimens or supplies, and the map link in every reminder, because a patient circling the wrong block is the experience that ends up in a review. The same care applies when ownership changes, as covered in [protecting your online presence when a practice changes hands or a provider retires](/guides/protecting-your-online-presence-when-a-medical-practice-changes-hands-or-a-provider-retires). A practice enrolled in Medicare also has a separate federal reporting step for the new address, which [the checklist for reporting a practice location change to the Medicare contractor within 30 days](/guides/reporting-a-practice-location-change-to-the-medicare-contractor-within-30-days-as-a-checklist-for-a-primary-care-practice) explains in plain words."),
+      p("Remember the small things that patients actually touch. Update the address on parking permits, building directories, delivery instructions for specimens or supplies, and the map link in every reminder, because a patient circling the wrong block is the experience that ends up in a review. The same care applies when ownership changes, as covered in [protecting your online presence when a practice changes hands or a provider retires](/guides/protecting-your-online-presence-when-a-medical-practice-changes-hands-or-a-provider-retires). A practice enrolled in Medicare also has a separate federal reporting step for the new address, which [the checklist for reporting a practice location change to the Medicare contractor within 30 days](/guides/reporting-a-practice-location-change-to-the-medicare-contractor-within-30-days-as-a-checklist-for-a-primary-care-practice) explains in plain words. When only one of several offices is moving, check how the other offices are shown too, which our [group practice marketing page](/group-practice-marketing) treats as part of keeping each location separate."),
     ],
     faqs: [
       {

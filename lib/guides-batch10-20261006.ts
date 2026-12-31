@@ -1896,7 +1896,7 @@ export const guidesPartThirteen: Guide[] = [
     "answer": "When a provider joins, add a bio page, update your team page, schema, Google profile, directories and insurance listings. When one leaves, do not delete the bio page: redirect or mark it, remove the provider from schema and listings, and ask the provider to update their own profiles. Do both within days, not months.",
     "author": "Gio LaRoche",
     "publishDate": "2026-10-06T09:00:00Z",
-    "dateModified": "2026-11-11",
+    "dateModified": "2026-12-31",
     "readMinutes": 6,
     "sections": [
       {
@@ -1968,7 +1968,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Reviews that mention the provider stay, and you cannot remove them for that reason. Reply to them without confirming anyone is a patient. Staff who notice an out-of-date provider listing can send it through a [website change request form](/guides/website-change-request-form-for-staff-at-a-medical-practice-so-edits-to-hours-providers-and-notices-reach-the-right-person) so it reaches one person instead of getting lost."
+        "text": "Reviews that mention the provider stay, and you cannot remove them for that reason. Reply to them without confirming anyone is a patient. Staff who notice an out-of-date provider listing can send it through a [website change request form](/guides/website-change-request-form-for-staff-at-a-medical-practice-so-edits-to-hours-providers-and-notices-reach-the-right-person) so it reaches one person instead of getting lost. When providers move between several offices, this routine is often shared with an outside team; our page on [marketing for multi-provider and multi-location practices](/group-practice-marketing) shows how listing changes and call counts are handled office by office."
       },
       {
         "type": "h2",

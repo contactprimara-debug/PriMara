@@ -129,7 +129,7 @@ export default function InternalMedicinePage() {
           <div style={{ marginTop: "40px", padding: "24px 28px", background: "var(--surface-2)", borderLeft: "3px solid var(--gold)" }}>
             <p style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9rem", color: "var(--ash)", lineHeight: 1.75, margin: "0 0 12px" }}>
               <strong style={{ color: "var(--chalk)" }}>Patients often search for a primary care or adult doctor, not an internist.</strong>{" "}
-              Independent internists whose pages and profile use both words are easier to find.
+              Independent internists whose pages and profile use both words are easier to find. Internists who have moved to a retainer can see our <Link prefetch={false} href="/specialties/concierge-medicine" style={{ color: "var(--gold)", textDecoration: "underline" }}>concierge medicine marketing page</Link>, and those on a flat membership without insurance billing can see <Link prefetch={false} href="/specialties/direct-primary-care" style={{ color: "var(--gold)", textDecoration: "underline" }}>direct primary care marketing</Link>.
             </p>
           </div>
         </div>

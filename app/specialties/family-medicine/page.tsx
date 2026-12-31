@@ -167,7 +167,8 @@ export default function FamilyMedicinePage() {
             <Link prefetch={false} href="/guides/getting-found-for-same-day-and-walk-in-visits-as-a-primary-care-practice" style={{ color: "var(--gold)", textDecoration: "underline" }}>getting found for same-day and walk-in visits</Link>{" "}
             shows how to word it. We do not promise rankings or patient counts, because results depend on your market, your
             reviews and how quickly your front desk answers. Our <Link prefetch={false} href="/primary-care" style={{ color: "var(--gold)", textDecoration: "underline" }}>primary care marketing page</Link>{" "}
-            explains the full approach.
+            explains the full approach.{" "}
+            A family doctor who sets a smaller panel behind a membership fee should also read about <Link prefetch={false} href="/specialties/concierge-medicine" style={{ color: "var(--gold)", textDecoration: "underline" }}>marketing a concierge practice</Link>.
           </p>
         </div>
       </section>

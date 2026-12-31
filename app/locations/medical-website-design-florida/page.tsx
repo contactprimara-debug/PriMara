@@ -64,8 +64,9 @@ const faqs = [
   { q: "Can the website connect to our online scheduler or patient portal?", a: "Usually, yes, by linking to the booking tool or portal your vendor provides. Patient information stays in that system, not in the website form, and we keep tracking tools off portal and intake pages." },
   {
     "q": "When is a redesign actually worth it?",
-    "a": "When your site fails Google's Mobile-Friendly test, loads in over three seconds on mobile, lacks HTTPS, has no clear new-patient action path, or was last updated more than three years ago — before Google's Core Web Vitals standards. If none of those apply, we'll tell you to keep what you have."
+    "a": "When your site is hard to read or tap on a phone, loads in over three seconds on mobile, lacks HTTPS, has no clear new-patient action path, or was last updated more than three years ago — before Google's Core Web Vitals standards. If none of those apply, we'll tell you to keep what you have."
   },
+  { q: "Does a Florida medical practice website have to meet WCAG?", a: "It depends on the practice. The HHS section 504 rule applies WCAG 2.1 AA to recipients of its federal financial assistance, with compliance dates of May 11, 2027 for those with 15 or more employees and May 10, 2028 for smaller ones. Ask your attorney whether you are covered." },
   {
     "q": "Does the new site come with SEO?",
     "a": "The foundation does — every build includes title tags, meta descriptions, canonical URLs, structured data, and sitemap submission so search engines index it accurately from day one. Ongoing SEO campaigns and content are a separate service that the new site makes far more effective."
@@ -199,6 +200,13 @@ export default function MedicalWebsiteDesignFloridaPage() {
               <li>A link to the online scheduler or patient portal your office already uses.</li>
               <li>Accessibility work to WCAG 2.1 AA, structured data and a sitemap.</li>
             </ul>
+            <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>Florida web design for medical practices: the accessibility date</h3>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Ask any designer which accessibility standard the site is built to. Practices that receive federal financial assistance from the Department of Health and Human Services are covered by its section 504 web accessibility rule, which uses WCAG 2.1 AA. A <a href="https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web" target="_blank" rel="noopener" style={{ color: "var(--gold)" }}>May 2026 interim final rule</a> moved the compliance date to May 11, 2027 for those with 15 or more employees and May 10, 2028 for smaller ones.
+            </p>
+            <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
+              Whether your practice is covered is a question for your attorney. Either way, building to the standard now costs less than rebuilding later, and it helps patients who use a screen reader, a keyboard or large text.
+            </p>
             <h3 style={{ fontFamily: "var(--font-display), Georgia, serif", fontSize: "1.375rem", fontWeight: 400, color: "var(--chalk)", margin: "0 0 12px" }}>Redesigning without losing search traffic</h3>
             <p style={{ fontSize: "1rem", color: "var(--ash)", lineHeight: 1.8, marginBottom: "20px" }}>
               Before a redesign goes live, every old address is matched to its new one with a permanent redirect. Google says <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" rel="noopener noreferrer" style={{ color: "var(--gold)" }}>permanent redirects do not lose PageRank</a>, and also to expect temporary ranking movement while it recrawls a site whose addresses changed.

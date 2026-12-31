@@ -268,7 +268,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Your own pace is easy to measure. Open your reviews, sort them by newest and count how many arrived in each of the last three months. That monthly figure, not a number borrowed from another town, is the one to improve.",
+        text: "Your own pace is easy to measure. Open your reviews, sort them by newest and count how many arrived in each of the last three months. That monthly figure, not a number borrowed from another town, is the one to improve. If nobody in the office has time to run the requests and replies, [physician reputation management](/services/online-reputation-management) covers that work.",
       },
       {
         type: "h2",

@@ -16,7 +16,7 @@ export const guidesPartEighteen: Guide[] = [
     "answer": "You may politely tell a patient that the problem is resolved and that they are welcome to update their review if they feel it is accurate. You may not offer anything in return, pressure them, or demand removal. Reply publicly first, follow up privately, ask once, and leave the choice to the patient.",
     "author": "Liam Costello",
     "publishDate": "2026-10-12T09:00:00Z",
-    "dateModified": "2026-10-15",
+    "dateModified": "2026-12-31",
     "readMinutes": 7,
     "sections": [
       {
@@ -140,7 +140,7 @@ export const guidesPartEighteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "The healthiest answer to one bad review is a steady flow of honest new ones from satisfied patients. Ask every patient the same way, and never screen out the unhappy ones first. Our guide on [getting more patient reviews without review gating](/guides/getting-more-patient-reviews-without-review-gating) explains how to do that within Google's rules."
+        "text": "The healthiest answer to one bad review is a steady flow of honest new ones from satisfied patients. Ask every patient the same way, and never screen out the unhappy ones first. Our guide on [getting more patient reviews without review gating](/guides/getting-more-patient-reviews-without-review-gating) explains how to do that within Google's rules. Practices that want the replies and the request process handled for them can look at [online reputation management for doctors](/services/online-reputation-management)."
       }
     ],
     "faqs": [

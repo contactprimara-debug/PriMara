@@ -1142,7 +1142,7 @@ export const guidesPartSixteen: Guide[] = [
     "answer": "When a practice is sold or a provider retires, the online assets are what patients use to find the practice. Before the date, list every account, make sure the right people own them, plan how patients will be told, and keep the profile, website and phone number working so the transition does not look like a closure.",
     "author": "Liam Costello",
     "publishDate": "2026-10-09T09:00:00Z",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-31",
     "readMinutes": 8,
     "sections": [
       {
@@ -1240,7 +1240,7 @@ export const guidesPartSixteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Reviews stay with the profile, so do not ask patients to rewrite them or start over. Respond to questions the same way as always, and follow the guidance in [how to respond to a negative patient review](/guides/how-to-respond-to-a-negative-patient-review) if the change causes frustration."
+        "text": "Reviews stay with the profile, so do not ask patients to rewrite them or start over. Respond to questions the same way as always, and follow the guidance in [how to respond to a negative patient review](/guides/how-to-respond-to-a-negative-patient-review) if the change causes frustration. New owners who inherit a thin or confusing review record may want help with [medical reputation management](/services/online-reputation-management) during the first months."
       },
       {
         "type": "h2",

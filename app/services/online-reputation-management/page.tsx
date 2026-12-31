@@ -73,6 +73,8 @@ const faqs = [
   { q: "Can a bad or fake review be removed?", a: "Sometimes. We can report a review that breaks Google’s policies, such as spam, a conflict of interest or someone’s private information. Google decides, and says evaluation typically takes several days. An honest review you disagree with usually stays, so we answer it instead. We never pay for removal." },
   { q: "How fast can a low star rating improve?", a: "No rating or timeline can be promised, because it depends on how many reviews you already have and what patients write. A steady, fair request process adds recent reviews, and each month you see the rating and the new review count so you can judge the change yourself." },
   { q: "Is practice reputation management different from doctor reputation management?", a: "They overlap. The office usually has the Google Business Profile, while each physician may also have profiles on Healthgrades, Zocdoc or WebMD. We check both, so a provider who joined or left, or an old address, does not send patients the wrong way." },
+  { q: "What is medical reputation management?", a: "It is reputation management applied to a healthcare practice: the same work of reviews, listings and bios, done under privacy rules that other businesses do not face. A restaurant can discuss a visit in its reply. A medical practice should not confirm that there was one." },
+  { q: "Can a practice offer something in return for a review?", a: "No. Google's review policy does not allow payment, discounts, free services or gifts in exchange for posting, changing or removing a review. The FTC rule also bars incentives that depend on the review saying something positive or negative." },
 ];
 
 
@@ -227,6 +229,21 @@ export default function ReputationPage() {
           </h2>
           <p className="leading-relaxed mb-12" style={{ color: "var(--ash)" }}>
             We do not screen out unhappy patients, offer anything for a review, write reviews or promise to remove one. <a href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener noreferrer" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>Google&rsquo;s review policy</a> bars incentives and selectively asking for positive reviews, and reviews gathered that way can be removed.
+          </p>
+          <h2
+            className="font-serif font-bold mb-4"
+            style={{ fontFamily: "var(--font-fraunces)", fontSize: "1.5rem", color: "var(--color-text)" }}
+          >
+            Online reputation management for doctors: what the rules say
+          </h2>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--ash)" }}>
+            Two sets of rules shape medical reputation management. The first is federal: the <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465" rel="noopener noreferrer" className="underline" style={{ color: "var(--gold)", textUnderlineOffset: "3px" }}>FTC rule on consumer reviews and testimonials</a> bars incentives that depend on a review being positive or negative, requires clear disclosure on reviews written by a business&rsquo;s own officers or managers, and bars using groundless legal threats or intimidation to suppress a review.
+          </p>
+          <p className="leading-relaxed mb-4" style={{ color: "var(--ash)" }}>
+            The second is Google&rsquo;s own policy, which is stricter on one point that front desks often miss: a practice should not require or pressure people to write a review while they are still on the premises. A card with a link to use later is a safer habit than standing beside someone while they type.
+          </p>
+          <p className="leading-relaxed mb-12" style={{ color: "var(--ash)" }}>
+            Patient privacy sits on top of both. A reply should not confirm that the reviewer was ever seen, even when the review says so itself.
           </p>
           <h2
             className="font-serif font-bold mb-4"
