@@ -74,7 +74,6 @@ const faqs = [
   { q: "How fast can a low star rating improve?", a: "No rating or timeline can be promised, because it depends on how many reviews you already have and what patients write. A steady, fair request process adds recent reviews, and each month you see the rating and the new review count so you can judge the change yourself." },
   { q: "Is practice reputation management different from doctor reputation management?", a: "They overlap. The office usually has the Google Business Profile, while each physician may also have profiles on Healthgrades, Zocdoc or WebMD. We check both, so a provider who joined or left, or an old address, does not send patients the wrong way." },
   { q: "What is medical reputation management?", a: "It is reputation management applied to a healthcare practice: the same work of reviews, listings and bios, done under privacy rules that other businesses do not face. A restaurant can discuss a visit in its reply. A medical practice should not confirm that there was one." },
-  { q: "Can a practice offer something in return for a review?", a: "No. Google's review policy does not allow payment, discounts, free services or gifts in exchange for posting, changing or removing a review. The FTC rule also bars incentives that depend on the review saying something positive or negative." },
 ];
 
 

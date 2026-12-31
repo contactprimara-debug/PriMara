@@ -66,7 +66,6 @@ const faqs = [
     "q": "When is a redesign actually worth it?",
     "a": "When your site is hard to read or tap on a phone, loads in over three seconds on mobile, lacks HTTPS, has no clear new-patient action path, or was last updated more than three years ago — before Google's Core Web Vitals standards. If none of those apply, we'll tell you to keep what you have."
   },
-  { q: "Does a Florida medical practice website have to meet WCAG?", a: "It depends on the practice. The HHS section 504 rule applies WCAG 2.1 AA to recipients of its federal financial assistance, with compliance dates of May 11, 2027 for those with 15 or more employees and May 10, 2028 for smaller ones. Ask your attorney whether you are covered." },
   {
     "q": "Does the new site come with SEO?",
     "a": "The foundation does — every build includes title tags, meta descriptions, canonical URLs, structured data, and sitemap submission so search engines index it accurately from day one. Ongoing SEO campaigns and content are a separate service that the new site makes far more effective."
