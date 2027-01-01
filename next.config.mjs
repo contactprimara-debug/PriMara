@@ -18,6 +18,8 @@ const nicheRedirects = JSON.parse(
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // One year value for both the prebuilt HTML and the browser bundle (see Footer.tsx).
+  env: { NEXT_PUBLIC_BUILD_YEAR: String(new Date().getFullYear()) },
 
   async redirects() {
     return [

@@ -74,7 +74,9 @@ export default function Footer({
 }: {
   cities?: { city: string; slug: string; region: string; vertical?: string }[];
 }) {
-  const year = new Date().getFullYear();
+  // Set at build time (next.config env). A client-side new Date() here differed from the
+  // prebuilt HTML on 2027-01-01 and threw React #418 on every page.
+  const year = process.env.NEXT_PUBLIC_BUILD_YEAR;
   const pathname = usePathname();
 
   // Standalone landing pages ship their own minimal footer — no sitewide nav.
