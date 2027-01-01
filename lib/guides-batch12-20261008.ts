@@ -1294,7 +1294,7 @@ export const guidesPartFifteen: Guide[] = [
   "answer": "In your Business Profile, open the booking or appointment link setting, add the web address where patients can book, save it, and then test it on a phone. Link to a page that works without extra steps and does not collect health details. If you use a booking provider, Google may connect through it instead.",
   "author": "Gio LaRoche",
   "publishDate": "2026-10-08T09:00:00Z",
-  "dateModified": "2026-11-06",
+  "dateModified": "2027-01-01",
   "readMinutes": 6,
   "sections": [
     {
@@ -2170,7 +2170,7 @@ export const guidesPartFifteen: Guide[] = [
   "answer": "Post short, factual updates that help a patient decide: a new service, changed hours, a seasonal reminder, a new provider, or an answer to a common question. Add a real photo, keep the first line clear, link to a relevant page, and never include patient information, outcome claims or promotional offers that break Google's content policy.",
   "author": "Gio LaRoche",
   "publishDate": "2026-10-08T09:00:00Z",
-  "dateModified": "2026-11-04",
+  "dateModified": "2027-01-01",
   "readMinutes": 6,
   "sections": [
     {

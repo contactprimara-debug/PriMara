@@ -430,7 +430,7 @@ export const guidesPartTwentyFour: Guide[] = [
       "Provider headshots and team photos should be recent, consistent in style, taken with each person's agreement, compressed for fast loading and given plain alt text with the person's name and role. Check the background for patient information, and replace photos when a person leaves or looks noticeably different.",
     author: "Gio LaRoche",
     publishDate: "2026-10-19T10:00:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2027-01-01",
     readMinutes: 6,
     sections: [
       h2("Why a headshot matters more than most pages admit"),

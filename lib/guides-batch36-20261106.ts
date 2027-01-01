@@ -167,7 +167,7 @@ export const guidesPartThirtyNine: Guide[] = [
       "A photo or video release is a signed, separate form in which a patient says what image may be used, where, for how long and how to take it back. Do not tuck it into intake paperwork, never make care depend on it, and have your attorney review the final wording before use.",
     author: "Liam Costello",
     publishDate: "2026-11-06T09:20:00Z",
-    dateModified: "2026-11-06",
+    dateModified: "2027-01-01",
     readMinutes: 5,
     sections: [
       h2("Most practices do not need patient photos at all"),

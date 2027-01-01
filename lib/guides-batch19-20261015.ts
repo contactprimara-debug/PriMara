@@ -886,7 +886,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "Track the click that opens the booking tool and, where the vendor allows it, the confirmation step, using events that carry no names or visit reasons. Many hosted schedulers limit what you can install, so check the vendor's documentation, keep a clean record of where bookings come from and never pass health details into analytics.",
     author: "Liam Costello",
     publishDate: "2026-10-15T11:40:00Z",
-    dateModified: "2026-12-29",
+    dateModified: "2027-01-01",
     readMinutes: 6,
     sections: [
       h2("The gap between a click and a booking"),
@@ -1069,7 +1069,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "A states-served page lists each clinician, the state or states where they hold a license, how to verify it, and a plain rule that clients must be physically located in a licensed state during a session. Use only what the licensing record shows, and do not describe interstate compacts as available until the clinician is actually authorized under them.",
     author: "Liam Costello",
     publishDate: "2026-10-15T12:20:00Z",
-    dateModified: "2026-10-28",
+    dateModified: "2027-01-01",
     readMinutes: 6,
     sections: [
       h2("Where the client sits matters more than where you sit"),
@@ -1461,7 +1461,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       "If Google shows your open practice as permanently closed, sign in to the profile as an owner and look for the option to mark it open again, check for a duplicate or old listing at the same address, and contact Google Business Profile support with proof if the option is missing. Then find out what triggered the change, so it does not recur.",
     author: "Liam Costello",
     publishDate: "2026-10-15T13:40:00Z",
-    dateModified: "2026-10-15",
+    dateModified: "2027-01-01",
     readMinutes: 6,
     sections: [
       h2("A closed label costs calls immediately"),

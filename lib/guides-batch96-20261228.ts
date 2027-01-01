@@ -305,7 +305,7 @@ export const guidesPartFiftyNine: Guide[] = [
     metaTitle: "Add Or Remove Google Business Profile Managers",
     metaDescription: "Invite a staff member or agency to your practice listing, change a role, remove someone who left and handle the seven-day wait for new users.",
     answer: "Open your Business Profile, go to the settings menu and choose People and access. Select Add, enter the person's email, pick Owner or Manager and send the invite. Remove someone from the same screen. Only owners can add, remove or change other users, and new users must wait 7 days before some features work.",
-    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 4,
+    author: AUTHOR, publishDate: PUB, dateModified: "2027-01-01", readMinutes: 4,
     sections: [
       h2("Before you start"),
       p("Each person needs their own Google Account, so nobody has to share a password. Check which account you are signed in with, because a personal address and a work address can see different profiles. You need owner access to manage other people. A manager can remove only themselves."),

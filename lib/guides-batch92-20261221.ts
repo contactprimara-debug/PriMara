@@ -101,7 +101,7 @@ export const guidesPartForty55: Guide[] = [
       "The practice should own its Google Business Profile, with a Google account the practice controls as primary owner. An agency should be added as a manager under its own sign-in, never the other way round. Check the list of owners today, because owners can remove everyone else and managers cannot.",
     author: AUTHOR,
     publishDate: PUB,
-    dateModified: MOD,
+    dateModified: "2027-01-01",
     readMinutes: 6,
     sections: [
       h2("Why the owner matters more than the manager"),

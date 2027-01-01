@@ -900,7 +900,7 @@ export const guidesPartTwentyEight: Guide[] = [
       "An office tour page shows a new patient what the visit will look like: the entrance, parking, waiting room, check-in desk and exam area, in real photos with plain captions. Use no patients in the pictures, add descriptive alt text, and match the images to your Google profile.",
     author: "Gio LaRoche",
     publishDate: "2026-10-23T09:00:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2027-01-01",
     readMinutes: 6,
     sections: [
       h2("What a tour page does for a new patient"),
@@ -1194,7 +1194,7 @@ export const guidesPartTwentyEight: Guide[] = [
       "A clinician matching page tells new clients how the practice pairs them with a therapist: a short intake call about preferences and availability, a recommendation, and an easy way to switch if it is not a fit. It needs no quiz, no clinical language and no promise of results.",
     author: "Gio LaRoche",
     publishDate: "2026-10-23T09:00:00Z",
-    dateModified: "2026-11-03",
+    dateModified: "2027-01-01",
     readMinutes: 6,
     sections: [
       h2("The problem with a wall of bios"),

@@ -85,7 +85,7 @@ export const guidesPartForty2: Guide[] = [
       "On day one, give a new office manager a one-page map of where the website, Google Business Profile, Search Console, analytics, domain and form inbox live, who holds the owner role on each, what to check weekly, and who to call when something breaks. Give them their own login on each tool, never a shared password.",
     author: "Gio LaRoche",
     publishDate: "2026-11-09T19:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2027-01-01",
     readMinutes: 5,
     sections: [
       h2("Give the new hire a map, not a password"),

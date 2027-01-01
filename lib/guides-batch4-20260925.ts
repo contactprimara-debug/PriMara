@@ -22,7 +22,7 @@ export const guidesPartSeven: Guide[] = [
       "Before a medical practice website launches, confirm five things: every page has a unique title and meta description, the old site's URLs 301-redirect to the new ones, Google Business Profile and the site's NAP (name, address, phone) match exactly, tel: links and the contact form fire tracking events, and an XML sitemap is submitted in Search Console. Skipping the redirect step is what causes practices to lose rankings they already had.",
     author: "Gio LaRoche",
     publishDate: "2026-09-25T09:00:00Z",
-    dateModified: "2026-11-11",
+    dateModified: "2027-01-01",
     readMinutes: 8,
     sections: [
       { type: "h2", text: "Launch day is where most practices lose rankings, not gain them" },
@@ -122,7 +122,7 @@ export const guidesPartSeven: Guide[] = [
       "A healthy Google Business Profile needs monthly attention: reply to every new review within 48 hours, post at least twice a week with a real photo attached (never text-only), check and correct hours around holidays, answer any pending Q&A questions, and review the Insights tab for calls, direction requests, and website clicks month over month. A listing that only gets touched once a quarter falls behind competitors who post weekly.",
     author: "Liam Costello",
     publishDate: "2026-09-25T09:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2027-01-01",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "A Google Business Profile is not \"set it and forget it\"" },

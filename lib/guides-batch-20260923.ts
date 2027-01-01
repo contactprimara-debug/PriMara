@@ -19,7 +19,7 @@ export const guidesPartFour: Guide[] = [
       "There is no single price. Each click is set by an auction that depends on your search terms, area, competitors and ad quality, and you choose the daily budget. Find your own estimate in Keyword Planner, then judge it by cost per booked patient from your ad reports and front desk log.",
     author: "Gio LaRoche",
     publishDate: "2026-09-23T09:00:00Z",
-    dateModified: "2026-12-29",
+    dateModified: "2027-01-01",
     readMinutes: 7,
     sections: [
       {

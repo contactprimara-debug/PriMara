@@ -302,7 +302,7 @@ export const guidesPartFiftyEight: Guide[] = [
     metaTitle: "Google Profile Edit Pending Or Not Approved?",
     metaDescription: "What accepted, pending and not approved mean, how long review takes, and what a practice can check before editing again or appealing. (561) 291-2681",
     answer: "Google reviews every edit before showing it. Accepted means it is live, pending means review is still running, and not approved means Google could not confirm it. Review usually takes about ten minutes but can take up to thirty days. Check the change against the rules before editing again.",
-    author: AUTHOR, publishDate: PUB, dateModified: MOD, readMinutes: 5,
+    author: AUTHOR, publishDate: PUB, dateModified: "2027-01-01", readMinutes: 5,
     sections: [
       h2("Three statuses, three responses"),
       table(["Status", "What to do"],

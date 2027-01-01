@@ -1044,7 +1044,7 @@ export const guidesPartTwentyOne: Guide[] = [
       "Announce a closure in three places on the same day: the Google Business Profile special hours, a short banner on the website, and the phone greeting. Use identical dates and wording, say what to do in an emergency, and remove the notice the day you reopen so patients are never misled.",
     author: "Liam Costello",
     publishDate: "2026-10-14T12:20:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2027-01-01",
     readMinutes: 6,
     sections: [
       h2("A closed door with no explanation costs you patients"),

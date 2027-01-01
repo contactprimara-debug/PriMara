@@ -685,7 +685,7 @@ export const guidesPartThirtySeven: Guide[] = [
       "A counseling practice can post about openings, hours, new clinicians, what a first session is like, insurance updates, telehealth, groups, workshops, community resources and holiday closures. Keep posts short, factual and free of client stories, diagnoses or outcome promises, and add a real photo.",
     author: "Gio LaRoche",
     publishDate: "2026-11-04T15:00:00Z",
-    dateModified: "2026-11-16",
+    dateModified: "2027-01-01",
     readMinutes: 5,
     sections: [
       h2("What a post is for"),

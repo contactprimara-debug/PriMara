@@ -964,7 +964,7 @@ export const guidesPartThirtyThree: Guide[] = [
       "A new counseling practice can show its opening date on its Google Business Profile once the listing is verified, and publish a coming soon page that states the opening date, the address, how to join a contact list and what is not yet available. Never accept clients, advertise services or list credentials before licensure is in place.",
     author: "Gio LaRoche",
     publishDate: "2026-10-29T15:00:00Z",
-    dateModified: "2026-11-02",
+    dateModified: "2027-01-01",
     readMinutes: 5,
     sections: [
       h2("The weeks before the first session"),

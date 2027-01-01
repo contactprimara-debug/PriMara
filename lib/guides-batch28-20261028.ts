@@ -215,7 +215,7 @@ export const guidesPartThirtyOne: Guide[] = [
       "A telehealth only counseling practice can use a Google Business Profile as a service area business: hide the home address, list the areas where clients are located during sessions, and describe video sessions in plain words. Google's guidelines decide eligibility, so read them before you apply.",
     author: "Gio LaRoche",
     publishDate: "2026-10-28T09:00:00Z",
-    dateModified: "2026-10-28",
+    dateModified: "2027-01-01",
     readMinutes: 6,
     sections: [
       h2("The problem with a profile and no office"),

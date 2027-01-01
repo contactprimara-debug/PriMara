@@ -22,7 +22,7 @@ export const guidesPartEight: Guide[] = [
       "A group therapy practice markets differently than a solo therapist: instead of one personal brand, it needs a practice-level Google Business Profile plus individual clinician visibility, a website that routes each inquiry to the right specialty and availability, and a review and referral system that doesn't pit therapists against each other for the same leads. When the routing is wrong, callers cannot tell whom to ask for and the front desk cannot answer quickly.",
     author: "Liam Costello",
     publishDate: "2026-09-29T09:00:00Z",
-    dateModified: "2026-12-31",
+    dateModified: "2027-01-01",
     readMinutes: 8,
     sections: [
       { type: "h2", text: "Group practices have a structural marketing problem solo therapists don't" },
@@ -255,7 +255,7 @@ export const guidesPartEight: Guide[] = [
       "Telehealth marketing loses the local-pack advantage a physical office gets from Google Business Profile, so it has to work harder on the website itself: state-by-state licensing clarity, what conditions are and aren't appropriate for a virtual visit, real scheduling and insurance detail, and HIPAA-safe tracking on every page — since a telehealth site is often the entire patient acquisition funnel with no office visit to fall back on.",
     author: "Liam Costello",
     publishDate: "2026-09-29T09:00:00Z",
-    dateModified: "2026-10-23",
+    dateModified: "2027-01-01",
     readMinutes: 8,
     sections: [
       { type: "h2", text: "No physical office changes the whole strategy" },
@@ -479,7 +479,7 @@ export const guidesPartEight: Guide[] = [
       "Anyone can suggest an edit to a Google Business Profile — a change to hours, address, or category — and some suggestions apply automatically before the owner even reviews them, so a practice needs to check its listing's edit history regularly, not just when something looks wrong; the fix for an incorrect suggested edit is to review and revert it in the Business Profile dashboard, not to ignore it and assume Google will catch the error on its own.",
     author: "Gio LaRoche",
     publishDate: "2026-09-29T09:00:00Z",
-    dateModified: "2026-12-30",
+    dateModified: "2027-01-01",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "Suggested edits are more common — and more consequential — than most practices realize" },
@@ -870,7 +870,7 @@ export const guidesPartEight: Guide[] = [
       "A Google Business Profile needs a real exterior photo so patients can identify the building, a real interior/waiting room photo, real team or provider photos, and a logo and cover photo — all real, none stock — uploaded on an ongoing basis rather than once at setup, since Google's own data shows listings with more recent, regularly added photos get more search and Maps views than listings with a static photo set from years ago.",
     author: "Liam Costello",
     publishDate: "2026-09-29T09:00:00Z",
-    dateModified: "2026-11-10",
+    dateModified: "2027-01-01",
     readMinutes: 7,
     sections: [
       { type: "h2", text: "Photos are a trust signal before a patient ever calls" },

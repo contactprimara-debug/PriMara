@@ -151,7 +151,7 @@ export const guidesPartFiftySeven: Guide[] = [
     metaTitle: "Ads Clicks But No Calls? Practice Checklist",
     metaDescription: "Your practice pays for Google Ads clicks but the phone stays quiet. Check call tracking, search terms, ad hours and the landing page. (561) 291-2681",
     answer: "Work in order. Confirm calls are being counted at all, then read the searches that triggered your ads, check that ads run while someone can answer, and open the landing page on a phone. A tap on a number is not the same as a completed call, so compare with the front desk.",
-    author: AUTHOR, publishDate: PUB, dateModified: "2026-12-29", readMinutes: 5,
+    author: AUTHOR, publishDate: PUB, dateModified: "2027-01-01", readMinutes: 5,
     sections: [
       h2("Is the call being counted?"),
       p("Before blaming the ad, check the measuring stick. Google says a call from an ad counts as a conversion only if it lasts at least the minimum length set in the account, and that the default is sixty seconds. A practice whose callers book in forty seconds would see calls that never appear as conversions. Also check [which conversion actions are primary and which are secondary](/guides/google-ads-primary-vs-secondary-conversions-practice) before reading the totals."),
@@ -201,7 +201,7 @@ export const guidesPartFiftySeven: Guide[] = [
     metaTitle: "What Happens To Calls When You Pause Google Ads",
     metaDescription: "Pausing Google Ads stops the ad calls, not your Google profile or your website. Plan the gap and keep your tracking clean first. (561) 291-2681",
     answer: "Calls that came from the ads stop, because paused campaigns do not show and do not charge. Calls from your Google profile, organic results, referrals and repeat patients continue. Google says advertising has no effect on your site's presence in its search results. Measure before pausing so you can see the gap.",
-    author: AUTHOR, publishDate: PUB, dateModified: "2026-12-29", readMinutes: 5,
+    author: AUTHOR, publishDate: PUB, dateModified: "2027-01-01", readMinutes: 5,
     sections: [
       h2("What stops and what stays"),
       table(["Source of calls", "When ads are paused"],

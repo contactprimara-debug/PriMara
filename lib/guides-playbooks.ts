@@ -471,7 +471,7 @@ export const guidesPartTwo: Guide[] = [
       "In the first ninety days a new practice should claim and verify its Google Business Profile, secure a domain and a site with one page per service, set up call and form tracking, start asking every patient for a review, and make direct contact with the referring practices nearby. Profile first, site second, ads last.",
     author: "Liam Costello",
     publishDate: "2026-09-21T09:00:00Z",
-    dateModified: "2026-11-09",
+    dateModified: "2027-01-01",
     readMinutes: 7,
     howTo: {
       name: "New medical practice marketing checklist for the first 90 days",
