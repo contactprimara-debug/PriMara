@@ -123,7 +123,7 @@ export const guidesPartForty55: Guide[] = [
         "Look for the primary owner. If it is an agency email, a former employee or a personal address of someone who has left, that is the thing to fix first."
       ),
       p(
-        "If you cannot see the list at all, you probably are not an owner or manager. That is a finding, not a failure. It tells you the next step is to ask whoever set the profile up to add you."
+        "If you cannot see the list at all, you probably are not an owner or manager. That is a finding, not a failure. It tells you the next step is to ask whoever set the profile up to add you. When nobody at the practice can add you, [request ownership of the profile](/guides/request-ownership-of-a-practice-google-business-profile) and let the current holder answer."
       ),
       h2("What to ask an agency before you sign"),
       ul(

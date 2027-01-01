@@ -936,7 +936,7 @@ export const guidesPartTwentyEight: Guide[] = [
       ),
       h3("Use the same photos in other places"),
       p(
-        "Upload a few of the same images to the Google Business Profile, following Google's [photo and video guidelines](https://support.google.com/business/answer/6103862), so patients see the same entrance and waiting room on Maps that they see on the website. Keep the number of images modest, and replace them when the office changes."
+        "Upload a few of the same images to the Google Business Profile, following Google's [photo and video guidelines](https://support.google.com/business/answer/6103862), so patients see the same entrance and waiting room on Maps that they see on the website. Keep the number of images modest, and replace them when the office changes. A brief walk-through clip works too, and our guide to [profile videos](/guides/add-videos-to-a-practice-google-business-profile) gives the size limits."
       ),
       p(
         "Add a short written walk-through under the photos for patients who cannot see them or who use screen readers. Three or four sentences that describe the route from the parking lot to the reception desk are enough."
@@ -1243,7 +1243,7 @@ export const guidesPartTwentyEight: Guide[] = [
         "Track two simple numbers without recording anything about a client's care: how many first calls turn into booked first sessions, and how many clients ask to switch clinicians in the first month. If few calls convert, the page or the callback is too slow. If many ask to switch, revise the questions staff ask on the call. Log how long each inquiry waits before it is matched, using the simple method in [a response time target and inquiry log for a counseling practice](/guides/response-time-target-and-inquiry-log-for-a-counseling-practice)."
       ),
       p(
-        "Keep the numbers in the practice's own system and review them every quarter with the people who answer the phone. They know which questions help."
+        "Keep the numbers in the practice's own system and review them every quarter with the people who answer the phone. They know which questions help. If your group also offers medication care, see how we approach [marketing for a psychiatry practice](/psychiatrist-marketing)."
       ),
     ],
     faqs: [

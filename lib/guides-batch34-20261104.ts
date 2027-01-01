@@ -718,7 +718,7 @@ export const guidesPartThirtySeven: Guide[] = [
       ),
       h2("Format that works"),
       p(
-        "Keep the text to a few short sentences, lead with the useful fact, and include one clear action such as call or learn more. Add a real photo of the office, the waiting area or the team, because posts with a picture are more likely to be read. Our guide on [what to post on a Google Business Profile](/guides/what-to-post-on-google-business-profile-for-a-medical-practice) covers the general mechanics, including the offer and update post types."
+        "Keep the text to a few short sentences, lead with the useful fact, and include one clear action such as call or learn more. Add a real photo of the office, the waiting area or the team, because posts with a picture are more likely to be read. Our guide on [what to post on a Google Business Profile](/guides/what-to-post-on-google-business-profile-for-a-medical-practice) covers the general mechanics, including the offer and update post types. If Google holds one back, the [status and rejection checklist](/guides/google-business-profile-post-not-approved-practice) shows what to change."
       ),
       h3("Posting rhythm"),
       p(

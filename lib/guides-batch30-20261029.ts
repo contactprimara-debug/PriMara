@@ -1006,7 +1006,7 @@ export const guidesPartThirtyThree: Guide[] = [
         "On the opening day, publish the full home page and the first-session page, remove the coming soon notice and request your first reviews only from people who were actually seen. Reviews cannot be collected before then, so do not ask friends or family to post them."
       ),
       p(
-        "The rest of the opening period is laid out in [the first 90 days of marketing for a new therapy practice](/guides/first-90-days-of-marketing-for-a-new-therapy-practice), from the profile to the first review requests."
+        "The rest of the opening period is laid out in [the first 90 days of marketing for a new therapy practice](/guides/first-90-days-of-marketing-for-a-new-therapy-practice), from the profile to the first review requests. For help getting the first callers, read about [new practice marketing](/new-medical-practice-marketing)."
       ),
     ],
     faqs: [

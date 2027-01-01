@@ -894,7 +894,7 @@ export const guidesPartTwentyTwo: Guide[] = [
         "Most practices use a third-party scheduling tool, either embedded in a page or opened on the vendor's own domain. That is convenient for scheduling and awkward for analytics, because the part that matters, the confirmed appointment, happens somewhere your tracking code may not reach."
       ),
       p(
-        "Without a plan, reports show visits to the booking page and nothing about whether anyone booked. Marketing decisions then rest on guesses. The goal is a trustworthy count of booking starts and, where possible, completions, with no personal details attached. A [funnel exploration from landing page to form request on a primary care practice website](/guides/google-analytics-funnel-exploration-from-landing-page-to-form-request-for-a-primary-care-practice-website) shows drop-off step by step for forms, and the same idea carries over to booking starts. A booking vendor can also appear in your source table as if it sent new visitors, and [the guide to unwanted referrals](/guides/spotting-unwanted-referrals-in-google-analytics-when-a-patient-portal-or-booking-page-on-another-domain-splits-visits-at-a-counseling-practice) shows how to list that domain so it does not."
+        "Without a plan, reports show visits to the booking page and nothing about whether anyone booked. Marketing decisions then rest on guesses. The goal is a trustworthy count of booking starts and, where possible, completions, with no personal details attached. A [funnel exploration from landing page to form request on a primary care practice website](/guides/google-analytics-funnel-exploration-from-landing-page-to-form-request-for-a-primary-care-practice-website) shows drop-off step by step for forms, and the same idea carries over to booking starts. A booking vendor can also appear in your source table as if it sent new visitors, and [the guide to unwanted referrals](/guides/spotting-unwanted-referrals-in-google-analytics-when-a-patient-portal-or-booking-page-on-another-domain-splits-visits-at-a-counseling-practice) shows how to list that domain so it does not. A scheduler can also place its own button on your listing, which you can [turn off on Google](/guides/remove-third-party-booking-link-google-profile-practice) if it confuses the count."
       ),
       h2("Three setups, and what you can measure"),
       table(
@@ -1092,7 +1092,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       ),
       h2("What about interstate compacts?"),
       p(
-        "Several compacts exist or are being developed to make multistate practice easier. The Psychology Interjurisdictional Compact, known as PSYPACT, lets eligible psychologists practice telepsychology across participating states. The Counseling Compact is a separate agreement for professional counselors, and its operation depends on each state joining and the system being in use. Both have eligibility rules and effective dates."
+        "Several compacts exist or are being developed to make multistate practice easier. The Psychology Interjurisdictional Compact, known as PSYPACT, lets eligible psychologists practice telepsychology across participating states. The Counseling Compact is a separate agreement for professional counselors, and its operation depends on each state joining and the system being in use. Both have eligibility rules and effective dates. Prescribers have their own licensing questions, and our [page for psychiatry practices](/psychiatrist-marketing) covers how people search for them."
       ),
       table(
         ["Claim", "Safe wording"],
@@ -1495,7 +1495,7 @@ export const guidesPartTwentyTwo: Guide[] = [
       ),
       h3("If you moved recently"),
       p(
-        "A practice that moved should update the existing profile's address rather than create a new one, and the old address should not carry a separate listing. Follow the [office move checklist](/guides/office-move-checklist-for-a-medical-practice-update-every-listing-and-page) so you do not leave an old listing that could be marked closed."
+        "A practice that moved should update the existing profile's address rather than create a new one, and the old address should not carry a separate listing. Follow the [office move checklist](/guides/office-move-checklist-for-a-medical-practice-update-every-listing-and-page) so you do not leave an old listing that could be marked closed. A planned pause is different: use the [temporary closure setting](/guides/mark-a-practice-temporarily-closed-on-google) and remove it on your first day back."
       ),
       h2("Prevent it from happening again"),
       ul(

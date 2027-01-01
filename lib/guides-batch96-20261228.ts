@@ -324,7 +324,7 @@ export const guidesPartFiftyNine: Guide[] = [
         ["Owner leaving", "Add the new owner, wait out the period, transfer primary, then remove"],
         ["Staff departure", "Remove their access on the last day"]),
       h3("If you cannot select a user"),
-      p("That usually means you have manager access only. Ask an owner to do it. If no owner can be found, the profile may need an ownership request, which is a separate process with its own steps."),
+      p("That usually means you have manager access only. Ask an owner to do it. If no owner can be found, the profile may need an ownership request, which is a separate process with its own steps. Our steps to [ask Google for ownership of a held profile](/guides/request-ownership-of-a-practice-google-business-profile) cover the reply window and a refusal."),
       h2("Review the list twice a year"),
       p("Open People and access and read every name and email. For each one, ask who the person is, why they need access and whether they still work with the practice. Cancel pending invites that were never accepted. Look for personal addresses that belong to someone who has left, and for a vendor account nobody recognises. Write the result and the date where the practice keeps its account list."),
       p("Do the same check on the day a vendor contract ends. It is quicker than recovering access later, and it shows whether the practice itself still holds an owner seat."),

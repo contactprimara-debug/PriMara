@@ -1348,7 +1348,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Some online scheduling tools work with Google so patients can book from the listing. If you use one, follow that provider's connection instructions and Google's help page on bookings through a provider. Confirm that the connection does not send patient details to systems you have not reviewed, and that you have a business associate agreement in place with the vendor where one applies. Give the appointment link its own [UTM labels](/guides/utm-links-to-track-google-business-profile-and-directory-clicks-for-a-medical-practice), so you can see how many visits came from that button rather than the website button. If the practice offers video visits, point that booking link at its [virtual visits page](/guides/virtual-visits-page-for-a-primary-care-practice-what-can-and-cannot-be-done-by-video), where patients can read what a video visit covers before they book it. Keep the appointment link and the website link separate, and read our guide on [which page to use as the website link on a Google profile](/guides/which-page-to-use-as-the-website-link-on-a-google-business-profile-for-a-medical-practice) before you decide which page the website field should open. If you also embed the scheduler on your own contact page, [embedding an appointment widget safely on the contact page of a counseling practice](/guides/embedding-an-appointment-widget-safely-on-the-contact-page-of-a-counseling-practice) lists what to check before it goes live."
+      "text": "Some online scheduling tools work with Google so patients can book from the listing. If you use one, follow that provider's connection instructions and Google's help page on bookings through a provider. Confirm that the connection does not send patient details to systems you have not reviewed, and that you have a business associate agreement in place with the vendor where one applies. Give the appointment link its own [UTM labels](/guides/utm-links-to-track-google-business-profile-and-directory-clicks-for-a-medical-practice), so you can see how many visits came from that button rather than the website button. If the practice offers video visits, point that booking link at its [virtual visits page](/guides/virtual-visits-page-for-a-primary-care-practice-what-can-and-cannot-be-done-by-video), where patients can read what a video visit covers before they book it. Keep the appointment link and the website link separate, and read our guide on [which page to use as the website link on a Google profile](/guides/which-page-to-use-as-the-website-link-on-a-google-business-profile-for-a-medical-practice) before you decide which page the website field should open. If you also embed the scheduler on your own contact page, [embedding an appointment widget safely on the contact page of a counseling practice](/guides/embedding-an-appointment-widget-safely-on-the-contact-page-of-a-counseling-practice) lists what to check before it goes live. Video care has its own setup, described in [adding a telehealth link to a profile](/guides/add-a-telehealth-link-to-a-practice-google-profile)."
     },
     {
       "type": "h2",
@@ -1364,7 +1364,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Links break when a website is redesigned, a scheduling vendor changes, or a page moves. Add the booking link to your monthly profile checks and test it on a phone. A dead booking button is worse than none."
+      "text": "Links break when a website is redesigned, a scheduling vendor changes, or a page moves. Add the booking link to your monthly profile checks and test it on a phone. A dead booking button is worse than none. A button you never added can be [hidden from the profile](/guides/remove-third-party-booking-link-google-profile-practice)."
     }
   ],
   "faqs": [
@@ -2270,7 +2270,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "callout",
-      "text": "Do not delete a post that is not yours, and do not let a vendor post on your behalf without reviewing the text. Everything on the profile is published in the practice's name."
+      "text": "Do not delete a post that is not yours, and do not let a vendor post on your behalf without reviewing the text. Everything on the profile is published in the practice's name. When your own update never appears, check [why a practice post is not approved](/guides/google-business-profile-post-not-approved-practice) before writing it again."
     }
   ],
   "faqs": [

@@ -110,7 +110,7 @@ export const guidesPartForty2: Guide[] = [
       ),
       h2("Set up their access the right way"),
       p(
-        "Each tool has its own roles, and Google documents them. On a Business Profile, an owner can add and remove users and even delete the profile, while a manager has most of the same access but cannot add or remove users or remove the profile. Google also notes a profile can have several owners but only one primary owner, and that groups cannot be added as owners or managers, so each person needs their own Google account."
+        "Each tool has its own roles, and Google documents them. On a Business Profile, an owner can add and remove users and even delete the profile, while a manager has most of the same access but cannot add or remove users or remove the profile. Google also notes a profile can have several owners but only one primary owner, and that groups cannot be added as owners or managers, so each person needs their own Google account. If the new manager finds the profile still sits with someone who has gone, follow the [ownership request route](/guides/request-ownership-of-a-practice-google-business-profile)."
       ),
       p(
         "Search Console works the same way: owners and full or restricted users, and the owner is the one who can add or remove others. Analytics has its own roles, and a practice that only reads reports can stay at the lowest role that still shows them."

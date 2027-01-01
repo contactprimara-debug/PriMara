@@ -243,7 +243,7 @@ export const guidesPartThirtyOne: Guide[] = [
       ),
       h3("Say it clearly on the website too"),
       p(
-        "Your website should state, in the footer and on the contact page, that sessions are held by video and which states you can serve. Our guide to a [licensure and states served page](/guides/licensure-and-states-served-page-for-a-telehealth-counseling-practice) shows how to word that. Keep the name, phone number and service area identical across the site and the profile, since [name, address and phone consistency](/guides/nap-consistency-what-breaks-it-and-how-to-fix-it) is what ties them together."
+        "Your website should state, in the footer and on the contact page, that sessions are held by video and which states you can serve. Our guide to a [licensure and states served page](/guides/licensure-and-states-served-page-for-a-telehealth-counseling-practice) shows how to word that. Keep the name, phone number and service area identical across the site and the profile, since [name, address and phone consistency](/guides/nap-consistency-what-breaks-it-and-how-to-fix-it) is what ties them together. Once the listing is live, [add a telehealth link](/guides/add-a-telehealth-link-to-a-practice-google-profile) so video visit seekers land on the right page."
       ),
       h2("Wording that stays honest"),
       ul(

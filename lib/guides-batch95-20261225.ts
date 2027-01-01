@@ -322,7 +322,7 @@ export const guidesPartFiftyEight: Guide[] = [
       h3("Unverified profiles are a different case"),
       p("Google says an unverified profile can still have some details edited, such as the name, category, address, hours, phone and website, but editing everything requires verification. If your changes keep failing and you have not verified the listing, finish verification first and then make the edit. Trying to fix a listing you do not control yet usually wastes a month."),
       p("Keep a note of which account made each change, because two people signed in with different accounts can undo each other without noticing."),
-      p("Seasonal changes deserve the same care. Set holiday hours through the special hours setting instead of rewriting your regular week, and check the listing on a phone after each holiday so a temporary entry does not linger and send patients to a closed door."),
+      p("Seasonal changes deserve the same care. Set holiday hours through the special hours setting instead of rewriting your regular week, and check the listing on a phone after each holiday so a temporary entry does not linger and send patients to a closed door. Posts follow their own rules, so a hidden update is covered under [posts that were not published](/guides/google-business-profile-post-not-approved-practice)."),
     ],
     faqs: [
       { q: "How long is too long for a pending edit?", a: "Google says review usually takes about ten minutes and sometimes up to thirty days. If nothing has moved after a month, record the date and screenshot, confirm the change follows the guidelines and contact support through the profile's help path instead of creating a second listing." },

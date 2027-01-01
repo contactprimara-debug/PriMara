@@ -1065,7 +1065,7 @@ export const guidesPartThirteen: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Keep the wording plain and factual. Say what changed and what patients should do. Avoid medical advice and avoid promises you cannot keep, such as a firm reopening date. Patients reading it on a phone with a weak signal need the closure and the next step in the first two sentences. If the office closes the front desk at midday, enter the morning and afternoon periods separately, as explained in our guide to [split hours and lunch closures on a Google Business Profile](/guides/split-hours-and-lunch-closures-on-google-business-profile-for-a-primary-care-practice), so the profile shows the right status at noon."
+        "text": "Keep the wording plain and factual. Say what changed and what patients should do. Avoid medical advice and avoid promises you cannot keep, such as a firm reopening date. Patients reading it on a phone with a weak signal need the closure and the next step in the first two sentences. If the office closes the front desk at midday, enter the morning and afternoon periods separately, as explained in our guide to [split hours and lunch closures on a Google Business Profile](/guides/split-hours-and-lunch-closures-on-google-business-profile-for-a-primary-care-practice), so the profile shows the right status at noon. Damage that keeps the office shut for weeks calls for [a temporarily closed status](/guides/mark-a-practice-temporarily-closed-on-google)."
       },
       {
         "type": "h2",

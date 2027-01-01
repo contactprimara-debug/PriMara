@@ -1090,7 +1090,7 @@ export const guidesPartTwentyOne: Guide[] = [
       ),
       h2("Take the notice down on time"),
       p(
-        "Put a reminder on the calendar for the morning you reopen. Remove the banner, restore the greeting and check that the Google listing shows open hours again. An out-of-date closure notice is one of the most common reasons a patient decides a practice has gone out of business, and it is entirely avoidable."
+        "Put a reminder on the calendar for the morning you reopen. Remove the banner, restore the greeting and check that the Google listing shows open hours again. An out-of-date closure notice is one of the most common reasons a patient decides a practice has gone out of business, and it is entirely avoidable. For a break longer than a week, [set the profile to Temporarily closed](/guides/mark-a-practice-temporarily-closed-on-google) instead of special hours."
       ),
       p(
         "Afterward, spend five minutes noting what went wrong. Did patients still call asking if you were open? Did a refill request slip through? Add that line to the template for next time."
