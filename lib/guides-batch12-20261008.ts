@@ -2183,7 +2183,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "p",
-      "text": "Posts are not a substitute for your profile basics. Complete categories, services, hours and photos matter more. Our [monthly maintenance checklist](/guides/monthly-google-business-profile-maintenance-checklist) puts posts where they belong, as one routine task among others."
+      "text": "Posts are not a substitute for your profile basics. Complete categories, services, hours and photos matter more. Our [monthly maintenance checklist](/guides/monthly-google-business-profile-maintenance-checklist) puts posts where they belong, as one routine task among others. When your own update never appears, check [why a practice post is not approved](/guides/google-business-profile-post-not-approved-practice) before writing it again."
     },
     {
       "type": "h2",
@@ -2270,7 +2270,7 @@ export const guidesPartFifteen: Guide[] = [
     },
     {
       "type": "callout",
-      "text": "Do not delete a post that is not yours, and do not let a vendor post on your behalf without reviewing the text. Everything on the profile is published in the practice's name. When your own update never appears, check [why a practice post is not approved](/guides/google-business-profile-post-not-approved-practice) before writing it again."
+      "text": "Do not delete a post that is not yours, and do not let a vendor post on your behalf without reviewing the text. Everything on the profile is published in the practice's name."
     }
   ],
   "faqs": [
